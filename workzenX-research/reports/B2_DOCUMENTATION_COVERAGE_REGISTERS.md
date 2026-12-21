@@ -57,3 +57,135 @@ PR-0011 now includes the rendered check-out report and space-status articles. A 
 PR-0013 now includes the channel-distribution FAQ, role configuration, and a re-examination of folio accounting actions. Remaining Cloudbeds categories are pending.
 
 PR-0014 help is blocked by login. Knowledge-center videos remain pending. The brochure was examined only as marketing description.
+
+Remaining documentation work for the seven earlier partial products is unchanged by this tranche:
+
+- PR-0001: administration configuration procedures, legacy mobile documentation, remaining toolbox utilities, and unextracted procedures inside reviewed chapters
+- PR-0226: pending Optii help categories beyond the examined housekeeping, service, and report articles
+- PR-0227: remaining schedule, time, payroll, team, hiring, integration, settings, billing, mobile, and plan articles
+- PR-0228: hierarchy administration, Whiteboards, Goals, API and webhooks, plan comparison, release notes, and non-spreadsheet imports
+- PR-0011: remaining Mews help categories
+- PR-0013: remaining Cloudbeds help categories
+- PR-0014: login-blocked help and pending knowledge-center videos
+
+No earlier product was marked coverage complete.
+
+## B-2.B1.2 products
+
+Canonical assignment remains B-2.B1. The tranche identifier is B-2.B1.2. Each extracted capability is linked to its documentation unit in [capability_coverage_links.csv](../data/capability_coverage_links.csv). Extracted units are partial-unit reviews with selected-section extraction. No B-2.B1.2 unit is marked complete extraction of a declared documentation unit.
+
+### PR-0019 Yanolja Cloud Solution
+
+Declared scope: official identity pages, the help portal, and the indexed official articles that were examined.
+
+| Disposition | Units |
+| --- | --- |
+| Retrieved | 1 |
+| Capabilities extracted | 6 |
+| Unavailable | 1 |
+
+Direct help retrieval required login and is recorded Unavailable. Indexed official article text supported the extracted records as partial verification. Remaining help articles were not examined.
+
+### PR-0020 Protel Cloud PMS
+
+Declared scope: Planet product and support pages, plus examined protel HMS help articles.
+
+| Disposition | Units |
+| --- | --- |
+| Retrieved | 1 |
+| Capabilities extracted | 4 |
+
+The public help identifies protel HMS. Cloud-specific applicability remains unresolved. Other help topics remain unexamined.
+
+### PR-0022 FLEX PMS
+
+Declared scope: the official product page and the reservation help topic.
+
+| Disposition | Units |
+| --- | --- |
+| Capabilities extracted | 1 |
+| Unavailable | 2 |
+
+The help host did not resolve. The extracted reservation record is overview-only. The new-reservation procedure remains Unavailable.
+
+### PR-0027 Hotelogix
+
+Declared scope: FrontDesk FAQ and the manual archive.
+
+| Disposition | Units |
+| --- | --- |
+| Retrieved | 1 |
+| Capabilities extracted | 4 |
+| Pending | 1 |
+
+FAQ procedures were examined. The Single Reservation manual body remains Pending.
+
+### PR-0028 IDS Next
+
+Declared scope: official homepage and front-office product pages.
+
+| Disposition | Units |
+| --- | --- |
+| Reviewed | 1 |
+| Capabilities extracted | 2 |
+| Unavailable | 1 |
+
+Product pages describe functions. The official front-office procedure manual was not public and is Unavailable. Extracted records are overview-only.
+
+### PR-0051 Guestline Evo
+
+Declared scope: examined Rezlynx help articles, Access Evo getting-started help, and the Guestline Evo campaign page.
+
+| Disposition | Units |
+| --- | --- |
+| Retrieved | 1 |
+| Capabilities extracted | 7 |
+
+Extracted Rezlynx procedures remain partially verified against PR-0051 because Guestline Evo versus Rezlynx identity is unresolved. Remaining help articles are unexamined.
+
+### PR-0054 Stayntouch PMS
+
+Declared scope: examined reservation, check-in, checkout, and open-balance checkout help articles.
+
+| Disposition | Units |
+| --- | --- |
+| Retrieved | 1 |
+| Capabilities extracted | 4 |
+
+Other Stayntouch help articles remain unexamined.
+
+### PR-0061 RoomRaccoon
+
+Declared scope: the Ticket Centre and the booking-confirmation article.
+
+| Disposition | Units |
+| --- | --- |
+| Capabilities extracted | 1 |
+| Unavailable | 2 |
+
+The help host did not resolve. Indexed confirmation-article text was examined. The reservation-creation procedure remains Unavailable.
+
+### PR-0062 Apaleo
+
+Declared scope: examined help articles and the help-center article search.
+
+| Disposition | Units |
+| --- | --- |
+| Retrieved | 1 |
+| Capabilities extracted | 8 |
+| Pending | 1 |
+
+Examined article bodies were retrieved through the public help API. The unit-condition update guide remains Pending. Remaining help articles are unexamined.
+
+### PR-0065 Daylight PMS
+
+Declared scope: the official product page and examined check-in, accompanying-guest, and key-making documentation.
+
+| Disposition | Units |
+| --- | --- |
+| Retrieved | 1 |
+| Capabilities extracted | 3 |
+| Unavailable | 1 |
+| Pending | 1 |
+
+Reservation creation returned a failed retrieval and is Unavailable. Checkout procedure remains Pending. Documentation paths still use the former Shiji Enterprise Platform name.

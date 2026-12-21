@@ -29,7 +29,7 @@ COV-0027,products,retired_product_records,1,identifiers retained,recorded,PR-003
 COV-0028,products,transitional_product_records,0,excluded from current count,recorded,PR-0225 is no longer transitional. No transitional product records remain.
 COV-0029,ownership,corporate_group_records,23,group records are not independent competitors,recorded,
 COV-0030,ownership,verified_independent_corporate_groups,0,requires an examined source establishing an unowned independent group,incomplete,Zero measures the absence of that finding. It is not a count of independent competitors.
-COV-0031,evidence,research_sources,365,tool-assessment sources counted separately,recorded,Research-purpose sources after the B-2.P1 pilot. Tool-assessment sources are counted separately.
-COV-0032,evidence,evidence_claims,256,claims are not capability profiles,recorded,Evidence claims after the B-2.P1 pilot. Claims are not a complete capability inventory.
-COV-0033,gaps,open_research_gaps,23,gaps remain assigned,recorded,All 23 gaps remain open.
+COV-0031,evidence,research_sources,475,tool-assessment sources counted separately,recorded,Research-purpose sources after B-2.B1.2. Tool-assessment sources are counted separately.
+COV-0032,evidence,evidence_claims,420,claims are not capability profiles,recorded,Evidence claims after B-2.B1.2. Claims are not a complete capability inventory.
+COV-0033,gaps,open_research_gaps,24,gaps remain assigned,recorded,"All open gaps remain open, including GAP-0024."
 COV-0034,discovery_passes,saturation_passes_recorded,16,passes are not a saturation declaration,recorded,

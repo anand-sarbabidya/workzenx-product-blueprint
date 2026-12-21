@@ -43,7 +43,7 @@ Canonical map of the workzenX research workspace. Update this file when a new ca
 | Folder | Current state |
 | --- | --- |
 | [01_industry_research/](01_industry_research/README.md) | B-1.1 through B-1.7 artifacts present |
-| [02_competitor_research/](02_competitor_research/README.md) | Partial pilot and B-2.B1.1 profiles; remaining Phase 2 batches not authorized |
+| [02_competitor_research/](02_competitor_research/README.md) | Partial pilot, B-2.B1.1, and B-2.B1.2 profiles; remaining B-2.B1 products not authorized |
 | [03_product_taxonomy/](03_product_taxonomy/README.md) | Not started |
 | [04_module_specifications/](04_module_specifications/README.md) | Not started |
 | [05_workflows/](05_workflows/README.md) | Not started |
@@ -56,12 +56,12 @@ Canonical map of the workzenX research workspace. Update this file when a new ca
 | [12_market_gap_analysis/](12_market_gap_analysis/README.md) | Not started |
 | [13_product_packaging/](13_product_packaging/README.md) | Not started |
 | [14_product_roadmap/](14_product_roadmap/README.md) | Not started |
-| [15_source_registry/](15_source_registry/README.md) | Tool-assessment plus B-1.1 through B-1.6 research sources |
+| [15_source_registry/](15_source_registry/README.md) | Tool-assessment, Phase 1, and Phase 2 research sources through B-2.B1.2 |
 | [16_validation_and_audits/](16_validation_and_audits/README.md) | Phased validator and fixture tests |
 | [17_standards_and_regulations/](17_standards_and_regulations/README.md) | B-1.1 standards pack index started |
 | [18_regional_requirements/](18_regional_requirements/README.md) | B-1.4 regional requirement patterns present |
 | [19_interface_patterns/](19_interface_patterns/README.md) | Not started |
-| [reports/](reports/README.md) | B-1.1 through B-1.7 reports and Phase 1 review reports present |
+| [reports/](reports/README.md) | Phase 1 reports, Phase 2 correction reports, and B-2.B1.2 end-of-batch report |
 
 ## Structured data
 

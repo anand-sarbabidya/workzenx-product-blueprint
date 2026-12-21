@@ -3,7 +3,7 @@
 Date: 2026-12-21
 Canonical dataset: [research_gaps.csv](../data/research_gaps.csv)
 
-All 23 gaps remain open. Future assignments are preserved. GAP-0008 and GAP-0023 notes were updated for B-1.7 evidence. Pilot deepening and B-2.B1.1 did not close any gap. No gap was closed, and no sponsor acceptance of a limitation was recorded.
+All 24 gaps remain open. Future assignments are preserved. GAP-0008 and GAP-0023 notes were updated for B-1.7 evidence. Pilot deepening and B-2.B1.1 did not close any gap. B-2.B1.2 added GAP-0024 for documentation-access and product-identity limitations. No gap was closed, and no sponsor acceptance of a limitation was recorded.
 
 | Gap | Status | Future assignment retained |
 | --- | --- | --- |
@@ -30,3 +30,4 @@ All 23 gaps remain open. Future assignments are preserved. GAP-0008 and GAP-0023
 | GAP-0021 China and other non-English hospitality software ecosystems not examined | open | B-1.5 and later regional residual |
 | GAP-0022 Specialist legal and regulatory verification required before any compliance claim | open | specialist legal review before specification or market claims |
 | GAP-0023 Ultimate corporate ownership remains unresolved for most company records | open | later authorized ownership follow-up; Phase 2 not authorized |
+| GAP-0024 B-2.B1.2 documentation access and product-identity limitations | open | later authorized documentation retry; not a reason to start remaining B-2.B1 products |

@@ -2,6 +2,15 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-21 — Batch B-2.B1.2
+
+- Investigated only PR-0019, PR-0020, PR-0022, PR-0027, PR-0028, PR-0051, PR-0054, PR-0061, PR-0062, and PR-0065 after the correction gate passed.
+- Added DCAP-000161 through DCAP-000200 with operational detail where the examined source supported it. Overview-only records were not treated as verified workflows.
+- Recorded no new affirmative independence classification. Commercial standalone availability remains insufficient evidence.
+- Preserved canonical B-2.B1 assignments and recorded the controlled tranche identifier B-2.B1.2.
+- Added GAP-0024 for documentation-access and identity limitations. All 24 gaps remain open.
+- All ten products remain partial investigations. Remaining B-2.B1 products were not started.
+
 ## 2026-12-21 — Capability detail reconciliation and validation correction
 
 - Reconciled all 160 capability detail records with historical records, claims, and re-read source text. Collected inputs, outputs, preconditions, and procedures were not left as not-documented defaults.
