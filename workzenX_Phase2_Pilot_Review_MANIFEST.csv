@@ -1,0 +1,617 @@
+relative_path,size_bytes,purpose
+workzenX-research/.gitignore,38,Workspace control or supporting research document
+workzenX-research/00_governance/APPROVAL_REQUEST.md,463,Governance or decision record
+workzenX-research/00_governance/BATCH_REGISTER.md,6181,Governance or decision record
+workzenX-research/00_governance/CLASSIFICATION_RISKS.md,1385,Governance or decision record
+workzenX-research/00_governance/COMPLETION_CRITERIA.md,6158,Governance or decision record
+workzenX-research/00_governance/DECISION_LOG.md,10757,Governance or decision record
+workzenX-research/00_governance/EFFORT_AND_LIMITATIONS.md,1689,Governance or decision record
+workzenX-research/00_governance/IDENTIFIER_SCHEME.md,3979,Governance or decision record
+workzenX-research/00_governance/MANDATE_ANALYSIS.md,5220,Governance or decision record
+workzenX-research/00_governance/MISSING_DIMENSIONS.md,4233,Governance or decision record
+workzenX-research/00_governance/SOURCE_ALTERNATIVES.md,1297,Governance or decision record
+workzenX-research/00_governance/TOOL_CAPABILITY_ASSESSMENT.md,4522,Governance or decision record
+workzenX-research/00_governance/classification/COMMERCIAL_PACKAGING_RULES.md,1828,Governance or decision record
+workzenX-research/00_governance/classification/DISCOVERED_CAPABILITY_PROCESS.md,1756,Governance or decision record
+workzenX-research/00_governance/classification/FUNCTIONAL_TAXONOMY_RULES.md,2132,Governance or decision record
+workzenX-research/00_governance/classification/INCLUSION_CRITERIA.md,2540,Governance or decision record
+workzenX-research/00_governance/mandates/APPROVED_RESEARCH_MANDATE.md,3138,Governance or decision record
+workzenX-research/00_governance/mandates/MANDATE_COVERAGE_MATRIX.md,1612,Mandate coverage
+workzenX-research/00_governance/mandates/ORIGINAL_RESEARCH_MANDATE.md,45915,Governance or decision record
+workzenX-research/00_governance/mandates/README.md,876,Governance or decision record
+workzenX-research/00_governance/phase0_review/AFFECTED_DOCUMENTS.md,4236,Governance or decision record
+workzenX-research/00_governance/phase0_review/CLARIFICATION_ASSESSMENT.md,3176,Governance or decision record
+workzenX-research/00_governance/phase0_review/CONSISTENCY_AUDIT.md,6757,Governance or decision record
+workzenX-research/00_governance/phase0_review/PHASE0_REVIEW_MANIFEST.csv,16909,Governance or decision record
+workzenX-research/00_governance/phase0_review/PROPOSED_AMENDMENTS.md,5695,Governance or decision record
+workzenX-research/00_governance/phase0_review/PROPOSED_CLASSIFICATION_HIERARCHY.md,3353,Governance or decision record
+workzenX-research/00_governance/phase0_review/PROPOSED_INCLUSION_CRITERIA.md,3874,Governance or decision record
+workzenX-research/00_governance/phase0_review/PROPOSED_SATURATION_METHODOLOGY.md,3172,Governance or decision record
+workzenX-research/00_governance/phase0_review/PROPOSED_SOURCE_ALTERNATIVES.md,3342,Governance or decision record
+workzenX-research/00_governance/phase0_review/README.md,518,Governance or decision record
+workzenX-research/00_governance/phase0_review/REMAINING_QUESTIONS.md,2283,Governance or decision record
+workzenX-research/00_governance/phase0_review/REVIEW_ARCHIVE_NOTES.md,1839,Governance or decision record
+workzenX-research/00_governance/remediation/PHASE0_REMEDIATION_REPORT.md,2780,Governance or decision record
+workzenX-research/01_industry_research/B1_1_STANDARDS_ASSOCIATIONS_INDUSTRY_STRUCTURE.md,11411,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_2_CATEGORY_RELATIONSHIP_MAP.md,3328,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_2_HOSPITALITY_VS_HORIZONTAL_CLASSIFICATION.md,1072,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_2_PROVISIONAL_STANDALONE_RELEVANCE.md,6785,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_2_REPRESENTATIVE_DISCOVERY_LEADS.md,7997,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_2_SOFTWARE_CATEGORY_DISCOVERY_REPORT.md,5087,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_2_TERMINOLOGY_AND_OVERLAP_ANALYSIS.md,3007,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_3_CROSS_INDUSTRY_CUSTOMER_SEGMENT_ANALYSIS.md,2775,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_3_CUSTOMER_SEGMENT_RESEARCH_REPORT.md,8589,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_3_HOSPITALITY_PROPERTY_TYPE_CLASSIFICATION.md,3468,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_3_ORGANIZATIONAL_AND_PROCESS_VARIATION.md,3185,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_3_PROVISIONAL_WORKZENX_IMPLICATIONS.md,2303,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_3_RELEVANCE_CLASSIFICATION_RULES.md,1767,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_5_CATEGORY_COVERAGE.md,18141,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_5_COMPANY_PRODUCT_RELATIONSHIPS.md,11798,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_5_COMPANY_REGISTRY.md,9362,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_5_COUNTING_RULES.md,2063,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_5_DISCOVERY_PASSES.md,1300,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_5_GLOBAL_COMPANY_AND_PRODUCT_DISCOVERY_REPORT.md,1899,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_5_HOSPITALITY_VS_HORIZONTAL.md,763,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_5_OWNERSHIP_LEADS.md,4546,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_5_PRODUCT_CATEGORY_MAPPING.md,19719,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_5_PRODUCT_REGISTRY.md,17507,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_5_REGIONAL_COVERAGE.md,2310,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_5_SEED_RECONCILIATION.md,14040,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_5_UNDERREPRESENTED_CATEGORIES_AND_GAPS.md,1959,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_6_ACQUISITION_AND_MERGER_HISTORY.md,2434,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_6_COMPANY_REGISTRY_UPDATE.md,1887,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_6_CORPORATE_OWNERSHIP_RECONCILIATION_REPORT.md,5770,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_6_DUPLICATE_AND_RETIRED_REGISTER.md,816,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_6_IDENTIFIER_ALIAS_MAPPING.md,1911,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_6_INDEPENDENT_COMPETITOR_COUNTING_REPORT.md,2776,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_6_PARENT_SUBSIDIARY_BRAND_MAP.md,3325,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_6_PRODUCT_IDENTITY_HISTORY.md,1905,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_6_PRODUCT_REGISTRY_UPDATE.md,2122,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_6_RESEARCH_GAP_REGISTER_UPDATE.md,1402,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_6_RESIDUAL_DISCOVERY_PLAN.md,3241,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_6_SOURCE_AND_EVIDENCE_UPDATE.md,1761,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_6_UPDATED_CATEGORY_COVERAGE_REPORT.md,804,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_7_CATEGORY_COMPETITOR_COVERAGE_ASSESSMENT.md,7478,Product coverage assessment
+workzenX-research/01_industry_research/B1_7_CONSOLIDATED_COMPANY_AND_PRODUCT_REGISTRIES.md,1464,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_7_FINAL_CATEGORY_REGISTRY.md,807,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_7_OWNERSHIP_AND_IDENTITY_RECONCILIATION_REPORT.md,3299,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_7_PHASE1_INDUSTRY_LANDSCAPE.md,1868,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_7_REGIONAL_AND_LOCALIZATION_CONSOLIDATION.md,1140,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_7_RESEARCH_GAP_REGISTER.md,3678,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_7_SEED_RECONCILIATION_AUDIT.md,1285,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_7_SEGMENT_AND_OPERATING_MODEL_CONSOLIDATION.md,817,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_7_SOURCE_AND_EVIDENCE_UPDATE.md,619,Workspace control or supporting research document
+workzenX-research/01_industry_research/B1_7_TARGETED_RESIDUAL_DISCOVERY_REPORT.md,1527,Workspace control or supporting research document
+workzenX-research/01_industry_research/README.md,4683,Workspace control or supporting research document
+workzenX-research/02_competitor_research/README.md,345,Workspace control or supporting research document
+workzenX-research/02_competitor_research/capabilities/DCAP-000001.md,2113,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000002.md,2358,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000003.md,2247,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000004.md,1994,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000005.md,2012,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000006.md,2453,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000007.md,1851,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000008.md,1755,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000009.md,2033,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000010.md,2170,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000011.md,2291,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000012.md,2181,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000013.md,1947,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000014.md,2396,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000015.md,2095,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000016.md,2446,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000017.md,1831,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000018.md,1858,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000019.md,1847,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000020.md,1665,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000021.md,1772,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000022.md,1967,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000023.md,1971,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000024.md,1862,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000025.md,1803,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000026.md,1575,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000027.md,1873,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000028.md,1829,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000029.md,2011,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000030.md,1920,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000031.md,1896,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000032.md,1892,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000033.md,2031,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000034.md,1974,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000035.md,1804,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000036.md,1460,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000037.md,1862,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000038.md,1953,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000039.md,1840,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000040.md,1606,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000041.md,1785,Discovered capability record
+workzenX-research/02_competitor_research/capabilities/DCAP-000042.md,1912,Discovered capability record
+workzenX-research/02_competitor_research/companies/CO-0001-oracle.md,1732,Company profile
+workzenX-research/02_competitor_research/companies/CO-0126-optii.md,1548,Company profile
+workzenX-research/02_competitor_research/companies/CO-0127-homebase.md,1475,Company profile
+workzenX-research/02_competitor_research/companies/CO-0128-clickup.md,1328,Company profile
+workzenX-research/02_competitor_research/companies/README.md,139,Company profile
+workzenX-research/02_competitor_research/comparisons/README.md,172,Workspace control or supporting research document
+workzenX-research/02_competitor_research/products/PR-0001-opera-cloud-property-management.md,4504,Pilot product profile
+workzenX-research/02_competitor_research/products/PR-0226-optii.md,3578,Pilot product profile
+workzenX-research/02_competitor_research/products/PR-0227-homebase.md,3427,Pilot product profile
+workzenX-research/02_competitor_research/products/PR-0228-clickup.md,3044,Pilot product profile
+workzenX-research/02_competitor_research/products/README.md,138,Pilot product profile
+workzenX-research/03_product_taxonomy/README.md,141,Workspace control or supporting research document
+workzenX-research/04_module_specifications/README.md,122,Workspace control or supporting research document
+workzenX-research/05_workflows/README.md,94,Workspace control or supporting research document
+workzenX-research/05_workflows/cross_module_workflows/README.md,123,Workspace control or supporting research document
+workzenX-research/05_workflows/module_workflows/README.md,111,Workspace control or supporting research document
+workzenX-research/05_workflows/submodule_workflows/README.md,117,Workspace control or supporting research document
+workzenX-research/06_use_cases/README.md,91,Workspace control or supporting research document
+workzenX-research/07_business_rules/README.md,94,Workspace control or supporting research document
+workzenX-research/08_roles_and_permissions/README.md,132,Workspace control or supporting research document
+workzenX-research/09_data_and_integrations/README.md,140,Workspace control or supporting research document
+workzenX-research/10_shared_platform/README.md,149,Workspace control or supporting research document
+workzenX-research/11_enterprise_requirements/README.md,131,Workspace control or supporting research document
+workzenX-research/12_market_gap_analysis/README.md,128,Workspace control or supporting research document
+workzenX-research/13_product_packaging/README.md,135,Workspace control or supporting research document
+workzenX-research/14_product_roadmap/README.md,116,Workspace control or supporting research document
+workzenX-research/15_source_registry/README.md,1254,Workspace control or supporting research document
+workzenX-research/15_source_registry/notes/SRC-000009_ahla_htng_specs.md,553,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000010_htng_express.md,339,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000011_htng_express_stoplight.md,358,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000012_opentravel_2_0.md,295,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000013_opentravel_download.md,268,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000014_pci_library.md,299,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000015_pci_v401_blog.md,374,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000016_hedna_who_we_are.md,302,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000017_hedna_disciplines.md,301,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000018_wcag22.md,276,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000019_wcag_overview.md,308,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000020_usali_overview_pdf.md,327,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000021_usali_hftp_blog.md,326,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000022_usali_faqs.md,317,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000023_hftp_home.md,258,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000024_hotrec.md,241,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000025_pata.md,242,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000026_hsmai.md,296,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000027_gdpr.md,316,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000028_un_tourism_media_kit.md,379,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000029_un_tourism_rsoap.md,334,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000068_bangladesh_hotel_and_restaurant_act_2014.md,805,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000069_bangladesh_hotel_and_restaurant_act_2014.md,716,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000070_foreigners_act_1946_section_7_hotel-keep.md,801,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000071_bangladesh_immigration_police_home.md,624,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000072_bangladesh_labour_act_2006_working-hours.md,988,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000073_nbr_vat_faq.md,716,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000074_value_added_tax_and_supplementary_duty_a.md,950,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000075_bureau_of_immigration_form_iii_accommoda.md,1037,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000076_cbic_gst_goods_and_services_rates.md,790,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000077_55th_gst_council_meeting_press_release.md,771,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000078_digital_personal_data_protection_act_202.md,888,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000079_real_decreto_933_2021_lodging_registrati.md,767,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000080_council_directive_2006_112_ec_consolidat.md,915,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000081_directive_2003_88_ec_working_time.md,764,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000082_directive_(eu)_2019_882_european_accessi.md,809,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000083_vat_notice_709_3_hotels_and_holiday_acco.md,843,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000084_gov.uk_vat_rates.md,544,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000085_us_department_of_labor_overtime_pay.md,812,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000086_ncsl_state_taxation_of_short-term_rental.md,835,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000087_california_consumer_privacy_act_attorney.md,890,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000088_cra_gst_hst_information_for_travel_and_c.md,1119,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000089_cra_gst_hst_calculator_and_rates.md,834,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000090_japan_hotel_business_act_e-gov.md,980,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000091_mhlw_notice_on_passport_presentation_for.md,720,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000092_japan_national_tax_agency_consumption_ta.md,785,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000093_ato_commercial_residential_property.md,1018,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000094_iras_hotel_and_food_and_beverage_gst.md,990,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000095_iras_prevailing_gst_rate.md,688,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000096_saudi_regulations_of_tourist_accommodati.md,1291,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000097_zatca_e-invoicing_roll-out_phases.md,738,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000098_zatca_detailed_guidelines_for_e-invoicin.md,758,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000099_uae_federal_tax_authority_vat_faq_standa.md,649,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000100_uae_federal_decree-law_no._8_of_2017_vat.md,908,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000101_brazil_cadastur_tourism_provider_registr.md,768,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000102_brazil_tourism_law_11.771_2008_updated_t.md,885,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000103_brazil_tourism_law_11.771_2008_original_.md,870,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000104_brazil_lgpd_law_13.709_2018.md,743,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000105_sat_electronic_invoice_complement_for_ot.md,792,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000106_stps_faq_on_reduction_of_the_work_week_t.md,951,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000107_sars_value-added_tax.md,672,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000108_kra_value_added_tax.md,771,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000109_kenya_value_added_tax_act_cap._476_as_at.md,975,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000110_iso_4217_currency_codes.md,690,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000111_iana_time_zone_database.md,691,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000112_itu-t_recommendation_e.164.md,603,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000113_w3c_structural_markup_and_right-to-left_.md,746,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000114_bangladesh_bank_payment_and_settlement_s.md,828,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000115_bangladesh_personal_data_protection_act_.md,1065,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000116_unwto_hotel_classification_systems_recur.md,789,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000117_un_tourism_primary_website.md,606,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000118_dubai_legislation_portal_tourism_dirham_.md,611,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000119_b15.md,460,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000120_b15.md,425,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000121_b15.md,442,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000122_b15.md,422,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000123_b15.md,438,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000124_b15.md,442,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000125_b15.md,452,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000126_b15.md,476,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000127_b15.md,452,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000128_b15.md,480,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000129_b15.md,452,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000130_b15.md,404,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000131_b15.md,422,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000132_b15.md,445,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000133_b15.md,464,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000134_b15.md,550,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000135_b15.md,397,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000136_b15.md,421,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000137_b15.md,427,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000138_b15.md,410,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000139_b15.md,422,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000140_b15.md,391,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000141_b15.md,442,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000142_b15.md,451,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000143_b15.md,393,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000144_b15.md,387,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000145_b15.md,408,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000146_b15.md,411,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000147_b15.md,445,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000148_b15.md,413,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000149_b15.md,407,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000150_b15.md,409,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000151_b15.md,397,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000152_b15.md,422,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000153_b15.md,400,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000154_b15.md,396,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000155_b15.md,418,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000156_b15.md,410,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000157_b15.md,412,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000158_b15.md,444,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000159_b15.md,383,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000160_b15.md,386,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000161_b15.md,424,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000162_b15.md,395,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000163_b15.md,383,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000164_b15.md,447,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000165_b15.md,395,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000166_b15.md,438,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000167_b15.md,395,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000168_b15.md,448,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000169_b15.md,402,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000170_b15.md,427,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000171_b15.md,395,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000172_b15.md,428,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000173_b15.md,392,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000174_b15.md,413,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000175_b15.md,460,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000176_b15.md,417,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000177_b15.md,471,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000178_b15.md,417,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000179_b15.md,422,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000180_b15.md,429,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000181_b15.md,402,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000182_b15.md,398,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000183_b15.md,398,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000184_b15.md,398,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000185_b15.md,400,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000186_b15.md,416,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000187_b15.md,399,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000188_b15.md,411,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000189_b15.md,409,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000190_b15.md,407,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000191_b15.md,405,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000192_b15.md,399,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000193_b15.md,407,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000194_b15.md,449,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000195_b15.md,424,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000196_b15.md,422,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000197_b15.md,399,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000198_b15.md,382,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000199_b15.md,390,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000200_b15.md,463,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000201_b15.md,418,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000202_b15.md,399,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000203_b15.md,432,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000204_b15.md,403,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000205_b15.md,417,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000206_b15.md,397,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000207_b15.md,418,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000208_b15.md,404,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000209_b15.md,398,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000210_b15.md,487,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000211_b15.md,419,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000212_b15.md,432,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000213_b15.md,444,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000214_b15.md,427,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000215_b15.md,463,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000216_b15.md,433,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000217_b15.md,480,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000218_b15.md,446,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000219_b15.md,405,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000220_b15.md,410,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000221_b15.md,469,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000222_b15.md,420,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000223_b15.md,441,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000224_b15.md,446,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000225_b15.md,447,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000226_b15.md,399,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000227_b15.md,394,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000228_b15.md,478,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000229_b15.md,473,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000230_b15.md,479,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000231_b15.md,467,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000232_b15.md,513,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000233_b15.md,480,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000234_b15.md,510,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000235_b15.md,438,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000236_b15.md,460,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000237_b15.md,406,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000238_b15.md,418,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000239_b15.md,408,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000240_b15.md,441,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000241_b15.md,500,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000242_b15.md,502,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000243_b15.md,523,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000244_b15.md,487,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000245_b15.md,519,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000246_b15.md,488,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000247_b15.md,501,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000248_b15.md,469,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000249_b15.md,469,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000250_b15.md,510,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000251_b15.md,498,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000252_b15.md,563,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000253_b15.md,585,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000254_b15.md,497,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000255_b15.md,538,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000256_b15.md,542,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000257_b15.md,558,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000258_b15.md,484,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000259_b15.md,475,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000260_b15.md,558,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000261_b15.md,542,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000262_b15.md,588,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000263_b15.md,522,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000264_b16.md,692,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000265_b16.md,751,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000266_b16.md,585,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000267_b16.md,691,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000268_b16.md,801,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000269_b16.md,669,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000270_b16.md,777,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000271_b16.md,667,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000272_b16.md,752,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000273_b16.md,700,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000274_b16.md,719,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000275_b16.md,740,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000276_b16.md,717,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000277_b16.md,585,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000278_b16.md,843,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000279_b16.md,759,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000280_b16.md,707,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000281_b16.md,626,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000282_b16.md,712,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000283_b16.md,669,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000284_b16.md,741,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000285_b16.md,690,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000286_b16.md,649,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000287_b16.md,778,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000288_b16.md,691,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000289_b16.md,727,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000290_b16.md,832,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000291_b16.md,748,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000292_b16.md,761,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000293_b16.md,723,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000294_b16.md,745,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000295_b16.md,696,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000296_b16.md,588,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000297_b16.md,807,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000298_b16.md,604,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000299_b16.md,661,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000300_b16.md,657,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000301_b16.md,674,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000302_b16.md,618,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000303_b16.md,564,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000304_b16.md,629,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000305_b16.md,595,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000306_b16.md,743,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000307_b17.md,595,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000308_b17.md,603,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000309_b17.md,452,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000310_b17.md,500,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000311_b17.md,465,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000312_b17.md,474,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000313_b17.md,430,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000314_b17.md,580,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000315_b17.md,486,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000316_b17.md,452,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000317_b17.md,460,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000318_b17.md,511,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000319_b17.md,413,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000320_b17.md,402,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000321_b17.md,544,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000322_b17.md,518,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000323_b17.md,483,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000324_b17.md,570,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000325_b17.md,499,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000326_b17.md,479,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000327_b17.md,491,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000328_b17.md,520,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000329_b17.md,425,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000330_b17.md,563,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000331_b17.md,496,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000332_b17.md,493,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000333_b17.md,446,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000334_b17.md,535,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000335_b17.md,472,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000336_b17.md,466,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000337_b17.md,582,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000338_b17.md,457,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000339_b17.md,412,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000340_b17.md,523,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000341_b17.md,513,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000342_b17.md,483,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000343_b17.md,482,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000344_b17.md,494,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000345_b17.md,472,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000346_b17.md,470,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000347_b17.md,498,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000348_b17.md,525,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000349_b17.md,474,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000350_b17.md,507,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000351_b17.md,552,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000352_b17.md,587,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000353_b17.md,427,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000354_b17.md,460,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000355_b17.md,455,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000356_b17.md,485,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000357_preflight.md,740,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000358_preflight.md,656,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000359_preflight.md,564,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000360_preflight.md,600,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000361_b2p1.md,806,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000362_b2p1.md,759,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000363_b2p1.md,650,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000364_b2p1.md,706,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000365_b2p1.md,615,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000366_b2p1.md,599,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000367_b2p1.md,593,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000368_b2p1.md,586,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000369_b2p1.md,663,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000370_b2p1.md,568,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000371_b2p1.md,662,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000372_b2p1.md,665,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000373_b2p1.md,570,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000374_b2p1.md,571,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000375_b2p1.md,599,Source record or source note
+workzenX-research/15_source_registry/notes/SRC-000376_b2p1.md,565,Source record or source note
+workzenX-research/15_source_registry/tool-assessment-sources.md,2270,Workspace control or supporting research document
+workzenX-research/16_validation_and_audits/PHASE0_VALIDATION.md,1324,Workspace control or supporting research document
+workzenX-research/16_validation_and_audits/README.md,442,Workspace control or supporting research document
+workzenX-research/16_validation_and_audits/review_scripts/build_pilot.py,39194,Preserved preflight or pilot generation script
+workzenX-research/16_validation_and_audits/review_scripts/preflight_data_update.py,27072,Preserved preflight or pilot generation script
+workzenX-research/16_validation_and_audits/tests/run_fixture_tests.py,16873,Validation script or synthetic fixture test
+workzenX-research/16_validation_and_audits/validate_workspace.py,64810,Validation script or synthetic fixture test
+workzenX-research/17_standards_and_regulations/B1_1_STANDARDS_PACK_INDEX.md,1165,Workspace control or supporting research document
+workzenX-research/17_standards_and_regulations/README.md,307,Workspace control or supporting research document
+workzenX-research/18_regional_requirements/B1_4_APPLICABILITY_MATRIX.md,2812,Workspace control or supporting research document
+workzenX-research/18_regional_requirements/B1_4_DISCOVERY_LEADS.md,2236,Workspace control or supporting research document
+workzenX-research/18_regional_requirements/B1_4_FISCAL_AND_FINANCIAL_PATTERNS.md,3901,Workspace control or supporting research document
+workzenX-research/18_regional_requirements/B1_4_JURISDICTION_COVERAGE_REGISTER.md,3794,Workspace control or supporting research document
+workzenX-research/18_regional_requirements/B1_4_LOCALIZATION_REQUIREMENTS_INVENTORY.md,2610,Workspace control or supporting research document
+workzenX-research/18_regional_requirements/B1_4_OPERATIONAL_AND_BUSINESS_MODEL_COMPARISON.md,2426,Workspace control or supporting research document
+workzenX-research/18_regional_requirements/B1_4_PRIVACY_SECURITY_ACCESSIBILITY_PATTERNS.md,2965,Workspace control or supporting research document
+workzenX-research/18_regional_requirements/B1_4_PROVISIONAL_LOCALIZATION_IMPLICATIONS.md,1626,Workspace control or supporting research document
+workzenX-research/18_regional_requirements/B1_4_REGIONAL_REQUIREMENT_PATTERNS_REPORT.md,6075,Workspace control or supporting research document
+workzenX-research/18_regional_requirements/B1_4_REGIONAL_SOFTWARE_ECOSYSTEM.md,1905,Workspace control or supporting research document
+workzenX-research/18_regional_requirements/B1_4_REGISTRY_UPDATES.md,3057,Workspace control or supporting research document
+workzenX-research/18_regional_requirements/B1_4_TERMINOLOGY_AND_PROPERTY_CLASSIFICATION.md,3135,Workspace control or supporting research document
+workzenX-research/18_regional_requirements/B1_4_WORKFORCE_REQUIREMENT_PATTERNS.md,2908,Workspace control or supporting research document
+workzenX-research/18_regional_requirements/README.md,1750,Workspace control or supporting research document
+workzenX-research/19_interface_patterns/README.md,126,Workspace control or supporting research document
+workzenX-research/CHANGELOG.md,11104,Workspace control or supporting research document
+workzenX-research/GLOSSARY.md,3360,Workspace control or supporting research document
+workzenX-research/MASTER_INDEX.md,5688,Workspace control or supporting research document
+workzenX-research/README.md,1241,Workspace control or supporting research document
+workzenX-research/RESEARCH_METHODOLOGY.md,4554,Workspace control or supporting research document
+workzenX-research/RESEARCH_PLAN.md,5278,Workspace control or supporting research document
+workzenX-research/RESEARCH_PROGRESS.md,5045,Progress or research gap record
+workzenX-research/data/README.md,911,Workspace control or supporting research document
+workzenX-research/data/acceptance_criteria.csv,109,Canonical dataset
+workzenX-research/data/acquisition_history.csv,3379,Canonical dataset
+workzenX-research/data/batches.csv,3335,Canonical dataset
+workzenX-research/data/business_rules.csv,69,Canonical dataset
+workzenX-research/data/capability_normalization.csv,154,Canonical dataset
+workzenX-research/data/claim_regional_requirements.csv,4930,Canonical dataset
+workzenX-research/data/commercial_offerings.csv,134,Canonical dataset
+workzenX-research/data/commercial_package_memberships.csv,71,Canonical dataset
+workzenX-research/data/companies.csv,92726,Canonical dataset
+workzenX-research/data/company_category_mappings.csv,43261,Canonical dataset
+workzenX-research/data/company_product_relationships.csv,31124,Canonical dataset
+workzenX-research/data/competitor_feature_matrix.csv,129,Canonical dataset
+workzenX-research/data/corporate_groups.csv,3519,Canonical dataset
+workzenX-research/data/coverage_dimensions.csv,5303,Canonical dataset
+workzenX-research/data/customer_segments.csv,84348,Canonical dataset
+workzenX-research/data/data_ownership.csv,91,Canonical dataset
+workzenX-research/data/decisions.csv,3124,Governance or decision record
+workzenX-research/data/deliverables.csv,3962,Canonical dataset
+workzenX-research/data/discovered_capabilities.csv,30782,Discovered capability record
+workzenX-research/data/discovery_seed_reconciliation.csv,18550,Canonical dataset
+workzenX-research/data/domains.csv,47,Canonical dataset
+workzenX-research/data/duplicate_retired_records.csv,726,Canonical dataset
+workzenX-research/data/evidence_claims.csv,76513,Evidence claim or capability-evidence relationship
+workzenX-research/data/features.csv,91,Canonical dataset
+workzenX-research/data/functional_requirements.csv,148,Canonical dataset
+workzenX-research/data/identifier_aliases.csv,1950,Canonical dataset
+workzenX-research/data/integration_requirements.csv,171,Canonical dataset
+workzenX-research/data/jurisdiction_register.csv,6092,Canonical dataset
+workzenX-research/data/kpis.csv,80,Canonical dataset
+workzenX-research/data/localization_requirements.csv,5487,Canonical dataset
+workzenX-research/data/mandate_coverage.csv,11378,Mandate coverage
+workzenX-research/data/module_dependencies.csv,104,Canonical dataset
+workzenX-research/data/modules.csv,123,Canonical dataset
+workzenX-research/data/nonfunctional_requirements.csv,157,Canonical dataset
+workzenX-research/data/operating_model_comparisons.csv,41711,Canonical dataset
+workzenX-research/data/operating_models.csv,23239,Canonical dataset
+workzenX-research/data/ownership_relationships.csv,6377,Canonical dataset
+workzenX-research/data/ownership_research_leads.csv,7990,Canonical dataset
+workzenX-research/data/permissions.csv,66,Canonical dataset
+workzenX-research/data/phase2_product_assignments.csv,237595,Phase 2 assignment register
+workzenX-research/data/product_capability_mappings.csv,5963,Product capability mapping
+workzenX-research/data/product_category_mappings.csv,51448,Canonical dataset
+workzenX-research/data/product_identity_history.csv,3130,Canonical dataset
+workzenX-research/data/products.csv,115975,Canonical dataset
+workzenX-research/data/regional_applicability.csv,26109,Canonical dataset
+workzenX-research/data/regional_discovery_leads.csv,1917,Canonical dataset
+workzenX-research/data/regional_requirements.csv,50642,Canonical dataset
+workzenX-research/data/reports.csv,88,Canonical dataset
+workzenX-research/data/requirements_traceability.csv,203,Canonical dataset
+workzenX-research/data/research_gaps.csv,15378,Progress or research gap record
+workzenX-research/data/role_permission_assignments.csv,88,Canonical dataset
+workzenX-research/data/roles.csv,48,Canonical dataset
+workzenX-research/data/saturation_log.csv,5261,Canonical dataset
+workzenX-research/data/segment_category_relevance.csv,1477230,Canonical dataset
+workzenX-research/data/software_categories.csv,45433,Canonical dataset
+workzenX-research/data/sources.csv,136315,Source record or source note
+workzenX-research/data/standards_requirements.csv,3112,Canonical dataset
+workzenX-research/data/submodules.csv,92,Canonical dataset
+workzenX-research/data/use_cases.csv,103,Canonical dataset
+workzenX-research/data/workflows.csv,96,Canonical dataset
+workzenX-research/reports/B1_1_END_OF_BATCH_REPORT.md,5788,Workspace control or supporting research document
+workzenX-research/reports/B1_2_END_OF_BATCH_REPORT.md,4081,Workspace control or supporting research document
+workzenX-research/reports/B1_3_END_OF_BATCH_REPORT.md,7161,Workspace control or supporting research document
+workzenX-research/reports/B1_4_END_OF_BATCH_REPORT.md,10216,Workspace control or supporting research document
+workzenX-research/reports/B1_5_END_OF_BATCH_REPORT.md,10396,Workspace control or supporting research document
+workzenX-research/reports/B1_6_END_OF_BATCH_REPORT.md,7755,Workspace control or supporting research document
+workzenX-research/reports/B1_7_END_OF_BATCH_REPORT.md,1359,Workspace control or supporting research document
+workzenX-research/reports/B2_P1_CAPABILITY_AND_WORKFLOW_LIMITATIONS.md,1514,Capability and workflow limitations report
+workzenX-research/reports/B2_P1_CAPABILITY_EVIDENCE_RELATIONSHIPS.md,2850,Evidence claim or capability-evidence relationship
+workzenX-research/reports/B2_P1_END_OF_BATCH_REPORT.md,2402,B-2.P1 end-of-batch report
+workzenX-research/reports/B2_P1_METHODOLOGY_ASSESSMENT.md,3257,Pilot methodology assessment
+workzenX-research/reports/B2_P1_NATIVE_VS_INTEGRATION.md,1413,Native versus integration classification report
+workzenX-research/reports/B2_P1_PRODUCT_COVERAGE_ASSESSMENTS.md,3934,Product coverage assessment
+workzenX-research/reports/B2_P1_VALIDATION_REPORT.md,1402,Pilot validation report
+workzenX-research/reports/PHASE1_COVERAGE_AND_COMPLETENESS_AUDIT.md,2540,Workspace control or supporting research document
+workzenX-research/reports/PHASE1_EXECUTIVE_SUMMARY.md,790,Workspace control or supporting research document
+workzenX-research/reports/PHASE1_FINAL_VALIDATION_REPORT.md,1221,Workspace control or supporting research document
+workzenX-research/reports/PHASE1_MANDATE_COVERAGE_ASSESSMENT.md,2460,Product coverage assessment
+workzenX-research/reports/PHASE1_MANDATE_RECONCILIATION_REPORT.md,1361,Phase 1 preflight report
+workzenX-research/reports/PHASE1_PREFLIGHT_CORRECTION_REPORT.md,1518,Phase 1 preflight report
+workzenX-research/reports/PHASE1_PREFLIGHT_VALIDATION_REPORT.md,1137,Phase 1 preflight report
+workzenX-research/reports/PHASE1_RESEARCH_LIMITATIONS_CARRIED_FORWARD.md,1439,Phase 1 limitation record
+workzenX-research/reports/PHASE2_BATCH_ASSIGNMENT_REGISTER.md,1269,Phase 2 assignment register
+workzenX-research/reports/PHASE2_PROPOSED_EXECUTION_PLAN.md,53933,Workspace control or supporting research document
+workzenX-research/reports/README.md,1987,Workspace control or supporting research document
+workzenX-research/schemas/README.md,677,Schema
+workzenX-research/schemas/csv_headers.json,16334,Schema
+workzenX-research/templates/README.md,1008,Documentation template
+workzenX-research/templates/business_rule.md,363,Documentation template
+workzenX-research/templates/company_profile.md,983,Documentation template
+workzenX-research/templates/discovered_capability.md,606,Documentation template
+workzenX-research/templates/module_specification.md,3728,Documentation template
+workzenX-research/templates/product_profile.md,1323,Documentation template
+workzenX-research/templates/research_gap.md,470,Documentation template
+workzenX-research/templates/source_record.md,418,Documentation template
+workzenX-research/templates/standalone_assessment.md,1216,Documentation template
+workzenX-research/templates/submodule_specification.md,1013,Documentation template
+workzenX-research/templates/use_case.md,690,Documentation template
+workzenX-research/templates/workflow.md,1792,Documentation template
+PHASE2_PILOT_REVIEW_ARCHIVE_NOTES.md,1476,Review archive notes

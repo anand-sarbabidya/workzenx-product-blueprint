@@ -6,6 +6,7 @@
 - Last updated: 2026-12-21
 - Researcher batch: B-2.P1
 - Product market type: horizontal
+- Investigation scope: sample pilot profile. This is not a complete product investigation.
 
 ## Product identity
 
