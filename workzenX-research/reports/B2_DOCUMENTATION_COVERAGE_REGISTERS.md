@@ -6,6 +6,8 @@ Canonical register: [documentation_coverage.csv](../data/documentation_coverage.
 
 No coverage percentage is calculated. The declared research units do not form a complete denominator for any product. Absence from examined documentation is not evidence that a capability does not exist.
 
+The register now distinguishes review scope, extraction scope, and pending subsections. Extracting capabilities from selected sections of a chapter is recorded as partial-unit review and selected-section extraction. No unit is marked complete extraction of the declared documentation unit. Capability and claim links are in [capability_coverage_links.csv](../data/capability_coverage_links.csv).
+
 No investigated product is publicly documented coverage complete.
 
 ## PR-0001 OPERA Cloud Property Management

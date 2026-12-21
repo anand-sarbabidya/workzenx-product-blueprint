@@ -339,6 +339,10 @@ def _capability_fixture(schema: dict[str, list[str]], data_dir: Path, *, verifie
             "Clock option", "Employee permission", "Not documented", "Clock disabled", "Time clock setup",
             "native", "Not documented", "Not documented", "None recorded", "Record worked time", "Employees",
             "Cross-industry", "Employee record", "yes", "no", "Cross-industry", "Native clock", "VERIFIED", "",
+            "Not documented", "Not documented", "Not documented", "Not documented", "Not documented",
+            "operational_sequence_documented", "native", "Time clock setup", "Not documented", "no",
+            "insufficient evidence", "The fixture states the clock can be used after the clock is enabled.",
+            "Not documented",
         ]],
     )
     if not verified_without_claim:
@@ -438,7 +442,243 @@ def test_pre_phase2(schema: dict[str, list[str]]) -> list[str]:
             errors = Validator(data_dir, phase="pre_phase2").run()
             if not any(needle in error for error in errors):
                 failures.append(f"pre_phase2 {label} missing expected error containing {needle}; got={errors}")
+
+    relationship_cases = [
+        "cross product grouping",
+        "integration independent",
+        "duplicate relationship",
+        "reversed grouping",
+        "circular grouping",
+        "locator workflow",
+        "unsupported independence default",
+    ]
+    for label in relationship_cases:
+        with tempfile.TemporaryDirectory() as tmp:
+            data_dir = Path(tmp)
+            _capability_fixture(schema, data_dir)
+            if label == "cross product grouping":
+                write_table(
+                    data_dir / "discovered_capabilities.csv",
+                    schema["discovered_capabilities.csv"],
+                    [
+                        ["DCAP-000001", "CO-0001", "PR-0001", "Mobile clock in", "Clock in from phone", "CAT-001", "attendance", "cross-industry", "", "", "cloud", "", "SRC-000001", "VERIFIED", "B-2.P1", "pending", "", ""],
+                        ["DCAP-000002", "CO-0002", "PR-0002", "Other clock", "Other product clock", "CAT-001", "attendance", "cross-industry", "", "", "cloud", "", "SRC-000001", "VERIFIED", "B-2.P1", "pending", "", ""],
+                    ],
+                )
+                write_table(
+                    data_dir / "capability_details.csv",
+                    schema["capability_details.csv"],
+                    [
+                        _detail_row(schema, "CDT-000001", "DCAP-000001", "independent_capability"),
+                        _detail_row(schema, "CDT-000002", "DCAP-000002", "broad_functional_grouping"),
+                    ],
+                )
+                write_table(
+                    data_dir / "capability_relationships.csv",
+                    schema["capability_relationships.csv"],
+                    [["CREL-000001", "DCAP-000001", "DCAP-000002", "grouping_member", "cross product"]],
+                )
+                needle = "crosses products"
+            elif label == "integration independent":
+                write_table(
+                    data_dir / "capability_details.csv",
+                    schema["capability_details.csv"],
+                    [_detail_row(schema, "CDT-000001", "DCAP-000001", "independent_capability", external="yes, door lock")],
+                )
+                needle = "required external system"
+            elif label == "duplicate relationship":
+                write_table(
+                    data_dir / "discovered_capabilities.csv",
+                    schema["discovered_capabilities.csv"],
+                    [
+                        ["DCAP-000001", "CO-0001", "PR-0001", "Mobile clock in", "Clock in from phone", "CAT-001", "attendance", "cross-industry", "", "", "cloud", "", "SRC-000001", "VERIFIED", "B-2.P1", "pending", "", ""],
+                        ["DCAP-000002", "CO-0001", "PR-0001", "Clock group", "Clock grouping", "CAT-001", "attendance", "cross-industry", "", "", "cloud", "", "SRC-000001", "VERIFIED", "B-2.P1", "pending", "", ""],
+                    ],
+                )
+                write_table(
+                    data_dir / "capability_details.csv",
+                    schema["capability_details.csv"],
+                    [
+                        _detail_row(schema, "CDT-000001", "DCAP-000001", "independent_capability"),
+                        _detail_row(schema, "CDT-000002", "DCAP-000002", "broad_functional_grouping"),
+                    ],
+                )
+                write_table(
+                    data_dir / "capability_relationships.csv",
+                    schema["capability_relationships.csv"],
+                    [
+                        ["CREL-000001", "DCAP-000001", "DCAP-000002", "grouping_member", "one"],
+                        ["CREL-000002", "DCAP-000001", "DCAP-000002", "grouping_member", "duplicate"],
+                    ],
+                )
+                needle = "duplicate relationship"
+            elif label == "reversed grouping":
+                write_table(
+                    data_dir / "discovered_capabilities.csv",
+                    schema["discovered_capabilities.csv"],
+                    [
+                        ["DCAP-000001", "CO-0001", "PR-0001", "Mobile clock in", "Clock in from phone", "CAT-001", "attendance", "cross-industry", "", "", "cloud", "", "SRC-000001", "VERIFIED", "B-2.P1", "pending", "", ""],
+                        ["DCAP-000002", "CO-0001", "PR-0001", "Clock group", "Clock grouping", "CAT-001", "attendance", "cross-industry", "", "", "cloud", "", "SRC-000001", "VERIFIED", "B-2.P1", "pending", "", ""],
+                    ],
+                )
+                write_table(
+                    data_dir / "capability_details.csv",
+                    schema["capability_details.csv"],
+                    [
+                        _detail_row(schema, "CDT-000001", "DCAP-000001", "broad_functional_grouping"),
+                        _detail_row(schema, "CDT-000002", "DCAP-000002", "independent_capability"),
+                    ],
+                )
+                write_table(
+                    data_dir / "capability_relationships.csv",
+                    schema["capability_relationships.csv"],
+                    [["CREL-000001", "DCAP-000001", "DCAP-000002", "grouping_member", "reversed"]],
+                )
+                needle = "direction requires"
+            elif label == "circular grouping":
+                write_table(
+                    data_dir / "discovered_capabilities.csv",
+                    schema["discovered_capabilities.csv"],
+                    [
+                        ["DCAP-000001", "CO-0001", "PR-0001", "Group A", "Grouping A", "CAT-001", "attendance", "cross-industry", "", "", "cloud", "", "SRC-000001", "VERIFIED", "B-2.P1", "pending", "", ""],
+                        ["DCAP-000002", "CO-0001", "PR-0001", "Group B", "Grouping B", "CAT-001", "attendance", "cross-industry", "", "", "cloud", "", "SRC-000001", "VERIFIED", "B-2.P1", "pending", "", ""],
+                    ],
+                )
+                write_table(
+                    data_dir / "capability_details.csv",
+                    schema["capability_details.csv"],
+                    [
+                        _detail_row(schema, "CDT-000001", "DCAP-000001", "broad_functional_grouping"),
+                        _detail_row(schema, "CDT-000002", "DCAP-000002", "broad_functional_grouping"),
+                    ],
+                )
+                write_table(
+                    data_dir / "capability_relationships.csv",
+                    schema["capability_relationships.csv"],
+                    [
+                        ["CREL-000001", "DCAP-000001", "DCAP-000002", "grouping_member", "cycle"],
+                        ["CREL-000002", "DCAP-000002", "DCAP-000001", "grouping_member", "cycle"],
+                    ],
+                )
+                needle = "circular grouping"
+            elif label == "locator workflow":
+                row = _detail_row(schema, "CDT-000001", "DCAP-000001", "independent_capability")
+                headers = schema["capability_details.csv"]
+                row[headers.index("workflow_steps")] = "Help article section Clock in"
+                write_table(data_dir / "capability_details.csv", headers, [row])
+                needle = "documentation locator"
+            else:
+                row = _detail_row(schema, "CDT-000001", "DCAP-000001", "independent_capability")
+                headers = schema["capability_details.csv"]
+                row[headers.index("works_independently")] = "yes"
+                row[headers.index("independence_evidence")] = ""
+                write_table(data_dir / "capability_details.csv", headers, [row])
+                needle = "affirmative independence lacks evidence"
+            errors = Validator(data_dir, phase="pre_phase2").run()
+            if not any(needle in error for error in errors):
+                failures.append(f"pre_phase2 {label} missing expected error containing {needle}; got={errors}")
+
+    with tempfile.TemporaryDirectory() as tmp:
+        data_dir = Path(tmp)
+        _capability_fixture(schema, data_dir)
+        write_table(
+            data_dir / "discovered_capabilities.csv",
+            schema["discovered_capabilities.csv"],
+            [
+                ["DCAP-000001", "CO-0001", "PR-0001", "Mobile clock in", "Clock in from phone", "CAT-001", "attendance", "cross-industry", "", "", "cloud", "", "SRC-000001", "VERIFIED", "B-2.P1", "pending", "", ""],
+                ["DCAP-000002", "CO-0001", "PR-0001", "Clock group", "Clock grouping", "CAT-001", "attendance", "cross-industry", "", "", "cloud", "", "SRC-000001", "VERIFIED", "B-2.P1", "pending", "", ""],
+            ],
+        )
+        write_table(
+            data_dir / "capability_details.csv",
+            schema["capability_details.csv"],
+            [
+                _detail_row(schema, "CDT-000001", "DCAP-000001", "independent_capability"),
+                _detail_row(schema, "CDT-000002", "DCAP-000002", "broad_functional_grouping"),
+            ],
+        )
+        write_table(
+            data_dir / "capability_relationships.csv",
+            schema["capability_relationships.csv"],
+            [["CREL-000001", "DCAP-000001", "DCAP-000002", "grouping_member", "same product"]],
+        )
+        write_table(
+            data_dir / "evidence_claims.csv",
+            schema["evidence_claims.csv"],
+            [
+                ["CLM-000001", "Official docs describe mobile clock in.", "documented product capability", "CO-0001", "PR-0001", "DCAP-000001", "", "", "High", "VERIFIED", "SRC-000001", "2026-12-21", "Help article section Clock in"],
+                ["CLM-000002", "Official docs describe the clock grouping.", "documented product capability", "CO-0001", "PR-0001", "DCAP-000002", "", "", "High", "VERIFIED", "SRC-000001", "2026-12-21", "Help article section Clock in"],
+            ],
+        )
+        write_table(
+            data_dir / "claim_source_evidence.csv",
+            schema["claim_source_evidence.csv"],
+            [
+                ["CSE-000001", "CLM-000001", "SRC-000001", "https://example.com", "Doc", "", "Clock in", "", "Help article section Clock in", "retrieved", "2026-12-21", "documented_procedure", "accepted_for_claim", ""],
+                ["CSE-000002", "CLM-000002", "SRC-000001", "https://example.com", "Doc", "", "Clock in", "", "Help article section Clock in", "retrieved", "2026-12-21", "documented_procedure", "accepted_for_claim", ""],
+            ],
+        )
+        write_table(
+            data_dir / "product_capability_mappings.csv",
+            schema["product_capability_mappings.csv"],
+            [
+                ["PCM-0001", "PR-0001", "DCAP-000001", "", "Native", "SRC-000001", "VERIFIED", ""],
+                ["PCM-0002", "PR-0001", "DCAP-000002", "", "Native", "SRC-000001", "VERIFIED", ""],
+            ],
+        )
+        errors = Validator(data_dir, phase="pre_phase2").run()
+        if errors:
+            failures.append(f"valid same-product grouping fixture failed: {errors}")
     return failures
+
+
+def _detail_row(schema: dict[str, list[str]], detail_id: str, capability_id: str, classification: str, external: str = "no") -> list[str]:
+    values = {
+        "detail_id": detail_id,
+        "discovered_capability_id": capability_id,
+        "research_classification": classification,
+        "record_status": "active",
+        "user_roles": "Employee",
+        "preconditions": "Clock enabled",
+        "inputs": "Clock action",
+        "outputs": "Time event",
+        "triggers": "Employee clocks in",
+        "workflow_steps": "Open clock and clock in",
+        "business_rules": "Clock must be enabled",
+        "configuration_options": "Clock option",
+        "permissions": "Employee permission",
+        "approval_override": "Not documented",
+        "exceptions_failures": "Clock disabled",
+        "dependencies": "Time clock setup",
+        "integration_direction": "native",
+        "subscription_edition_restrictions": "Not documented",
+        "regional_restrictions": "Not documented",
+        "outstanding_questions": "None recorded",
+        "business_problem": "Record worked time",
+        "business_users": "Employees",
+        "target_industries": "Cross-industry",
+        "required_master_data": "Employee record",
+        "works_independently": "insufficient evidence",
+        "external_system_required": external,
+        "cross_industry_applicability": "Cross-industry",
+        "integration_portability": "Native clock",
+        "evidence_verification_level": "VERIFIED",
+        "notes": "",
+        "alternative_paths": "Not documented",
+        "validation_rules": "Not documented",
+        "state_transitions": "Not documented",
+        "notifications": "Not documented",
+        "reporting_implications": "Not documented",
+        "workflow_completeness": "operational_sequence_documented",
+        "native_or_integrated": "native",
+        "internal_functional_dependencies": "Time clock setup",
+        "shared_platform_dependencies": "Not documented",
+        "external_application_dependencies": "no",
+        "commercial_standalone_availability": "insufficient evidence",
+        "independence_evidence": "Independence was not established in the fixture source.",
+        "vendor_use_case_evidence": "Not documented",
+    }
+    return [values[header] for header in schema["capability_details.csv"]]
 
 
 def main() -> int:

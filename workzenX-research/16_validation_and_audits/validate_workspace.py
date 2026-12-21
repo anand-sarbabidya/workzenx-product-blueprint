@@ -146,6 +146,7 @@ ID_PATTERNS = {
     "claim_source_evidence.csv": ("evidence_id", re.compile(r"^CSE-\d{6}$")),
     "capability_relationships.csv": ("relationship_id", re.compile(r"^CREL-\d{6}$")),
     "documentation_coverage.csv": ("coverage_unit_id", re.compile(r"^DCV-\d{6}$")),
+    "capability_coverage_links.csv": ("link_id", re.compile(r"^CCL-\d{6}$")),
 }
 
 SUITABLE_RETRIEVAL = {"retrieved", "retrieved_and_examined"}
@@ -178,6 +179,26 @@ EVIDENCE_NATURES = {
     "inference",
     "unknown",
 }
+INDEPENDENCE_VALUES = {"yes", "no", "partial", "insufficient evidence"}
+WORKFLOW_COMPLETENESS = {
+    "operational_sequence_documented",
+    "partial_sequence_documented",
+    "overview_only",
+    "procedure_not_retrieved",
+    "source_silent",
+}
+NATIVE_VALUES = {"native", "externally_integrated", "mixed", "insufficient evidence"}
+COMMERCIAL_STANDALONE_VALUES = {
+    "separately marketed",
+    "not separately marketed",
+    "insufficient evidence",
+}
+REVIEW_SCOPES = {"full_unit", "partial_unit", "not_reviewed", "inaccessible"}
+EXTRACTION_SCOPES = {"complete_declared_unit", "selected_sections", "none", "not_applicable"}
+OPERATIONAL_VERB = re.compile(
+    r"\b(select|open|enter|click|create|assign|check|post|add|review|save|choose|generate|publish|search|update|cancel|transfer|adjust|record|send|enable|disable)\b",
+    re.I,
+)
 
 RELEVANCE_CLASSES = {
     "Essential",
@@ -298,6 +319,11 @@ FOREIGN_KEYS = {
     "documentation_coverage.csv": [
         ("product_id", "products.csv", "product_id", True),
         ("source_id", "sources.csv", "source_id", False),
+    ],
+    "capability_coverage_links.csv": [
+        ("discovered_capability_id", "discovered_capabilities.csv", "discovered_capability_id", True),
+        ("claim_id", "evidence_claims.csv", "claim_id", False),
+        ("coverage_unit_id", "documentation_coverage.csv", "coverage_unit_id", True),
     ],
     "capability_normalization.csv": [
         ("discovered_capability_id", "discovered_capabilities.csv", "discovered_capability_id", True),
@@ -1293,29 +1319,157 @@ class Validator:
             if row.get("mapped_feature_ids"):
                 self.fail(f"discovered_capabilities.csv:{index} premature canonical feature mapping")
         related = set()
+        seen_relationships: set[tuple[str, str, str]] = set()
+        capabilities_by_id = {
+            row.get("discovered_capability_id", ""): row
+            for row in capabilities
+        }
+        grouping_graph: dict[str, set[str]] = defaultdict(set)
+        supersede_graph: dict[str, set[str]] = defaultdict(set)
         for index, row in enumerate(self.tables.get("capability_relationships.csv", []), start=2):
             related.add(row.get("from_capability_id", ""))
             related.add(row.get("to_capability_id", ""))
-            if row.get("relationship_type") not in {
+            rel_type = row.get("relationship_type", "")
+            if rel_type not in {
                 "grouping_member",
                 "split_from",
                 "supports",
                 "supersedes",
+                "comparison",
             }:
                 self.fail(f"capability_relationships.csv:{index} unsupported relationship_type")
+            key = (
+                row.get("from_capability_id", ""),
+                row.get("to_capability_id", ""),
+                rel_type,
+            )
+            if key in seen_relationships:
+                self.fail(f"capability_relationships.csv:{index} duplicate relationship")
+            seen_relationships.add(key)
+            source = capabilities_by_id.get(row.get("from_capability_id", ""), {})
+            target = capabilities_by_id.get(row.get("to_capability_id", ""), {})
+            if rel_type in {"grouping_member", "split_from"}:
+                if source and target and source.get("product_id") != target.get("product_id"):
+                    self.fail(
+                        f"capability_relationships.csv:{index} vendor-specific {rel_type} crosses products"
+                    )
+                parent = details.get(row.get("to_capability_id", ""), {})
+                child = details.get(row.get("from_capability_id", ""), {})
+                if parent and parent.get("research_classification") != "broad_functional_grouping":
+                    self.fail(
+                        f"capability_relationships.csv:{index} {rel_type} direction requires the target to be a broad functional grouping"
+                    )
+                if child and child.get("research_classification") == "broad_functional_grouping":
+                    self.fail(
+                        f"capability_relationships.csv:{index} {rel_type} child must not itself be a broad functional grouping"
+                    )
+                grouping_graph[row.get("from_capability_id", "")].add(row.get("to_capability_id", ""))
+            if rel_type == "supersedes":
+                supersede_graph[row.get("from_capability_id", "")].add(row.get("to_capability_id", ""))
+            if rel_type == "comparison" and source and target and source.get("product_id") == target.get("product_id"):
+                self.fail(
+                    f"capability_relationships.csv:{index} comparison relationship is reserved for cross-vendor comparison"
+                )
+        if self._has_cycle(grouping_graph):
+            self.fail("capability_relationships.csv circular grouping relationship")
+        if self._has_cycle(supersede_graph):
+            self.fail("capability_relationships.csv circular supersession relationship")
+        evidence_by_capability: dict[str, list[dict[str, str]]] = defaultdict(list)
+        claims_by_id = {row.get("claim_id", ""): row for row in self.tables.get("evidence_claims.csv", [])}
+        for evidence in self.tables.get("claim_source_evidence.csv", []):
+            claim = claims_by_id.get(evidence.get("claim_id", ""), {})
+            capability_id = claim.get("discovered_capability_id", "")
+            if capability_id:
+                evidence_by_capability[capability_id].append(evidence)
         for capability_id, detail in details.items():
             if detail.get("record_status") == "superseded" and capability_id not in related:
                 self.fail(f"capability_details.csv {capability_id} superseded without a relationship record")
+            independence = detail.get("works_independently", "")
+            if independence not in INDEPENDENCE_VALUES:
+                self.fail(f"capability_details.csv {capability_id} unsupported works_independently {independence}")
+            if detail.get("workflow_completeness", "") not in WORKFLOW_COMPLETENESS:
+                self.fail(f"capability_details.csv {capability_id} unsupported workflow_completeness")
+            if detail.get("native_or_integrated", "") not in NATIVE_VALUES:
+                self.fail(f"capability_details.csv {capability_id} unsupported native_or_integrated")
+            if detail.get("commercial_standalone_availability", "") not in COMMERCIAL_STANDALONE_VALUES:
+                self.fail(f"capability_details.csv {capability_id} unsupported commercial_standalone_availability")
+            external = detail.get("external_system_required", "").strip().lower()
+            classification = detail.get("research_classification", "")
+            if classification == "integration_dependent_function" and external in {"", "no"}:
+                self.fail(
+                    f"capability_details.csv {capability_id} integration-dependent function requires an external system"
+                )
+            if classification == "independent_capability" and external.startswith("yes"):
+                self.fail(
+                    f"capability_details.csv {capability_id} independent classification conflicts with a required external system"
+                )
+            if independence == "yes":
+                if not detail.get("independence_evidence"):
+                    self.fail(f"capability_details.csv {capability_id} affirmative independence lacks evidence")
+                if external.startswith("yes"):
+                    self.fail(f"capability_details.csv {capability_id} affirmative independence conflicts with an external system")
+            locators = []
+            for evidence in evidence_by_capability.get(capability_id, []):
+                locators.extend(
+                    [
+                        evidence.get("chapter_or_section", ""),
+                        evidence.get("passage_locator", ""),
+                    ]
+                )
+            workflow = detail.get("workflow_steps", "").strip()
+            if workflow and any(workflow == locator.strip() for locator in locators if locator.strip()):
+                self.fail(f"capability_details.csv {capability_id} workflow_steps is a documentation locator")
+            if detail.get("workflow_completeness") == "operational_sequence_documented" and not OPERATIONAL_VERB.search(workflow):
+                self.fail(
+                    f"capability_details.csv {capability_id} documented workflow lacks an operational sequence"
+                )
+        if self.is_production:
+            present = {row.get("discovered_capability_id", "") for row in capabilities}
+            for number in range(1, 161):
+                capability_id = f"DCAP-{number:06d}"
+                if capability_id not in present:
+                    self.fail(f"historical capability identifier {capability_id} is missing")
         for index, row in enumerate(self.tables.get("documentation_coverage.csv", []), start=2):
             status = row.get("coverage_status", "")
             if status not in COVERAGE_STATUSES:
                 self.fail(f"documentation_coverage.csv:{index} unsupported coverage_status {status}")
             if status == "Not applicable" and not row.get("disposition_justification"):
                 self.fail(f"documentation_coverage.csv:{index} Not applicable requires a justification")
+            if row.get("review_scope", "") not in REVIEW_SCOPES:
+                self.fail(f"documentation_coverage.csv:{index} unsupported review_scope")
+            if row.get("extraction_scope", "") not in EXTRACTION_SCOPES:
+                self.fail(f"documentation_coverage.csv:{index} unsupported extraction_scope")
+            if row.get("extraction_scope") == "complete_declared_unit" and row.get("pending_subsections"):
+                self.fail(
+                    f"documentation_coverage.csv:{index} complete extraction cannot retain pending subsections"
+                )
+            if status == "Capabilities extracted" and row.get("extraction_scope") == "complete_declared_unit" and row.get("review_scope") != "full_unit":
+                self.fail(
+                    f"documentation_coverage.csv:{index} complete extraction requires full documentation-unit review"
+                )
         for index, row in enumerate(self.tables.get("claim_source_evidence.csv", []), start=2):
             nature = row.get("evidence_nature", "")
             if nature and nature not in EVIDENCE_NATURES:
                 self.fail(f"claim_source_evidence.csv:{index} unsupported evidence_nature {nature}")
+
+    def _has_cycle(self, graph: dict[str, set[str]]) -> bool:
+        visiting: set[str] = set()
+        visited: set[str] = set()
+
+        def walk(node: str) -> bool:
+            if node in visiting:
+                return True
+            if node in visited:
+                return False
+            visiting.add(node)
+            for nxt in graph.get(node, set()):
+                if walk(nxt):
+                    return True
+            visiting.remove(node)
+            visited.add(node)
+            return False
+
+        return any(walk(node) for node in list(graph))
 
     def run_immediate(self) -> None:
         if self.is_production:

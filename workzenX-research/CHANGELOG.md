@@ -2,6 +2,14 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-21 — Capability detail reconciliation and validation correction
+
+- Reconciled all 160 capability detail records with historical records, claims, and re-read source text. Collected inputs, outputs, preconditions, and procedures were not left as not-documented defaults.
+- Removed the unsupported `works_independently = yes` default and recorded dependency distinctions separately from commercial standalone availability.
+- Added relationship, independence, workflow-locator, and coverage-scope validation, with positive and negative fixtures.
+- Preserved documentation coverage units and distinguished partial review from complete extraction. No product was marked coverage complete.
+- Historical capability identifiers DCAP-000001 through DCAP-000160 remain present. No canonical feature IDs were assigned.
+
 ## 2026-12-21 — Pilot correction, deepening, and B-2.B1.1
 
 - Adopted a capability granularity standard and linked evidence, relationship, and documentation-coverage datasets.

@@ -1,8 +1,8 @@
 # Research progress
 
 Last updated: 2026-12-21
-Current phase: Phase 1 Complete with sponsor-accepted limitations; B-2.P1 deepening and B-2.B1.1 partial tranche complete
-Phase gate: Phase 0 closed. Phase 1 discovery is Complete with sponsor-accepted limitations. This does not establish saturation, ownership verification, or compliance. Pilot corrections, pilot deepening, and the controlled B-2.B1.1 tranche are complete and await sponsor review. Remaining Phase 2 batches are not authorized.
+Current phase: Phase 1 Complete with sponsor-accepted limitations; capability-detail correction complete; B-2.B1.2 authorized and not yet started
+Phase gate: Phase 0 closed. Phase 1 discovery is Complete with sponsor-accepted limitations. The sponsor conditionally accepted the Phase 2 methodology and B-2.B1.1. The pre-tranche correction gate has passed. B-2.B1.2 is authorized. Remaining products after that tranche are not authorized.
 Clarification status: Amendments approved and applied; Phase 0 not reopened
 
 ## Completed
@@ -26,7 +26,7 @@ Clarification status: Amendments approved and applied; Phase 0 not reopened
 
 ## Ongoing
 
-Waiting for sponsor review of the pilot corrections, pilot deepening, and B-2.B1.1. Remaining B-2.B1 products and later batches are not authorized.
+The capability-detail correction gate has passed. B-2.B1.2 investigation of the ten authorized products has not started. Remaining products after that tranche are not authorized.
 
 ## Pending
 
@@ -101,13 +101,13 @@ VALIDATION PASSED (pre_phase2)
 FIXTURE TESTS PASSED
 ```
 
-All three commands exited 0 on 2026-12-21 after pilot deepening, B-2.B1.1, and the continued documentation review. Details: [reports/B2_CORRECTIVE_VALIDATION_REPORT.md](reports/B2_CORRECTIVE_VALIDATION_REPORT.md).
+All three commands exited 0 on 2026-12-21 after the capability-detail reconciliation, independence correction, and new relationship and coverage fixtures. Details: [reports/B2_CAPABILITY_DETAIL_RECONCILIATION_REPORT.md](reports/B2_CAPABILITY_DETAIL_RECONCILIATION_REPORT.md).
 
 ## Next task required to resume
 
-Wait for sponsor review of the pilot corrections, pilot deepening, and B-2.B1.1.
+Begin B-2.B1.2 for the ten authorized products only.
 
-Do not begin the remaining B-2.B1 products or later Phase 2 batches.
+Do not begin the remaining B-2.B1 products after that tranche, or later Phase 2 batches.
 Do not finalize the workzenX taxonomy.
 Do not assign canonical workzenX feature IDs.
 Do not implement software.

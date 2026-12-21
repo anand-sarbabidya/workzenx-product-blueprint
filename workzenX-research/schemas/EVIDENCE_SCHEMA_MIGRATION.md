@@ -29,3 +29,13 @@ New linked datasets:
 A VERIFIED capability needs a VERIFIED supporting claim, a suitable retrieved source, a claim-to-source evidence row with a locator, a capability detail row, and mapping sources that belong to the same product evidence.
 
 Structural validation still does not prove semantic entailment. See [MANUAL_EVIDENCE_REVIEW.md](../00_governance/classification/MANUAL_EVIDENCE_REVIEW.md).
+
+## Detail and coverage correction
+
+Existing detail, relationship, claim, source, and capability identifiers were preserved.
+
+`capability_details.csv` now also records alternative paths, validation rules, state transitions, notifications, reporting implications, workflow completeness, native versus integrated status, internal dependencies, shared platform dependencies, external application dependencies, commercial standalone availability, independence evidence, and vendor use-case evidence.
+
+`documentation_coverage.csv` keeps the original coverage units and adds review scope, extraction scope, and pending subsections. Extracting capabilities from selected sections is not treated as complete review of the declared unit.
+
+`capability_coverage_links.csv` connects extracted capabilities and claims to documentation coverage units where the examined unit is known.

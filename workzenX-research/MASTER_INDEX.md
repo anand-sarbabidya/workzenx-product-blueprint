@@ -28,6 +28,9 @@ Canonical map of the workzenX research workspace. Update this file when a new ca
 | [00_governance/classification/CAPABILITY_GRANULARITY_STANDARD.md](00_governance/classification/CAPABILITY_GRANULARITY_STANDARD.md) | Phase 2 capability granularity standard |
 | [00_governance/classification/MANUAL_EVIDENCE_REVIEW.md](00_governance/classification/MANUAL_EVIDENCE_REVIEW.md) | Manual evidence review requirement |
 | [schemas/EVIDENCE_SCHEMA_MIGRATION.md](schemas/EVIDENCE_SCHEMA_MIGRATION.md) | Evidence schema migration |
+| [reports/B2_CAPABILITY_DETAIL_RECONCILIATION_REPORT.md](reports/B2_CAPABILITY_DETAIL_RECONCILIATION_REPORT.md) | Capability detail reconciliation |
+| [reports/B2_DETAIL_COMPLETENESS_BEFORE_AFTER.md](reports/B2_DETAIL_COMPLETENESS_BEFORE_AFTER.md) | Before-and-after detail completeness |
+| [reports/B2_DEPENDENCY_AND_INDEPENDENCE_ASSESSMENT.md](reports/B2_DEPENDENCY_AND_INDEPENDENCE_ASSESSMENT.md) | Corrected dependency and independence assessment |
 | [00_governance/COMPLETION_CRITERIA.md](00_governance/COMPLETION_CRITERIA.md) | Completion and saturation rules |
 | [00_governance/SOURCE_ALTERNATIVES.md](00_governance/SOURCE_ALTERNATIVES.md) | Alternate-source procedure |
 | [00_governance/IDENTIFIER_SCHEME.md](00_governance/IDENTIFIER_SCHEME.md) | Identifier scheme |

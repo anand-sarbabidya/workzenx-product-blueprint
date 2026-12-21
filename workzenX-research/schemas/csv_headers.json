@@ -764,7 +764,20 @@
     "cross_industry_applicability",
     "integration_portability",
     "evidence_verification_level",
-    "notes"
+    "notes",
+    "alternative_paths",
+    "validation_rules",
+    "state_transitions",
+    "notifications",
+    "reporting_implications",
+    "workflow_completeness",
+    "native_or_integrated",
+    "internal_functional_dependencies",
+    "shared_platform_dependencies",
+    "external_application_dependencies",
+    "commercial_standalone_availability",
+    "independence_evidence",
+    "vendor_use_case_evidence"
   ],
   "claim_source_evidence.csv": [
     "evidence_id",
@@ -799,6 +812,16 @@
     "source_id",
     "coverage_status",
     "disposition_justification",
+    "notes",
+    "review_scope",
+    "extraction_scope",
+    "pending_subsections"
+  ],
+  "capability_coverage_links.csv": [
+    "link_id",
+    "discovered_capability_id",
+    "claim_id",
+    "coverage_unit_id",
     "notes"
   ],
   "phase2_product_assignments.csv": [
