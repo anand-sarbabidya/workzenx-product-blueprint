@@ -13,6 +13,7 @@ Canonical source rows live in [data/sources.csv](../data/sources.csv).
 | Source ID range | Batch | Note |
 | --- | --- | --- |
 | SRC-000009 to SRC-000029 | B-1.1 | Examined standards, association, and regulatory sources |
+| SRC-000030 to SRC-000044 | B-1.2 | Category discovery sources |
 
 Source notes: [notes/](notes/).
 

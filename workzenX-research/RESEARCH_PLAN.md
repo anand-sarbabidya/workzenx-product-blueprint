@@ -1,7 +1,7 @@
 # Research plan
 
-Status: Updated 2026-12-21 after Batch B-1.1
-Phase gate: Phase 0 closed. Batch B-1.1 complete with sponsor-accepted limitations. Later batches remain unauthorized.
+Status: Updated 2026-12-21 after Batch B-1.2
+Phase gate: Phase 0 closed. B-1.1 accepted; B-1.2 complete. Later batches remain unauthorized.
 
 ## 1. Objective
 
@@ -50,7 +50,7 @@ Explicit authorization is required for each research batch.
 | Phase | Purpose | Authorization |
 | --- | --- | --- |
 | 0 | Planning and remediation | Closed |
-| 1 | Industry and market discovery | B-1.1 complete with limitations; Phase overall Incomplete; later batches unauthorized |
+| 1 | Industry and market discovery | B-1.1 accepted; B-1.2 complete; Phase overall Incomplete; later batches unauthorized |
 | 2 | Competitor research and discovered capabilities | Not authorized |
 | 3 | Canonical workzenX taxonomy and mappings | Not authorized; requires taxonomy review gate |
 | 4 | Detailed functional specifications | Not authorized |
@@ -85,8 +85,12 @@ See [00_governance/BATCH_REGISTER.md](00_governance/BATCH_REGISTER.md).
 
 **Phase 1 Batch B-1.1 — Standards, associations, and industry structure**
 
-Complete with sponsor-accepted limitations. Report: [reports/B1_1_END_OF_BATCH_REPORT.md](reports/B1_1_END_OF_BATCH_REPORT.md).
+Accepted by sponsor with open gaps retained. Report: [reports/B1_1_END_OF_BATCH_REPORT.md](reports/B1_1_END_OF_BATCH_REPORT.md).
+
+**Phase 1 Batch B-1.2 — Software category discovery**
+
+Complete. Report: [reports/B1_2_END_OF_BATCH_REPORT.md](reports/B1_2_END_OF_BATCH_REPORT.md).
 
 **Recommended next authorization**
 
-Phase 1 Batch B-1.2 — Software category discovery.
+Phase 1 Batch B-1.3 — Segments and operating models.

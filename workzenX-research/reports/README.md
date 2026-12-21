@@ -5,5 +5,6 @@ Generated summaries belong here. Detailed specifications stay in their canonical
 ## Current reports
 
 - [B1_1_END_OF_BATCH_REPORT.md](B1_1_END_OF_BATCH_REPORT.md)
+- [B1_2_END_OF_BATCH_REPORT.md](B1_2_END_OF_BATCH_REPORT.md)
 
 The Phase 0 plan for sponsor review remains [RESEARCH_PLAN.md](../RESEARCH_PLAN.md).

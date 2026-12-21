@@ -1,6 +1,6 @@
 # Batch register and phase gates
 
-Status: Updated 2026-12-21 after Phase 0 closure and B-1.1 authorization
+Status: Updated 2026-12-21 after B-1.1 acceptance and B-1.2 execution
 Phase 0: Approved and closed
 
 ## Authorization rules
@@ -22,8 +22,8 @@ Phase 0: Approved and closed
 | B-0.4 | 0 | Clarification review package | Complete | Executed |
 | B-0.5 | 0 | Approved remediation and validator hardening | Complete | Executed |
 | B-0.6 | 0 | Preflight completion-criteria restore and evidence-validation hardening | Complete | Executed under Phase 1 launch authorization |
-| B-1.1 | 1 | Standards, associations, and industry structure | Complete with sponsor-accepted limitations | Authorized and executed |
-| B-1.2 | 1 | Software category discovery | Not started | Not authorized |
+| B-1.1 | 1 | Standards, associations, and industry structure | Complete with sponsor-accepted limitations | Accepted by sponsor 2026-12-21; gaps remain open |
+| B-1.2 | 1 | Software category discovery | Complete | Authorized and executed |
 | B-1.3 | 1 | Segments and operating models | Not started | Not authorized |
 | B-1.4 | 1 | Regional difference patterns | Not started | Not authorized |
 | B-1.5 | 1 | Company and product discovery | Not started | Not authorized |
@@ -49,3 +49,18 @@ Phase 0: Approved and closed
 | VAL-B8 | Phase 8 audit | Full traceability coverage audit across sources, claims, requirements, workflows, use cases, and acceptance criteria |
 
 Immediate and Phase 1 evidence checks are active now: verified or partially verified research claims and standards requirements require non-tool-assessment evidence sources, and provided canonical IDs must resolve.
+
+## Open gaps retained after B-1.1 acceptance
+
+B-1.1 acceptance closed the batch only. It did not close unresolved research gaps or waive future standards-compliance research.
+
+| Gap | Future assignment |
+| --- | --- |
+| GAP-0001 | B-1.2 residual / B-1.5 / B-2.x |
+| GAP-0002 | standards residual / Phase 4 integrations |
+| GAP-0003 | enterprise payment controls / standards residual |
+| GAP-0004 | finance specs / standards residual |
+| GAP-0005 | B-1.4 residual |
+| GAP-0006 | standards residual |
+| GAP-0007 | B-1.3 / B-1.4 |
+| GAP-0008 | B-1.5 / B-2.x |

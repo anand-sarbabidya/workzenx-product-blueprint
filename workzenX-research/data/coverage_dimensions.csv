@@ -1,1 +1,6 @@
 coverage_row_id,dimension,metric_name,current_value,target_or_rule,status,notes
+COV-0001,software_categories,categories_recorded,55,planning target >=20; not a stopping condition,met_planning_target_continue_discovery,55 distinct categories after synonym control
+COV-0002,software_categories,hospitality_specific_or_hybrid,41,cover seed hospitality families,strong,counted from hospitality_specific + hybrid
+COV-0003,software_categories,horizontal_categories,14,include horizontal for standalone-capable products,present,
+COV-0004,discovery_passes,independent_passes_completed,4,multiple source-type passes,recorded,PASS-0001 to PASS-0004
+COV-0005,evidence,research_sources_for_categories,SRC-000030 to SRC-000044 plus retained B-1.1 standards sources,traceable sources required,met_for_batch,

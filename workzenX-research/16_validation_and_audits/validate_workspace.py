@@ -100,6 +100,9 @@ COMPOSITE_UNIQUENESS = {
 }
 
 FOREIGN_KEYS = {
+    "software_categories.csv": [
+        ("parent_category_id", "software_categories.csv", "category_id", False),
+    ],
     "products.csv": [("company_id", "companies.csv", "company_id", True)],
     "submodules.csv": [("module_id", "modules.csv", "module_id", True)],
     "features.csv": [("submodule_id", "submodules.csv", "submodule_id", True)],

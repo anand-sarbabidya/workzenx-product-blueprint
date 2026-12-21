@@ -2,6 +2,16 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-21 — Phase 1 Batch B-1.2 software category discovery
+
+- Recorded sponsor acceptance of B-1.1; retained GAP-0001–GAP-0006 as open and assigned to future batches.
+- Executed authorized Batch B-1.2 only.
+- Expanded `software_categories.csv` schema and recorded 55 investigated categories with classification controls.
+- Added category discovery report, relationship map, terminology/overlap analysis, hospitality-vs-horizontal classification, discovery leads, and provisional standalone relevance artifacts.
+- Added research sources SRC-000030–SRC-000044, claims CLM-000019–CLM-000026, saturation passes PASS-0001–PASS-0004, coverage rows, and gaps GAP-0007–GAP-0008.
+- Did not finalize taxonomy, commercial boundaries, or competitor profiles.
+- Ran immediate validation and synthetic fixture tests.
+
 ## 2026-12-21 — Phase 1 Batch B-1.1 standards and associations research
 
 - Executed authorized Batch B-1.1 only. Did not start B-1.2+ or implementation.

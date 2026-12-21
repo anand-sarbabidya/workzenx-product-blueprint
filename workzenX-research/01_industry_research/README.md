@@ -1,11 +1,17 @@
 # 01_industry_research
 
-Industry landscape, associations, standards context, customer segments, operating models, and category discovery.
+Industry landscape, associations, standards context, software categories, customer segments, operating models, and related discovery.
 
 ## Current contents
 
-- [B1_1_STANDARDS_ASSOCIATIONS_INDUSTRY_STRUCTURE.md](B1_1_STANDARDS_ASSOCIATIONS_INDUSTRY_STRUCTURE.md) — Batch B-1.1
+- [B1_1_STANDARDS_ASSOCIATIONS_INDUSTRY_STRUCTURE.md](B1_1_STANDARDS_ASSOCIATIONS_INDUSTRY_STRUCTURE.md)
+- [B1_2_SOFTWARE_CATEGORY_DISCOVERY_REPORT.md](B1_2_SOFTWARE_CATEGORY_DISCOVERY_REPORT.md)
+- [B1_2_CATEGORY_RELATIONSHIP_MAP.md](B1_2_CATEGORY_RELATIONSHIP_MAP.md)
+- [B1_2_TERMINOLOGY_AND_OVERLAP_ANALYSIS.md](B1_2_TERMINOLOGY_AND_OVERLAP_ANALYSIS.md)
+- [B1_2_HOSPITALITY_VS_HORIZONTAL_CLASSIFICATION.md](B1_2_HOSPITALITY_VS_HORIZONTAL_CLASSIFICATION.md)
+- [B1_2_REPRESENTATIVE_DISCOVERY_LEADS.md](B1_2_REPRESENTATIVE_DISCOVERY_LEADS.md)
+- [B1_2_PROVISIONAL_STANDALONE_RELEVANCE.md](B1_2_PROVISIONAL_STANDALONE_RELEVANCE.md)
 
-Later Phase 1 batches for segments, regions, and company discovery remain unauthorized until explicitly approved.
+Later Phase 1 batches remain unauthorized until explicitly approved.
 
 See [MASTER_INDEX.md](../MASTER_INDEX.md).

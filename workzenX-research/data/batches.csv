@@ -5,8 +5,8 @@ B-0.3,0,Workspace templates schemas and criteria,Complete,B-0.1,phase0,Executed,
 B-0.4,0,Clarification review package,Complete,B-0.3,phase0,Executed,
 B-0.5,0,Approved remediation and validator hardening,Complete,B-0.4,phase0,Executed,Authorized by audit remediation instruction
 B-0.6,0,Preflight completion-criteria restore and evidence-validation hardening,Complete,B-0.5,phase0,Executed under Phase 1 launch authorization,Phase 0 remains closed; limited preflight only
-B-1.1,1,Standards associations and industry structure,Complete with sponsor-accepted limitations,B-0.6,phase1,Authorized and executed,"OpenTravel package, PCI full PDF, USALI full text, some HTNG PDFs, and untourism.int primary pages remain limited; see GAP-0002 to GAP-0006"
-B-1.2,1,Software category discovery,Not started,B-1.1,,Not authorized,
+B-1.1,1,Standards associations and industry structure,Complete with sponsor-accepted limitations,B-0.6,phase1,Accepted by sponsor 2026-12-21,Batch accepted; unresolved gaps GAP-0001 to GAP-0006 remain open and assigned to future batches; acceptance does not waive future standards compliance research
+B-1.2,1,Software category discovery,Complete,B-1.1,,Authorized and executed,Category discovery complete; market coverage not claimed exhaustive; gaps remain open; no sponsor-accepted limitation claimed beyond documented open gaps
 B-1.3,1,Segments and operating models,Not started,Phase 0 approval,,Not authorized,
 B-1.4,1,Regional difference patterns,Not started,Phase 0 approval,,Not authorized,
 B-1.5,1,Company and product discovery,Not started,B-1.2,,Not authorized,
