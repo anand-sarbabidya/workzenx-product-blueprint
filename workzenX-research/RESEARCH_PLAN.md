@@ -1,7 +1,7 @@
 # Research plan
 
-Status: Updated by Phase 0 remediation on 2026-12-21
-Phase gate: Phase 0 remediation complete pending final readiness confirmation. Phase 1 is not authorized.
+Status: Updated 2026-12-21 after Batch B-1.1
+Phase gate: Phase 0 closed. Batch B-1.1 complete with sponsor-accepted limitations. Later batches remain unauthorized.
 
 ## 1. Objective
 
@@ -27,7 +27,7 @@ In scope:
 
 Out of scope until separately authorized:
 
-- Phase 1 execution
+- Phase 1 batches after B-1.1
 - Application implementation
 - UI design
 - Final technology-stack selection
@@ -40,7 +40,7 @@ Explicit authorization is required for each research batch.
 | Gate | Rule |
 | --- | --- |
 | After Phase 0 remediation | Wait for sponsor final authorization |
-| First research authorization | Phase 1 Batch 1.1 only |
+| First research authorization | Phase 1 Batch 1.1 only — executed |
 | End of each authorized batch | Save findings, update datasets, validate, update progress, record gaps, report next tasks |
 | Before detailed module specification | Taxonomy approval gate remains mandatory |
 | Later phases | Do not start without authorization |
@@ -49,8 +49,8 @@ Explicit authorization is required for each research batch.
 
 | Phase | Purpose | Authorization |
 | --- | --- | --- |
-| 0 | Planning and remediation | Remediation authorized; complete after readiness report |
-| 1 | Industry and market discovery | Not authorized; Batch 1.1 is the first requested batch |
+| 0 | Planning and remediation | Closed |
+| 1 | Industry and market discovery | B-1.1 complete with limitations; Phase overall Incomplete; later batches unauthorized |
 | 2 | Competitor research and discovered capabilities | Not authorized |
 | 3 | Canonical workzenX taxonomy and mappings | Not authorized; requires taxonomy review gate |
 | 4 | Detailed functional specifications | Not authorized |
@@ -81,8 +81,12 @@ See [00_governance/BATCH_REGISTER.md](00_governance/BATCH_REGISTER.md).
 - Approved mandate: [00_governance/mandates/APPROVED_RESEARCH_MANDATE.md](00_governance/mandates/APPROVED_RESEARCH_MANDATE.md)
 - Coverage matrix: [data/mandate_coverage.csv](data/mandate_coverage.csv) and [00_governance/mandates/MANDATE_COVERAGE_MATRIX.md](00_governance/mandates/MANDATE_COVERAGE_MATRIX.md)
 
-## 9. First batch awaiting authorization
+## 9. Current batch status
 
-**Phase 1 Batch 1.1 — Standards, associations, and industry structure**
+**Phase 1 Batch B-1.1 — Standards, associations, and industry structure**
 
-No Phase 1 work has started.
+Complete with sponsor-accepted limitations. Report: [reports/B1_1_END_OF_BATCH_REPORT.md](reports/B1_1_END_OF_BATCH_REPORT.md).
+
+**Recommended next authorization**
+
+Phase 1 Batch B-1.2 — Software category discovery.

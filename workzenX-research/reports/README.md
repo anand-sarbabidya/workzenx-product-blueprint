@@ -2,6 +2,8 @@
 
 Generated summaries belong here. Detailed specifications stay in their canonical folders and are linked, not copied.
 
-No Phase 1 or later report has been produced.
+## Current reports
 
-The Phase 0 plan for sponsor review is [RESEARCH_PLAN.md](../RESEARCH_PLAN.md).
+- [B1_1_END_OF_BATCH_REPORT.md](B1_1_END_OF_BATCH_REPORT.md)
+
+The Phase 0 plan for sponsor review remains [RESEARCH_PLAN.md](../RESEARCH_PLAN.md).

@@ -32,3 +32,15 @@ Working definitions for this research. Industry terms are confirmed against sour
 | Authentication | Shared platform service candidate |
 | Tenant | Customer organization isolated from other customers |
 | Property | Operating location inside a tenant |
+| HTNG Express | Limited post-booking PMS integration profile for Reservation, Guest, and Room data; not a full CRS-to-PMS message set |
+| OpenTravel 2.0 | Object-oriented travel messaging model supporting JSON/XML exchange and reusable libraries |
+| USALI | Uniform System of Accounts for the Lodging Industry; HFTP-published lodging financial reporting standard |
+| EWW | Energy, Water, and Waste schedule introduced in USALI 12th Revised Edition |
+| HEDNA | Hotel Electronic Distribution Network Association; global hotel distribution community |
+| HOTREC | Association of Hotels, Restaurants & Cafés in Europe |
+| PATA | Pacific Asia Travel Association |
+| HSMAI | Hospitality Sales and Marketing Association International |
+| UN Tourism | UN specialized agency for tourism; formerly UNWTO |
+| CDE | Cardholder data environment under PCI DSS |
+| TPSP | Third-party service provider in PCI DSS customer/provider relationships |
+| Folio | Guest account/bill record commonly integrated with PMS posting |

@@ -2,6 +2,23 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-21 — Phase 1 Batch B-1.1 standards and associations research
+
+- Executed authorized Batch B-1.1 only. Did not start B-1.2+ or implementation.
+- Added research narrative `01_industry_research/B1_1_STANDARDS_ASSOCIATIONS_INDUSTRY_STRUCTURE.md` and standards pack index.
+- Added research sources SRC-000009 to SRC-000029 with source notes; retained tool-assessment sources SRC-000001 to SRC-000008 as non-evidence for verified findings.
+- Populated `standards_requirements.csv`, `evidence_claims.csv`, and discovered category leads CAT-001 to CAT-008.
+- Updated gaps GAP-0002 and GAP-0003; added GAP-0004 to GAP-0006 for gated or blocked materials.
+- Marked B-0.6 complete and B-1.1 Complete with sponsor-accepted limitations.
+- Added end-of-batch report `reports/B1_1_END_OF_BATCH_REPORT.md`.
+- Ran production immediate validation and synthetic fixture tests.
+
+## 2026-12-21 — Preflight before Phase 1 Batch B-1.1
+
+- Restored detailed phase-specific completion criteria alongside saturation rules without reopening Phase 0.
+- Strengthened immediate evidence validation: verified/partially verified research rows cannot rely only on tool-assessment sources; provided canonical IDs must resolve.
+- Recorded later-phase validation backlog VAL-B2 through VAL-B8 in the batch register.
+
 ## 2026-12-21 — Phase 0 approved remediation
 
 - Applied approved decisions DEC-001 through DEC-029 with preserved historical wording.

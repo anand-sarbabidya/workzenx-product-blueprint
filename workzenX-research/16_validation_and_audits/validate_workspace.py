@@ -298,17 +298,75 @@ class Validator:
                 seen.add(current)
                 current = parents.get(current, "")
 
-    def check_tool_assessment_separation(self) -> None:
+    def source_purpose(self, source_id: str) -> str:
         for row in self.tables.get("sources.csv", []):
-            if row.get("record_purpose") == "tool_assessment":
-                continue
-            # production research sources may exist later; no error now
-        # ensure progress counts do not treat tool assessment as verified product evidence:
-        tool_count = sum(1 for row in self.tables.get("sources.csv", []) if row.get("record_purpose") == "tool_assessment")
-        researched_companies = len(self.tables.get("companies.csv", []))
-        if researched_companies == 0 and tool_count > 0:
-            # expected state; no error
-            pass
+            if row.get("source_id") == source_id:
+                return row.get("record_purpose", "")
+        return ""
+
+    def check_tool_assessment_separation(self) -> None:
+        """Tool-assessment sources cannot alone support verified research findings."""
+        research_tables = (
+            "evidence_claims.csv",
+            "standards_requirements.csv",
+            "regional_requirements.csv",
+            "software_categories.csv",
+        )
+        for name in research_tables:
+            for index, row in enumerate(self.tables.get(name, []), start=2):
+                status = row.get("verification_status", "")
+                if status not in {"VERIFIED", "PARTIALLY VERIFIED"}:
+                    continue
+                source_ids = split_ids(row.get("source_ids", ""))
+                if not source_ids:
+                    self.fail(f"{name}:{index} {status} row requires source_ids")
+                    continue
+                purposes = {self.source_purpose(source_id) for source_id in source_ids}
+                if purposes and purposes.issubset({"tool_assessment"}):
+                    self.fail(
+                        f"{name}:{index} {status} row cannot rely only on tool_assessment sources"
+                    )
+
+    def check_evidence_claim_references(self) -> None:
+        """Evidence claims and standards rows must cite valid IDs when provided."""
+        ref_map = {
+            "company_id": ("companies.csv", "company_id"),
+            "product_id": ("products.csv", "product_id"),
+            "discovered_capability_id": ("discovered_capabilities.csv", "discovered_capability_id"),
+            "feature_id": ("features.csv", "feature_id"),
+            "requirement_id": ("functional_requirements.csv", "requirement_id"),
+        }
+        for index, row in enumerate(self.tables.get("evidence_claims.csv", []), start=2):
+            status = row.get("verification_status", "")
+            source_ids = split_ids(row.get("source_ids", ""))
+            if status in {"VERIFIED", "PARTIALLY VERIFIED"} and not source_ids:
+                self.fail(f"evidence_claims.csv:{index} {status} claim requires source_ids")
+            for field, (table, column) in ref_map.items():
+                value = row.get(field, "")
+                if not value:
+                    continue
+                parent_ids = self.index(table, column)
+                if not parent_ids and table in {
+                    "discovered_capabilities.csv",
+                    "features.csv",
+                    "functional_requirements.csv",
+                    "products.csv",
+                    "companies.csv",
+                }:
+                    # Empty parent tables: provided IDs are still invalid.
+                    self.fail(f"evidence_claims.csv:{index} {field}={value} not found in {table}")
+                    continue
+                if value not in parent_ids:
+                    self.fail(f"evidence_claims.csv:{index} {field}={value} not found in {table}")
+
+        for index, row in enumerate(self.tables.get("standards_requirements.csv", []), start=2):
+            status = row.get("verification_status", "")
+            source_ids = split_ids(row.get("source_ids", ""))
+            if status in {"VERIFIED", "PARTIALLY VERIFIED"} and not source_ids:
+                self.fail(f"standards_requirements.csv:{index} {status} row requires source_ids")
+            if not row.get("standard_name") or not row.get("requirement_summary"):
+                if row.get("standard_requirement_id"):
+                    self.fail(f"standards_requirements.csv:{index} missing required fields")
 
     def check_decision_consistency(self) -> None:
         decision_rows = {row["decision_id"]: row for row in self.tables.get("decisions.csv", []) if row.get("decision_id")}
@@ -382,6 +440,7 @@ class Validator:
         self.check_foreign_keys()
         self.check_company_ownership_cycles()
         self.check_tool_assessment_separation()
+        self.check_evidence_claim_references()
         if self.is_production:
             self.check_decision_consistency()
         self.check_acceptance_criteria_traceability()

@@ -1,9 +1,9 @@
 # Research progress
 
 Last updated: 2026-12-21
-Current phase: Phase 0 remediation complete; awaiting final Phase 1 authorization
-Phase gate: Phase 1 is not authorized
-Clarification status: Amendments approved and applied
+Current phase: Phase 1 Batch B-1.1 complete with sponsor-accepted limitations
+Phase gate: Phase 0 closed; only B-1.1 was authorized; later batches remain unauthorized
+Clarification status: Amendments approved and applied; Phase 0 not reopened
 
 ## Completed
 
@@ -17,61 +17,65 @@ Clarification status: Amendments approved and applied
 | Original and approved mandates | Complete |
 | Mandate coverage matrix | Complete |
 | Regenerated review archive | Complete |
+| Preflight B-0.6 completion-criteria restore and evidence-validation hardening | Complete |
+| Phase 1 Batch B-1.1 standards, associations, and industry structure | Complete with sponsor-accepted limitations |
 
 ## Ongoing
 
-None. Waiting for sponsor authorization of Phase 1 Batch 1.1.
+None. Waiting for sponsor authorization of the next batch.
 
 ## Pending
 
 | Task | Blocked by |
 | --- | --- |
-| Phase 1 Batch 1.1 | Explicit final authorization |
+| Phase 1 Batch B-1.2 software category discovery | Explicit authorization |
 | Later Phase 1 to Phase 8 batches | Prior authorization and gates |
 
-## Blocked
+## Blocked / limited
 
 | Item | Limitation | Effect |
 | --- | --- | --- |
-| Review-site direct retrieval | HTTP 403 on some platforms | Use alternate official sources; record residual impact |
-| Some standards pages | Thin retrieval | Retrieve specification files in Batch 1.1 or record gaps |
-| Licensed manuals and paid reports | No licensed access | Mark inaccessible; do not invent content |
+| Review-site direct retrieval | HTTP 403 on some platforms | Use alternate official sources; GAP-0001 remains open |
+| OpenTravel specification packages | Files not downloaded | GAP-0002 remains open |
+| PCI DSS full PDF | Not ingested | GAP-0003 remains open |
+| USALI full text / usali.hftp.org | Purchase gate / Cloudflare | GAP-0004 remains open |
+| untourism.int primary pages | HTTP 403 | GAP-0005 remains open; alternate official sources used |
+| HTNG playbook PDFs | Titles verified; contents not line-audited | GAP-0006 remains open |
 
 ## Coverage dashboard
-
-Research execution counts remain zero. Phase 0 control rows are excluded from product-evidence counts.
 
 | Measure | Count |
 | --- | --- |
 | Discovered companies | 0 |
 | Researched companies | 0 |
 | Verified products | 0 |
-| Software categories | 0 |
+| Software categories | 8 |
 | Identified domains | 0 |
 | Identified modules | 0 |
 | Identified submodules | 0 |
 | Identified features | 0 |
 | Discovered capabilities | 0 |
-| Evidence claims | 0 |
+| Evidence claims | 18 |
 | Documented functional requirements | 0 |
 | Documented workflows | 0 |
 | Documented use cases | 0 |
 | Acceptance criteria | 0 |
 | Documented business rules | 0 |
-| Verified research sources | 0 |
+| Verified research sources | 21 |
 | Tool-assessment sources | 8 |
+| Standards requirements rows | 6 |
+| Open research gaps | 6 |
 | Approved decisions | 29 |
 | Mandate coverage rows | 59 |
 | Final deliverables tracked | 33 |
-| Open research gaps | 3 |
 
 ## Next task required to resume
 
-Wait for explicit authorization:
+Wait for explicit authorization of the next batch. Recommended:
 
-> Phase 0 remediation is accepted. Begin Phase 1 Batch 1.1 only.
+> Begin Phase 1 Batch B-1.2 — Software category discovery only.
 
-Do not begin Phase 1 without that authorization.
+Do not begin B-1.3 or later without authorization.
 Do not begin competitor research.
 Do not create the final module catalog.
 Do not implement software.

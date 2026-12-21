@@ -57,4 +57,4 @@ MITEM-0122,mandatory_requirement,21,Canonical research workspace and structured 
 MITEM-0123,mandatory_requirement,22,Phased execution with progress persistence,0-8,all batches,RESEARCH_PROGRESS + batches,Batch end checklist,Incomplete,Authorization gates added
 MITEM-0124,mandatory_requirement,23,Coverage dashboard and module completeness tracking,0-8,all,progress + coverage_dimensions,Saturation and completion rules,Incomplete,Statuses refined
 MITEM-0125,mandatory_requirement,24,Context management and no silent scope reduction,0-8,all,progress + changelog,No silent reductions,Complete,Remediation preserved mandate
-MITEM-0126,mandatory_requirement,26,Phase 0 only until approval; wait before Phase 1,0,B-0.5,Phase 0 remediation,Sponsor authorization,Complete,Awaiting Phase 1 Batch 1.1 authorization
+MITEM-0126,mandatory_requirement,26,Phase 0 only until approval; wait before Phase 1,0,B-0.5,Phase 0 remediation,Sponsor authorization,Complete,Phase 1 Batch B-1.1 authorized and executed after Phase 0 closure

@@ -93,6 +93,28 @@ def test_invalid(schema: dict[str, list[str]]) -> list[str]:
             schema["evidence_claims.csv"],
             [["CLM-000001", "claim", "vendor claim", "", "", "", "", "", "High", "YES-IT-WORKS", "SRC-000001", "2026-12-21", ""]],
         )
+        # tool-assessment-only verified claim and bad canonical ID reference
+        write_table(
+            data_dir / "sources.csv",
+            schema["sources.csv"],
+            [
+                ["SRC-000001", "", "", "Doc", "https://example.com", "docs", "", "2026-12-21", "", "", "High", "VERIFIED", "retrieved", "research"],
+                ["SRC-000002", "", "", "Probe", "https://example.com/probe", "docs", "", "2026-12-21", "", "", "High", "VERIFIED", "retrieved", "tool_assessment"],
+            ],
+        )
+        write_table(
+            data_dir / "evidence_claims.csv",
+            schema["evidence_claims.csv"],
+            [
+                ["CLM-000001", "claim", "vendor claim", "", "", "", "", "", "High", "YES-IT-WORKS", "SRC-000001", "2026-12-21", ""],
+                ["CLM-000002", "tool only", "research inference", "CO-7777", "", "", "", "", "High", "VERIFIED", "SRC-000002", "2026-12-21", ""],
+            ],
+        )
+        write_table(
+            data_dir / "standards_requirements.csv",
+            schema["standards_requirements.csv"],
+            [["STDREQ-0001", "PCI", "PCI DSS", "Protect account data", "payments", "SRC-000002", "VERIFIED", ""]],
+        )
 
         validator = Validator(data_dir, phase="immediate")
         errors = validator.run()
@@ -103,6 +125,8 @@ def test_invalid(schema: dict[str, list[str]]) -> list[str]:
             "unsupported verification_status YES-IT-WORKS",
             "duplicate composite key",
             "requires discovered_capability_id or feature_id",
+            "cannot rely only on tool_assessment sources",
+            "company_id=CO-7777 not found",
         ]
         for needle in expected_substrings:
             if not any(needle in error for error in errors):

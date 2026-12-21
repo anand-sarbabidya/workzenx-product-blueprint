@@ -36,7 +36,7 @@ Canonical map of the workzenX research workspace. Update this file when a new ca
 
 | Folder | Current state |
 | --- | --- |
-| [01_industry_research/](01_industry_research/README.md) | Not started |
+| [01_industry_research/](01_industry_research/README.md) | B-1.1 complete with limitations |
 | [02_competitor_research/](02_competitor_research/README.md) | Not started |
 | [03_product_taxonomy/](03_product_taxonomy/README.md) | Not started |
 | [04_module_specifications/](04_module_specifications/README.md) | Not started |
@@ -50,12 +50,12 @@ Canonical map of the workzenX research workspace. Update this file when a new ca
 | [12_market_gap_analysis/](12_market_gap_analysis/README.md) | Not started |
 | [13_product_packaging/](13_product_packaging/README.md) | Not started |
 | [14_product_roadmap/](14_product_roadmap/README.md) | Not started |
-| [15_source_registry/](15_source_registry/README.md) | Tool-assessment sources only |
+| [15_source_registry/](15_source_registry/README.md) | Tool-assessment plus B-1.1 research sources |
 | [16_validation_and_audits/](16_validation_and_audits/README.md) | Phased validator and fixture tests |
-| [17_standards_and_regulations/](17_standards_and_regulations/README.md) | Not started |
+| [17_standards_and_regulations/](17_standards_and_regulations/README.md) | B-1.1 standards pack index started |
 | [18_regional_requirements/](18_regional_requirements/README.md) | Not started |
 | [19_interface_patterns/](19_interface_patterns/README.md) | Not started |
-| [reports/](reports/README.md) | Not started |
+| [reports/](reports/README.md) | B-1.1 end-of-batch report present |
 
 ## Structured data
 

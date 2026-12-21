@@ -1,16 +1,16 @@
 # Batch register and phase gates
 
-Status: Updated under DEC-027
-Date: 2026-12-21
+Status: Updated 2026-12-21 after Phase 0 closure and B-1.1 authorization
+Phase 0: Approved and closed
 
 ## Authorization rules
 
 1. No batch starts without explicit sponsor authorization for that batch or an explicitly authorized batch range.
-2. The first research authorization after Phase 0 remediation will be **B-1.1 only**.
-3. At the end of each authorized batch: save findings, update datasets, run applicable validation, update progress, record gaps, and report next recommended tasks.
-4. Do not start unauthorized later phases.
-5. Keep the taxonomy approval gate before large-scale detailed module specification.
-6. Do not unnecessarily restart an approved phase unless later evidence shows a material defect.
+2. At the end of each authorized batch: save findings, update datasets, run applicable validation, update progress, record gaps, and report next recommended tasks.
+3. Do not start unauthorized later phases.
+4. Keep the taxonomy approval gate before large-scale detailed module specification.
+5. Do not unnecessarily restart an approved phase unless later evidence shows a material defect.
+6. Later-phase validation improvements listed below must be implemented before the corresponding research records are populated.
 
 ## Register
 
@@ -20,8 +20,9 @@ Date: 2026-12-21
 | B-0.2 | 0 | Tool assessment | Complete | Executed |
 | B-0.3 | 0 | Workspace templates schemas and criteria | Complete | Executed |
 | B-0.4 | 0 | Clarification review package | Complete | Executed |
-| B-0.5 | 0 | Approved remediation and validator hardening | Complete | Authorized and executed |
-| B-1.1 | 1 | Standards, associations, and industry structure | Not started | Awaiting final authorization |
+| B-0.5 | 0 | Approved remediation and validator hardening | Complete | Executed |
+| B-0.6 | 0 | Preflight completion-criteria restore and evidence-validation hardening | Complete | Executed under Phase 1 launch authorization |
+| B-1.1 | 1 | Standards, associations, and industry structure | Complete with sponsor-accepted limitations | Authorized and executed |
 | B-1.2 | 1 | Software category discovery | Not started | Not authorized |
 | B-1.3 | 1 | Segments and operating models | Not started | Not authorized |
 | B-1.4 | 1 | Regional difference patterns | Not started | Not authorized |
@@ -35,3 +36,16 @@ Date: 2026-12-21
 | B-6.1 | 6 | Standalone and integration analysis | Not started | Not authorized |
 | B-7.1 | 7 | Gaps, packaging, prioritization, roadmap | Not started | Not authorized |
 | B-8.1 | 8 | Completeness audit and blueprint | Not started | Not authorized |
+
+## Validation backlog to implement before related records are populated
+
+| Backlog ID | Required before | Improvement |
+| --- | --- | --- |
+| VAL-B2 | Phase 2 competitor rows | Comprehensive foreign-key validation across discovered capabilities, claims, mappings, and matrix rows |
+| VAL-B3 | Phase 3 taxonomy population | Taxonomy relationship integrity: domain-module-submodule-feature ownership and placement consistency |
+| VAL-B4 | Phase 4 specifications | Specification completeness checks against template-required sections |
+| VAL-B5 | Phase 5 workflows and use cases | Traceability coverage and Mermaid syntax validation for workflow diagrams |
+| VAL-B6 | Phase 6 matrices | Dependency, data-ownership, and standalone-assessment consistency checks |
+| VAL-B8 | Phase 8 audit | Full traceability coverage audit across sources, claims, requirements, workflows, use cases, and acceptance criteria |
+
+Immediate and Phase 1 evidence checks are active now: verified or partially verified research claims and standards requirements require non-tool-assessment evidence sources, and provided canonical IDs must resolve.
