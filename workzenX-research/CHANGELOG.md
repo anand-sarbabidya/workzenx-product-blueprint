@@ -2,6 +2,13 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-21 — B-1.4 claim-to-regional-requirement traceability correction
+
+- Replaced the free-text notes workaround for CLM-000038 through CLM-000047 with canonical relationship rows in `data/claim_regional_requirements.csv`.
+- Restored the ten original regional requirement references and added further links where the existing claim statement or sources already named additional regional requirements.
+- Did not create functional requirements. Did not reopen Batch B-1.4 research.
+- Validator now checks claim-to-regional-requirement referential integrity and rejects regional identifiers in the functional `requirement_id` field.
+
 ## 2026-12-21 — Phase 1 Batch B-1.4 regional requirement patterns
 
 - Recorded sponsor acceptance of B-1.3; retained open gaps; kept 44 segments, 37 operating models, 56 categories, and 4,536 relevance mappings as research entities with individual evidence status.

@@ -1,0 +1,37 @@
+relationship_id,claim_id,regional_requirement_id,relationship_basis,notes
+CLR-000001,CLM-000038,REGREQ-0001,restored B-1.4 claim reference,Original single reference recorded before the notes workaround
+CLR-000002,CLM-000039,REGREQ-0001,restored B-1.4 claim reference,Original single reference recorded before the notes workaround
+CLR-000003,CLM-000039,REGREQ-0020,claim statement names Japan hotel-business categories,Additional structured link from the existing claim statement
+CLR-000004,CLM-000039,REGREQ-0015,claim statement names UK similar establishments,Additional structured link from the existing claim statement
+CLR-000005,CLM-000039,REGREQ-0037,claim statement names Kenya VAT hotel definition,Additional structured link from the existing claim statement
+CLR-000006,CLM-000039,REGREQ-0031,claim statement names Brazil meios de hospedagem,Additional structured link from the existing claim statement
+CLR-000007,CLM-000039,REGREQ-0011,claim statement names Spain hospedaje,Additional structured link from the existing claim statement
+CLR-000008,CLM-000040,REGREQ-0003,restored B-1.4 claim reference,Original single reference recorded before the notes workaround
+CLR-000009,CLM-000040,REGREQ-0008,claim statement names India Form III,Additional structured link from the existing claim statement
+CLR-000010,CLM-000040,REGREQ-0011,claim statement names Spain communication and retention,Additional structured link from the existing claim statement
+CLR-000011,CLM-000040,REGREQ-0021,claim statement names Japan guest register and passport rules,Additional structured link from the existing claim statement
+CLR-000012,CLM-000040,REGREQ-0026,claim statement names Saudi Shomoos registration,Additional structured link from the existing claim statement
+CLR-000013,CLM-000041,REGREQ-0012,restored B-1.4 claim reference,Original single reference recorded before the notes workaround
+CLR-000014,CLM-000041,REGREQ-0042,claim cites UK VAT rate source,Additional structured link from the existing claim sources
+CLR-000015,CLM-000041,REGREQ-0019,claim cites Canada GST/HST rate source,Additional structured link from the existing claim sources
+CLR-000016,CLM-000041,REGREQ-0022,claim cites Japan consumption tax source,Additional structured link from the existing claim sources
+CLR-000017,CLM-000041,REGREQ-0024,claim cites Singapore GST source,Additional structured link from the existing claim sources
+CLR-000018,CLM-000041,REGREQ-0028,claim cites UAE VAT source,Additional structured link from the existing claim sources
+CLR-000019,CLM-000041,REGREQ-0035,claim cites South Africa VAT source,Additional structured link from the existing claim sources
+CLR-000020,CLM-000041,REGREQ-0036,claim cites Kenya VAT source,Additional structured link from the existing claim sources
+CLR-000021,CLM-000041,REGREQ-0017,claim cites US short-term rental tax source,Additional structured link from the existing claim sources
+CLR-000022,CLM-000041,REGREQ-0005,claim notes Bangladesh current hotel rate unresolved,Additional structured link from the existing claim notes
+CLR-000023,CLM-000041,REGREQ-0009,claim notes India current hotel rate unresolved,Additional structured link from the existing claim notes
+CLR-000024,CLM-000042,REGREQ-0004,restored B-1.4 claim reference,Original single reference recorded before the notes workaround
+CLR-000025,CLM-000042,REGREQ-0016,claim statement names US federal 40-hour overtime,Additional structured link from the existing claim statement
+CLR-000026,CLM-000042,REGREQ-0013,claim statement names EU rest and 48-hour average,Additional structured link from the existing claim statement
+CLR-000027,CLM-000042,REGREQ-0034,claim statement names Mexico staged reduction FAQ,Additional structured link from the existing claim statement
+CLR-000028,CLM-000043,REGREQ-0043,restored B-1.4 claim reference,Original single reference recorded before the notes workaround
+CLR-000029,CLM-000043,REGREQ-0018,claim statement names California privacy,Additional structured link from the existing claim statement
+CLR-000030,CLM-000043,REGREQ-0010,claim statement names India DPDP,Additional structured link from the existing claim statement
+CLR-000031,CLM-000043,REGREQ-0007,claim statement names Bangladesh data protection,Additional structured link from the existing claim statement
+CLR-000032,CLM-000043,REGREQ-0032,claim statement names Brazil LGPD,Additional structured link from the existing claim statement
+CLR-000033,CLM-000044,REGREQ-0038,restored B-1.4 claim reference,Original single reference recorded before the notes workaround
+CLR-000034,CLM-000045,REGREQ-0009,restored B-1.4 claim reference,Original single reference recorded before the notes workaround
+CLR-000035,CLM-000046,REGREQ-0005,restored B-1.4 claim reference,Original single reference recorded before the notes workaround
+CLR-000036,CLM-000047,REGREQ-0040,restored B-1.4 claim reference,Original single reference recorded before the notes workaround

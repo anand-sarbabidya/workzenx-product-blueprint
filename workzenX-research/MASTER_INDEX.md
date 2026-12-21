@@ -72,7 +72,7 @@ Canonical inventory files in [data/](data/):
 - roles, permissions, role_permission_assignments
 - integration_requirements, reports, kpis
 - module_dependencies, data_ownership
-- jurisdiction_register, regional_requirements, regional_applicability, localization_requirements, regional_discovery_leads, standards_requirements
+- jurisdiction_register, regional_requirements, regional_applicability, localization_requirements, regional_discovery_leads, claim_regional_requirements, standards_requirements
 - requirements_traceability, sources, research_gaps
 - batches, decisions, saturation_log, coverage_dimensions
 - mandate_coverage, deliverables

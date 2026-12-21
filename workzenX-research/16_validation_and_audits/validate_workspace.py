@@ -89,6 +89,7 @@ ID_PATTERNS = {
     "regional_applicability.csv": ("applicability_id", re.compile(r"^RAPP-\d{6}$")),
     "localization_requirements.csv": ("localization_id", re.compile(r"^LOC-\d{4}$")),
     "regional_discovery_leads.csv": ("lead_id", re.compile(r"^LEAD-\d{4}$")),
+    "claim_regional_requirements.csv": ("relationship_id", re.compile(r"^CLR-\d{6}$")),
     "standards_requirements.csv": ("standard_requirement_id", re.compile(r"^STDREQ-\d{4}$")),
     "requirements_traceability.csv": ("trace_id", re.compile(r"^TR-\d{6}$")),
     "sources.csv": ("source_id", re.compile(r"^SRC-\d{6}$")),
@@ -122,6 +123,7 @@ COMPOSITE_UNIQUENESS = {
     "competitor_feature_matrix.csv": ("product_id", "discovered_capability_id", "feature_id"),
     "segment_category_relevance.csv": ("entity_type", "entity_id", "category_id"),
     "regional_applicability.csv": ("regional_requirement_id", "jurisdiction_id", "customer_segment_id", "operating_model_id", "category_id"),
+    "claim_regional_requirements.csv": ("claim_id", "regional_requirement_id"),
 }
 
 FOREIGN_KEYS = {
@@ -146,6 +148,10 @@ FOREIGN_KEYS = {
         ("category_id", "software_categories.csv", "category_id", False),
         ("customer_segment_id", "customer_segments.csv", "segment_id", False),
         ("operating_model_id", "operating_models.csv", "operating_model_id", False),
+    ],
+    "claim_regional_requirements.csv": [
+        ("claim_id", "evidence_claims.csv", "claim_id", True),
+        ("regional_requirement_id", "regional_requirements.csv", "regional_requirement_id", True),
     ],
     "products.csv": [("company_id", "companies.csv", "company_id", True)],
     "submodules.csv": [("module_id", "modules.csv", "module_id", True)],
@@ -416,6 +422,7 @@ class Validator:
             "discovered_capability_id": ("discovered_capabilities.csv", "discovered_capability_id"),
             "feature_id": ("features.csv", "feature_id"),
             "requirement_id": ("functional_requirements.csv", "requirement_id"),
+            "regional_requirement_id": ("regional_requirements.csv", "regional_requirement_id"),
         }
         for index, row in enumerate(self.tables.get("evidence_claims.csv", []), start=2):
             status = row.get("verification_status", "")
@@ -439,6 +446,20 @@ class Validator:
                     continue
                 if value not in parent_ids:
                     self.fail(f"evidence_claims.csv:{index} {field}={value} not found in {table}")
+            requirement_id = row.get("requirement_id", "")
+            if requirement_id.startswith("REGREQ-"):
+                self.fail(
+                    f"evidence_claims.csv:{index} requirement_id={requirement_id} is a regional requirement; use claim_regional_requirements.csv"
+                )
+        if self.is_production:
+            linked = {
+                row.get("claim_id", "")
+                for row in self.tables.get("claim_regional_requirements.csv", [])
+            }
+            for claim_number in range(38, 48):
+                claim_id = f"CLM-{claim_number:06d}"
+                if claim_id not in linked:
+                    self.fail(f"{claim_id} missing claim_regional_requirements.csv reference")
 
         for index, row in enumerate(self.tables.get("standards_requirements.csv", []), start=2):
             status = row.get("verification_status", "")

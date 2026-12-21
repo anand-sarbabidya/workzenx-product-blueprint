@@ -58,6 +58,7 @@ Identifiers are permanent. A retired item keeps its identifier and is marked ret
 | Regional applicability row | `RAPP-000001` | `RAPP-000001` |
 | Localization requirement | `LOC-0001` | `LOC-0001` |
 | Regional discovery lead | `LEAD-0001` | `LEAD-0001` |
+| Claim to regional requirement | `CLR-000001` | `CLR-000001` |
 
 ## Rules
 

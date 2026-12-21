@@ -587,5 +587,12 @@
     "verification_status",
     "source_ids",
     "notes"
+  ],
+  "claim_regional_requirements.csv": [
+    "relationship_id",
+    "claim_id",
+    "regional_requirement_id",
+    "relationship_basis",
+    "notes"
   ]
 }

@@ -11,3 +11,4 @@ B-1.4 regional datasets:
 - regional_applicability
 - localization_requirements
 - regional_discovery_leads
+- claim_regional_requirements
