@@ -23,3 +23,5 @@ Allowed comparison classifications:
 - Not applicable
 
 Relationship datasets are preferred for many-to-many links that require validation.
+
+Phase 2 research also uses `capability_details.csv`, `claim_source_evidence.csv`, `capability_relationships.csv`, and `documentation_coverage.csv`. See [EVIDENCE_SCHEMA_MIGRATION.md](EVIDENCE_SCHEMA_MIGRATION.md). Structural validation does not prove semantic evidence entailment.

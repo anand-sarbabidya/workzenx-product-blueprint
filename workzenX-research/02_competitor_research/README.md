@@ -1,5 +1,5 @@
 # 02_competitor_research
 
-Company profiles, product profiles, discovered capabilities, and comparisons. Batch B-2.P1 profiled PR-0001, PR-0226, PR-0227, and PR-0228 and is pending sponsor review. Large-scale Phase 2 profiling has not started. Capability records are in [capabilities/](capabilities/).
+Company profiles, product profiles, discovered capabilities, and comparisons. The four pilot products were deepened, and B-2.B1.1 profiled PR-0011, PR-0013, and PR-0014. All seven investigations remain partial. Remaining Phase 2 batches are not authorized. Capability records are in [capabilities/](capabilities/). Coverage dispositions are in [documentation_coverage.csv](../data/documentation_coverage.csv).
 
 See [MASTER_INDEX.md](../MASTER_INDEX.md).

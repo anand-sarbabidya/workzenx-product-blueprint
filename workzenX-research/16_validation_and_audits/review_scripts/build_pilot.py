@@ -139,6 +139,9 @@ def source_rows() -> list[dict[str, str]]:
 
 
 def main() -> None:
+    _, existing = read_rows(DATA / "discovered_capabilities.csv")
+    if any(row.get("discovered_capability_id") == "DCAP-000001" for row in existing):
+        raise SystemExit("Refusing to rerun: pilot capability records already exist. Existing evidence was not modified.")
     CAPS.mkdir(parents=True, exist_ok=True)
     append(DATA / "sources.csv", source_rows())
 

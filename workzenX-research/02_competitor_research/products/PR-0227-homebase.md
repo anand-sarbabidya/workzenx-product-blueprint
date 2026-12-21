@@ -1,12 +1,12 @@
 # PR-0227 — Homebase
 
 - Company ID: CO-0127
-- Research status: pilot profiled
+- Research status: partial investigation after pilot deepening
 - Verification status: VERIFIED for examined help articles
 - Last updated: 2026-12-21
-- Researcher batch: B-2.P1
+- Researcher batch: B-2.P1 deepening
 - Product market type: horizontal
-- Investigation scope: sample pilot profile. This is not a complete product investigation.
+- Investigation scope: scheduling, time clocks, time off, timesheets, and multi-location payroll. Hiring, HR, integrations, settings, and billing topics remain pending. This is not a completed product investigation.
 
 ## Product identity
 
@@ -33,7 +33,7 @@ Web, tablet, and mobile applications.
 
 ## Discovered capabilities
 
-DCAP-000027 through DCAP-000034.
+Original pilot records DCAP-000027 through DCAP-000034 remain. Deepening added DCAP-000065 through DCAP-000069 for time-off requests, approval, balances, time-card review, and recommended weekly schedules. Continued review added DCAP-000142 through DCAP-000146 for shift tasks, payroll runs, off-cycle payroll, announcements, and job posting. These are recorded as horizontal functions. Payroll eligibility is documented as limited to US-based businesses.
 
 ## Capability inventory by claim type
 

@@ -1,0 +1,133 @@
+coverage_unit_id,product_id,research_batch_id,unit_type,unit_title,parent_unit_id,source_id,coverage_status,disposition_justification,notes
+DCV-000001,PR-0001,B-2.P1,product guide,OPERA Cloud Services User Guide 26.5,,SRC-000362,Retrieved,,Guide retrieved and partly reviewed chapter by chapter. Publicly documented coverage is not complete.
+DCV-000002,PR-0001,B-2.P1,guide chapter or source,Getting Started,DCV-000001,SRC-000362,Capabilities extracted,,Page Composer and flex fields were extracted. Other Getting Started sections remain only partly reviewed.
+DCV-000003,PR-0001,B-2.P1,guide chapter or source,Client Relations,DCV-000001,SRC-000362,Capabilities extracted,,Profile and membership procedures were reviewed. Many profile subsections remain unextracted.
+DCV-000004,PR-0001,B-2.P1,guide chapter or source,Reservations,DCV-000001,SRC-000362,Capabilities extracted,,"Look to Book, cancellation, blocks, Room Diary, and loyalty procedures were reviewed. The chapter was not exhausted."
+DCV-000005,PR-0001,B-2.P1,guide chapter or source,Front Desk,DCV-000001,SRC-000362,Capabilities extracted,,Check-in and checkout procedures were reviewed. Other front-desk procedures remain pending.
+DCV-000006,PR-0001,B-2.P1,guide chapter or source,Inventory,DCV-000001,SRC-000362,Capabilities extracted,,Task sheets and out-of-order rooms were reviewed. Other inventory procedures remain pending.
+DCV-000007,PR-0001,B-2.P1,guide chapter or source,Cashiering and Finance,DCV-000001,SRC-000362,Capabilities extracted,,"Billing, payments, transfers, cashier closure, and end of day were reviewed. Accounts receivable and fiscal procedures remain pending."
+DCV-000008,PR-0001,B-2.P1,guide chapter or source,Reports,DCV-000001,SRC-000362,Capabilities extracted,,Report access and output were reviewed. Individual reports were not inventoried.
+DCV-000009,PR-0001,B-2.P1,guide chapter or source,Role Manager,DCV-000001,SRC-000362,Capabilities extracted,,Chain role and task assignment were reviewed.
+DCV-000010,PR-0001,B-2.P1,guide chapter or source,Exchange,DCV-000001,SRC-000362,Capabilities extracted,,Exchange overview was reviewed. Interface-specific procedures remain pending.
+DCV-000011,PR-0001,B-2.P1,guide chapter or source,Channel,DCV-000001,SRC-000362,Capabilities extracted,,Channel sell limits and channel inventory setup were reviewed. Channel procedures were not exhausted.
+DCV-000012,PR-0001,B-2.P1,guide chapter or source,Mobile,DCV-000001,SRC-000362,Capabilities extracted,,Progressive web app task companion and mobile room status were reviewed. Other mobile procedures and the legacy mobile part remain pending.
+DCV-000013,PR-0001,B-2.P1,guide chapter or source,Administration,DCV-000001,SRC-000362,Reviewed,,Enterprise Administration introduction and configuration headings were reviewed. Individual configuration procedures remain pending.
+DCV-000014,PR-0001,B-2.P1,guide chapter or source,Toolbox,DCV-000001,SRC-000362,Capabilities extracted,,Toolbox introduction and data synchronization were reviewed. Other toolbox utilities remain pending.
+DCV-000015,PR-0001,B-2.P1,guide chapter or source,Miscellaneous,DCV-000001,SRC-000362,Capabilities extracted,,"Room keys, service requests, changes log, Log It, Track It, exports, supporting documents, async queue, and service orders were reviewed. Remaining miscellaneous procedures were not exhausted."
+DCV-000016,PR-0001,B-2.P1,guide chapter or source,OPERA Cloud product page,DCV-000001,SRC-000361,Reviewed with no new capability,,Marketing page reviewed only as product identity context. It was not used as procedure evidence.
+DCV-000017,PR-0001,B-2.P1,guide chapter or source,OPERA Cloud 26.4 table of contents,DCV-000001,SRC-000363,Reviewed,,Used as a contents cross-check. Capability verification relied on the 26.5 guide.
+DCV-000018,PR-0226,B-2.P1,help category or article,Housekeeping general introduction,,SRC-000364,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000019,PR-0226,B-2.P1,help category or article,Housekeeping overview of key features,,SRC-000382,Duplicate,Same feature list as the housekeeping introduction; retained as a duplicate description.,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000020,PR-0226,B-2.P1,help category or article,Integrations article,,SRC-000365,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000021,PR-0226,B-2.P1,help category or article,Project creation,,SRC-000366,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000022,PR-0226,B-2.P1,help category or article,Reservation details,,SRC-000367,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000023,PR-0226,B-2.P1,help category or article,Timeline lesson,,SRC-000378,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000024,PR-0226,B-2.P1,help category or article,Service and Chat overview,,SRC-000379,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000025,PR-0226,B-2.P1,help category or article,Projects getting started,,SRC-000380,Reviewed,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000026,PR-0226,B-2.P1,help category or article,Preventive maintenance scheduling,,SRC-000381,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000027,PR-0226,B-2.P1,help category or article,Release notes 3.31.0,,SRC-000377,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000028,PR-0226,B-2.P1,help category or article,Onboarding category,,,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000029,PR-0226,B-2.P1,help category or article,Platform Settings category,,,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000030,PR-0226,B-2.P1,help category or article,Housekeeping lessons beyond the examined introduction and timeline lesson,,SRC-000418,Pending,,Housekeeping category inventory was retrieved. Assignment and history-report lessons were examined separately. Other housekeeping lessons remain pending.
+DCV-000031,PR-0226,B-2.P1,help category or article,Service lessons beyond the examined overview,,,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000032,PR-0226,B-2.P1,help category or article,Reports category,,,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000033,PR-0226,B-2.P1,help category or article,Webinars,,,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000034,PR-0226,B-2.P1,help category or article,FAQs,,,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000035,PR-0226,B-2.P1,help category or article,Troubleshooting,,,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000036,PR-0226,B-2.P1,help category or article,Multilingual tutorials,,,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000037,PR-0226,B-2.P1,help category or article,Guest Messaging documentation,,,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000038,PR-0226,B-2.P1,help category or article,Above Property Dashboard documentation beyond release notes,,,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000039,PR-0226,B-2.P1,help category or article,API documentation,,,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000040,PR-0227,B-2.P1,help category or article,Time clocks,,SRC-000368,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000041,PR-0227,B-2.P1,help category or article,Schedule shifts,,SRC-000369,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000042,PR-0227,B-2.P1,help category or article,Schedule Builder,,SRC-000370,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000043,PR-0227,B-2.P1,help category or article,Mobile time clock,,SRC-000371,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000044,PR-0227,B-2.P1,help category or article,Multi-location payroll,,SRC-000372,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000045,PR-0227,B-2.P1,help category or article,Time-off manager experience,,SRC-000389,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000046,PR-0227,B-2.P1,help category or article,Time-off employee request,,SRC-000390,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000047,PR-0227,B-2.P1,help category or article,Time card review,,SRC-000391,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000048,PR-0227,B-2.P1,help category or article,Recommended schedule,,SRC-000393,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000049,PR-0227,B-2.P1,help category or article,Help Center topic catalog,,SRC-000392,Retrieved,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000050,PR-0227,B-2.P1,help category or article,Getting Started with Homebase,,SRC-000392,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000051,PR-0227,B-2.P1,help category or article,Building Schedules and Tracking Time remaining articles,,SRC-000392,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000052,PR-0227,B-2.P1,help category or article,Running Payroll and Reporting remaining articles,,SRC-000392,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000053,PR-0227,B-2.P1,help category or article,Managing Teams Productivity and Communication,,SRC-000392,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000054,PR-0227,B-2.P1,help category or article,HR Management and Hiring,,SRC-000392,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000055,PR-0227,B-2.P1,help category or article,Integrations and Partners,,SRC-000392,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000056,PR-0227,B-2.P1,help category or article,Changing Settings,,SRC-000392,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000057,PR-0227,B-2.P1,help category or article,Account Management and Billing,,SRC-000392,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000058,PR-0227,B-2.P1,help category or article,Team member help topics,,SRC-000392,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000059,PR-0227,B-2.P1,help category or article,Mobile application documentation beyond examined time-clock and time-off articles,,,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000060,PR-0227,B-2.P1,help category or article,Subscription and plan comparison,,,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000061,PR-0228,B-2.P1,help article or category,Intro to tasks,,SRC-000373,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000062,PR-0228,B-2.P1,help article or category,Intro to views,,SRC-000374,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000063,PR-0228,B-2.P1,help article or category,Intro to Automations,,SRC-000375,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000064,PR-0228,B-2.P1,help article or category,Intro to Custom Fields,,SRC-000376,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000065,PR-0228,B-2.P1,help article or category,Dependency relationships,,SRC-000383,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000066,PR-0228,B-2.P1,help article or category,Task checklists,,SRC-000384,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000067,PR-0228,B-2.P1,help article or category,Customizable ClickUp features,,SRC-000385,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000068,PR-0228,B-2.P1,help article or category,Task templates,,SRC-000386,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000069,PR-0228,B-2.P1,help article or category,Spreadsheets Importer,,SRC-000387,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000070,PR-0228,B-2.P1,help article or category,Task sections for attachments and assigned comments,,SRC-000388,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000071,PR-0228,B-2.P1,help article or category,Help Center category inventory beyond examined articles,,SRC-000421,Retrieved,,Help-center categories were retrieved. Examined feature articles are recorded as separate units.
+DCV-000072,PR-0228,B-2.P1,help article or category,Hierarchy and sharing administration,,,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000073,PR-0228,B-2.P1,help article or category,"Docs, Whiteboards, Chat, and Goals",,SRC-000422,Capabilities extracted,,Intro to Docs and What is Chat were examined. Whiteboards and Goals remain pending.
+DCV-000074,PR-0228,B-2.P1,help article or category,Dashboards and reporting,,SRC-000423,Capabilities extracted,,Intro to Dashboards was examined. Individual dashboard card articles remain pending.
+DCV-000075,PR-0228,B-2.P1,help article or category,Time tracking,,SRC-000424,Capabilities extracted,,Intro to time tracking was examined. Time-tracking integration articles remain pending.
+DCV-000076,PR-0228,B-2.P1,help article or category,Mobile application documentation,,SRC-000426,Capabilities extracted,,Intro to the mobile app was examined. Platform-specific mobile articles remain pending.
+DCV-000077,PR-0228,B-2.P1,help article or category,API and webhooks,,,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000078,PR-0228,B-2.P1,help article or category,Plan comparison,,,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000079,PR-0228,B-2.P1,help article or category,Release notes,,,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000080,PR-0228,B-2.P1,help article or category,Imports other than spreadsheets,,,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000081,PR-0011,B-2.B1.1,help category,Mews Operations,,SRC-000398,Retrieved,,"Category listed. Only reservation, check-in, and billing articles were examined."
+DCV-000082,PR-0011,B-2.B1.1,help article,Create a reservation,,SRC-000395,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000083,PR-0011,B-2.B1.1,help article,Check in a reservation,,SRC-000396,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000084,PR-0011,B-2.B1.1,help article,Billing screen,,SRC-000397,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000085,PR-0011,B-2.B1.1,help category,Mews Payments,,SRC-000398,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000086,PR-0011,B-2.B1.1,help category,Mews Marketplace,,SRC-000398,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000087,PR-0011,B-2.B1.1,help category,Mews Guest Journey,,SRC-000398,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000088,PR-0011,B-2.B1.1,help category,Mews Business Intelligence,,SRC-000398,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000089,PR-0011,B-2.B1.1,help category,Mews API,,SRC-000398,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000090,PR-0011,B-2.B1.1,product page,Mews official site,,SRC-000120,Reviewed with no new capability,,Marketing page used for identity context only.
+DCV-000091,PR-0011,B-2.B1.1,help article,Housekeeping space status article guessed URL,,SRC-000411,Capabilities extracted,,The official space-status article was rendered and examined. The earlier guessed URL remains unavailable and is recorded separately.
+DCV-000092,PR-0013,B-2.B1.1,help category,Cloudbeds help home,,SRC-000404,Retrieved,,Category list retrieved. Most categories remain pending.
+DCV-000093,PR-0013,B-2.B1.1,help article,Create a new reservation,,SRC-000400,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000094,PR-0013,B-2.B1.1,help article,Check-in and check-out,,SRC-000401,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000095,PR-0013,B-2.B1.1,help article,Reservation folio,,SRC-000402,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000096,PR-0013,B-2.B1.1,help article,Manage Housekeeping,,SRC-000403,Capabilities extracted,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000097,PR-0013,B-2.B1.1,help category,Configuration Hub,,SRC-000427,Pending,,Help-center categories were retrieved again. Configuration Hub articles remain pending.
+DCV-000098,PR-0013,B-2.B1.1,help category,Channels and OTAs,,SRC-000404,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000099,PR-0013,B-2.B1.1,help category,Apps and Integrations,,SRC-000404,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000100,PR-0013,B-2.B1.1,help category,Payment Processing,,SRC-000404,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000101,PR-0013,B-2.B1.1,help category,Reporting and Insights,,SRC-000404,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000102,PR-0013,B-2.B1.1,help category,Guest Experience,,SRC-000404,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000103,PR-0013,B-2.B1.1,help category,PIE revenue,,SRC-000404,Pending,,Declared research unit. Absence from examined text is not evidence that a capability does not exist.
+DCV-000104,PR-0013,B-2.B1.1,product page,Cloudbeds official site,,SRC-000121,Reviewed with no new capability,,Marketing page used for identity context only.
+DCV-000105,PR-0014,B-2.B1.1,product page,Agilysys PMS product page,,SRC-000405,Reviewed,,Marketing page reviewed for identity. Current public title is Agilysys PMS.
+DCV-000106,PR-0014,B-2.B1.1,brochure,Versa PMS brochure,,SRC-000406,Capabilities extracted,,Marketing brochure only. Procedure behavior was not established.
+DCV-000107,PR-0014,B-2.B1.1,news release,7 Cedars Versa implementation,,SRC-000407,Reviewed with no new capability,,Used for identity. Not treated as procedure evidence.
+DCV-000108,PR-0014,B-2.B1.1,user guide,Versa PMS help,,SRC-000408,Blocked,Official help returned a login wall.,Official help returned a login wall.
+DCV-000109,PR-0014,B-2.B1.1,training index,Knowledge Center Versa videos,,SRC-000409,Pending,,Video index retrieved. Videos were not examined.
+DCV-000110,PR-0014,B-2.B1.1,help category,"Versa administration, API, release notes, and regional documentation",,SRC-000408,Blocked,Public procedure documentation was not accessible without login.,Public procedure documentation was not accessible without login.
+DCV-000111,PR-0001,B-2.P1,guide procedure group,Front Desk procedures beyond original check-in and checkout,DCV-000005,SRC-000362,Capabilities extracted,,"Walk-in, hold, room move, advance and mass check-in, reverse check-in, guest messages, wake-up calls, and batch assignment were reviewed. Other front-desk procedures remain pending."
+DCV-000112,PR-0001,B-2.P1,guide procedure group,Inventory procedures beyond task sheets and out-of-order rooms,DCV-000006,SRC-000362,Capabilities extracted,,"Restrictions, availability, sell limits, housekeeping board, discrepancies, maintenance, out of service, room conditions, and attendant console were reviewed."
+DCV-000113,PR-0001,B-2.P1,guide procedure group,Accounts Receivables,DCV-000007,SRC-000362,Capabilities extracted,,Accounts Receivables introduction was reviewed. Invoice and payment procedures inside the chapter remain pending.
+DCV-000114,PR-0001,B-2.P1,guide part,OPERA Cloud Mobile Application legacy,DCV-000012,SRC-000362,Pending,,Legacy mobile part was identified and not reviewed.
+DCV-000115,PR-0001,B-2.P1,guide procedure group,Administration configuration procedures,DCV-000013,SRC-000362,Pending,,Configuration headings were inventoried. Individual administration procedures were not reviewed.
+DCV-000116,PR-0001,B-2.P1,guide procedure group,Toolbox utilities other than data synchronization,DCV-000014,SRC-000362,Pending,,"Data management, business date, room utilities, and transaction management remain pending."
+DCV-000117,PR-0226,B-2.P1,help index,Optii Learning Center home,,SRC-000417,Retrieved,,Category list retrieved.
+DCV-000118,PR-0226,B-2.P1,help article,Housekeeping room assignments lesson,DCV-000030,SRC-000419,Capabilities extracted,,Assignment lesson examined.
+DCV-000119,PR-0226,B-2.P1,help article,Housekeeping history report lesson,DCV-000030,SRC-000420,Capabilities extracted,,History report lesson examined.
+DCV-000120,PR-0226,B-2.P1,help article,Housekeeping attendant job lesson,DCV-000030,,Pending,,Lesson 6 was identified from the category page and not fully examined in this pass.
+DCV-000121,PR-0227,B-2.P1,help article,Task Manager,DCV-000053,SRC-000412,Capabilities extracted,,Task Manager article examined. Other team-management articles remain pending.
+DCV-000122,PR-0227,B-2.P1,help article,Off-cycle payroll,DCV-000052,SRC-000413,Capabilities extracted,,Off-cycle payroll article examined.
+DCV-000123,PR-0227,B-2.P1,help article,Payroll eligibility FAQ,DCV-000052,SRC-000416,Reviewed,,Used for the documented US payroll restriction.
+DCV-000124,PR-0227,B-2.P1,help article,Team announcements,DCV-000053,SRC-000414,Capabilities extracted,,Announcements article examined.
+DCV-000125,PR-0227,B-2.P1,help article,Job posting,DCV-000054,SRC-000415,Capabilities extracted,,Job posting article examined. Candidate review and onboarding remain pending.
+DCV-000126,PR-0228,B-2.P1,help article,Intro to Docs,DCV-000073,SRC-000422,Capabilities extracted,,Docs introduction examined.
+DCV-000127,PR-0228,B-2.P1,help article,What is Chat?,DCV-000073,SRC-000425,Capabilities extracted,,Chat introduction examined.
+DCV-000128,PR-0011,B-2.B1.1,help article,Check-out report,DCV-000081,SRC-000410,Capabilities extracted,,Rendered check-out report examined.
+DCV-000129,PR-0011,B-2.B1.1,help article,Guessed space-status URL,DCV-000081,,Unavailable,The guessed how-to-change-the-status-of-a-space URL returned an invalid page.,Replaced by the official change-a-space-s-status article.
+DCV-000130,PR-0013,B-2.B1.1,help article,Channel Distribution FAQ,DCV-000098,SRC-000428,Capabilities extracted,,Channel distribution FAQ examined. Channel connection guides remain pending.
+DCV-000131,PR-0013,B-2.B1.1,help article,Roles and permissions,DCV-000097,SRC-000429,Capabilities extracted,,Role configuration article examined.
+DCV-000132,PR-0013,B-2.B1.1,help article,"Folio payment, adjustment, refund, and invoice actions",DCV-000095,SRC-000402,Capabilities extracted,,Previously retrieved folio article was re-examined for independently meaningful accounting operations.

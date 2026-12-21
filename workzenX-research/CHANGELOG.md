@@ -2,6 +2,15 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-21 — Pilot correction, deepening, and B-2.B1.1
+
+- Adopted a capability granularity standard and linked evidence, relationship, and documentation-coverage datasets.
+- Corrected pre_phase2 validation so the four sponsor-reproduced invalid cases fail, and added fixture tests.
+- Retained DCAP-000001 through DCAP-000042, reclassified four bundled records as groupings, and added deepened pilot capabilities.
+- Investigated only PR-0011, PR-0013, and PR-0014 under B-2.B1.1. All seven products remain partial investigations.
+- Continued documented coverage review and added further capability, claim, and coverage records without declaring any product coverage complete.
+- All 23 research gaps remain open. No canonical feature IDs were assigned.
+
 ## 2026-12-21 — Batch B-2.P1 representative product research pilot
 
 - Profiled only PR-0001, PR-0226, PR-0227, and PR-0228 from examined official documentation.

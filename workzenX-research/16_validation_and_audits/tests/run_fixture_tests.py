@@ -330,6 +330,27 @@ def _capability_fixture(schema: dict[str, list[str]], data_dir: Path, *, verifie
         schema["product_capability_mappings.csv"],
         [["PCM-0001", product_id, "DCAP-000001", feature_id, "Native", "SRC-000001", "VERIFIED", ""]],
     )
+    write_table(
+        data_dir / "capability_details.csv",
+        schema["capability_details.csv"],
+        [[
+            "CDT-000001", "DCAP-000001", "independent_capability", "active", "Employee", "Clock enabled",
+            "Clock action", "Time event", "Employee clocks in", "Open clock and clock in", "Clock must be enabled",
+            "Clock option", "Employee permission", "Not documented", "Clock disabled", "Time clock setup",
+            "native", "Not documented", "Not documented", "None recorded", "Record worked time", "Employees",
+            "Cross-industry", "Employee record", "yes", "no", "Cross-industry", "Native clock", "VERIFIED", "",
+        ]],
+    )
+    if not verified_without_claim:
+        write_table(
+            data_dir / "claim_source_evidence.csv",
+            schema["claim_source_evidence.csv"],
+            [[
+                "CSE-000001", "CLM-000001", "SRC-000001", "https://example.com", "Doc", "",
+                "Clock in", "", "Help article section Clock in", "retrieved", "2026-12-21",
+                "documented_procedure", "accepted_for_claim", "",
+            ]],
+        )
 
 
 def test_pre_phase2(schema: dict[str, list[str]]) -> list[str]:
@@ -354,6 +375,69 @@ def test_pre_phase2(schema: dict[str, list[str]]) -> list[str]:
         errors = Validator(data_dir, phase="pre_phase2").run()
         if errors:
             failures.append(f"valid pre_phase2 fixture failed: {errors}")
+
+    negative_cases = [
+        "partial claim only",
+        "unrelated mapping source",
+        "missing evidence location",
+        "blocked source",
+    ]
+    for label in negative_cases:
+        with tempfile.TemporaryDirectory() as tmp:
+            data_dir = Path(tmp)
+            _capability_fixture(schema, data_dir)
+            if label == "partial claim only":
+                write_table(
+                    data_dir / "evidence_claims.csv",
+                    schema["evidence_claims.csv"],
+                    [["CLM-000001", "Official docs describe mobile clock in.", "documented product capability", "CO-0001", "PR-0001", "DCAP-000001", "", "", "High", "PARTIALLY VERIFIED", "SRC-000001", "2026-12-21", "Help article section Clock in"]],
+                )
+                needle = "VERIFIED supporting claim"
+            elif label == "unrelated mapping source":
+                write_table(
+                    data_dir / "sources.csv",
+                    schema["sources.csv"],
+                    [
+                        ["SRC-000001", "Acme", "Prod", "Doc", "https://example.com", "docs", "", "2026-12-21", "", "summary", "High", "VERIFIED", "retrieved", "research"],
+                        ["SRC-000002", "Beta", "Other", "Other doc", "https://example.com/other", "docs", "", "2026-12-21", "", "summary", "High", "VERIFIED", "retrieved", "research"],
+                    ],
+                )
+                write_table(
+                    data_dir / "product_capability_mappings.csv",
+                    schema["product_capability_mappings.csv"],
+                    [["PCM-0001", "PR-0001", "DCAP-000001", "", "Native", "SRC-000002", "VERIFIED", ""]],
+                )
+                needle = "unrelated competitor"
+            elif label == "missing evidence location":
+                write_table(
+                    data_dir / "claim_source_evidence.csv",
+                    schema["claim_source_evidence.csv"],
+                    [[
+                        "CSE-000001", "CLM-000001", "SRC-000001", "https://example.com", "Doc", "",
+                        "", "", "", "retrieved", "2026-12-21",
+                        "documented_procedure", "accepted_for_claim", "",
+                    ]],
+                )
+                needle = "evidence-location"
+            else:
+                write_table(
+                    data_dir / "sources.csv",
+                    schema["sources.csv"],
+                    [["SRC-000001", "Acme", "Prod", "Doc", "https://example.com", "docs", "", "2026-12-21", "", "summary", "High", "VERIFIED", "blocked_or_failed", "research"]],
+                )
+                write_table(
+                    data_dir / "claim_source_evidence.csv",
+                    schema["claim_source_evidence.csv"],
+                    [[
+                        "CSE-000001", "CLM-000001", "SRC-000001", "https://example.com", "Doc", "",
+                        "Clock in", "", "Help article section Clock in", "blocked_or_failed", "2026-12-21",
+                        "documented_procedure", "accepted_for_claim", "",
+                    ]],
+                )
+                needle = "inadequately retrieved"
+            errors = Validator(data_dir, phase="pre_phase2").run()
+            if not any(needle in error for error in errors):
+                failures.append(f"pre_phase2 {label} missing expected error containing {needle}; got={errors}")
     return failures
 
 

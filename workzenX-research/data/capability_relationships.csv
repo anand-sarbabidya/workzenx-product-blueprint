@@ -1,0 +1,63 @@
+relationship_id,from_capability_id,to_capability_id,relationship_type,notes
+CREL-000001,DCAP-000043,DCAP-000002,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000002,DCAP-000043,DCAP-000002,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000003,DCAP-000044,DCAP-000002,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000004,DCAP-000044,DCAP-000002,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000005,DCAP-000045,DCAP-000002,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000006,DCAP-000045,DCAP-000002,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000007,DCAP-000046,DCAP-000010,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000008,DCAP-000046,DCAP-000010,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000009,DCAP-000047,DCAP-000010,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000010,DCAP-000047,DCAP-000010,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000011,DCAP-000048,DCAP-000010,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000012,DCAP-000048,DCAP-000010,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000013,DCAP-000049,DCAP-000010,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000014,DCAP-000049,DCAP-000010,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000015,DCAP-000050,DCAP-000010,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000016,DCAP-000050,DCAP-000010,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000017,DCAP-000051,DCAP-000010,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000018,DCAP-000051,DCAP-000010,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000019,DCAP-000036,DCAP-000035,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000020,DCAP-000036,DCAP-000035,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000021,DCAP-000040,DCAP-000035,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000022,DCAP-000040,DCAP-000035,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000023,DCAP-000041,DCAP-000035,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000024,DCAP-000041,DCAP-000035,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000025,DCAP-000070,DCAP-000035,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000026,DCAP-000070,DCAP-000035,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000027,DCAP-000071,DCAP-000035,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000028,DCAP-000071,DCAP-000035,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000029,DCAP-000072,DCAP-000035,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000030,DCAP-000072,DCAP-000035,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000031,DCAP-000073,DCAP-000035,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000032,DCAP-000073,DCAP-000035,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000033,DCAP-000074,DCAP-000035,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000034,DCAP-000074,DCAP-000035,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000035,DCAP-000075,DCAP-000035,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000036,DCAP-000075,DCAP-000035,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000037,DCAP-000076,DCAP-000035,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000038,DCAP-000076,DCAP-000035,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000039,DCAP-000077,DCAP-000035,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000040,DCAP-000077,DCAP-000035,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000041,DCAP-000078,DCAP-000035,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000042,DCAP-000078,DCAP-000035,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000043,DCAP-000079,DCAP-000039,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000044,DCAP-000079,DCAP-000039,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000045,DCAP-000080,DCAP-000039,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000046,DCAP-000080,DCAP-000039,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000047,DCAP-000081,DCAP-000039,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000048,DCAP-000081,DCAP-000039,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000049,DCAP-000082,DCAP-000039,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000050,DCAP-000082,DCAP-000039,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000051,DCAP-000083,DCAP-000039,grouping_member,Child of a retained broad functional grouping. Original evidence was not deleted.
+CREL-000052,DCAP-000083,DCAP-000039,split_from,Created because the original record bundled this independently meaningful operation.
+CREL-000053,DCAP-000156,DCAP-000093,grouping_member,Folio action recorded separately from the retained reservation folio grouping.
+CREL-000054,DCAP-000156,DCAP-000093,split_from,Created because the original folio record bundled independently meaningful accounting operations.
+CREL-000055,DCAP-000157,DCAP-000093,grouping_member,Folio action recorded separately from the retained reservation folio grouping.
+CREL-000056,DCAP-000157,DCAP-000093,split_from,Created because the original folio record bundled independently meaningful accounting operations.
+CREL-000057,DCAP-000158,DCAP-000093,grouping_member,Folio action recorded separately from the retained reservation folio grouping.
+CREL-000058,DCAP-000158,DCAP-000093,split_from,Created because the original folio record bundled independently meaningful accounting operations.
+CREL-000059,DCAP-000159,DCAP-000093,grouping_member,Folio action recorded separately from the retained reservation folio grouping.
+CREL-000060,DCAP-000159,DCAP-000093,split_from,Created because the original folio record bundled independently meaningful accounting operations.
+CREL-000061,DCAP-000160,DCAP-000093,grouping_member,Folio action recorded separately from the retained reservation folio grouping.
+CREL-000062,DCAP-000160,DCAP-000093,split_from,Created because the original folio record bundled independently meaningful accounting operations.

@@ -1,9 +1,9 @@
 # CO-0001 — Oracle
 
-- Research status: pilot profile update
+- Research status: pilot deepening update
 - Verification status: PARTIALLY VERIFIED at company level; product documentation examined
 - Last updated: 2026-12-21
-- Researcher batch: B-2.P1
+- Researcher batch: B-2.P1 deepening
 
 ## Company profile
 

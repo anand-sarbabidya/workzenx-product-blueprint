@@ -1,12 +1,12 @@
 # PR-0228 — ClickUp
 
 - Company ID: CO-0128
-- Research status: pilot profiled
+- Research status: partial investigation after pilot deepening
 - Verification status: VERIFIED for examined help articles
 - Last updated: 2026-12-21
-- Researcher batch: B-2.P1
+- Researcher batch: B-2.P1 deepening
 - Product market type: horizontal
-- Investigation scope: sample pilot profile. This is not a complete product investigation.
+- Investigation scope: tasks, views, automations, custom fields, the sponsor-identified task functions, and introductory Docs, Chat, Dashboard, time-tracking, and mobile articles. Hierarchy administration, API, plan comparison, and remaining help articles remain pending. This is not a completed product investigation.
 
 ## Product identity
 
@@ -32,7 +32,7 @@ Cloud workspace.
 
 ## Discovered capabilities
 
-DCAP-000035 through DCAP-000042.
+Original pilot records DCAP-000035 through DCAP-000042 remain. DCAP-000035 and DCAP-000039 are retained as broad functional groupings. Deepening added DCAP-000070 through DCAP-000083, including task types, multiple assignees, dependencies, checklists, attachments, assigned comments, followers, templates, imports, and the custom-field split. Continued review added DCAP-000147 through DCAP-000151 for Docs, Dashboards, time tracking, Chat, and mobile access.
 
 ## Capability inventory by claim type
 

@@ -1,8 +1,8 @@
 # Research progress
 
 Last updated: 2026-12-21
-Current phase: Phase 1 Complete with sponsor-accepted limitations; Batch B-2.P1 complete pending sponsor review
-Phase gate: Phase 0 closed. Phase 1 discovery is Complete with sponsor-accepted limitations. This does not establish saturation, ownership verification, or compliance. The four-product B-2.P1 pilot is complete and awaits sponsor review. Large-scale Phase 2 is not authorized.
+Current phase: Phase 1 Complete with sponsor-accepted limitations; B-2.P1 deepening and B-2.B1.1 partial tranche complete
+Phase gate: Phase 0 closed. Phase 1 discovery is Complete with sponsor-accepted limitations. This does not establish saturation, ownership verification, or compliance. Pilot corrections, pilot deepening, and the controlled B-2.B1.1 tranche are complete and await sponsor review. Remaining Phase 2 batches are not authorized.
 Clarification status: Amendments approved and applied; Phase 0 not reopened
 
 ## Completed
@@ -21,16 +21,18 @@ Clarification status: Amendments approved and applied; Phase 0 not reopened
 | Phase 1 preflight corrections | Complete |
 | Phase 1 discovery closure | Complete with sponsor-accepted limitations |
 | Phase 2 Batch B-2.P1 representative product research pilot | Complete, pending sponsor review |
+| Phase 2 pilot correction and deepening | Complete, partial product coverage |
+| Phase 2 Batch B-2.B1.1 controlled tranche | Complete, partial product coverage |
 
 ## Ongoing
 
-Waiting for sponsor review of the B-2.P1 pilot. No further Phase 2 batch is authorized.
+Waiting for sponsor review of the pilot corrections, pilot deepening, and B-2.B1.1. Remaining B-2.B1 products and later batches are not authorized.
 
 ## Pending
 
 | Task | Blocked by |
 | --- | --- |
-| Large-scale Phase 2 competitor profiling | Not authorized |
+| Remaining B-2.B1 products and later Phase 2 batches | Not authorized |
 | Taxonomy, specifications, and implementation | Later-phase authorization |
 
 ## Blocked / limited
@@ -68,16 +70,16 @@ Waiting for sponsor review of the B-2.P1 pilot. No further Phase 2 batch is auth
 | Identified modules | 0 |
 | Identified submodules | 0 |
 | Identified features | 0 |
-| Discovered capabilities | 42 |
-| Evidence claims | 256 |
+| Discovered capabilities | 160 |
+| Evidence claims | 374 |
 | Documented functional requirements | 0 |
 | Documented workflows | 0 |
 | Documented use cases | 0 |
 | Acceptance criteria | 0 |
 | Documented business rules | 0 |
-| Research sources | 365 |
+| Research sources | 416 |
 | Tool-assessment sources | 8 |
-| Total sources | 373 |
+| Total sources | 424 |
 | Standards requirements rows | 6 |
 | Saturation passes recorded | 16 |
 | Open research gaps | 23 |
@@ -99,13 +101,13 @@ VALIDATION PASSED (pre_phase2)
 FIXTURE TESTS PASSED
 ```
 
-All three commands exited 0 on 2026-12-21 after the B-2.P1 pilot. Details: [reports/B2_P1_VALIDATION_REPORT.md](reports/B2_P1_VALIDATION_REPORT.md).
+All three commands exited 0 on 2026-12-21 after pilot deepening, B-2.B1.1, and the continued documentation review. Details: [reports/B2_CORRECTIVE_VALIDATION_REPORT.md](reports/B2_CORRECTIVE_VALIDATION_REPORT.md).
 
 ## Next task required to resume
 
-Wait for sponsor review of the B-2.P1 pilot.
+Wait for sponsor review of the pilot corrections, pilot deepening, and B-2.B1.1.
 
-Do not begin large-scale Phase 2 competitor profiling.
+Do not begin the remaining B-2.B1 products or later Phase 2 batches.
 Do not finalize the workzenX taxonomy.
 Do not assign canonical workzenX feature IDs.
 Do not implement software.

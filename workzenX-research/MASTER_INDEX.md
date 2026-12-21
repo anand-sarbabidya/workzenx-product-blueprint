@@ -25,6 +25,9 @@ Canonical map of the workzenX research workspace. Update this file when a new ca
 | [00_governance/classification/COMMERCIAL_PACKAGING_RULES.md](00_governance/classification/COMMERCIAL_PACKAGING_RULES.md) | Commercial packaging |
 | [00_governance/classification/INCLUSION_CRITERIA.md](00_governance/classification/INCLUSION_CRITERIA.md) | Cross-industry inclusion criteria |
 | [00_governance/classification/DISCOVERED_CAPABILITY_PROCESS.md](00_governance/classification/DISCOVERED_CAPABILITY_PROCESS.md) | Pre-taxonomy competitor capability process |
+| [00_governance/classification/CAPABILITY_GRANULARITY_STANDARD.md](00_governance/classification/CAPABILITY_GRANULARITY_STANDARD.md) | Phase 2 capability granularity standard |
+| [00_governance/classification/MANUAL_EVIDENCE_REVIEW.md](00_governance/classification/MANUAL_EVIDENCE_REVIEW.md) | Manual evidence review requirement |
+| [schemas/EVIDENCE_SCHEMA_MIGRATION.md](schemas/EVIDENCE_SCHEMA_MIGRATION.md) | Evidence schema migration |
 | [00_governance/COMPLETION_CRITERIA.md](00_governance/COMPLETION_CRITERIA.md) | Completion and saturation rules |
 | [00_governance/SOURCE_ALTERNATIVES.md](00_governance/SOURCE_ALTERNATIVES.md) | Alternate-source procedure |
 | [00_governance/IDENTIFIER_SCHEME.md](00_governance/IDENTIFIER_SCHEME.md) | Identifier scheme |
@@ -37,7 +40,7 @@ Canonical map of the workzenX research workspace. Update this file when a new ca
 | Folder | Current state |
 | --- | --- |
 | [01_industry_research/](01_industry_research/README.md) | B-1.1 through B-1.7 artifacts present |
-| [02_competitor_research/](02_competitor_research/README.md) | B-2.P1 pilot profiles only; large-scale Phase 2 not authorized |
+| [02_competitor_research/](02_competitor_research/README.md) | Partial pilot and B-2.B1.1 profiles; remaining Phase 2 batches not authorized |
 | [03_product_taxonomy/](03_product_taxonomy/README.md) | Not started |
 | [04_module_specifications/](04_module_specifications/README.md) | Not started |
 | [05_workflows/](05_workflows/README.md) | Not started |
@@ -65,7 +68,7 @@ Canonical inventory files in [data/](data/):
 - corporate_groups, ownership_relationships, acquisition_history, product_identity_history, duplicate_retired_records, identifier_aliases
 - customer_segments, operating_models, segment_category_relevance, operating_model_comparisons
 - domains, modules, submodules, features
-- discovered_capabilities, capability_normalization, evidence_claims
+- discovered_capabilities, capability_normalization, evidence_claims, capability_details, claim_source_evidence, capability_relationships, documentation_coverage
 - commercial_offerings, commercial_package_memberships, product_capability_mappings
 - competitor_feature_matrix
 - functional_requirements, nonfunctional_requirements, business_rules

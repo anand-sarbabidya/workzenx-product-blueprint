@@ -1,9 +1,9 @@
 # CO-0126 — Optii
 
-- Research status: pilot profile update
+- Research status: pilot deepening update
 - Verification status: VERIFIED for examined product help; ownership percentage remains unresolved
 - Last updated: 2026-12-21
-- Researcher batch: B-2.P1
+- Researcher batch: B-2.P1 deepening
 
 ## Company profile
 

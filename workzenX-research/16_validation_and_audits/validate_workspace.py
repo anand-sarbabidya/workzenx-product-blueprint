@@ -142,6 +142,41 @@ ID_PATTERNS = {
     "segment_category_relevance.csv": ("relevance_id", re.compile(r"^REL-\d{6}$")),
     "operating_model_comparisons.csv": ("comparison_id", re.compile(r"^OMC-\d{4}$")),
     "phase2_product_assignments.csv": ("assignment_id", re.compile(r"^ASN-\d{6}$")),
+    "capability_details.csv": ("detail_id", re.compile(r"^CDT-\d{6}$")),
+    "claim_source_evidence.csv": ("evidence_id", re.compile(r"^CSE-\d{6}$")),
+    "capability_relationships.csv": ("relationship_id", re.compile(r"^CREL-\d{6}$")),
+    "documentation_coverage.csv": ("coverage_unit_id", re.compile(r"^DCV-\d{6}$")),
+}
+
+SUITABLE_RETRIEVAL = {"retrieved", "retrieved_and_examined"}
+RESEARCH_CLASSIFICATIONS = {
+    "broad_functional_grouping",
+    "independent_capability",
+    "supporting_function",
+    "configuration_option",
+    "business_rule",
+    "workflow_step",
+    "shared_platform_function",
+    "integration_dependent_function",
+}
+COVERAGE_STATUSES = {
+    "Discovered",
+    "Retrieved",
+    "Reviewed",
+    "Capabilities extracted",
+    "Reviewed with no new capability",
+    "Unavailable",
+    "Blocked",
+    "Pending",
+    "Duplicate",
+    "Not applicable",
+}
+EVIDENCE_NATURES = {
+    "documented_procedure",
+    "official_capability_description",
+    "marketing_claim",
+    "inference",
+    "unknown",
 }
 
 RELEVANCE_CLASSES = {
@@ -165,6 +200,9 @@ COMPOSITE_UNIQUENESS = {
     "company_category_mappings.csv": ("company_id", "category_id"),
     "product_category_mappings.csv": ("product_id", "category_id"),
     "company_product_relationships.csv": ("company_id", "product_id"),
+    "capability_details.csv": ("discovered_capability_id",),
+    "claim_source_evidence.csv": ("claim_id", "source_id"),
+    "capability_relationships.csv": ("from_capability_id", "to_capability_id", "relationship_type"),
 }
 
 FOREIGN_KEYS = {
@@ -245,6 +283,21 @@ FOREIGN_KEYS = {
         ("company_id", "companies.csv", "company_id", True),
         ("product_id", "products.csv", "product_id", True),
         ("category_id", "software_categories.csv", "category_id", False),
+    ],
+    "capability_details.csv": [
+        ("discovered_capability_id", "discovered_capabilities.csv", "discovered_capability_id", True),
+    ],
+    "claim_source_evidence.csv": [
+        ("claim_id", "evidence_claims.csv", "claim_id", True),
+        ("source_id", "sources.csv", "source_id", True),
+    ],
+    "capability_relationships.csv": [
+        ("from_capability_id", "discovered_capabilities.csv", "discovered_capability_id", True),
+        ("to_capability_id", "discovered_capabilities.csv", "discovered_capability_id", True),
+    ],
+    "documentation_coverage.csv": [
+        ("product_id", "products.csv", "product_id", True),
+        ("source_id", "sources.csv", "source_id", False),
     ],
     "capability_normalization.csv": [
         ("discovered_capability_id", "discovered_capabilities.csv", "discovered_capability_id", True),
@@ -715,6 +768,12 @@ class Validator:
                 "Evidence claims": str(len(self.tables.get("evidence_claims.csv", []))),
                 "Open research gaps": str(sum(1 for row in self.tables.get("research_gaps.csv", []) if row.get("status") == "open")),
             }
+            expected["Discovered capabilities"] = str(len(self.tables.get("discovered_capabilities.csv", [])))
+            research_sources = [
+                row for row in self.tables.get("sources.csv", []) if row.get("record_purpose") == "research"
+            ]
+            expected["Research sources"] = str(len(research_sources))
+            expected["Total sources"] = str(len(self.tables.get("sources.csv", [])))
             for label, value in expected.items():
                 if f"| {label} | {value} |" not in progress:
                     self.fail(f"progress dashboard {label} does not match canonical count {value}")
@@ -987,10 +1046,29 @@ class Validator:
                     ):
                         precise = True
                         research_support = True
+                verified_claim = any(
+                    claim.get("verification_status") == "VERIFIED"
+                    and set(split_ids(claim.get("source_ids", ""))) & set(source_ids)
+                    for claim in supporting
+                )
+                if status == "VERIFIED" and not verified_claim:
+                    self.fail(
+                        f"discovered_capabilities.csv:{index} VERIFIED capability requires a VERIFIED supporting claim"
+                    )
                 if status == "VERIFIED" and not precise:
                     self.fail(
                         f"discovered_capabilities.csv:{index} VERIFIED capability lacks precise supporting evidence"
                     )
+                if status == "VERIFIED":
+                    unsuitable = [
+                        source_id
+                        for source_id in source_ids
+                        if sources.get(source_id, {}).get("retrieval_result") not in SUITABLE_RETRIEVAL
+                    ]
+                    if unsuitable:
+                        self.fail(
+                            f"discovered_capabilities.csv:{index} VERIFIED capability relies on inadequately retrieved source {unsuitable[0]}"
+                        )
                 if status in {"VERIFIED", "PARTIALLY VERIFIED"} and supporting and tool_only:
                     self.fail(
                         f"discovered_capabilities.csv:{index} {status} capability cannot rely only on tool_assessment sources"
@@ -1008,6 +1086,36 @@ class Validator:
                 self.fail(
                     f"evidence_claims.csv:{index} capability claim must not assign canonical feature_id before taxonomy"
                 )
+            if capability_id and row.get("verification_status") == "VERIFIED":
+                evidence_rows = [
+                    item
+                    for item in self.tables.get("claim_source_evidence.csv", [])
+                    if item.get("claim_id") == row.get("claim_id")
+                ]
+                located = [
+                    item
+                    for item in evidence_rows
+                    if item.get("passage_locator") or item.get("chapter_or_section") or item.get("page_number")
+                ]
+                if not located:
+                    self.fail(
+                        f"evidence_claims.csv:{index} VERIFIED capability claim lacks evidence-location information"
+                    )
+                for item in evidence_rows:
+                    source = sources.get(item.get("source_id", ""), {})
+                    if source and item.get("exact_url") and item.get("exact_url") != source.get("source_url"):
+                        self.fail(
+                            f"claim_source_evidence.csv claim {row.get('claim_id')} exact_url does not match source {item.get('source_id')}"
+                        )
+                    if item.get("retrieval_status") not in SUITABLE_RETRIEVAL:
+                        self.fail(
+                            f"evidence_claims.csv:{index} VERIFIED claim relies on inadequately retrieved source {item.get('source_id')}"
+                        )
+                natures = {item.get("evidence_nature") for item in evidence_rows if item.get("evidence_nature")}
+                if natures and natures <= {"marketing_claim"}:
+                    self.fail(
+                        f"evidence_claims.csv:{index} VERIFIED claim cannot rely only on a marketing claim"
+                    )
 
         seen_mappings: set[tuple[str, str]] = set()
         for index, row in enumerate(self.tables.get("product_capability_mappings.csv", []), start=2):
@@ -1046,6 +1154,39 @@ class Validator:
                 self.fail(f"product_capability_mappings.csv:{index} missing availability_classification")
             status = row.get("verification_status", "")
             source_ids = split_ids(row.get("source_ids", ""))
+            if capability_id and source_ids:
+                capability = next(
+                    (
+                        item
+                        for item in self.tables.get("discovered_capabilities.csv", [])
+                        if item.get("discovered_capability_id") == capability_id
+                    ),
+                    {},
+                )
+                product = products.get(product_id, {})
+                company = companies.get(product.get("company_id", ""), {})
+                allowed_names = {
+                    company.get("display_name", "").strip().lower(),
+                    company.get("legal_name", "").strip().lower(),
+                }
+                claim_sources = set()
+                for claim in claims_by_capability.get(capability_id, []):
+                    claim_sources.update(split_ids(claim.get("source_ids", "")))
+                for source_id in source_ids:
+                    source = sources.get(source_id, {})
+                    source_company = source.get("company_name", "").strip().lower()
+                    legal = company.get("legal_name", "").strip().lower()
+                    name_matches = source_company in allowed_names or (
+                        legal and (legal in source_company or source_company in legal)
+                    )
+                    if source_company and not name_matches:
+                        self.fail(
+                            f"product_capability_mappings.csv:{index} source {source_id} belongs to an unrelated competitor"
+                        )
+                    if claim_sources and source_id not in claim_sources and source_id not in split_ids(capability.get("source_ids", "")):
+                        self.fail(
+                            f"product_capability_mappings.csv:{index} source {source_id} is not consistent with the capability claim sources"
+                        )
             if status in {"VERIFIED", "PARTIALLY VERIFIED"}:
                 if not source_ids:
                     self.fail(f"product_capability_mappings.csv:{index} {status} mapping requires source_ids")
@@ -1127,6 +1268,55 @@ class Validator:
                     if not row.get(field):
                         self.fail(f"phase2_product_assignments.csv:{index} missing {field}")
 
+    def check_phase2_detail_records(self) -> None:
+        """Require auditable detail, relationship, and coverage records once capabilities exist."""
+        capabilities = self.tables.get("discovered_capabilities.csv", [])
+        if not capabilities:
+            return
+        details = {
+            row.get("discovered_capability_id", ""): row
+            for row in self.tables.get("capability_details.csv", [])
+        }
+        for index, row in enumerate(capabilities, start=2):
+            capability_id = row.get("discovered_capability_id", "")
+            detail = details.get(capability_id)
+            if detail is None:
+                self.fail(f"discovered_capabilities.csv:{index} missing capability detail record")
+                continue
+            classification = detail.get("research_classification", "")
+            if classification not in RESEARCH_CLASSIFICATIONS:
+                self.fail(f"capability_details.csv {capability_id} unsupported research_classification {classification}")
+            if not detail.get("record_status"):
+                self.fail(f"capability_details.csv {capability_id} missing record_status")
+            if row.get("verification_status") == "VERIFIED" and detail.get("evidence_verification_level") != "VERIFIED":
+                self.fail(f"capability_details.csv {capability_id} verification level does not match capability")
+            if row.get("mapped_feature_ids"):
+                self.fail(f"discovered_capabilities.csv:{index} premature canonical feature mapping")
+        related = set()
+        for index, row in enumerate(self.tables.get("capability_relationships.csv", []), start=2):
+            related.add(row.get("from_capability_id", ""))
+            related.add(row.get("to_capability_id", ""))
+            if row.get("relationship_type") not in {
+                "grouping_member",
+                "split_from",
+                "supports",
+                "supersedes",
+            }:
+                self.fail(f"capability_relationships.csv:{index} unsupported relationship_type")
+        for capability_id, detail in details.items():
+            if detail.get("record_status") == "superseded" and capability_id not in related:
+                self.fail(f"capability_details.csv {capability_id} superseded without a relationship record")
+        for index, row in enumerate(self.tables.get("documentation_coverage.csv", []), start=2):
+            status = row.get("coverage_status", "")
+            if status not in COVERAGE_STATUSES:
+                self.fail(f"documentation_coverage.csv:{index} unsupported coverage_status {status}")
+            if status == "Not applicable" and not row.get("disposition_justification"):
+                self.fail(f"documentation_coverage.csv:{index} Not applicable requires a justification")
+        for index, row in enumerate(self.tables.get("claim_source_evidence.csv", []), start=2):
+            nature = row.get("evidence_nature", "")
+            if nature and nature not in EVIDENCE_NATURES:
+                self.fail(f"claim_source_evidence.csv:{index} unsupported evidence_nature {nature}")
+
     def run_immediate(self) -> None:
         if self.is_production:
             self.check_required_control_files()
@@ -1161,6 +1351,7 @@ class Validator:
             if row.get("company_id") and row["company_id"] not in self.index("companies.csv", "company_id"):
                 self.fail(f"products.csv:{index} company_id not found")
         self.check_pre_phase2_competitor_records()
+        self.check_phase2_detail_records()
 
     def run_taxonomy(self) -> None:
         self.run_pre_phase2()

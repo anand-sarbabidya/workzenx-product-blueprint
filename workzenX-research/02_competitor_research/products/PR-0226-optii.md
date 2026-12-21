@@ -1,12 +1,12 @@
 # PR-0226 — Optii
 
 - Company ID: CO-0126
-- Research status: pilot profiled
+- Research status: partial investigation after pilot deepening
 - Verification status: VERIFIED for examined help articles
 - Last updated: 2026-12-21
-- Researcher batch: B-2.P1
+- Researcher batch: B-2.P1 deepening
 - Product market type: hospitality-only
-- Investigation scope: sample pilot profile. This is not a complete product investigation.
+- Investigation scope: housekeeping, service, chat, projects, and above-property release notes. Several help categories remain pending. This is not a completed product investigation.
 
 ## Product identity
 
@@ -32,7 +32,7 @@ Cloud and mobile, as described in the examined help articles.
 
 ## Discovered capabilities
 
-DCAP-000017 through DCAP-000026.
+Original pilot records DCAP-000017 through DCAP-000026 remain. Deepening added DCAP-000055 through DCAP-000064, including cleaning-duration prediction and the above-property job-status view that were present in SRC-000364 and omitted from the original extraction. Continued review added DCAP-000139 through DCAP-000141 for room assignment, room exception actions, and the housekeeping history report.
 
 ## Capability inventory by claim type
 

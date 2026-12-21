@@ -3,7 +3,7 @@
 Date: 2026-12-21
 Canonical dataset: [research_gaps.csv](../data/research_gaps.csv)
 
-All 23 gaps remain open. Future assignments are preserved. GAP-0008 and GAP-0023 notes were updated for B-1.7 evidence. No gap was closed, and no sponsor acceptance of a limitation was recorded.
+All 23 gaps remain open. Future assignments are preserved. GAP-0008 and GAP-0023 notes were updated for B-1.7 evidence. Pilot deepening and B-2.B1.1 did not close any gap. No gap was closed, and no sponsor acceptance of a limitation was recorded.
 
 | Gap | Status | Future assignment retained |
 | --- | --- | --- |

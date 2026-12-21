@@ -29,8 +29,10 @@ Phase 0: Approved and closed
 | B-1.5 | 1 | Company and product discovery | Complete | Accepted by sponsor 2026-12-21 as provisional discovery; 125 company records are not a verified independent competitor count |
 | B-1.6 | 1 | Ownership and rebrand reconciliation | Complete | Accepted by sponsor 2026-12-21 with documented limitations; 23 gaps retained |
 | B-1.7 | 1 | Landscape consolidation and targeted residual discovery | Complete | Phase 1 recorded Complete with sponsor-accepted limitations after preflight corrections. Limitations and 23 gaps remain. |
-| B-2.P1 | 2 | Representative product research pilot | Complete, pending sponsor review | Authorized and executed only for PR-0001, PR-0226, PR-0227, and PR-0228 |
-| B-2.B1 to B-2.B4 | 2 | Planned category research batches | Not started | Not authorized |
+| B-2.P1 | 2 | Representative product research pilot | Complete, pending sponsor review | Pilot accepted as methodology execution; product profiles were not accepted as completed investigations |
+| B-2.P1 deepening | 2 | Corrected methodology applied to the four pilot products | Complete, partial coverage | Authorized corrective deepening only |
+| B-2.B1.1 | 2 | Controlled tranche for PR-0011, PR-0013, and PR-0014 | Complete, partial coverage | Authorized only after corrective validation gates passed |
+| Remaining B-2.B1 and B-2.B2 to B-2.B4 | 2 | Planned category research batches | Not started | Not authorized |
 | B-3.1 to B-3.4 | 3 | Taxonomy and capability mapping | Not started | Not authorized |
 | B-4.x | 4 | Module specification batches | Not started | Not authorized |
 | B-5.x | 5 | Workflow and use-case batches | Not started | Not authorized |

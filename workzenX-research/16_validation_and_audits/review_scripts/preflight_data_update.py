@@ -501,6 +501,9 @@ def update_batches() -> None:
 
 
 def main() -> None:
+    _, mandate_rows = read_rows(DATA / "mandate_coverage.csv")
+    if len(mandate_rows) >= 59 and any(row.get("mandate_item_id") == "MITEM-0104" for row in mandate_rows):
+        raise SystemExit("Refusing to rerun: mandate coverage already contains the restored records. Existing evidence was not modified.")
     restore_mandate()
     update_atomize()
     write_notes()

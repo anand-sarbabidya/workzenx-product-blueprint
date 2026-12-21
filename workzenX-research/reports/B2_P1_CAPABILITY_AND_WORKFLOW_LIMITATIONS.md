@@ -26,3 +26,8 @@ This pilot recorded documented capability behavior. It did not create workflow s
 ## Records
 
 Capability-level limitations are stored on DCAP-000001 through DCAP-000042 and in the matching claim notes.
+
+## Update after pilot deepening
+
+The four pilot products were reassessed and additional documentation was examined. Coverage remains partial. Detail records now store roles, workflow, rules, and standalone evidence only where the examined source stated them. Remaining gaps in those fields are recorded as not documented. The 23 research gaps remain open.
+
