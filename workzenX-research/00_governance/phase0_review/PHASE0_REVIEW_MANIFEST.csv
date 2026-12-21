@@ -1,4 +1,5 @@
 relative_file_path,file_size_bytes,file_purpose,current_status,proposed_for_amendment
+workzenX-research/.gitignore,38,Ignore rules for local cache files,Active,No
 workzenX-research/00_governance/APPROVAL_REQUEST.md,463,Phase 0 governance or decision document,Approved remediation artifact,No
 workzenX-research/00_governance/BATCH_REGISTER.md,2339,Phase 0 governance or decision document,Approved remediation artifact,No
 workzenX-research/00_governance/CLASSIFICATION_RISKS.md,1385,Phase 0 governance or decision document,Approved remediation artifact,No
@@ -21,7 +22,7 @@ workzenX-research/00_governance/mandates/README.md,876,Mandate record or coverag
 workzenX-research/00_governance/phase0_review/AFFECTED_DOCUMENTS.md,4236,Historical Phase 0 review artifact,Historical review package; canonical rules applied elsewhere,No
 workzenX-research/00_governance/phase0_review/CLARIFICATION_ASSESSMENT.md,3176,Historical Phase 0 review artifact,Historical review package; canonical rules applied elsewhere,No
 workzenX-research/00_governance/phase0_review/CONSISTENCY_AUDIT.md,6757,Historical Phase 0 review artifact,Historical review package; canonical rules applied elsewhere,No
-workzenX-research/00_governance/phase0_review/PHASE0_REVIEW_MANIFEST.csv,16977,Review archive file manifest,Historical review package; canonical rules applied elsewhere,No
+workzenX-research/00_governance/phase0_review/PHASE0_REVIEW_MANIFEST.csv,16909,Review archive file manifest,Historical review package; canonical rules applied elsewhere,No
 workzenX-research/00_governance/phase0_review/PROPOSED_AMENDMENTS.md,5695,Historical Phase 0 review artifact,Historical review package; canonical rules applied elsewhere,No
 workzenX-research/00_governance/phase0_review/PROPOSED_CLASSIFICATION_HIERARCHY.md,3353,Historical Phase 0 review artifact,Historical review package; canonical rules applied elsewhere,No
 workzenX-research/00_governance/phase0_review/PROPOSED_INCLUSION_CRITERIA.md,3874,Historical Phase 0 review artifact,Historical review package; canonical rules applied elsewhere,No
@@ -51,11 +52,10 @@ workzenX-research/11_enterprise_requirements/README.md,131,Directory README plac
 workzenX-research/12_market_gap_analysis/README.md,128,Directory README placeholder,Placeholder; research not started,No
 workzenX-research/13_product_packaging/README.md,135,Directory README placeholder,Placeholder; research not started,No
 workzenX-research/14_product_roadmap/README.md,116,Directory README placeholder,Placeholder; research not started,No
-workzenX-research/15_source_registry/README.md,451,Source registry note,Phase 0 planning or remediation artifact,No
-workzenX-research/15_source_registry/tool-assessment-sources.md,2270,Source registry note,Phase 0 planning or remediation artifact,No
+workzenX-research/15_source_registry/README.md,451,Directory README placeholder,Phase 0 planning or remediation artifact,No
+workzenX-research/15_source_registry/tool-assessment-sources.md,2270,Phase 0 research workspace artifact,Phase 0 planning or remediation artifact,No
 workzenX-research/16_validation_and_audits/PHASE0_VALIDATION.md,1324,"Validation script, fixture test, or report",Phased validator active,No
 workzenX-research/16_validation_and_audits/README.md,442,"Validation script, fixture test, or report",Phased validator active,No
-workzenX-research/16_validation_and_audits/__pycache__/validate_workspace.cpython-312.pyc,29000,"Validation script, fixture test, or report",Phased validator active,No
 workzenX-research/16_validation_and_audits/tests/run_fixture_tests.py,8904,"Validation script, fixture test, or report",Phased validator active,No
 workzenX-research/16_validation_and_audits/validate_workspace.py,20418,"Validation script, fixture test, or report",Phased validator active,No
 workzenX-research/17_standards_and_regulations/README.md,128,Directory README placeholder,Placeholder; research not started,No

@@ -42,7 +42,7 @@ Verification completed on 2026-12-21:
 3. Archive file count matched the manifest: 124 files.
 4. Archived file sizes matched disk sizes for every member.
 5. No `.env`, credential, cache, virtualenv, or `.git` paths were present.
-6. Archive size on disk: 131414 bytes.
+6. Archive size on disk: 118275 bytes.
 
 The archive was rebuilt after the manifest was finalized so the snapshot and manifest refer to the same tree.
 
