@@ -1,0 +1,202 @@
+{
+  "companies.csv": [
+    "company_id",
+    "legal_name",
+    "display_name",
+    "parent_company_id",
+    "ownership_notes",
+    "hq_country",
+    "website",
+    "company_status",
+    "discovery_batch",
+    "research_status",
+    "source_ids",
+    "notes"
+  ],
+  "products.csv": [
+    "product_id",
+    "company_id",
+    "product_name",
+    "former_names",
+    "product_status",
+    "category",
+    "deployment_model",
+    "research_status",
+    "verification_status",
+    "source_ids",
+    "notes"
+  ],
+  "domains.csv": [
+    "domain_id",
+    "domain_name",
+    "definition",
+    "status",
+    "notes"
+  ],
+  "modules.csv": [
+    "module_id",
+    "domain_id",
+    "module_name",
+    "placement_class",
+    "applicability",
+    "standalone_candidate",
+    "specification_status",
+    "notes"
+  ],
+  "submodules.csv": [
+    "submodule_id",
+    "module_id",
+    "submodule_name",
+    "canonical_owner_module_id",
+    "specification_status",
+    "notes"
+  ],
+  "features.csv": [
+    "feature_id",
+    "submodule_id",
+    "feature_name",
+    "canonical_owner",
+    "verification_status",
+    "source_ids",
+    "notes"
+  ],
+  "functional_requirements.csv": [
+    "requirement_id",
+    "module_id",
+    "submodule_id",
+    "feature_id",
+    "requirement_statement",
+    "priority_class",
+    "verification_status",
+    "source_ids"
+  ],
+  "nonfunctional_requirements.csv": [
+    "requirement_id",
+    "scope",
+    "requirement_statement",
+    "measurement_status",
+    "verification_status",
+    "source_ids",
+    "notes"
+  ],
+  "competitor_feature_matrix.csv": [
+    "product_id",
+    "feature_id",
+    "classification",
+    "source_ids",
+    "verification_status",
+    "notes"
+  ],
+  "workflows.csv": [
+    "workflow_id",
+    "workflow_name",
+    "module_id",
+    "submodule_id",
+    "workflow_type",
+    "documentation_status",
+    "source_ids"
+  ],
+  "use_cases.csv": [
+    "use_case_id",
+    "use_case_name",
+    "module_id",
+    "submodule_id",
+    "feature_ids",
+    "documentation_status",
+    "verification_status"
+  ],
+  "business_rules.csv": [
+    "rule_id",
+    "rule_name",
+    "owner_id",
+    "rule_type",
+    "verification_status",
+    "source_ids"
+  ],
+  "roles_permissions.csv": [
+    "role_id",
+    "role_name",
+    "module_id",
+    "permission_id",
+    "permission_summary",
+    "data_visibility",
+    "approval_authority"
+  ],
+  "module_dependencies.csv": [
+    "module_id",
+    "depends_on_id",
+    "dependency_type",
+    "required_for_standalone",
+    "fallback_if_absent",
+    "notes"
+  ],
+  "data_ownership.csv": [
+    "entity_id",
+    "entity_name",
+    "canonical_owner_id",
+    "referencing_module_ids",
+    "standalone_fallback",
+    "notes"
+  ],
+  "requirements_traceability.csv": [
+    "source_id",
+    "company_id",
+    "product_id",
+    "feature_id",
+    "module_id",
+    "submodule_id",
+    "requirement_id",
+    "workflow_id",
+    "use_case_id",
+    "acceptance_criterion_id"
+  ],
+  "sources.csv": [
+    "source_id",
+    "company_name",
+    "product_name",
+    "source_title",
+    "source_url",
+    "source_type",
+    "publication_or_update_date",
+    "access_date",
+    "relevant_module_or_feature",
+    "evidence_summary",
+    "confidence_level",
+    "verification_status",
+    "retrieval_result",
+    "record_purpose"
+  ],
+  "research_gaps.csv": [
+    "gap_id",
+    "title",
+    "phase",
+    "status",
+    "related_ids",
+    "effect",
+    "closure_condition"
+  ],
+  "batches.csv": [
+    "batch_id",
+    "phase",
+    "assignment",
+    "status",
+    "depends_on",
+    "owner"
+  ],
+  "decisions.csv": [
+    "decision_id",
+    "decision",
+    "status",
+    "date",
+    "notes"
+  ],
+  "saturation_log.csv": [
+    "pass_id",
+    "pass_date",
+    "new_categories",
+    "new_companies",
+    "new_products",
+    "new_capability_classes",
+    "notes"
+  ]
+}

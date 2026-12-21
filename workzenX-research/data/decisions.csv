@@ -1,0 +1,15 @@
+decision_id,decision,status,date,notes
+DEC-001,Adopt expanded workspace structure,Proposed,2026-12-21,Awaiting sponsor approval
+DEC-002,Separate commercial modularity from technical architecture,Proposed,2026-12-21,Awaiting sponsor approval
+DEC-003,Treat seed domain list as discovery checklist,Proposed,2026-12-21,Awaiting sponsor approval
+DEC-004,Treat Hotel PMS as candidate bundle until Phase 3,Proposed,2026-12-21,Awaiting sponsor approval
+DEC-005,Use regional pattern packs and named jurisdictions,Proposed,2026-12-21,Awaiting sponsor approval
+DEC-006,Map adjacent verticals and fully specify only when they change required behavior,Proposed,2026-12-21,Awaiting sponsor approval
+DEC-007,Sequence full specifications after taxonomy without dropping deliverables,Proposed,2026-12-21,Awaiting sponsor approval
+DEC-008,Use English deliverables and retain original source titles,Proposed,2026-12-21,Awaiting sponsor approval
+DEC-009,Record only sourced public prices,Proposed,2026-12-21,Awaiting sponsor approval
+DEC-010,Allow later specialized workers under non-overlapping batches,Proposed,2026-12-21,Awaiting sponsor approval
+DEC-011,Adopt identifier scheme,Proposed,2026-12-21,Awaiting sponsor approval
+DEC-012,Treat review-site rankings as secondary opinion,Proposed,2026-12-21,Awaiting sponsor approval
+DEC-013,Require placement class for every capability,Proposed,2026-12-21,Awaiting sponsor approval
+DEC-014,Defer price recommendations until packaging evidence exists,Proposed,2026-12-21,Awaiting sponsor approval
