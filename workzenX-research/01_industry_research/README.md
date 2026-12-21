@@ -18,6 +18,8 @@ Industry landscape, associations, standards context, software categories, custom
 - [B1_3_PROVISIONAL_WORKZENX_IMPLICATIONS.md](B1_3_PROVISIONAL_WORKZENX_IMPLICATIONS.md)
 - [B1_3_RELEVANCE_CLASSIFICATION_RULES.md](B1_3_RELEVANCE_CLASSIFICATION_RULES.md)
 
+Regional requirement patterns for Batch B-1.4 are in [18_regional_requirements/](../18_regional_requirements/README.md).
+
 Later Phase 1 batches remain unauthorized until explicitly approved.
 
 See [MASTER_INDEX.md](../MASTER_INDEX.md).

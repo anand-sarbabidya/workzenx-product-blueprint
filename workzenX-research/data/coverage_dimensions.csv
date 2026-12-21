@@ -8,3 +8,6 @@ COV-0006,customer_segments,segments_recorded,44,cover mandate segments plus mate
 COV-0007,operating_models,operating_models_recorded,37,cover authorized operating-model dimensions,authorized_dimensions_recorded,OPM-001 to OPM-037; several remain partially verified or unverified
 COV-0008,software_categories,categories_recorded,56,preserve existing IDs; add only evidenced categories,updated,CAT-056 added for casino and gaming hospitality integration
 COV-0009,relevance_matrix,relevance_rows,4536,map segments and operating models to categories,recorded,Many cells remain Insufficient evidence by rule
+COV-0010,jurisdictions,representative_jurisdictions_recorded,20,named jurisdictions across required regions; not equal legal coverage,representative_not_exhaustive,JUR-001 to JUR-020; inclusion is not market entry
+COV-0011,regional_requirements,requirement_patterns_recorded,43,material patterns with named jurisdiction and source,recorded,REGREQ-0001 to REGREQ-0043; several rows insufficient evidence
+COV-0012,regional_applicability,applicability_rows,46,evidence-linked rows only; no cartesian coverage matrix,recorded,Unsupported proximity inferences not added

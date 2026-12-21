@@ -1,7 +1,7 @@
 # Research plan
 
-Status: Updated 2026-12-21 after Batch B-1.3
-Phase gate: Phase 0 closed. B-1.1 and B-1.2 accepted; B-1.3 complete. Later batches remain unauthorized.
+Status: Updated 2026-12-21 after Batch B-1.4
+Phase gate: Phase 0 closed. B-1.1, B-1.2, and B-1.3 accepted; B-1.4 complete. Later batches remain unauthorized.
 
 ## 1. Objective
 
@@ -27,7 +27,7 @@ In scope:
 
 Out of scope until separately authorized:
 
-- Phase 1 batches after B-1.3
+- Phase 1 batches after B-1.4
 - Application implementation
 - UI design
 - Final technology-stack selection
@@ -50,7 +50,7 @@ Explicit authorization is required for each research batch.
 | Phase | Purpose | Authorization |
 | --- | --- | --- |
 | 0 | Planning and remediation | Closed |
-| 1 | Industry and market discovery | B-1.1 and B-1.2 accepted; B-1.3 complete; Phase overall Incomplete; later batches unauthorized |
+| 1 | Industry and market discovery | B-1.1, B-1.2, and B-1.3 accepted; B-1.4 complete; Phase overall Incomplete; later batches unauthorized |
 | 2 | Competitor research and discovered capabilities | Not authorized |
 | 3 | Canonical workzenX taxonomy and mappings | Not authorized; requires taxonomy review gate |
 | 4 | Detailed functional specifications | Not authorized |
@@ -93,8 +93,12 @@ Accepted by sponsor. Categories remain provisional. Report: [reports/B1_2_END_OF
 
 **Phase 1 Batch B-1.3 — Customer segments and operating models**
 
-Complete. Report: [reports/B1_3_END_OF_BATCH_REPORT.md](reports/B1_3_END_OF_BATCH_REPORT.md).
+Accepted by sponsor. Segments, operating models, and relevance mappings remain research entities. Report: [reports/B1_3_END_OF_BATCH_REPORT.md](reports/B1_3_END_OF_BATCH_REPORT.md).
+
+**Phase 1 Batch B-1.4 — Regional requirement patterns**
+
+Complete. Coverage is representative, not equal legal coverage of every country. Report: [reports/B1_4_END_OF_BATCH_REPORT.md](reports/B1_4_END_OF_BATCH_REPORT.md).
 
 **Recommended next authorization**
 
-Phase 1 Batch B-1.4 — Regional difference patterns.
+Phase 1 Batch B-1.5 — Company and product discovery.

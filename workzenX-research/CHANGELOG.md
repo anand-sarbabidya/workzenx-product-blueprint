@@ -2,6 +2,15 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-21 — Phase 1 Batch B-1.4 regional requirement patterns
+
+- Recorded sponsor acceptance of B-1.3; retained open gaps; kept 44 segments, 37 operating models, 56 categories, and 4,536 relevance mappings as research entities with individual evidence status.
+- Executed authorized Batch B-1.4 only.
+- Recorded 20 representative jurisdictions, 43 regional requirement rows, 46 evidence-linked applicability rows, 14 localization rows, and 12 discovery leads.
+- Added sources SRC-000068–SRC-000118, claims CLM-000038–CLM-000049, and gaps GAP-0015–GAP-0022. GAP-0005, GAP-0007, and GAP-0014 were updated and left open.
+- Did not populate companies.csv or products.csv, start B-1.5, profile competitors, finalize taxonomy, specify modules, or implement software.
+- Ran immediate validation and synthetic fixture tests.
+
 ## 2026-12-21 — Phase 1 Batch B-1.3 customer segments and operating models
 
 - Recorded sponsor acceptance of B-1.2; retained open gaps and provisional status of the 55 accepted categories.

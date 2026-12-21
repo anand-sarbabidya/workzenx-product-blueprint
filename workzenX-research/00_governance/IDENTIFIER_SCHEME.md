@@ -1,6 +1,6 @@
 # Identifier scheme
 
-Status: Approved under DEC-011 and DEC-029; B-1.3 identifiers added for newly required datasets
+Status: Approved under DEC-011 and DEC-029; B-1.3 and B-1.4 identifiers added for newly required datasets
 Date: 2026-12-21
 
 Identifiers are permanent. A retired item keeps its identifier and is marked retired. Identifiers are not reused.
@@ -53,6 +53,11 @@ Identifiers are permanent. A retired item keeps its identifier and is marked ret
 | Operating model | `OPM-001` | `OPM-001` |
 | Segment or model to category relevance | `REL-000001` | `REL-000001` |
 | Operating model comparison | `OMC-0001` | `OMC-0001` |
+| Jurisdiction | `JUR-001` | `JUR-001` |
+| Regional requirement pattern | `RPAT-001` | `RPAT-001` |
+| Regional applicability row | `RAPP-000001` | `RAPP-000001` |
+| Localization requirement | `LOC-0001` | `LOC-0001` |
+| Regional discovery lead | `LEAD-0001` | `LEAD-0001` |
 
 ## Rules
 

@@ -307,11 +307,29 @@
   "regional_requirements.csv": [
     "regional_requirement_id",
     "pattern_id",
+    "pattern_name",
+    "region",
     "jurisdiction",
+    "jurisdiction_id",
+    "authority",
+    "source_title",
+    "source_url",
+    "version_or_publication_date",
+    "effective_date",
+    "applicable_business_types",
+    "applicable_segment_ids",
+    "applicable_operating_model_ids",
+    "relevant_category_ids",
     "requirement_summary",
     "applicability",
-    "source_ids",
+    "applicability_conditions",
+    "functional_implications",
+    "localization_implications",
+    "integration_implications",
     "verification_status",
+    "unresolved_questions",
+    "specialist_verification_required",
+    "source_ids",
     "notes"
   ],
   "standards_requirements.csv": [
@@ -430,7 +448,7 @@
     "current_status",
     "approved_changes_or_limitations"
   ],
-    "deliverables.csv": [
+  "deliverables.csv": [
     "deliverable_id",
     "deliverable_name",
     "mandate_section",
@@ -519,6 +537,55 @@
     "verification_status",
     "source_ids",
     "workzenx_implication_proposed",
+    "notes"
+  ],
+  "jurisdiction_register.csv": [
+    "jurisdiction_id",
+    "jurisdiction_name",
+    "region_pack_id",
+    "region_name",
+    "jurisdiction_level",
+    "selection_criteria",
+    "coverage_depth",
+    "commercial_entry_decision",
+    "verification_status",
+    "source_ids",
+    "notes"
+  ],
+  "regional_applicability.csv": [
+    "applicability_id",
+    "regional_requirement_id",
+    "jurisdiction_id",
+    "customer_segment_id",
+    "operating_model_id",
+    "category_id",
+    "applicability_status",
+    "required_regional_configuration",
+    "standalone_product_implication",
+    "verification_status",
+    "source_ids",
+    "rationale",
+    "limitations"
+  ],
+  "localization_requirements.csv": [
+    "localization_id",
+    "requirement_name",
+    "scope",
+    "documented_requirement",
+    "configuration_or_specialized",
+    "verification_status",
+    "source_ids",
+    "unresolved_questions",
+    "notes"
+  ],
+  "regional_discovery_leads.csv": [
+    "lead_id",
+    "lead_name",
+    "lead_type",
+    "jurisdiction",
+    "category_hint",
+    "verification_status",
+    "source_ids",
     "notes"
   ]
 }

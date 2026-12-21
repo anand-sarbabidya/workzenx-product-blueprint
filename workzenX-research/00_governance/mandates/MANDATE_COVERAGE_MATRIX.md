@@ -18,8 +18,8 @@ No original requirement is silently removed. Sequencing and classification refin
 | Original mandate preserved | Complete |
 | Approved mandate recorded | Complete |
 | Structured workspace and schemas | Complete with sponsor-accepted limitations noted where later-phase data is empty |
-| Phase 1 authorization | Not granted |
-| Deliverables DEL-01 to DEL-33 | Incomplete, as expected before research execution |
+| Phase 1 authorization | B-1.1 through B-1.4 executed; later batches unauthorized |
+| Deliverables DEL-01 to DEL-33 | Incomplete. B-1.4 added representative regional findings; this does not complete DEL-01 or establish regulatory coverage |
 
 ## How to read the CSV
 

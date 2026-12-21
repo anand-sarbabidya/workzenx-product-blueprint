@@ -1,6 +1,6 @@
 # Batch register and phase gates
 
-Status: Updated 2026-12-21 after B-1.2 acceptance and B-1.3 execution
+Status: Updated 2026-12-21 after B-1.3 acceptance and B-1.4 execution
 Phase 0: Approved and closed
 
 ## Authorization rules
@@ -24,8 +24,8 @@ Phase 0: Approved and closed
 | B-0.6 | 0 | Preflight completion-criteria restore and evidence-validation hardening | Complete | Executed under Phase 1 launch authorization |
 | B-1.1 | 1 | Standards, associations, and industry structure | Complete with sponsor-accepted limitations | Accepted by sponsor 2026-12-21; gaps remain open |
 | B-1.2 | 1 | Software category discovery | Complete | Accepted by sponsor 2026-12-21; gaps remain open; categories remain provisional |
-| B-1.3 | 1 | Segments and operating models | Complete | Authorized and executed; B-1.4 not started |
-| B-1.4 | 1 | Regional difference patterns | Not started | Not authorized |
+| B-1.3 | 1 | Segments and operating models | Complete | Accepted by sponsor 2026-12-21; gaps remain open; relevance rows retain individual evidence status |
+| B-1.4 | 1 | Regional difference patterns | Complete | Authorized and executed; representative coverage only; B-1.5 not started |
 | B-1.5 | 1 | Company and product discovery | Not started | Not authorized |
 | B-1.6 | 1 | Ownership and rebrand reconciliation | Not started | Not authorized |
 | B-1.7 | 1 | Landscape consolidation | Not started | Not authorized |
@@ -50,23 +50,31 @@ Phase 0: Approved and closed
 
 Immediate and Phase 1 evidence checks are active now: verified or partially verified research claims and standards requirements require non-tool-assessment evidence sources, and provided canonical IDs must resolve.
 
-## Open gaps retained after B-1.1 and B-1.2 acceptance
+## Open gaps retained after B-1.1, B-1.2, and B-1.3 acceptance
 
-B-1.1 and B-1.2 acceptance closed those batches only. Acceptance did not close unresolved research gaps, waive future standards-compliance research, or establish exhaustive market coverage.
+Batch acceptance closed those batches only. Acceptance did not close unresolved research gaps, waive future standards-compliance research, treat the B-1.3 relevance matrix as universal verification, or establish exhaustive market coverage.
 
 | Gap | Future assignment |
 | --- | --- |
-| GAP-0001 | B-1.2 residual / B-1.5 / B-2.x |
+| GAP-0001 | B-1.5 / B-2.x residual |
 | GAP-0002 | standards residual / Phase 4 integrations |
 | GAP-0003 | enterprise payment controls / standards residual |
 | GAP-0004 | finance specs / standards residual |
-| GAP-0005 | B-1.4 residual |
+| GAP-0005 | later regional residual; primary-site retry only through legitimate access |
 | GAP-0006 | standards residual |
-| GAP-0007 | B-1.4 regional residual; segment portion advanced in B-1.3 |
+| GAP-0007 | B-1.5 company and product discovery; later residual for China and other unexamined software markets |
 | GAP-0008 | B-1.5 / B-2.x |
 | GAP-0009 | B-1.5 / B-2.x |
 | GAP-0010 | B-1.5 / B-2.x |
 | GAP-0011 | B-1.5 / later operations research |
 | GAP-0012 | B-1.5 / B-2.x |
 | GAP-0013 | later standalone analysis |
-| GAP-0014 | B-1.4 |
+| GAP-0014 | later regional residual and B-1.5 product terminology; specialist legal review |
+| GAP-0015 | specialist tax review; later regional residual |
+| GAP-0016 | specialist tax review; later regional residual |
+| GAP-0017 | later regional residual |
+| GAP-0018 | later workforce regional residual; specialist employment review |
+| GAP-0019 | later regional residual; specialist tax review |
+| GAP-0020 | later privacy residual; specialist legal review |
+| GAP-0021 | B-1.5 and later regional residual |
+| GAP-0022 | specialist legal review before any compliance claim; sponsor approval required before a compliance claim |

@@ -1,0 +1,13 @@
+lead_id,lead_name,lead_type,jurisdiction,category_hint,verification_status,source_ids,notes
+LEAD-0001,bKash,payment provider,Bangladesh,CAT-028,VERIFIED,SRC-000114,Listed by Bangladesh Bank as an MFS service. Hospitality adoption not evidenced. Discovery lead only.
+LEAD-0002,Nagad,payment provider,Bangladesh,CAT-028,VERIFIED,SRC-000114,Listed by Bangladesh Bank with interim approval. Discovery lead only.
+LEAD-0003,Rocket,payment provider,Bangladesh,CAT-028,VERIFIED,SRC-000114,Listed MFS service of Dutch Bangla Bank. Discovery lead only.
+LEAD-0004,SSLCommerz,payment system operator,Bangladesh,CAT-028,VERIFIED,SRC-000114,Listed authorized PSO. Discovery lead only.
+LEAD-0005,Bangladesh Hotel Management System,government reporting interface,Bangladesh,CAT-001,PARTIALLY VERIFIED,SRC-000071,Portal described; contents not examined.
+LEAD-0006,India Form III portal,government reporting interface,India,CAT-001,VERIFIED,SRC-000075,BOI page points to indianfrro.gov.in Form C registration. Portal workflow not fully examined.
+LEAD-0007,Shomoos,government reporting interface,Saudi Arabia,CAT-001,PARTIALLY VERIFIED,SRC-000096,Named in accommodation regulations. Interface specification not examined.
+LEAD-0008,FATOORA,government fiscal interface,Saudi Arabia,CAT-029,VERIFIED,SRC-000097 SRC-000098,ZATCA integration platform. Not profiled as a commercial product.
+LEAD-0009,eTIMS,government fiscal interface,Kenya,CAT-029,VERIFIED,SRC-000108,KRA electronic tax invoice system.
+LEAD-0010,Cadastur,government registration system,Brazil,CAT-001,VERIFIED,SRC-000101,Mandatory lodging registration service.
+LEAD-0011,M-PESA,payment method,Kenya,CAT-028,VERIFIED,SRC-000108,Listed by KRA as a VAT payment mode. Guest-payment adoption not evidenced.
+LEAD-0012,TakaPay,domestic card scheme,Bangladesh,CAT-028,VERIFIED,SRC-000114,Bangladesh Bank national card scheme launched 12 June 2024. Discovery lead only.

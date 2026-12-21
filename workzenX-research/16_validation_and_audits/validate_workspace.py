@@ -32,6 +32,12 @@ VERIFICATION_STATUSES = {
     "PROPOSED",
     "UNVERIFIED",
 }
+APPLICABILITY_STATUSES = {
+    "documented applicable",
+    "conditionally applicable",
+    "not applicable",
+    "insufficient evidence",
+}
 COMPARISON_CLASSES = {
     "Native",
     "Available through integration",
@@ -79,6 +85,10 @@ ID_PATTERNS = {
     "module_dependencies.csv": ("dependency_id", re.compile(r"^DEP-\d{4}$")),
     "data_ownership.csv": ("entity_id", re.compile(r"^ENT-\d{4}$")),
     "regional_requirements.csv": ("regional_requirement_id", re.compile(r"^REGREQ-\d{4}$")),
+    "jurisdiction_register.csv": ("jurisdiction_id", re.compile(r"^JUR-\d{3}$")),
+    "regional_applicability.csv": ("applicability_id", re.compile(r"^RAPP-\d{6}$")),
+    "localization_requirements.csv": ("localization_id", re.compile(r"^LOC-\d{4}$")),
+    "regional_discovery_leads.csv": ("lead_id", re.compile(r"^LEAD-\d{4}$")),
     "standards_requirements.csv": ("standard_requirement_id", re.compile(r"^STDREQ-\d{4}$")),
     "requirements_traceability.csv": ("trace_id", re.compile(r"^TR-\d{6}$")),
     "sources.csv": ("source_id", re.compile(r"^SRC-\d{6}$")),
@@ -111,6 +121,7 @@ COMPOSITE_UNIQUENESS = {
     "product_capability_mappings.csv": ("product_id", "discovered_capability_id", "feature_id"),
     "competitor_feature_matrix.csv": ("product_id", "discovered_capability_id", "feature_id"),
     "segment_category_relevance.csv": ("entity_type", "entity_id", "category_id"),
+    "regional_applicability.csv": ("regional_requirement_id", "jurisdiction_id", "customer_segment_id", "operating_model_id", "category_id"),
 }
 
 FOREIGN_KEYS = {
@@ -125,6 +136,16 @@ FOREIGN_KEYS = {
     ],
     "operating_model_comparisons.csv": [
         ("operating_model_id", "operating_models.csv", "operating_model_id", True),
+    ],
+    "regional_requirements.csv": [
+        ("jurisdiction_id", "jurisdiction_register.csv", "jurisdiction_id", True),
+    ],
+    "regional_applicability.csv": [
+        ("regional_requirement_id", "regional_requirements.csv", "regional_requirement_id", True),
+        ("jurisdiction_id", "jurisdiction_register.csv", "jurisdiction_id", True),
+        ("category_id", "software_categories.csv", "category_id", False),
+        ("customer_segment_id", "customer_segments.csv", "segment_id", False),
+        ("operating_model_id", "operating_models.csv", "operating_model_id", False),
     ],
     "products.csv": [("company_id", "companies.csv", "company_id", True)],
     "submodules.csv": [("module_id", "modules.csv", "module_id", True)],
@@ -314,6 +335,14 @@ class Validator:
             elif entity_type or entity_id:
                 self.fail(f"segment_category_relevance.csv:{index} unsupported entity_type {entity_type}")
 
+    def check_applicability_statuses(self) -> None:
+        for name in ("regional_requirements.csv", "regional_applicability.csv"):
+            field = "applicability" if name == "regional_requirements.csv" else "applicability_status"
+            for index, row in enumerate(self.tables.get(name, []), start=2):
+                value = row.get(field, "")
+                if value and value not in APPLICABILITY_STATUSES:
+                    self.fail(f"{name}:{index} unsupported applicability status {value}")
+
     def check_comparison_classes(self) -> None:
         for name in ("competitor_feature_matrix.csv", "product_capability_mappings.csv"):
             class_field = "classification" if name == "competitor_feature_matrix.csv" else "availability_classification"
@@ -359,6 +388,10 @@ class Validator:
             "operating_models.csv",
             "segment_category_relevance.csv",
             "operating_model_comparisons.csv",
+            "jurisdiction_register.csv",
+            "regional_applicability.csv",
+            "localization_requirements.csv",
+            "regional_discovery_leads.csv",
         )
         for name in research_tables:
             for index, row in enumerate(self.tables.get(name, []), start=2):
@@ -485,6 +518,7 @@ class Validator:
         self.check_verification_statuses()
         self.check_relevance_entities()
         self.check_comparison_classes()
+        self.check_applicability_statuses()
         self.check_source_refs()
         self.check_foreign_keys()
         self.check_company_ownership_cycles()

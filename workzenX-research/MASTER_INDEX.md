@@ -50,12 +50,12 @@ Canonical map of the workzenX research workspace. Update this file when a new ca
 | [12_market_gap_analysis/](12_market_gap_analysis/README.md) | Not started |
 | [13_product_packaging/](13_product_packaging/README.md) | Not started |
 | [14_product_roadmap/](14_product_roadmap/README.md) | Not started |
-| [15_source_registry/](15_source_registry/README.md) | Tool-assessment plus B-1.1 through B-1.3 research sources |
+| [15_source_registry/](15_source_registry/README.md) | Tool-assessment plus B-1.1 through B-1.4 research sources |
 | [16_validation_and_audits/](16_validation_and_audits/README.md) | Phased validator and fixture tests |
 | [17_standards_and_regulations/](17_standards_and_regulations/README.md) | B-1.1 standards pack index started |
-| [18_regional_requirements/](18_regional_requirements/README.md) | Not started |
+| [18_regional_requirements/](18_regional_requirements/README.md) | B-1.4 regional requirement patterns present |
 | [19_interface_patterns/](19_interface_patterns/README.md) | Not started |
-| [reports/](reports/README.md) | B-1.1, B-1.2, and B-1.3 end-of-batch reports present |
+| [reports/](reports/README.md) | B-1.1 through B-1.4 end-of-batch reports present |
 
 ## Structured data
 
@@ -72,7 +72,7 @@ Canonical inventory files in [data/](data/):
 - roles, permissions, role_permission_assignments
 - integration_requirements, reports, kpis
 - module_dependencies, data_ownership
-- regional_requirements, standards_requirements
+- jurisdiction_register, regional_requirements, regional_applicability, localization_requirements, regional_discovery_leads, standards_requirements
 - requirements_traceability, sources, research_gaps
 - batches, decisions, saturation_log, coverage_dimensions
 - mandate_coverage, deliverables
