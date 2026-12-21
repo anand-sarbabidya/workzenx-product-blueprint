@@ -1,33 +1,44 @@
-# Phase 0 validation
+# Phase 0 validation report
 
 Date: 2026-12-21
+Status: Updated after remediation
 
-## Check performed
+## Commands
 
-`python3 workzenX-research/16_validation_and_audits/validate_workspace.py`
+```bash
+python3 workzenX-research/16_validation_and_audits/validate_workspace.py --phase immediate
+python3 workzenX-research/16_validation_and_audits/tests/run_fixture_tests.py
+```
 
-## Result
+## Results
 
-The first run failed only because this report was linked before it existed. After this file was added, the validator was run again. The second result is recorded below.
+| Check | Result |
+| --- | --- |
+| Production workspace `--phase immediate` | `VALIDATION PASSED (immediate)` |
+| Synthetic fixture tests | `FIXTURE TESTS PASSED` |
 
-## Scope of the check
+## Fixture test coverage
 
-- Required control files exist.
-- CSV headers match `schemas/csv_headers.json`.
-- Identifier formats and uniqueness hold for populated ID columns.
-- Relative Markdown links resolve.
+Invalid fixture cases intentionally include:
 
-## Out of scope for this check
+- Malformed `competitor_feature_matrix.csv` row length
+- Product referencing nonexistent company ID
+- Product referencing nonexistent source ID
+- Unsupported verification-status value
+- Duplicate module dependency composite key
+- Matrix row missing both discovered capability and feature IDs
 
-- Competitor coverage
-- Module completeness
-- Workflow and diagram consistency
-- Requirements traceability
+Valid fixture cases include linked company, product, source, discovered capability, and matrix rows.
 
-Those audits belong to later phases because the corresponding artifacts do not yet exist.
+Synthetic fixtures are created in temporary directories only. They are not inserted into production `data/` files.
 
-## Second run
+## Phased checks
 
-Result: `VALIDATION PASSED`
+| Phase | When |
+| --- | --- |
+| immediate | Always |
+| pre_phase2 | Before trusting competitor research rows |
+| taxonomy | Once taxonomy records exist |
+| specs | Once specification and workflow files exist |
 
-The check confirmed required control files, CSV headers, identifier format, duplicate identifiers, and relative Markdown links.
+Empty later-phase datasets do not create false failures.

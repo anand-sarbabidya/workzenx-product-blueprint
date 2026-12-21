@@ -1,0 +1,34 @@
+deliverable_id,deliverable_name,mandate_section,responsible_phase,canonical_output,status,notes
+DEL-01,Global Hospitality Software Industry Research Report,25.1,1,01_industry_research/ + reports/,Incomplete,Original mandate section 25
+DEL-02,Comprehensive Company and Product Registry,25.2,1-2,data/companies.csv + data/products.csv + profiles,Incomplete,Original mandate section 25
+DEL-03,Individual Competitor Profiles,25.3,2,02_competitor_research/companies/,Incomplete,Original mandate section 25
+DEL-04,Competitive Feature Comparison Matrix,25.4,2-3,data/competitor_feature_matrix.csv,Incomplete,Original mandate section 25
+DEL-05,Master workzenX Functional Taxonomy,25.5,3,03_product_taxonomy/,Incomplete,Original mandate section 25
+DEL-06,Complete Module Catalog,25.6,3-4,data/modules.csv + specs,Incomplete,Original mandate section 25
+DEL-07,Complete Submodule Catalog,25.7,3-4,data/submodules.csv + specs,Incomplete,Original mandate section 25
+DEL-08,Complete Feature Catalog,25.8,3-4,data/features.csv,Incomplete,Original mandate section 25
+DEL-09,Detailed Functional Requirements Repository,25.9,4,data/functional_requirements.csv,Incomplete,Original mandate section 25
+DEL-10,Individual Module Specification Documents,25.10,4,04_module_specifications/,Incomplete,Original mandate section 25
+DEL-11,Individual Submodule Specification Documents,25.11,4,04_module_specifications/,Incomplete,Original mandate section 25
+DEL-12,Module Workflow Repository,25.12,5,05_workflows/module_workflows/,Incomplete,Original mandate section 25
+DEL-13,Submodule Workflow Repository,25.13,5,05_workflows/submodule_workflows/,Incomplete,Original mandate section 25
+DEL-14,Cross-Module Workflow Repository,25.14,5,05_workflows/cross_module_workflows/,Incomplete,Original mandate section 25
+DEL-15,Formal Use Case Repository,25.15,5,06_use_cases/,Incomplete,Original mandate section 25
+DEL-16,Business Rules Repository,25.16,4-5,07_business_rules/,Incomplete,Original mandate section 25
+DEL-17,Roles and Permissions Matrix,25.17,4,08_roles_and_permissions/,Incomplete,Original mandate section 25
+DEL-18,Reporting and Analytics Requirements,25.18,4,data/reports.csv + data/kpis.csv,Incomplete,Original mandate section 25
+DEL-19,Standalone Product Viability Assessment,25.19,6,standalone assessments,Incomplete,Original mandate section 25
+DEL-20,Module Dependency Matrix,25.20,6,data/module_dependencies.csv,Incomplete,Original mandate section 25
+DEL-21,Canonical Data Ownership Matrix,25.21,6,data/data_ownership.csv,Incomplete,Original mandate section 25
+DEL-22,Integration Requirements Repository,25.22,6,data/integration_requirements.csv,Incomplete,Original mandate section 25
+DEL-23,Shared Platform Requirements,25.23,4-6,10_shared_platform/,Incomplete,Original mandate section 25
+DEL-24,Enterprise and Non-Functional Requirements,25.24,4-6,11_enterprise_requirements/,Incomplete,Original mandate section 25
+DEL-25,Competitive Gap Analysis,25.25,7,12_market_gap_analysis/,Incomplete,Original mandate section 25
+DEL-26,Product Differentiation Recommendations,25.26,7,12_market_gap_analysis/,Incomplete,Original mandate section 25
+DEL-27,Commercial Product Packaging Recommendations,25.27,7,13_product_packaging/,Incomplete,Original mandate section 25
+DEL-28,Proposed Product Development Roadmap,25.28,7,14_product_roadmap/,Incomplete,Original mandate section 25
+DEL-29,Complete Source and Evidence Registry,25.29,1-8,data/sources.csv + data/evidence_claims.csv,Incomplete,Original mandate section 25
+DEL-30,Requirements Traceability Matrix,25.30,4-8,data/requirements_traceability.csv,Incomplete,Original mandate section 25
+DEL-31,Research Coverage and Completeness Audit,25.31,8,16_validation_and_audits/,Incomplete,Original mandate section 25
+DEL-32,Final Executive Summary,25.32,8,reports/,Incomplete,Original mandate section 25
+DEL-33,Consolidated workzenX Product Blueprint,25.33,8,reports/,Incomplete,Original mandate section 25

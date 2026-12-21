@@ -1,4 +1,4 @@
-gap_id,title,phase,status,related_ids,effect,closure_condition
-GAP-0001,Direct retrieval blocked for some review sites,0,open,SRC-000006 SRC-000007 SRC-000008,Secondary review evidence may require browser retrieval or remain limited,A later batch retrieves the needed page or records the source as inaccessible
-GAP-0002,OpenTravel specification files not retrieved,0,open,SRC-000002 SRC-000003,Standards research cannot yet cite unread specification content,Phase 1 retrieves the specification files or records continued inaccessibility
-GAP-0003,PCI DSS full standard text not retrieved,0,open,SRC-000004,Payment-control requirements cannot yet be specified from the standard itself,Phase 1 retrieves the standard text or records the limitation
+gap_id,title,phase,status,severity,affected_deliverables,affected_modules_or_categories,business_impact,evidence_impact,responsible_batch,proposed_resolution,sponsor_approval_required,related_ids,effect,closure_condition
+GAP-0001,Direct retrieval blocked for some review sites,0,open,,,,,,,,,SRC-000006 SRC-000007 SRC-000008,Secondary review evidence may require browser retrieval or remain limited,A later batch retrieves the needed page or records the source as inaccessible
+GAP-0002,OpenTravel specification files not retrieved,0,open,,,,,,,,,SRC-000002 SRC-000003,Standards research cannot yet cite unread specification content,Phase 1 retrieves the specification files or records continued inaccessibility
+GAP-0003,PCI DSS full standard text not retrieved,0,open,,,,,,,,,SRC-000004,Payment-control requirements cannot yet be specified from the standard itself,Phase 1 retrieves the standard text or records the limitation

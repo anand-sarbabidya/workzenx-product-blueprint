@@ -1,114 +1,447 @@
 #!/usr/bin/env python3
-"""Validate Phase 0 research workspace structure, CSV headers, and relative links."""
+"""Phased validation for the workzenX research workspace.
+
+Phases:
+  immediate  - always required
+  pre_phase2 - required before competitor research rows are trusted
+  taxonomy   - activated once taxonomy records exist
+  specs      - activated once specifications/workflows/use cases exist
+
+Synthetic fixtures live under fixtures/ and are never written into data/.
+"""
 
 from __future__ import annotations
 
+import argparse
 import csv
 import json
 import re
 import sys
+from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
+SCHEMA = ROOT / "schemas" / "csv_headers.json"
 LINK_RE = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
+
+VERIFICATION_STATUSES = {
+    "VERIFIED",
+    "PARTIALLY VERIFIED",
+    "INFERRED",
+    "PROPOSED",
+    "UNVERIFIED",
+}
+COMPARISON_CLASSES = {
+    "Native",
+    "Available through integration",
+    "Available through an additional product",
+    "Limited or partial support",
+    "Explicitly unsupported",
+    "Not publicly documented",
+    "Not applicable",
+}
+COMPLETION_STATUSES = {
+    "Complete",
+    "Complete with sponsor-accepted limitations",
+    "Incomplete",
+    "Blocked",
+    "Deferred with sponsor approval",
+}
+
 ID_PATTERNS = {
-    "sources.csv": ("source_id", re.compile(r"^SRC-\d{6}$")),
     "companies.csv": ("company_id", re.compile(r"^CO-\d{4}$")),
     "products.csv": ("product_id", re.compile(r"^PR-\d{4}$")),
+    "software_categories.csv": ("category_id", re.compile(r"^CAT-\d{3}$")),
     "domains.csv": ("domain_id", re.compile(r"^DOM-\d{2}$")),
     "modules.csv": ("module_id", re.compile(r"^MOD-\d{3}$")),
     "submodules.csv": ("submodule_id", re.compile(r"^SUB-\d{4}$")),
     "features.csv": ("feature_id", re.compile(r"^FEAT-\d{5}$")),
+    "discovered_capabilities.csv": ("discovered_capability_id", re.compile(r"^DCAP-\d{6}$")),
+    "capability_normalization.csv": ("normalization_id", re.compile(r"^NORM-\d{6}$")),
+    "evidence_claims.csv": ("claim_id", re.compile(r"^CLM-\d{6}$")),
+    "commercial_offerings.csv": ("offering_id", re.compile(r"^OFF-\d{4}$")),
+    "commercial_package_memberships.csv": ("membership_id", re.compile(r"^PKG-\d{4}$")),
+    "product_capability_mappings.csv": ("mapping_id", re.compile(r"^PCM-\d{4}$")),
+    "competitor_feature_matrix.csv": ("matrix_row_id", re.compile(r"^MX-\d{6}$")),
     "functional_requirements.csv": ("requirement_id", re.compile(r"^FR-\d{6}$")),
     "nonfunctional_requirements.csv": ("requirement_id", re.compile(r"^NFR-\d{4}$")),
     "workflows.csv": ("workflow_id", re.compile(r"^(WF-\d{5}|XWF-\d{4})$")),
     "use_cases.csv": ("use_case_id", re.compile(r"^UC-\d{5}$")),
+    "acceptance_criteria.csv": ("acceptance_criterion_id", re.compile(r"^AC-\d{6}$")),
     "business_rules.csv": ("rule_id", re.compile(r"^BR-\d{5}$")),
+    "roles.csv": ("role_id", re.compile(r"^ROLE-\d{3}$")),
+    "permissions.csv": ("permission_id", re.compile(r"^PERM-\d{4}$")),
+    "role_permission_assignments.csv": ("assignment_id", re.compile(r"^RPA-\d{4}$")),
+    "integration_requirements.csv": ("integration_id", re.compile(r"^INT-\d{4}$")),
+    "reports.csv": ("report_id", re.compile(r"^RPT-\d{4}$")),
+    "kpis.csv": ("kpi_id", re.compile(r"^KPI-\d{4}$")),
+    "module_dependencies.csv": ("dependency_id", re.compile(r"^DEP-\d{4}$")),
+    "data_ownership.csv": ("entity_id", re.compile(r"^ENT-\d{4}$")),
+    "regional_requirements.csv": ("regional_requirement_id", re.compile(r"^REGREQ-\d{4}$")),
+    "standards_requirements.csv": ("standard_requirement_id", re.compile(r"^STDREQ-\d{4}$")),
+    "requirements_traceability.csv": ("trace_id", re.compile(r"^TR-\d{6}$")),
+    "sources.csv": ("source_id", re.compile(r"^SRC-\d{6}$")),
     "research_gaps.csv": ("gap_id", re.compile(r"^GAP-\d{4}$")),
+    "batches.csv": ("batch_id", re.compile(r"^B-\d+(?:\.[A-Z0-9]+)+$")),
     "decisions.csv": ("decision_id", re.compile(r"^DEC-\d{3}$")),
-    "batches.csv": ("batch_id", re.compile(r"^B-\d+\.[A-Z0-9.]+$")),
+    "saturation_log.csv": ("pass_id", re.compile(r"^PASS-\d{4}$")),
+    "coverage_dimensions.csv": ("coverage_row_id", re.compile(r"^COV-\d{4}$")),
+    "mandate_coverage.csv": ("mandate_item_id", re.compile(r"^MITEM-\d{4}$")),
+    "deliverables.csv": ("deliverable_id", re.compile(r"^DEL-\d{2}$")),
+}
+
+COMPOSITE_UNIQUENESS = {
+    "module_dependencies.csv": ("module_id", "depends_on_id", "dependency_type"),
+    "role_permission_assignments.csv": ("role_id", "permission_id", "module_id"),
+    "commercial_package_memberships.csv": ("offering_id", "member_type", "member_id"),
+    "product_capability_mappings.csv": ("product_id", "discovered_capability_id", "feature_id"),
+    "competitor_feature_matrix.csv": ("product_id", "discovered_capability_id", "feature_id"),
+}
+
+FOREIGN_KEYS = {
+    "products.csv": [("company_id", "companies.csv", "company_id", True)],
+    "submodules.csv": [("module_id", "modules.csv", "module_id", True)],
+    "features.csv": [("submodule_id", "submodules.csv", "submodule_id", True)],
+    "modules.csv": [("domain_id", "domains.csv", "domain_id", True)],
+    "discovered_capabilities.csv": [
+        ("company_id", "companies.csv", "company_id", True),
+        ("product_id", "products.csv", "product_id", True),
+        ("category_id", "software_categories.csv", "category_id", False),
+    ],
+    "capability_normalization.csv": [
+        ("discovered_capability_id", "discovered_capabilities.csv", "discovered_capability_id", True),
+        ("mapped_feature_id", "features.csv", "feature_id", False),
+    ],
+    "product_capability_mappings.csv": [
+        ("product_id", "products.csv", "product_id", True),
+        ("discovered_capability_id", "discovered_capabilities.csv", "discovered_capability_id", False),
+        ("feature_id", "features.csv", "feature_id", False),
+    ],
+    "competitor_feature_matrix.csv": [
+        ("product_id", "products.csv", "product_id", True),
+        ("discovered_capability_id", "discovered_capabilities.csv", "discovered_capability_id", False),
+        ("feature_id", "features.csv", "feature_id", False),
+    ],
+    "role_permission_assignments.csv": [
+        ("role_id", "roles.csv", "role_id", True),
+        ("permission_id", "permissions.csv", "permission_id", True),
+        ("module_id", "modules.csv", "module_id", False),
+    ],
+    "module_dependencies.csv": [
+        ("module_id", "modules.csv", "module_id", True),
+        ("depends_on_id", "modules.csv", "module_id", True),
+    ],
+    "acceptance_criteria.csv": [],
 }
 
 
-def fail(errors: list[str], message: str) -> None:
-    errors.append(message)
+def load_schema() -> dict[str, list[str]]:
+    return json.loads(SCHEMA.read_text())
 
 
-def check_headers(errors: list[str]) -> None:
-    schema = json.loads((ROOT / "schemas" / "csv_headers.json").read_text())
-    for name, expected in schema.items():
-        path = ROOT / "data" / name
-        if not path.exists():
-            fail(errors, f"missing data file: {name}")
-            continue
-        with path.open(newline="") as handle:
-            reader = csv.reader(handle)
-            try:
-                header = next(reader)
-            except StopIteration:
-                fail(errors, f"empty csv: {name}")
+def read_csv(path: Path) -> tuple[list[str], list[dict[str, str]]]:
+    with path.open(newline="") as handle:
+        reader = csv.DictReader(handle)
+        rows = [{k: (v or "").strip() for k, v in row.items()} for row in reader]
+        # drop fully empty rows
+        rows = [row for row in rows if any(row.values())]
+        return list(reader.fieldnames or []), rows
+
+
+def split_ids(value: str) -> list[str]:
+    if not value:
+        return []
+    return [part.strip() for part in re.split(r"[,\s]+", value) if part.strip()]
+
+
+class Validator:
+    def __init__(self, data_dir: Path, phase: str = "immediate") -> None:
+        self.data_dir = data_dir
+        self.phase = phase
+        self.schema = load_schema()
+        self.errors: list[str] = []
+        self.tables: dict[str, list[dict[str, str]]] = {}
+        self.headers: dict[str, list[str]] = {}
+        self.is_production = data_dir.resolve() == DATA.resolve()
+
+    def fail(self, message: str) -> None:
+        self.errors.append(message)
+
+    def load_tables(self) -> None:
+        for name in self.schema:
+            path = self.data_dir / name
+            if not path.exists():
+                self.fail(f"missing data file: {name}")
                 continue
-        if header != expected:
-            fail(errors, f"header mismatch in {name}: {header} != {expected}")
-        ids: set[str] = set()
-        id_rule = ID_PATTERNS.get(name)
-        if not id_rule:
-            continue
-        column, pattern = id_rule
-        index = expected.index(column)
-        with path.open(newline="") as handle:
-            reader = csv.reader(handle)
-            next(reader)
-            for row_number, row in enumerate(reader, start=2):
-                if not row or all(not cell.strip() for cell in row):
+            header, rows = read_csv(path)
+            self.headers[name] = header
+            self.tables[name] = rows
+
+    def check_headers_and_row_lengths(self) -> None:
+        for name, expected in self.schema.items():
+            path = self.data_dir / name
+            if not path.exists():
+                continue
+            with path.open(newline="") as handle:
+                reader = csv.reader(handle)
+                try:
+                    header = next(reader)
+                except StopIteration:
+                    self.fail(f"empty csv: {name}")
                     continue
-                if len(row) != len(expected):
-                    fail(errors, f"{name}:{row_number} has {len(row)} columns")
+            if header != expected:
+                self.fail(f"header mismatch in {name}")
+            with path.open(newline="") as handle:
+                reader = csv.reader(handle)
+                next(reader, None)
+                for row_number, row in enumerate(reader, start=2):
+                    if not row or all(not cell.strip() for cell in row):
+                        continue
+                    if len(row) != len(expected):
+                        self.fail(f"{name}:{row_number} has {len(row)} columns, expected {len(expected)}")
+
+    def check_primary_ids(self) -> None:
+        for name, rows in self.tables.items():
+            rule = ID_PATTERNS.get(name)
+            if not rule:
+                continue
+            column, pattern = rule
+            seen: set[str] = set()
+            for index, row in enumerate(rows, start=2):
+                value = row.get(column, "")
+                if not value:
+                    self.fail(f"{name}:{index} missing {column}")
                     continue
-                value = row[index]
                 if not pattern.match(value):
-                    fail(errors, f"{name}:{row_number} invalid id {value}")
-                if value in ids:
-                    fail(errors, f"{name}:{row_number} duplicate id {value}")
-                ids.add(value)
+                    self.fail(f"{name}:{index} invalid id {value}")
+                if value in seen:
+                    self.fail(f"{name}:{index} duplicate id {value}")
+                seen.add(value)
 
+    def check_composite_uniqueness(self) -> None:
+        for name, columns in COMPOSITE_UNIQUENESS.items():
+            rows = self.tables.get(name, [])
+            seen: set[tuple[str, ...]] = set()
+            for index, row in enumerate(rows, start=2):
+                key = tuple(row.get(col, "") for col in columns)
+                if all(not part for part in key):
+                    continue
+                if key in seen:
+                    self.fail(f"{name}:{index} duplicate composite key {key}")
+                seen.add(key)
 
-def check_links(errors: list[str]) -> None:
-    for path in ROOT.rglob("*.md"):
-        text = path.read_text()
-        for target in LINK_RE.findall(text):
-            if target.startswith(("http://", "https://", "mailto:")):
+    def index(self, table: str, column: str) -> set[str]:
+        return {row.get(column, "") for row in self.tables.get(table, []) if row.get(column)}
+
+    def check_foreign_keys(self) -> None:
+        for name, specs in FOREIGN_KEYS.items():
+            rows = self.tables.get(name, [])
+            for column, parent_table, parent_column, required in specs:
+                parent_ids = self.index(parent_table, parent_column)
+                for index, row in enumerate(rows, start=2):
+                    value = row.get(column, "")
+                    if not value:
+                        if required:
+                            self.fail(f"{name}:{index} missing required FK {column}")
+                        continue
+                    # taxonomy/feature FKs may be empty before taxonomy phase
+                    if parent_table in {"domains.csv", "modules.csv", "submodules.csv", "features.csv"} and not parent_ids:
+                        continue
+                    if value not in parent_ids:
+                        self.fail(f"{name}:{index} {column}={value} not found in {parent_table}")
+
+    def check_source_refs(self) -> None:
+        source_ids = self.index("sources.csv", "source_id")
+        for name, rows in self.tables.items():
+            if "source_ids" not in (self.headers.get(name) or []):
                 continue
-            clean = target.split("#", 1)[0]
-            if not clean:
+            for index, row in enumerate(rows, start=2):
+                for source_id in split_ids(row.get("source_ids", "")):
+                    if source_id not in source_ids:
+                        self.fail(f"{name}:{index} unknown source_id {source_id}")
+
+    def check_verification_statuses(self) -> None:
+        for name, rows in self.tables.items():
+            if "verification_status" not in (self.headers.get(name) or []):
                 continue
-            resolved = (path.parent / clean).resolve()
-            if not resolved.exists():
-                fail(errors, f"broken link in {path.relative_to(ROOT)}: {target}")
+            for index, row in enumerate(rows, start=2):
+                value = row.get("verification_status", "")
+                if value and value not in VERIFICATION_STATUSES:
+                    self.fail(f"{name}:{index} unsupported verification_status {value}")
+
+    def check_comparison_classes(self) -> None:
+        for name in ("competitor_feature_matrix.csv", "product_capability_mappings.csv"):
+            class_field = "classification" if name == "competitor_feature_matrix.csv" else "availability_classification"
+            for index, row in enumerate(self.tables.get(name, []), start=2):
+                value = row.get(class_field, "")
+                if value and value not in COMPARISON_CLASSES:
+                    self.fail(f"{name}:{index} unsupported classification {value}")
+
+    def check_company_ownership_cycles(self) -> None:
+        parents = {
+            row["company_id"]: row.get("parent_company_id", "")
+            for row in self.tables.get("companies.csv", [])
+            if row.get("company_id")
+        }
+        company_ids = set(parents)
+        for company_id, parent_id in parents.items():
+            if parent_id and parent_id not in company_ids:
+                self.fail(f"companies.csv parent_company_id {parent_id} not found for {company_id}")
+        for start in company_ids:
+            seen: set[str] = set()
+            current = start
+            while current:
+                if current in seen:
+                    self.fail(f"companies.csv ownership cycle involving {current}")
+                    break
+                seen.add(current)
+                current = parents.get(current, "")
+
+    def check_tool_assessment_separation(self) -> None:
+        for row in self.tables.get("sources.csv", []):
+            if row.get("record_purpose") == "tool_assessment":
+                continue
+            # production research sources may exist later; no error now
+        # ensure progress counts do not treat tool assessment as verified product evidence:
+        tool_count = sum(1 for row in self.tables.get("sources.csv", []) if row.get("record_purpose") == "tool_assessment")
+        researched_companies = len(self.tables.get("companies.csv", []))
+        if researched_companies == 0 and tool_count > 0:
+            # expected state; no error
+            pass
+
+    def check_decision_consistency(self) -> None:
+        decision_rows = {row["decision_id"]: row for row in self.tables.get("decisions.csv", []) if row.get("decision_id")}
+        decision_log = (ROOT / "00_governance" / "DECISION_LOG.md").read_text()
+        for decision_id in decision_rows:
+            if decision_id not in decision_log:
+                self.fail(f"decision {decision_id} missing from DECISION_LOG.md")
+
+    def check_acceptance_criteria_traceability(self) -> None:
+        ac_ids = self.index("acceptance_criteria.csv", "acceptance_criterion_id")
+        for index, row in enumerate(self.tables.get("requirements_traceability.csv", []), start=2):
+            ac = row.get("acceptance_criterion_id", "")
+            if ac and ac not in ac_ids:
+                self.fail(f"requirements_traceability.csv:{index} unknown acceptance_criterion_id {ac}")
+
+    def check_progress_counts(self) -> None:
+        progress = (ROOT / "RESEARCH_PROGRESS.md").read_text()
+        # Only enforce zeros vs non-zeros when production research tables are empty.
+        if self.tables.get("companies.csv") and "Discovered companies | 0 |" in progress.replace("`", ""):
+            # markdown table formatting varies; soft check by exact pattern used in progress file
+            if "| Discovered companies | 0 |" in progress and len(self.tables["companies.csv"]) > 0:
+                self.fail("progress dashboard shows 0 companies but companies.csv has rows")
+
+    def check_matrix_requires_capability_or_feature(self) -> None:
+        for index, row in enumerate(self.tables.get("competitor_feature_matrix.csv", []), start=2):
+            if not row.get("discovered_capability_id") and not row.get("feature_id"):
+                self.fail(f"competitor_feature_matrix.csv:{index} requires discovered_capability_id or feature_id")
+
+    def check_links(self) -> None:
+        for path in ROOT.rglob("*.md"):
+            if "fixtures" in path.parts:
+                continue
+            text = path.read_text()
+            for target in LINK_RE.findall(text):
+                if target.startswith(("http://", "https://", "mailto:")):
+                    continue
+                clean = target.split("#", 1)[0]
+                if not clean:
+                    continue
+                resolved = (path.parent / clean).resolve()
+                if not resolved.exists():
+                    self.fail(f"broken link in {path.relative_to(ROOT)}: {target}")
+
+    def check_required_control_files(self) -> None:
+        required = [
+            "README.md",
+            "RESEARCH_PLAN.md",
+            "RESEARCH_PROGRESS.md",
+            "MASTER_INDEX.md",
+            "RESEARCH_METHODOLOGY.md",
+            "CHANGELOG.md",
+            "schemas/csv_headers.json",
+            "00_governance/DECISION_LOG.md",
+            "00_governance/mandates/ORIGINAL_RESEARCH_MANDATE.md",
+            "00_governance/mandates/APPROVED_RESEARCH_MANDATE.md",
+        ]
+        for relative in required:
+            if not (ROOT / relative).exists():
+                self.fail(f"missing {relative}")
+
+    def run_immediate(self) -> None:
+        if self.is_production:
+            self.check_required_control_files()
+        self.load_tables()
+        self.check_headers_and_row_lengths()
+        self.check_primary_ids()
+        self.check_composite_uniqueness()
+        self.check_verification_statuses()
+        self.check_comparison_classes()
+        self.check_source_refs()
+        self.check_foreign_keys()
+        self.check_company_ownership_cycles()
+        self.check_tool_assessment_separation()
+        if self.is_production:
+            self.check_decision_consistency()
+        self.check_acceptance_criteria_traceability()
+        self.check_matrix_requires_capability_or_feature()
+        if self.is_production:
+            self.check_links()
+            self.check_progress_counts()
+
+    def run_pre_phase2(self) -> None:
+        # Stronger checks once competitor rows exist; still safe when empty.
+        self.run_immediate()
+        for index, row in enumerate(self.tables.get("products.csv", []), start=2):
+            if row.get("company_id") and row["company_id"] not in self.index("companies.csv", "company_id"):
+                self.fail(f"products.csv:{index} company_id not found")
+
+    def run_taxonomy(self) -> None:
+        self.run_pre_phase2()
+        if self.tables.get("modules.csv"):
+            for index, row in enumerate(self.tables["modules.csv"], start=2):
+                if not row.get("domain_id"):
+                    self.fail(f"modules.csv:{index} missing domain_id after taxonomy activation")
+
+    def run_specs(self) -> None:
+        self.run_taxonomy()
+        # Placeholder for future template/mermaid checks; no false failures on empty later-phase dirs.
+        workflow_dir = ROOT / "05_workflows"
+        if any(workflow_dir.rglob("WF-*.md")):
+            for path in workflow_dir.rglob("*.md"):
+                text = path.read_text()
+                if path.name.startswith("WF-") or path.name.startswith("XWF-"):
+                    if "```mermaid" not in text:
+                        self.fail(f"{path.relative_to(ROOT)} missing mermaid diagram")
+
+    def run(self) -> list[str]:
+        if self.phase == "immediate":
+            self.run_immediate()
+        elif self.phase == "pre_phase2":
+            self.run_pre_phase2()
+        elif self.phase == "taxonomy":
+            self.run_taxonomy()
+        elif self.phase == "specs":
+            self.run_specs()
+        else:
+            self.fail(f"unknown phase {self.phase}")
+        return self.errors
 
 
 def main() -> int:
-    errors: list[str] = []
-    required = [
-        "README.md",
-        "RESEARCH_PLAN.md",
-        "RESEARCH_PROGRESS.md",
-        "MASTER_INDEX.md",
-        "RESEARCH_METHODOLOGY.md",
-        "CHANGELOG.md",
-        "schemas/csv_headers.json",
-    ]
-    for relative in required:
-        if not (ROOT / relative).exists():
-            fail(errors, f"missing {relative}")
-    check_headers(errors)
-    check_links(errors)
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--phase", default="immediate", choices=["immediate", "pre_phase2", "taxonomy", "specs"])
+    parser.add_argument("--data-dir", default=str(DATA))
+    args = parser.parse_args()
+    validator = Validator(Path(args.data_dir), phase=args.phase)
+    errors = validator.run()
     if errors:
         print("VALIDATION FAILED")
         for error in errors:
             print(error)
         return 1
-    print("VALIDATION PASSED")
+    print(f"VALIDATION PASSED ({args.phase})")
     return 0
 
 

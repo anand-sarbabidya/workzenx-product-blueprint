@@ -1,1 +1,1 @@
-module_id,domain_id,module_name,placement_class,applicability,standalone_candidate,specification_status,notes
+module_id,domain_id,module_name,functional_placement,applicability,standalone_viability_status,specification_status,notes

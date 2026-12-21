@@ -1,1 +1,1 @@
-product_id,feature_id,classification,source_ids,verification_status,notes
+matrix_row_id,product_id,discovered_capability_id,feature_id,classification,source_ids,verification_status,mapping_status,notes

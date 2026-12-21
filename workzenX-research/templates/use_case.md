@@ -3,6 +3,7 @@
 - Parent module:
 - Parent submodule:
 - Associated features:
+- Industry context:
 - Verification status:
 
 ## Business objective
@@ -46,6 +47,8 @@
 ## Related functional requirements
 
 ## Acceptance criteria
+
+List individually identifiable `AC-...` records.
 
 Given:
 When:

@@ -5,6 +5,7 @@
 - Verification status:
 - Last updated:
 - Researcher batch:
+- Product market type: hospitality-only / horizontal / hospitality-configured / unverified
 
 ## Product identity
 
@@ -20,14 +21,16 @@
 
 ## Deployment model
 
-## Supported modules and submodules
+## Discovered capabilities
 
-| Capability | Classification | Source IDs | Verification |
-| --- | --- | --- | --- |
+Link `DCAP-...` IDs. Do not invent canonical workzenX feature IDs before taxonomy mapping.
 
-Classifications: Native, Available through integration, Available through an additional product, Limited or partial support, Explicitly unsupported, Not publicly documented, Not applicable.
+## Capability inventory by claim type
 
-## Verified feature inventory
+| Capability | Claim type | Classification | Source/Claim IDs | Verification |
+| --- | --- | --- | --- | --- |
+
+Claim types: documented product capability; vendor marketing claim; customer opinion; research inference; proposed workzenX functionality.
 
 ## Integration ecosystem
 
@@ -43,9 +46,11 @@ Record price only with currency, unit, date, and source. Otherwise write `Not pu
 
 ## Strengths, limitations, and differentiating capabilities
 
-Separate vendor claims, documented findings, and customer opinion.
+Separate documented capabilities from marketing claims and customer opinion.
 
 ## Lessons for workzenX
+
+Label as PROPOSED.
 
 ## Open questions
 

@@ -1,32 +1,34 @@
 # Glossary
 
-Working definitions for this research. These are planning definitions, not verified market findings. Industry terms will be confirmed against sources in later phases.
+Status: Updated under DEC-013, DEC-020, DEC-021
+Date: 2026-12-21
+
+Working definitions for this research. Industry terms are confirmed against sources in later phases.
 
 | Term | Working definition |
 | --- | --- |
-| Domain | A Level 1 business area in the workzenX taxonomy. |
-| Module | A Level 2 independently marketable product candidate, or a documented exception if research shows it cannot stand alone. |
-| Submodule | A Level 3 coherent business capability inside one module. |
-| Feature | A Level 4 user- or system-visible capability. |
-| Functional requirement | A Level 5 testable statement of what the system must do. |
-| Business rule | A Level 6 policy, validation, calculation, approval, or exception rule. |
-| Bundle | A commercial package of modules. A bundle is not itself a module. |
-| Shared platform service | A capability required by many modules, such as identity, tenancy, or notifications. |
-| Canonical owner | The single module or platform service that owns a capability or data entity. Other modules reference it. |
-| Standalone deployment | A customer buys one module and must still be able to operate it. |
-| Not publicly documented | Public sources reviewed so far do not confirm presence or absence. This is not evidence of absence. |
-| VERIFIED | Directly supported by a reliable source recorded in the registry. |
-| PARTIALLY VERIFIED | Some reliable evidence exists, but a material detail is incomplete. |
-| INFERRED | Reasonably derived from documented capabilities, and labeled as inference. |
-| PROPOSED | A workzenX recommendation, not a claim about a competitor. |
-| UNVERIFIED | Evidence is insufficient. |
-| PMS | Property management system. In this research, PMS may be a bundle rather than one module. That decision is pending approval. |
-| Folio | The guest or account bill that accumulates charges, payments, and adjustments. |
-| Night audit | The business-date close process that posts routine charges, checks balances, and rolls the property to the next business date. |
-| USALI | Uniform System of Accounts for the Lodging Industry. Treated as a candidate accounting standard to verify, not yet confirmed in this workspace. |
-| Channel manager | Software that distributes rates and availability to sales channels and returns reservations. |
-| CRS | Central reservation system. |
-| City ledger | Accounts-receivable balances for companies, agents, or other non-guest payers. |
-| Management company | An operator that runs one or more properties, often for an owner, and may need owner reporting. |
-| Tenant | A workzenX customer organization isolated from other customers. |
-| Property | An operating location inside a tenant. A tenant may have many properties. |
+| Ecosystem | Level 0 functional family and shared platform for workzenX |
+| Business domain | Level 1 business area that can contain multiple functional modules |
+| Functional module | Level 2 coherent functional area with users, records, and processes |
+| Dependent functional component | Functional area that is not independently marketable without a parent product or suite process |
+| Submodule | Level 3 distinct business-process area inside a functional module |
+| Feature | Level 4 user- or system-visible capability |
+| Functional requirement | Level 5 testable statement of required behavior |
+| Business rule | Independently identifiable policy, validation, calculation, approval, or exception rule |
+| Shared platform service | Capability required by many products and not sold as a hospitality module |
+| Commercial product suite | Commercial package of multiple functional modules sold together |
+| Industry-specific bundle | Commercial package assembled for a segment |
+| Standalone commercial product | Complete product sold independently |
+| Optional add-on | Extension sold with or after a parent product |
+| Subscription entitlement | Licensing control over module or feature availability |
+| Discovered capability | Vendor-specific capability extracted before canonical taxonomy mapping |
+| Evidence claim | Individual finding supported by one or more source documents |
+| Canonical owner | Single functional owner of a capability or data entity |
+| Not publicly documented | Reviewed public sources do not confirm presence or absence |
+| Hospitality-first | Primary ecosystem focus is hospitality; not hospitality-exclusive for standalone modules |
+| Inclusion criteria | Rules that allow bounded cross-industry research without unrelated sprawl |
+| PMS | Property management system; provisional commercial suite candidate until evidence decides |
+| Night audit | Business-date close process; provisional dependent functional component |
+| Authentication | Shared platform service candidate |
+| Tenant | Customer organization isolated from other customers |
+| Property | Operating location inside a tenant |

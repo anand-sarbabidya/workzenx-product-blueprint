@@ -1,15 +1,30 @@
-decision_id,decision,status,date,notes
-DEC-001,Adopt expanded workspace structure,Proposed,2026-12-21,Awaiting sponsor approval
-DEC-002,Separate commercial modularity from technical architecture,Proposed,2026-12-21,Awaiting sponsor approval
-DEC-003,Treat seed domain list as discovery checklist,Proposed,2026-12-21,Awaiting sponsor approval
-DEC-004,Treat Hotel PMS as candidate bundle until Phase 3,Proposed,2026-12-21,Awaiting sponsor approval
-DEC-005,Use regional pattern packs and named jurisdictions,Proposed,2026-12-21,Awaiting sponsor approval
-DEC-006,Map adjacent verticals and fully specify only when they change required behavior,Proposed,2026-12-21,Awaiting sponsor approval
-DEC-007,Sequence full specifications after taxonomy without dropping deliverables,Proposed,2026-12-21,Awaiting sponsor approval
-DEC-008,Use English deliverables and retain original source titles,Proposed,2026-12-21,Awaiting sponsor approval
-DEC-009,Record only sourced public prices,Proposed,2026-12-21,Awaiting sponsor approval
-DEC-010,Allow later specialized workers under non-overlapping batches,Proposed,2026-12-21,Awaiting sponsor approval
-DEC-011,Adopt identifier scheme,Proposed,2026-12-21,Awaiting sponsor approval
-DEC-012,Treat review-site rankings as secondary opinion,Proposed,2026-12-21,Awaiting sponsor approval
-DEC-013,Require placement class for every capability,Proposed,2026-12-21,Awaiting sponsor approval
-DEC-014,Defer price recommendations until packaging evidence exists,Proposed,2026-12-21,Awaiting sponsor approval
+decision_id,decision,status,date,supersedes,notes
+DEC-001,Adopt expanded workspace structure,Approved,2026-12-21,,Approved after independent review
+DEC-002,Separate commercial modularity from technical architecture,Approved,2026-12-21,,
+DEC-003,Treat all seed lists as discovery seeds not final classifications,Approved,2026-12-21,,Clarified to cover domains modules companies products categories
+DEC-004,Hotel PMS is a candidate commercial product suite; boundaries provisional,Approved as amended,2026-12-21,DEC-004-original,Historical wording preserved in decision log
+DEC-005,Use regional pattern packs and named jurisdictions with explicit gaps,Approved,2026-12-21,,
+DEC-006,Hospitality-first not hospitality-exclusive; use inclusion criteria,Approved as amended,2026-12-21,DEC-006-original,Cross-industry research for standalone modules allowed under inclusion test
+DEC-007,Taxonomy before detailed specs; competitor discovered capabilities before taxonomy,Approved as corrected,2026-12-21,DEC-007-original,Sequencing correction from audit
+DEC-008,English deliverables; retain original-language source titles,Approved,2026-12-21,,
+DEC-009,Record only sourced public prices,Approved,2026-12-21,,
+DEC-010,Specialized workers only with non-overlapping batches,Approved,2026-12-21,,
+DEC-011,Adopt and extend identifier scheme for new research entities,Approved with extension,2026-12-21,,Extended by DEC-029
+DEC-012,Review rankings are secondary opinion not capability evidence,Approved,2026-12-21,,
+DEC-013,Separate functional taxonomy from commercial packaging,Approved as amended and corrected,2026-12-21,DEC-013-original,Corrected by DEC-021
+DEC-014,Defer price recommendations; packaging may be proposed earlier,Approved,2026-12-21,,
+DEC-015,Adopt hospitality-first inclusion criteria,Approved,2026-12-21,,
+DEC-016,Multi-dimension coverage and saturation with refined completion statuses,Approved with refinements,2026-12-21,,Refined by DEC-024
+DEC-017,Alternate-source procedure without bypassing access restrictions,Approved,2026-12-21,,
+DEC-018,Final commercial boundaries provisional until evidence,Approved,2026-12-21,,
+DEC-019,Expand templates for industry layers and non-standalone depth,Approved,2026-12-21,,
+DEC-020,Pre-taxonomy discovered-capability layer,Approved,2026-12-21,,
+DEC-021,Independent functional and commercial classification structures,Approved,2026-12-21,,
+DEC-022,Extended structured data model for missing entities,Approved,2026-12-21,,
+DEC-023,Phased validation framework with synthetic fixtures,Approved,2026-12-21,,
+DEC-024,Completion statuses and material-gap severity rules,Approved,2026-12-21,,
+DEC-025,Immutable original mandate approved mandate and coverage matrix,Approved,2026-12-21,,
+DEC-026,Include representative non-hospitality category leaders for standalone modules,Approved,2026-12-21,,
+DEC-027,Explicit phase and batch authorization gates,Approved,2026-12-21,,
+DEC-028,Separate source documents from evidence claims,Approved,2026-12-21,,
+DEC-029,Extend identifier scheme for discovered capabilities and related entities,Approved,2026-12-21,,

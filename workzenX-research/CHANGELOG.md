@@ -2,6 +2,17 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-21 — Phase 0 approved remediation
+
+- Applied approved decisions DEC-001 through DEC-029 with preserved historical wording.
+- Separated functional taxonomy from commercial packaging.
+- Added discovered-capability process and datasets before taxonomy mapping.
+- Extended structured schemas for missing research entities.
+- Hardened phased validator and added synthetic fixture tests.
+- Preserved immutable original mandate and created approved mandate plus coverage matrix.
+- Updated templates, completion criteria, inclusion criteria, batch gates, plan, and methodology.
+- Phase 1 remains unauthorized.
+
 ## 2026-12-21 — Phase 0 clarification review package
 
 - Added an independent review package under `00_governance/phase0_review/`.

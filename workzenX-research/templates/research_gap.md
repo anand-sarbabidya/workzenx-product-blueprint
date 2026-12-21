@@ -1,7 +1,15 @@
 # GAP-XXXX — Gap title
 
-- Status: open, blocked, or closed
-- Related phase:
+- Status: Incomplete / Blocked / Deferred with sponsor approval / closed
+- Severity:
+- Phase:
+- Affected deliverables:
+- Affected modules or categories:
+- Business impact:
+- Evidence impact:
+- Responsible batch or owner:
+- Proposed resolution:
+- Sponsor approval required:
 - Related IDs:
 - Date opened:
 

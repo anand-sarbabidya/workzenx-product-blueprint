@@ -3,12 +3,21 @@
 - Parent module:
 - Specification status:
 - Evidence status:
+- Industry applicability:
 
 ## Definition and purpose
 
 ## Business problem
 
 ## Functional scope
+
+## Capability layers
+
+- General-purpose:
+- Hospitality-specific:
+- Advanced enterprise:
+- Configurable industry-specific:
+- Cross-industry, if applicable:
 
 ## User roles
 
@@ -53,6 +62,8 @@
 ## Use cases
 
 ## Acceptance criteria
+
+List `AC-...` IDs. Every material process needs identifiable acceptance criteria.
 
 ## Evidence references
 

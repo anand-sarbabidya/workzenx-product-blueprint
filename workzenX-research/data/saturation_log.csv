@@ -1,1 +1,1 @@
-pass_id,pass_date,new_categories,new_companies,new_products,new_capability_classes,notes
+pass_id,pass_date,scope_level,scope_id,new_categories,new_companies,new_products,new_capability_classes,new_workflow_classes,functional_novelty,workflow_novelty,underrepresented_categories,unresolved_material_gaps,evidence_quality_notes,notes

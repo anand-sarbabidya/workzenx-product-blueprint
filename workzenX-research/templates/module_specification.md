@@ -1,7 +1,8 @@
 # MOD-XXX — Module name
 
 - Parent domain:
-- Placement class:
+- Functional placement:
+- Commercial viability status:
 - Applicability:
 - Specification status:
 - Evidence status:
@@ -21,6 +22,17 @@
 - Scope:
 - Out-of-scope responsibilities:
 
+## A2. Capability layers
+
+Required for standalone candidates; recommended for all modules.
+
+- General-purpose industry-standard functionality:
+- Hospitality-specific functionality:
+- Advanced enterprise functionality:
+- Configurable industry-specific functionality:
+- Relevant cross-industry use cases:
+- Standalone commercial viability assessment summary:
+
 ## B. Commercial independence
 
 - Standalone product viability:
@@ -30,11 +42,14 @@
 - Optional integrations:
 - Independent onboarding process:
 - Independent administration:
-- Independent reporting:
 - Independent configuration:
+- Independent reporting:
 - Independent subscription and licensing considerations:
+- Master data creation and import without other modules:
+- Unavailable-module fallbacks:
 - Potential industry-specific configurations:
 - Potential customer segments outside hospitality:
+- Cross-industry operation notes:
 
 ## C. Functional breakdown
 
@@ -67,7 +82,7 @@
 
 ## E. Business processes
 
-Link workflow IDs. Do not replace the workflow repository with a short summary.
+Link workflow IDs. Every submodule must have applicable workflow coverage.
 
 - End-to-end module workflow:
 - Submodule workflows:
@@ -81,7 +96,7 @@ Link workflow IDs. Do not replace the workflow repository with a short summary.
 
 ## F. Use cases
 
-Link use-case IDs for normal, administrative, management, approval, exceptional, negative, integration, and standalone scenarios.
+Link use-case IDs and acceptance-criterion IDs for normal, administrative, management, approval, exceptional, negative, integration, and standalone scenarios.
 
 ## G. Data and integrations
 
@@ -95,6 +110,7 @@ Link use-case IDs for normal, administrative, management, approval, exceptional,
 - Internal integrations:
 - Integration failure scenarios:
 - Data synchronization requirements:
+- Security and access implications:
 
 ## H. Reporting and analytics
 
@@ -110,7 +126,7 @@ Link use-case IDs for normal, administrative, management, approval, exceptional,
 
 ## I. Market research and prioritization
 
-- Competitor feature mapping:
+- Competitor feature mapping through discovered capabilities:
 - Industry-standard capabilities:
 - Advanced capabilities:
 - Specialized capabilities:
@@ -122,3 +138,7 @@ Link use-case IDs for normal, administrative, management, approval, exceptional,
 - Future enhancements:
 - Evidence references:
 - Open questions:
+
+## Documentation depth note
+
+Shared platform services and dependent functional modules still require applicable functional, workflow, use-case, security, and integration specifications even when they are not independently marketable.

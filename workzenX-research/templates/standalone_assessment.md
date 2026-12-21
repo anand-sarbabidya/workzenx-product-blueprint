@@ -1,5 +1,17 @@
 # Standalone assessment — MOD-XXX
 
+## Product onboarding
+
+## Administration
+
+## Configuration
+
+## Reporting
+
+## Master data
+
+## Subscription entitlement
+
 ## Scenario A — Standalone deployment
 
 - Minimum shared services:
@@ -9,6 +21,7 @@
 - Manual entry and import:
 - Third-party substitution:
 - Independent reports:
+- Unavailable-module fallbacks:
 - Degraded workflows:
 
 ## Scenario B — Partial ecosystem
@@ -36,6 +49,12 @@
 - Synchronization:
 - Failure handling:
 - Reconciliation:
+
+## Scenario E — Cross-industry operation
+
+- In-scope non-hospitality segments:
+- Configuration differences:
+- Excluded industries and why:
 
 ## Functional implication
 

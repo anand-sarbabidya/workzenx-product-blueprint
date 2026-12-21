@@ -47,3 +47,5 @@ Purpose: Phase 0 inspection of research tools. This is not competitor research.
 ## Research-method consequence
 
 External research tools are available, so later phases can proceed after approval. They are not uniformly reliable. Every later batch must record inaccessible sources instead of filling gaps from memory.
+
+Approved alternate-source procedure: [SOURCE_ALTERNATIVES.md](SOURCE_ALTERNATIVES.md). Do not bypass access restrictions.

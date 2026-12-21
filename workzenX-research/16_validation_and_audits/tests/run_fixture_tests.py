@@ -1,0 +1,219 @@
+#!/usr/bin/env python3
+"""Run synthetic fixture tests against the phased validator.
+
+Fixtures are temporary and never written into production data/.
+"""
+
+from __future__ import annotations
+
+import csv
+import json
+import shutil
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+SYS_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(SYS_ROOT))
+from validate_workspace import Validator  # noqa: E402
+
+
+def write_table(path: Path, headers: list[str], rows: list[list[str]]) -> None:
+    with path.open("w", newline="") as handle:
+        writer = csv.writer(handle)
+        writer.writerow(headers)
+        writer.writerows(rows)
+
+
+def base_tables(schema: dict[str, list[str]], target: Path) -> None:
+    for name, headers in schema.items():
+        write_table(target / name, headers, [])
+
+
+def test_invalid(schema: dict[str, list[str]]) -> list[str]:
+    failures: list[str] = []
+    with tempfile.TemporaryDirectory() as tmp:
+        data_dir = Path(tmp)
+        base_tables(schema, data_dir)
+        # malformed matrix row length is checked via raw csv writer with wrong columns by editing file
+        write_table(
+            data_dir / "competitor_feature_matrix.csv",
+            schema["competitor_feature_matrix.csv"],
+            [["MX-000001", "PR-0001", "", "", "Native", "SRC-000001", "VERIFIED", "unmapped", "ok"]],
+        )
+        # fix: create intentionally wrong-length row
+        with (data_dir / "competitor_feature_matrix.csv").open("a", newline="") as handle:
+            handle.write("MX-000002,PR-0001,only-three-fields\n")
+
+        write_table(
+            data_dir / "companies.csv",
+            schema["companies.csv"],
+            [["CO-0001", "Acme", "Acme", "", "", "", "", "active", "B-1.1", "draft", "", ""]],
+        )
+        write_table(
+            data_dir / "products.csv",
+            schema["products.csv"],
+            [["PR-0001", "CO-9999", "Prod", "", "active", "", "cloud", "draft", "VERIFIED", "SRC-999999", ""]],
+        )
+        write_table(
+            data_dir / "sources.csv",
+            schema["sources.csv"],
+            [["SRC-000001", "", "", "Doc", "https://example.com", "docs", "", "2026-12-21", "", "", "High", "VERIFIED", "retrieved", "research"]],
+        )
+        write_table(
+            data_dir / "module_dependencies.csv",
+            schema["module_dependencies.csv"],
+            [
+                ["DEP-0001", "MOD-001", "MOD-002", "hard", "yes", "manual", ""],
+                ["DEP-0002", "MOD-001", "MOD-002", "hard", "yes", "manual", "duplicate"],
+            ],
+        )
+        write_table(
+            data_dir / "modules.csv",
+            schema["modules.csv"],
+            [
+                ["MOD-001", "DOM-01", "A", "functional_module", "hospitality", "candidate", "draft", ""],
+                ["MOD-002", "DOM-01", "B", "functional_module", "hospitality", "candidate", "draft", ""],
+            ],
+        )
+        write_table(
+            data_dir / "domains.csv",
+            schema["domains.csv"],
+            [["DOM-01", "Domain", "def", "draft", ""]],
+        )
+        write_table(
+            data_dir / "discovered_capabilities.csv",
+            schema["discovered_capabilities.csv"],
+            [],
+        )
+        # unsupported verification status
+        write_table(
+            data_dir / "evidence_claims.csv",
+            schema["evidence_claims.csv"],
+            [["CLM-000001", "claim", "vendor claim", "", "", "", "", "", "High", "YES-IT-WORKS", "SRC-000001", "2026-12-21", ""]],
+        )
+
+        validator = Validator(data_dir, phase="immediate")
+        errors = validator.run()
+        expected_substrings = [
+            "has 3 columns",
+            "company_id=CO-9999 not found",
+            "unknown source_id SRC-999999",
+            "unsupported verification_status YES-IT-WORKS",
+            "duplicate composite key",
+            "requires discovered_capability_id or feature_id",
+        ]
+        for needle in expected_substrings:
+            if not any(needle in error for error in errors):
+                failures.append(f"invalid fixture missing expected error containing: {needle}; got={errors}")
+        if not errors:
+            failures.append("invalid fixture unexpectedly passed")
+    return failures
+
+
+def test_valid(schema: dict[str, list[str]]) -> list[str]:
+    failures: list[str] = []
+    with tempfile.TemporaryDirectory() as tmp:
+        data_dir = Path(tmp)
+        base_tables(schema, data_dir)
+        write_table(
+            data_dir / "sources.csv",
+            schema["sources.csv"],
+            [["SRC-000001", "Acme", "Prod", "Doc", "https://example.com", "docs", "", "2026-12-21", "", "summary", "High", "VERIFIED", "retrieved", "research"]],
+        )
+        write_table(
+            data_dir / "companies.csv",
+            schema["companies.csv"],
+            [["CO-0001", "Acme", "Acme", "", "", "US", "https://example.com", "active", "B-1.1", "draft", "SRC-000001", ""]],
+        )
+        write_table(
+            data_dir / "software_categories.csv",
+            schema["software_categories.csv"],
+            [["CAT-001", "Attendance", "", "Time tracking", "discovered", "SRC-000001", ""]],
+        )
+        write_table(
+            data_dir / "products.csv",
+            schema["products.csv"],
+            [["PR-0001", "CO-0001", "Prod", "", "active", "CAT-001", "cloud", "draft", "VERIFIED", "SRC-000001", ""]],
+        )
+        write_table(
+            data_dir / "discovered_capabilities.csv",
+            schema["discovered_capabilities.csv"],
+            [["DCAP-000001", "CO-0001", "PR-0001", "Mobile clock in", "Clock in from phone", "CAT-001", "attendance", "cross-industry", "", "", "cloud", "", "SRC-000001", "VERIFIED", "B-2.A", "pending", "", ""]],
+        )
+        write_table(
+            data_dir / "competitor_feature_matrix.csv",
+            schema["competitor_feature_matrix.csv"],
+            [["MX-000001", "PR-0001", "DCAP-000001", "", "Native", "SRC-000001", "VERIFIED", "unmapped", ""]],
+        )
+        write_table(
+            data_dir / "domains.csv",
+            schema["domains.csv"],
+            [["DOM-01", "Workforce", "def", "draft", ""]],
+        )
+        write_table(
+            data_dir / "modules.csv",
+            schema["modules.csv"],
+            [["MOD-001", "DOM-01", "Attendance", "functional_module", "cross-industry", "candidate", "draft", ""]],
+        )
+        write_table(
+            data_dir / "module_dependencies.csv",
+            schema["module_dependencies.csv"],
+            [["DEP-0001", "MOD-001", "MOD-001", "self-reference-allowed-for-test", "no", "n/a", "note"]],
+        )
+        # dependency to same module is odd but unique; better depend on second module
+        write_table(
+            data_dir / "modules.csv",
+            schema["modules.csv"],
+            [
+                ["MOD-001", "DOM-01", "Attendance", "functional_module", "cross-industry", "candidate", "draft", ""],
+                ["MOD-002", "DOM-01", "HR Lite", "functional_module", "cross-industry", "candidate", "draft", ""],
+            ],
+        )
+        write_table(
+            data_dir / "module_dependencies.csv",
+            schema["module_dependencies.csv"],
+            [["DEP-0001", "MOD-001", "MOD-002", "soft", "no", "minimal worker record", ""]],
+        )
+        write_table(
+            data_dir / "decisions.csv",
+            schema["decisions.csv"],
+            [["DEC-001", "Adopt expanded workspace structure", "Approved", "2026-12-21", "", ""]],
+        )
+        write_table(
+            data_dir / "acceptance_criteria.csv",
+            schema["acceptance_criteria.csv"],
+            [["AC-000001", "use_case", "UC-00001", "Employee can clock in", "Given employee When clock in Then recorded", "VERIFIED", ""]],
+        )
+        write_table(
+            data_dir / "requirements_traceability.csv",
+            schema["requirements_traceability.csv"],
+            [["TR-000001", "", "SRC-000001", "CO-0001", "PR-0001", "DCAP-000001", "", "MOD-001", "", "", "", "", "AC-000001", "design_rationale", "DEC-015"]],
+        )
+
+        validator = Validator(data_dir, phase="immediate")
+        # Decision consistency checks DECISION_LOG in ROOT; DEC-001 exists there.
+        errors = validator.run()
+        # Filter broken-link checks are against ROOT markdown, still run; should pass.
+        if errors:
+            failures.append(f"valid fixture failed: {errors}")
+    return failures
+
+
+def main() -> int:
+    schema = json.loads((ROOT / "schemas" / "csv_headers.json").read_text())
+    failures = []
+    failures.extend(test_invalid(schema))
+    failures.extend(test_valid(schema))
+    if failures:
+        print("FIXTURE TESTS FAILED")
+        for failure in failures:
+            print(failure)
+        return 1
+    print("FIXTURE TESTS PASSED")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

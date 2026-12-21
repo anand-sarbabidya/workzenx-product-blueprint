@@ -1,13 +1,19 @@
 # Validation and audits
 
-Run the workspace validator from the repository root:
+## Production validation
 
 ```bash
-python3 workzenX-research/16_validation_and_audits/validate_workspace.py
+python3 workzenX-research/16_validation_and_audits/validate_workspace.py --phase immediate
 ```
 
-The Phase 0 check covers required control files, CSV headers, identifier format, duplicate identifiers, and relative Markdown links.
+Other phases: `pre_phase2`, `taxonomy`, `specs`.
 
-Later audits will also check traceability, module completeness, and diagram consistency. Those audits are not applicable until the corresponding artifacts exist.
+## Synthetic fixture tests
+
+```bash
+python3 workzenX-research/16_validation_and_audits/tests/run_fixture_tests.py
+```
+
+Fixtures are temporary and never written into production datasets.
 
 See [PHASE0_VALIDATION.md](PHASE0_VALIDATION.md).

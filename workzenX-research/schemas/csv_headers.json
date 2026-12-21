@@ -19,10 +19,19 @@
     "product_name",
     "former_names",
     "product_status",
-    "category",
+    "category_id",
     "deployment_model",
     "research_status",
     "verification_status",
+    "source_ids",
+    "notes"
+  ],
+  "software_categories.csv": [
+    "category_id",
+    "category_name",
+    "parent_category_id",
+    "definition",
+    "discovery_status",
     "source_ids",
     "notes"
   ],
@@ -37,9 +46,9 @@
     "module_id",
     "domain_id",
     "module_name",
-    "placement_class",
+    "functional_placement",
     "applicability",
-    "standalone_candidate",
+    "standalone_viability_status",
     "specification_status",
     "notes"
   ],
@@ -68,23 +77,107 @@
     "requirement_statement",
     "priority_class",
     "verification_status",
+    "rationale_type",
+    "rationale_refs",
     "source_ids"
   ],
   "nonfunctional_requirements.csv": [
     "requirement_id",
     "scope",
     "requirement_statement",
+    "applicability",
+    "measurement_approach",
     "measurement_status",
+    "evidence_or_rationale",
     "verification_status",
     "source_ids",
     "notes"
   ],
-  "competitor_feature_matrix.csv": [
+  "discovered_capabilities.csv": [
+    "discovered_capability_id",
+    "company_id",
     "product_id",
+    "vendor_term",
+    "capability_description",
+    "category_id",
+    "business_process",
+    "industry_applicability",
+    "product_version",
+    "edition",
+    "deployment_scope",
+    "documented_limitations",
+    "source_ids",
+    "verification_status",
+    "discovery_batch",
+    "normalization_status",
+    "mapped_feature_ids",
+    "notes"
+  ],
+  "capability_normalization.csv": [
+    "normalization_id",
+    "discovered_capability_id",
+    "normalized_capability_key",
+    "normalized_label",
+    "equivalence_notes",
+    "mapped_feature_id",
+    "mapping_status",
+    "source_ids",
+    "notes"
+  ],
+  "evidence_claims.csv": [
+    "claim_id",
+    "claim_statement",
+    "claim_type",
+    "company_id",
+    "product_id",
+    "discovered_capability_id",
+    "feature_id",
+    "requirement_id",
+    "confidence_level",
+    "verification_status",
+    "source_ids",
+    "access_date",
+    "notes"
+  ],
+  "commercial_offerings.csv": [
+    "offering_id",
+    "offering_name",
+    "offering_type",
+    "company_id",
+    "description",
+    "pricing_model",
+    "public_price_notes",
+    "source_ids",
+    "verification_status",
+    "notes"
+  ],
+  "commercial_package_memberships.csv": [
+    "membership_id",
+    "offering_id",
+    "member_type",
+    "member_id",
+    "membership_role",
+    "notes"
+  ],
+  "product_capability_mappings.csv": [
+    "mapping_id",
+    "product_id",
+    "discovered_capability_id",
+    "feature_id",
+    "availability_classification",
+    "source_ids",
+    "verification_status",
+    "notes"
+  ],
+  "competitor_feature_matrix.csv": [
+    "matrix_row_id",
+    "product_id",
+    "discovered_capability_id",
     "feature_id",
     "classification",
     "source_ids",
     "verification_status",
+    "mapping_status",
     "notes"
   ],
   "workflows.csv": [
@@ -105,6 +198,15 @@
     "documentation_status",
     "verification_status"
   ],
+  "acceptance_criteria.csv": [
+    "acceptance_criterion_id",
+    "parent_type",
+    "parent_id",
+    "criterion_statement",
+    "given_when_then",
+    "verification_status",
+    "notes"
+  ],
   "business_rules.csv": [
     "rule_id",
     "rule_name",
@@ -113,16 +215,64 @@
     "verification_status",
     "source_ids"
   ],
-  "roles_permissions.csv": [
+  "roles.csv": [
     "role_id",
     "role_name",
-    "module_id",
+    "role_scope",
+    "description",
+    "notes"
+  ],
+  "permissions.csv": [
     "permission_id",
-    "permission_summary",
+    "permission_name",
+    "permission_scope",
+    "description",
+    "notes"
+  ],
+  "role_permission_assignments.csv": [
+    "assignment_id",
+    "role_id",
+    "permission_id",
+    "module_id",
     "data_visibility",
-    "approval_authority"
+    "approval_authority",
+    "notes"
+  ],
+  "integration_requirements.csv": [
+    "integration_id",
+    "integration_name",
+    "direction",
+    "owner_id",
+    "external_system_class",
+    "requirement_statement",
+    "failure_handling",
+    "reconciliation_needs",
+    "verification_status",
+    "source_ids",
+    "notes"
+  ],
+  "reports.csv": [
+    "report_id",
+    "report_name",
+    "owner_id",
+    "report_type",
+    "description",
+    "export_formats",
+    "source_ids",
+    "notes"
+  ],
+  "kpis.csv": [
+    "kpi_id",
+    "kpi_name",
+    "owner_id",
+    "definition",
+    "calculation_logic",
+    "filters",
+    "source_ids",
+    "notes"
   ],
   "module_dependencies.csv": [
+    "dependency_id",
     "module_id",
     "depends_on_id",
     "dependency_type",
@@ -138,17 +288,42 @@
     "standalone_fallback",
     "notes"
   ],
+  "regional_requirements.csv": [
+    "regional_requirement_id",
+    "pattern_id",
+    "jurisdiction",
+    "requirement_summary",
+    "applicability",
+    "source_ids",
+    "verification_status",
+    "notes"
+  ],
+  "standards_requirements.csv": [
+    "standard_requirement_id",
+    "standard_body",
+    "standard_name",
+    "requirement_summary",
+    "applicability",
+    "source_ids",
+    "verification_status",
+    "notes"
+  ],
   "requirements_traceability.csv": [
+    "trace_id",
+    "claim_id",
     "source_id",
     "company_id",
     "product_id",
+    "discovered_capability_id",
     "feature_id",
     "module_id",
     "submodule_id",
     "requirement_id",
     "workflow_id",
     "use_case_id",
-    "acceptance_criterion_id"
+    "acceptance_criterion_id",
+    "rationale_type",
+    "rationale_refs"
   ],
   "sources.csv": [
     "source_id",
@@ -171,6 +346,14 @@
     "title",
     "phase",
     "status",
+    "severity",
+    "affected_deliverables",
+    "affected_modules_or_categories",
+    "business_impact",
+    "evidence_impact",
+    "responsible_batch",
+    "proposed_resolution",
+    "sponsor_approval_required",
     "related_ids",
     "effect",
     "closure_condition"
@@ -181,22 +364,63 @@
     "assignment",
     "status",
     "depends_on",
-    "owner"
+    "owner",
+    "authorization_status",
+    "gate_notes"
   ],
   "decisions.csv": [
     "decision_id",
     "decision",
     "status",
     "date",
+    "supersedes",
     "notes"
   ],
   "saturation_log.csv": [
     "pass_id",
     "pass_date",
+    "scope_level",
+    "scope_id",
     "new_categories",
     "new_companies",
     "new_products",
     "new_capability_classes",
+    "new_workflow_classes",
+    "functional_novelty",
+    "workflow_novelty",
+    "underrepresented_categories",
+    "unresolved_material_gaps",
+    "evidence_quality_notes",
+    "notes"
+  ],
+  "coverage_dimensions.csv": [
+    "coverage_row_id",
+    "dimension",
+    "metric_name",
+    "current_value",
+    "target_or_rule",
+    "status",
+    "notes"
+  ],
+  "mandate_coverage.csv": [
+    "mandate_item_id",
+    "item_type",
+    "original_section",
+    "description",
+    "responsible_phase",
+    "responsible_batch",
+    "canonical_output",
+    "completion_criteria_ref",
+    "current_status",
+    "approved_changes_or_limitations"
+  ],
+  "deliverables.csv": [
+    "deliverable_id",
+    "deliverable_name",
+    "mandate_section",
+    "responsible_phase",
+    "canonical_output",
+    "status",
     "notes"
   ]
 }

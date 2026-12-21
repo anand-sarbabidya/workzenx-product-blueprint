@@ -1,97 +1,75 @@
-# Completion criteria
+# Completion and saturation criteria
 
+Status: Approved under DEC-016 and DEC-024
 Date: 2026-12-21
-Status: Proposed measurement rules for approval with Phase 0.
 
-A phase is complete only when its criteria are met or each unmet item is recorded as a gap with a reason.
+## Completion statuses
 
-## Phase 0
+| Status | Meaning |
+| --- | --- |
+| Complete | All mandatory conditions are met |
+| Complete with sponsor-accepted limitations | Mandatory conditions are unmet only where the sponsor accepted documented limitations |
+| Incomplete | Mandatory conditions remain unmet |
+| Blocked | Work cannot proceed because of an external or unresolved blocker |
+| Deferred with sponsor approval | Work is intentionally postponed with sponsor approval |
 
-Phase 0 is ready for review when all of the following exist:
+Recording a mandatory missing requirement as a gap does **not** automatically make a phase complete.
 
-- Mandate analysis, missing dimensions, and classification risks.
-- Tool capability assessment based on actual access checks.
-- Methodology, evidence rules, identifier scheme, templates, and schemas.
-- Workspace structure, batch plan, effort statement, and limitations.
-- Decision log and approval request.
-- Progress file with the exact next task.
-- Empty structured datasets with stable headers.
-- No competitor catalog and no final module catalog.
+## Material unresolved gaps
 
-Phase 0 becomes approved only when the sponsor explicitly approves it.
+Every material unresolved gap records:
 
-## Phase 1
+- Severity
+- Affected deliverables
+- Affected modules or research categories
+- Business impact
+- Evidence impact
+- Responsible batch or owner
+- Proposed resolution
+- Whether sponsor approval is required
 
-- Software categories are listed with source references.
-- Customer segments and operating models are described.
-- Regional difference patterns are identified, with jurisdictions named or gaps recorded.
-- A discovery register of companies and products exists.
-- Ownership relationships discovered so far are recorded.
-- Coverage counts are updated.
-- No category is declared complete solely because a seed name was copied.
+## Phase 0 remediation completion
 
-## Phase 2
+Phase 0 remediation is complete when:
 
-A company or product is researched only when its profile contains the mandated fields that public evidence can support, and every supported-module claim has a source or a `Not publicly documented` status.
+- Approved decisions are recorded with history
+- Classification, inclusion, methodology, plan, templates, schemas, and validator updates are applied
+- Original and approved mandates exist
+- Mandate coverage matrix exists
+- Validation framework and synthetic tests pass
+- Review ZIP and manifest are regenerated
+- Phase 1 remains unauthorized
 
-A feature-matrix cell is complete only when it has a classification and, where the classification is not `Not publicly documented` or `Not applicable`, a source reference.
+## Phase completion rules
 
-## Phase 3
+A phase may close as Complete only if mandatory conditions are met.
+A phase may close as Complete with sponsor-accepted limitations only if each exception is documented and accepted.
+Otherwise the phase remains Incomplete, Blocked, or Deferred with sponsor approval.
 
-- Every capability has a level, identifier, canonical owner, and placement class.
-- Duplicates are merged or cross-referenced.
-- Standalone candidates are listed separately from dependent components and platform services.
-- The sponsor has reviewed material taxonomy decisions.
+## Coverage dimensions
 
-## Phase 4
+Track separately:
 
-A module specification is complete only when sections A through I are present and each submodule has its own specification with the mandated fields.
+- Breadth of market coverage
+- Depth of product investigation
+- Functional capability coverage
+- Workflow coverage
+- Use-case coverage
+- Evidence quality
+- Regional coverage
 
-A listed feature name is not completion.
+## Saturation rules
 
-## Phase 5
+Saturation is measured at relevant category and functional-domain levels, and may also be summarized globally.
 
-A module or submodule workflow set is complete only when normal, alternative, exception, and cancellation or reversal paths that apply to that process are documented, and diagrams match the text.
+Saturation is approached only when successive independent discovery passes show:
 
-A use case is complete only when the mandated use-case fields and acceptance criteria are present.
+1. No new in-scope software category class
+2. No material functional novelty
+3. No material workflow novelty
+4. New vendors are mostly duplicates, rebrands, or ownership variants
+5. Underrepresented categories have been examined or explicitly gapped
+6. Residual material gaps are owned and do not hide unexamined categories
 
-## Phase 6
-
-Each module has standalone, partial-ecosystem, full-ecosystem, and third-party scenarios. Dependency and data-ownership matrices agree with the specifications.
-
-## Phase 7
-
-Gaps, differentiators, packaging, prioritization, and roadmap are labeled as findings or PROPOSED recommendations. Prices are not finalized without evidence.
-
-## Phase 8
-
-- Coverage dashboard is current.
-- Traceability links resolve.
-- Identifier references resolve.
-- Module completeness is audited against the criteria above.
-- Saturation log shows successive discovery passes.
-- Limitations, inaccessible sources, and open questions are reported.
-- The research is not described as absolutely exhaustive.
-
-## Module status values
-
-Use only these values:
-
-- Not started
-- In progress
-- Drafted
-- Evidence attached
-- Cross-referenced
-- Validated
-- Blocked
-- Complete
-
-`Complete` is allowed only after validation.
-
-## Saturation
-
-A discovery pass records new categories, companies, products, and capability classes.
-
-Research saturation is approached when a pass finds no new capability class and no new in-scope category. New vendor names alone do not prove saturation, and absence of new names alone does not prove completeness.
-
-The final report states the pass counts. It does not claim absolute exhaustiveness.
+Do not declare global saturation from repeatedly searching the same vendors or source types.
+Do not stop because 100 companies, 150 products, or 20 categories were reached. Those remain minimum planning targets.

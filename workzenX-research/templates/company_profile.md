@@ -13,6 +13,10 @@
 
 Do not treat related brands as independent competitors.
 
+## Multi-industry portfolio notes
+
+Record whether the company sells hospitality-specific products, horizontal products used in hospitality, or both.
+
 ## Target customer segments
 
 ## Geographical coverage
@@ -23,8 +27,8 @@ Do not treat related brands as independent competitors.
 
 ## Product portfolio
 
-| Product ID | Product | Relationship | Source IDs |
-| --- | --- | --- | --- |
+| Product ID | Product | Relationship | Market type | Source IDs |
+| --- | --- | --- | --- | --- |
 
 ## Documented strengths
 

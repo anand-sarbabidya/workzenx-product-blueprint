@@ -3,6 +3,7 @@
 - Associated module:
 - Associated submodule:
 - Workflow type: module, submodule, or cross-module
+- Industry context: general / hospitality-specific / cross-industry
 - Verification status:
 
 ## Business objective
@@ -44,7 +45,20 @@
 
 ## Audit trail
 
-## Related use cases, rules, and requirements
+## Cross-module fields
+
+Required when workflow type is cross-module:
+
+- Participating modules:
+- Process owner:
+- Data exchanged:
+- Synchronization requirements:
+- Integration failure handling:
+- Reconciliation requirements:
+- Duplicate transaction prevention:
+- Standalone alternatives:
+
+## Related use cases, rules, requirements, and acceptance criteria
 
 ## Source references
 
@@ -61,8 +75,6 @@ flowchart TD
 
 ### Role-based process
 
-Use one subgraph per actor. Step numbers must match the process table.
-
 ```mermaid
 flowchart TD
   subgraph ActorA[Primary actor]
@@ -76,8 +88,6 @@ flowchart TD
 
 ### State transitions
 
-Include when the workflow changes a record lifecycle.
-
 ```mermaid
 stateDiagram-v2
   [*] --> Draft
@@ -88,8 +98,6 @@ stateDiagram-v2
 
 ### Sequence
 
-Include for complex cross-module interaction.
-
 ```mermaid
 sequenceDiagram
   participant A as Primary actor
@@ -98,4 +106,4 @@ sequenceDiagram
   S-->>A: Result
 ```
 
-Replace these example diagrams with the actual workflow. Do not leave the example in a completed workflow.
+Replace example diagrams with the actual workflow before marking the workflow complete.

@@ -1,0 +1,60 @@
+mandate_item_id,item_type,original_section,description,responsible_phase,responsible_batch,canonical_output,completion_criteria_ref,current_status,approved_changes_or_limitations
+MITEM-0001,final_deliverable,25.1,Global Hospitality Software Industry Research Report,1,later,01_industry_research/ + reports/,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0002,final_deliverable,25.2,Comprehensive Company and Product Registry,1-2,later,data/companies.csv + data/products.csv + profiles,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0003,final_deliverable,25.3,Individual Competitor Profiles,2,later,02_competitor_research/companies/,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0004,final_deliverable,25.4,Competitive Feature Comparison Matrix,2-3,later,data/competitor_feature_matrix.csv,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0005,final_deliverable,25.5,Master workzenX Functional Taxonomy,3,later,03_product_taxonomy/,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0006,final_deliverable,25.6,Complete Module Catalog,3-4,later,data/modules.csv + specs,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0007,final_deliverable,25.7,Complete Submodule Catalog,3-4,later,data/submodules.csv + specs,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0008,final_deliverable,25.8,Complete Feature Catalog,3-4,later,data/features.csv,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0009,final_deliverable,25.9,Detailed Functional Requirements Repository,4,later,data/functional_requirements.csv,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0010,final_deliverable,25.10,Individual Module Specification Documents,4,later,04_module_specifications/,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0011,final_deliverable,25.11,Individual Submodule Specification Documents,4,later,04_module_specifications/,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0012,final_deliverable,25.12,Module Workflow Repository,5,later,05_workflows/module_workflows/,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0013,final_deliverable,25.13,Submodule Workflow Repository,5,later,05_workflows/submodule_workflows/,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0014,final_deliverable,25.14,Cross-Module Workflow Repository,5,later,05_workflows/cross_module_workflows/,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0015,final_deliverable,25.15,Formal Use Case Repository,5,later,06_use_cases/,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0016,final_deliverable,25.16,Business Rules Repository,4-5,later,07_business_rules/,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0017,final_deliverable,25.17,Roles and Permissions Matrix,4,later,08_roles_and_permissions/,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0018,final_deliverable,25.18,Reporting and Analytics Requirements,4,later,data/reports.csv + data/kpis.csv,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0019,final_deliverable,25.19,Standalone Product Viability Assessment,6,later,standalone assessments,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0020,final_deliverable,25.20,Module Dependency Matrix,6,later,data/module_dependencies.csv,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0021,final_deliverable,25.21,Canonical Data Ownership Matrix,6,later,data/data_ownership.csv,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0022,final_deliverable,25.22,Integration Requirements Repository,6,later,data/integration_requirements.csv,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0023,final_deliverable,25.23,Shared Platform Requirements,4-6,later,10_shared_platform/,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0024,final_deliverable,25.24,Enterprise and Non-Functional Requirements,4-6,later,11_enterprise_requirements/,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0025,final_deliverable,25.25,Competitive Gap Analysis,7,later,12_market_gap_analysis/,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0026,final_deliverable,25.26,Product Differentiation Recommendations,7,later,12_market_gap_analysis/,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0027,final_deliverable,25.27,Commercial Product Packaging Recommendations,7,later,13_product_packaging/,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0028,final_deliverable,25.28,Proposed Product Development Roadmap,7,later,14_product_roadmap/,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0029,final_deliverable,25.29,Complete Source and Evidence Registry,1-8,later,data/sources.csv + data/evidence_claims.csv,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0030,final_deliverable,25.30,Requirements Traceability Matrix,4-8,later,data/requirements_traceability.csv,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0031,final_deliverable,25.31,Research Coverage and Completeness Audit,8,later,16_validation_and_audits/,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0032,final_deliverable,25.32,Final Executive Summary,8,later,reports/,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0033,final_deliverable,25.33,Consolidated workzenX Product Blueprint,8,later,reports/,COMPLETION_CRITERIA.md,Incomplete,No removal; sequencing refined by DEC-007/020
+MITEM-0101,mandatory_requirement,1,Multidisciplinary research team roles and serious commercial research intent,0,B-0.1,ORIGINAL + APPROVED mandates,Phase 0 complete,Complete,None
+MITEM-0102,mandatory_requirement,2,Modular independently marketable ecosystem principle,0-7,B-0.5,classification + module specs,Standalone viability criteria,Incomplete,Clarified hospitality-first not exclusive
+MITEM-0103,mandatory_requirement,3,Answer the 17 research questions,1-7,B-1.1+,reports and specs,Phase completion criteria,Incomplete,None
+MITEM-0104,mandatory_requirement,4,Global industry and property-type coverage,1,B-1.3 B-1.4,01_industry_research + regional packs,Regional coverage dimension,Incomplete,Pattern-pack method approved
+MITEM-0105,mandatory_requirement,5,Competitor research across software categories with ownership reconciliation,2,B-2.x,02_competitor_research,Depth and breadth dimensions,Incomplete,Discovered-capability layer added
+MITEM-0106,mandatory_requirement,5,Minimum planning targets 100 companies 150 products 20 categories,1-2,B-1.5 B-2.x,companies/products/categories,Minima not stopping criteria,Incomplete,DEC-003/016
+MITEM-0107,mandatory_requirement,6,Evidence standards and source registry,0-8,all,sources + claims,Evidence quality dimension,Incomplete,Claims separated from sources
+MITEM-0108,mandatory_requirement,7,Hierarchical classification system,0-3,B-0.5 B-3.x,functional taxonomy rules,Taxonomy approval gate,Incomplete,Commercial structure separated
+MITEM-0109,mandatory_requirement,8,Investigate initial and expanded functional domains,1-3,B-1.2 B-3.x,domains/modules,Functional coverage,Incomplete,Seeds only
+MITEM-0110,mandatory_requirement,9,Competitor intelligence documentation fields,2,B-2.x,company/product templates,Profile completeness,Incomplete,Claim-type distinctions strengthened
+MITEM-0111,mandatory_requirement,10,Complete module specifications A-I,4,B-4.x,04_module_specifications,Module complete only when all sections done,Incomplete,Industry-layer sections added
+MITEM-0112,mandatory_requirement,11,Submodule-level specifications,4,B-4.x,submodule specs,Submodule completeness,Incomplete,None
+MITEM-0113,mandatory_requirement,12,Workflow documentation with diagrams,5,B-5.x,05_workflows,Workflow coverage,Incomplete,Actor/exception requirements strengthened
+MITEM-0114,mandatory_requirement,13,Formal use cases with acceptance criteria,5,B-5.x,06_use_cases + acceptance_criteria,Use-case coverage,Incomplete,AC registry added
+MITEM-0115,mandatory_requirement,14,Cross-module business processes,5-6,B-5.x,cross_module_workflows,Cross-module completeness,Incomplete,Standalone alternatives required
+MITEM-0116,mandatory_requirement,15,Standalone partial full and third-party scenarios,6,B-6.1,standalone assessments,Standalone viability,Incomplete,Entitlement and cross-industry fields added
+MITEM-0117,mandatory_requirement,16,Shared capabilities overlaps ownership and dependency matrices,6,B-6.1,data_ownership + dependencies,Matrix consistency,Incomplete,None
+MITEM-0118,mandatory_requirement,17,Enterprise and non-functional requirements,4-6,B-4.x,11_enterprise_requirements,NFR completeness,Incomplete,Measurement fields added
+MITEM-0119,mandatory_requirement,18,Competitive feature comparison matrix,2-3,B-2.J B-3.x,competitor_feature_matrix,Mapping after taxonomy,Incomplete,Pre-taxonomy DCAP layer
+MITEM-0120,mandatory_requirement,19,Packaging and commercialization research,7,B-7.1,13_product_packaging,Packaging evidence rules,Incomplete,Prices deferred
+MITEM-0121,mandatory_requirement,20,Prioritization framework without discarding non-MVP requirements,7,B-7.1,14_product_roadmap,Prioritization criteria,Incomplete,None
+MITEM-0122,mandatory_requirement,21,Canonical research workspace and structured datasets,0,B-0.5,workzenX-research/,Validator pass,Complete with sponsor-accepted limitations,Schemas extended; no scope removal
+MITEM-0123,mandatory_requirement,22,Phased execution with progress persistence,0-8,all batches,RESEARCH_PROGRESS + batches,Batch end checklist,Incomplete,Authorization gates added
+MITEM-0124,mandatory_requirement,23,Coverage dashboard and module completeness tracking,0-8,all,progress + coverage_dimensions,Saturation and completion rules,Incomplete,Statuses refined
+MITEM-0125,mandatory_requirement,24,Context management and no silent scope reduction,0-8,all,progress + changelog,No silent reductions,Complete,Remediation preserved mandate
+MITEM-0126,mandatory_requirement,26,Phase 0 only until approval; wait before Phase 1,0,B-0.5,Phase 0 remediation,Sponsor authorization,Complete,Awaiting Phase 1 Batch 1.1 authorization
