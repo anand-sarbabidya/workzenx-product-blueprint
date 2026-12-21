@@ -2,7 +2,17 @@
 
 Canonical CSV inventory for identifiers and relationships.
 
-Research rows now include Phase 1 sources, claims, categories, segments, operating models, regional requirements, and control registers. `companies.csv` and `products.csv` remain header-only until Batch B-1.5 is authorized and executed.
+Research rows now include Phase 1 sources, claims, categories, segments, operating models, regional requirements, companies, products, and control registers.
+
+B-1.5 discovery datasets:
+
+- companies
+- products
+- company_category_mappings
+- product_category_mappings
+- company_product_relationships
+- discovery_seed_reconciliation
+- ownership_research_leads
 
 B-1.4 regional datasets:
 

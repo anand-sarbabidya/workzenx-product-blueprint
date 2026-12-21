@@ -49,12 +49,12 @@ def test_invalid(schema: dict[str, list[str]]) -> list[str]:
         write_table(
             data_dir / "companies.csv",
             schema["companies.csv"],
-            [["CO-0001", "Acme", "Acme", "", "", "", "", "active", "B-1.1", "draft", "", ""]],
+            [["CO-0001", "Acme", "Acme", "", "", "", "", "active", "B-1.1", "draft", "", "", "", "", "", "", "", "", "", "", "", "", "", ""]],
         )
         write_table(
             data_dir / "products.csv",
             schema["products.csv"],
-            [["PR-0001", "CO-9999", "Prod", "", "active", "", "cloud", "draft", "VERIFIED", "SRC-999999", ""]],
+            [["PR-0001", "CO-9999", "Prod", "", "active", "", "cloud", "draft", "VERIFIED", "SRC-999999", "", "", "", "", "", "", "", "", "", "", ""]],
         )
         write_table(
             data_dir / "sources.csv",
@@ -149,7 +149,7 @@ def test_valid(schema: dict[str, list[str]]) -> list[str]:
         write_table(
             data_dir / "companies.csv",
             schema["companies.csv"],
-            [["CO-0001", "Acme", "Acme", "", "", "US", "https://example.com", "active", "B-1.1", "draft", "SRC-000001", ""]],
+            [["CO-0001", "Acme", "Acme", "", "", "US", "https://example.com", "active", "B-1.1", "draft", "SRC-000001", "", "", "", "", "", "", "", "", "", "", "", "", ""]],
         )
         write_table(
             data_dir / "software_categories.csv",
@@ -183,7 +183,7 @@ def test_valid(schema: dict[str, list[str]]) -> list[str]:
         write_table(
             data_dir / "products.csv",
             schema["products.csv"],
-            [["PR-0001", "CO-0001", "Prod", "", "active", "CAT-001", "cloud", "draft", "VERIFIED", "SRC-000001", ""]],
+            [["PR-0001", "CO-0001", "Prod", "", "active", "CAT-001", "cloud", "draft", "VERIFIED", "SRC-000001", "", "", "", "", "", "", "", "", "", "", ""]],
         )
         write_table(
             data_dir / "discovered_capabilities.csv",

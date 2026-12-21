@@ -11,7 +11,19 @@
     "discovery_batch",
     "research_status",
     "source_ids",
-    "notes"
+    "notes",
+    "alternative_names",
+    "operating_regions",
+    "software_category_ids",
+    "target_segments",
+    "relevant_industries",
+    "company_type",
+    "related_brands",
+    "ownership_status",
+    "associated_product_ids",
+    "inclusion_reason",
+    "verification_status",
+    "open_questions"
   ],
   "products.csv": [
     "product_id",
@@ -24,7 +36,17 @@
     "research_status",
     "verification_status",
     "source_ids",
-    "notes"
+    "notes",
+    "official_website",
+    "parent_brand_or_suite",
+    "product_type",
+    "business_purpose",
+    "target_segments",
+    "market_positioning",
+    "operating_regions",
+    "standalone_or_suite",
+    "workzenx_relevance",
+    "outstanding_questions"
   ],
   "software_categories.csv": [
     "category_id",
@@ -593,6 +615,56 @@
     "claim_id",
     "regional_requirement_id",
     "relationship_basis",
+    "notes"
+  ],
+  "company_category_mappings.csv": [
+    "mapping_id",
+    "company_id",
+    "category_id",
+    "mapping_basis",
+    "verification_status",
+    "source_ids",
+    "notes"
+  ],
+  "product_category_mappings.csv": [
+    "mapping_id",
+    "product_id",
+    "category_id",
+    "is_primary",
+    "mapping_basis",
+    "verification_status",
+    "source_ids",
+    "notes"
+  ],
+  "company_product_relationships.csv": [
+    "relationship_id",
+    "company_id",
+    "product_id",
+    "relationship_type",
+    "verification_status",
+    "source_ids",
+    "notes"
+  ],
+  "discovery_seed_reconciliation.csv": [
+    "seed_id",
+    "seed_name",
+    "mandate_section",
+    "disposition",
+    "company_id",
+    "product_id",
+    "verification_status",
+    "source_ids",
+    "notes"
+  ],
+  "ownership_research_leads.csv": [
+    "lead_id",
+    "subject_name",
+    "company_id",
+    "product_id",
+    "lead_type",
+    "observed_statement",
+    "verification_status",
+    "source_ids",
     "notes"
   ]
 }

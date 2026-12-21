@@ -2,6 +2,18 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-21 — Phase 1 Batch B-1.5 company and product discovery
+
+- Recorded sponsor acceptance of B-1.4 as provisional research input. Retained all 22 open gaps. Acceptance does not establish compliance, waive unresolved requirements, or confirm universal jurisdiction coverage.
+- Executed authorized Batch B-1.5 only.
+- Extended company and product schemas and added category-mapping, company-product, seed-reconciliation, and ownership-lead datasets.
+- Recorded 125 company records and 223 current distinct product records from examined official pages. Related brands were not counted as separate companies. Ownership remains provisional.
+- Reconciled all 110 original mandate seeds. Five seeds remain not yet verified.
+- Retired DJUBO Mobile App from the current-product count because the re-examined page presents it as a mobile client of DJUBO PMS. The identifier was retained.
+- Mapped every current software category to at least one product. Twenty categories remain single-product and insufficient for comparison.
+- Added sources through SRC-000260 and discovery claims through CLM-000179. Did not start B-1.6 reconciliation, Phase 2 profiling, taxonomy finalization, or implementation.
+- Ran immediate validation and synthetic fixture tests.
+
 ## 2026-12-21 — B-1.4 claim-to-regional-requirement traceability correction
 
 - Replaced the free-text notes workaround for CLM-000038 through CLM-000047 with canonical relationship rows in `data/claim_regional_requirements.csv`.

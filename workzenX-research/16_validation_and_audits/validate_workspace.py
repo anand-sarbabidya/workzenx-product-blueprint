@@ -90,6 +90,11 @@ ID_PATTERNS = {
     "localization_requirements.csv": ("localization_id", re.compile(r"^LOC-\d{4}$")),
     "regional_discovery_leads.csv": ("lead_id", re.compile(r"^LEAD-\d{4}$")),
     "claim_regional_requirements.csv": ("relationship_id", re.compile(r"^CLR-\d{6}$")),
+    "company_category_mappings.csv": ("mapping_id", re.compile(r"^CCM-\d{6}$")),
+    "product_category_mappings.csv": ("mapping_id", re.compile(r"^PCT-\d{6}$")),
+    "company_product_relationships.csv": ("relationship_id", re.compile(r"^CPR-\d{6}$")),
+    "discovery_seed_reconciliation.csv": ("seed_id", re.compile(r"^SEED-\d{4}$")),
+    "ownership_research_leads.csv": ("lead_id", re.compile(r"^OWN-\d{4}$")),
     "standards_requirements.csv": ("standard_requirement_id", re.compile(r"^STDREQ-\d{4}$")),
     "requirements_traceability.csv": ("trace_id", re.compile(r"^TR-\d{6}$")),
     "sources.csv": ("source_id", re.compile(r"^SRC-\d{6}$")),
@@ -124,6 +129,9 @@ COMPOSITE_UNIQUENESS = {
     "segment_category_relevance.csv": ("entity_type", "entity_id", "category_id"),
     "regional_applicability.csv": ("regional_requirement_id", "jurisdiction_id", "customer_segment_id", "operating_model_id", "category_id"),
     "claim_regional_requirements.csv": ("claim_id", "regional_requirement_id"),
+    "company_category_mappings.csv": ("company_id", "category_id"),
+    "product_category_mappings.csv": ("product_id", "category_id"),
+    "company_product_relationships.csv": ("company_id", "product_id"),
 }
 
 FOREIGN_KEYS = {
@@ -153,7 +161,30 @@ FOREIGN_KEYS = {
         ("claim_id", "evidence_claims.csv", "claim_id", True),
         ("regional_requirement_id", "regional_requirements.csv", "regional_requirement_id", True),
     ],
-    "products.csv": [("company_id", "companies.csv", "company_id", True)],
+    "products.csv": [
+        ("company_id", "companies.csv", "company_id", True),
+        ("category_id", "software_categories.csv", "category_id", True),
+    ],
+    "company_category_mappings.csv": [
+        ("company_id", "companies.csv", "company_id", True),
+        ("category_id", "software_categories.csv", "category_id", True),
+    ],
+    "product_category_mappings.csv": [
+        ("product_id", "products.csv", "product_id", True),
+        ("category_id", "software_categories.csv", "category_id", True),
+    ],
+    "company_product_relationships.csv": [
+        ("company_id", "companies.csv", "company_id", True),
+        ("product_id", "products.csv", "product_id", True),
+    ],
+    "discovery_seed_reconciliation.csv": [
+        ("company_id", "companies.csv", "company_id", False),
+        ("product_id", "products.csv", "product_id", False),
+    ],
+    "ownership_research_leads.csv": [
+        ("company_id", "companies.csv", "company_id", False),
+        ("product_id", "products.csv", "product_id", False),
+    ],
     "submodules.csv": [("module_id", "modules.csv", "module_id", True)],
     "features.csv": [("submodule_id", "submodules.csv", "submodule_id", True)],
     "modules.csv": [("domain_id", "domains.csv", "domain_id", True)],
@@ -398,6 +429,13 @@ class Validator:
             "regional_applicability.csv",
             "localization_requirements.csv",
             "regional_discovery_leads.csv",
+            "companies.csv",
+            "products.csv",
+            "company_category_mappings.csv",
+            "product_category_mappings.csv",
+            "company_product_relationships.csv",
+            "discovery_seed_reconciliation.csv",
+            "ownership_research_leads.csv",
         )
         for name in research_tables:
             for index, row in enumerate(self.tables.get(name, []), start=2):
@@ -529,6 +567,64 @@ class Validator:
             if not (ROOT / relative).exists():
                 self.fail(f"missing {relative}")
 
+    def check_company_product_discovery(self) -> None:
+        """Phase 1 company and product rows need structured references, not notes alone."""
+        companies = self.tables.get("companies.csv", [])
+        products = self.tables.get("products.csv", [])
+        if not companies and not products:
+            return
+        product_ids = self.index("products.csv", "product_id")
+        company_maps = {
+            (row.get("company_id", ""), row.get("category_id", ""))
+            for row in self.tables.get("company_category_mappings.csv", [])
+        }
+        product_maps = {
+            (row.get("product_id", ""), row.get("category_id", ""))
+            for row in self.tables.get("product_category_mappings.csv", [])
+        }
+        relationships = {
+            (row.get("company_id", ""), row.get("product_id", ""))
+            for row in self.tables.get("company_product_relationships.csv", [])
+        }
+        products_by_company: dict[str, set[str]] = {}
+        for index, row in enumerate(products, start=2):
+            company_id = row.get("company_id", "")
+            product_id = row.get("product_id", "")
+            category_id = row.get("category_id", "")
+            products_by_company.setdefault(company_id, set()).add(product_id)
+            if row.get("verification_status") in {"VERIFIED", "PARTIALLY VERIFIED"} and not row.get("source_ids"):
+                self.fail(f"products.csv:{index} verified product requires source_ids")
+            if (product_id, category_id) not in product_maps:
+                self.fail(f"products.csv:{index} primary category {category_id} missing from product_category_mappings.csv")
+            if (company_id, product_id) not in relationships:
+                self.fail(f"products.csv:{index} missing company_product_relationships.csv row")
+            if row.get("product_name", "").lower() in {"edition", "tier", "plan"}:
+                self.fail(f"products.csv:{index} edition or tier recorded as a product")
+        for index, row in enumerate(companies, start=2):
+            company_id = row.get("company_id", "")
+            if not row.get("verification_status"):
+                self.fail(f"companies.csv:{index} missing verification_status")
+            if row.get("verification_status") in {"VERIFIED", "PARTIALLY VERIFIED"} and not row.get("source_ids"):
+                self.fail(f"companies.csv:{index} verified company requires source_ids")
+            if not row.get("website"):
+                self.fail(f"companies.csv:{index} missing official website")
+            if not row.get("inclusion_reason"):
+                self.fail(f"companies.csv:{index} missing inclusion_reason")
+            associated = split_ids(row.get("associated_product_ids", ""))
+            if not associated:
+                self.fail(f"companies.csv:{index} missing associated_product_ids")
+            for product_id in associated:
+                if product_id not in product_ids:
+                    self.fail(f"companies.csv:{index} associated product {product_id} not found")
+                elif product_id not in products_by_company.get(company_id, set()):
+                    self.fail(f"companies.csv:{index} associated product {product_id} belongs to another company")
+            for category_id in split_ids(row.get("software_category_ids", "")):
+                if (company_id, category_id) not in company_maps:
+                    self.fail(f"companies.csv:{index} category {category_id} missing from company_category_mappings.csv")
+        if self.tables.get("discovery_seed_reconciliation.csv") is not None and companies:
+            if len(self.tables.get("discovery_seed_reconciliation.csv", [])) < 110:
+                self.fail("discovery_seed_reconciliation.csv does not cover the original mandate seeds")
+
     def run_immediate(self) -> None:
         if self.is_production:
             self.check_required_control_files()
@@ -552,6 +648,7 @@ class Validator:
         if self.is_production:
             self.check_links()
             self.check_progress_counts()
+            self.check_company_product_discovery()
 
     def run_pre_phase2(self) -> None:
         # Stronger checks once competitor rows exist; still safe when empty.

@@ -59,6 +59,11 @@ Identifiers are permanent. A retired item keeps its identifier and is marked ret
 | Localization requirement | `LOC-0001` | `LOC-0001` |
 | Regional discovery lead | `LEAD-0001` | `LEAD-0001` |
 | Claim to regional requirement | `CLR-000001` | `CLR-000001` |
+| Company category mapping | `CCM-000001` | `CCM-000001` |
+| Product category mapping | `PCT-000001` | `PCT-000001` |
+| Company product relationship | `CPR-000001` | `CPR-000001` |
+| Discovery seed | `SEED-0001` | `SEED-0001` |
+| Ownership research lead | `OWN-0001` | `OWN-0001` |
 
 ## Rules
 

@@ -1,8 +1,8 @@
 # Research progress
 
 Last updated: 2026-12-21
-Current phase: Phase 1 Batch B-1.4 complete; awaiting authorization for B-1.5
-Phase gate: Phase 0 closed. B-1.1, B-1.2, and B-1.3 accepted by sponsor with open gaps retained. B-1.4 executed. Later batches unauthorized.
+Current phase: Phase 1 Batch B-1.5 complete; awaiting sponsor review
+Phase gate: Phase 0 closed. B-1.1 through B-1.4 accepted by sponsor with open gaps retained. B-1.5 executed. B-1.6 and later batches unauthorized.
 Clarification status: Amendments approved and applied; Phase 0 not reopened
 
 ## Completed
@@ -14,17 +14,18 @@ Clarification status: Amendments approved and applied; Phase 0 not reopened
 | Phase 1 Batch B-1.1 standards and associations | Complete with sponsor-accepted limitations (gaps remain open) |
 | Phase 1 Batch B-1.2 software category discovery | Accepted by sponsor; categories remain provisional |
 | Phase 1 Batch B-1.3 segments and operating models | Accepted by sponsor; 44 segments, 37 operating models, and 4,536 relevance mappings remain research entities |
-| Phase 1 Batch B-1.4 regional requirement patterns | Complete; representative coverage only |
+| Phase 1 Batch B-1.4 regional requirement patterns | Accepted by sponsor subject to traceability correction; representative coverage only |
+| Phase 1 Batch B-1.5 company and product discovery | Complete; 125 company records and 223 current product records; discovery not saturated |
 
 ## Ongoing
 
-None. Waiting for sponsor authorization of Batch B-1.5.
+None. Waiting for sponsor review of Batch B-1.5.
 
 ## Pending
 
 | Task | Blocked by |
 | --- | --- |
-| Phase 1 Batch B-1.5 company and product discovery | Explicit authorization |
+| Phase 1 Batch B-1.6 ownership and rebrand reconciliation | Explicit authorization |
 | Later Phase 1 to Phase 8 batches | Prior authorization and gates |
 
 ## Blocked / limited
@@ -45,9 +46,9 @@ None. Waiting for sponsor authorization of Batch B-1.5.
 
 | Measure | Count |
 | --- | --- |
-| Discovered companies | 0 |
+| Discovered companies | 125 |
 | Researched companies | 0 |
-| Verified products | 0 |
+| Verified products | 84 |
 | Software categories | 56 |
 | Customer segments | 44 |
 | Operating models | 37 |
@@ -62,17 +63,17 @@ None. Waiting for sponsor authorization of Batch B-1.5.
 | Identified submodules | 0 |
 | Identified features | 0 |
 | Discovered capabilities | 0 |
-| Evidence claims | 49 |
+| Evidence claims | 179 |
 | Documented functional requirements | 0 |
 | Documented workflows | 0 |
 | Documented use cases | 0 |
 | Acceptance criteria | 0 |
 | Documented business rules | 0 |
-| Research sources | 107 |
+| Research sources | 252 |
 | Tool-assessment sources | 8 |
-| Total sources | 115 |
+| Total sources | 260 |
 | Standards requirements rows | 6 |
-| Saturation passes recorded | 7 |
+| Saturation passes recorded | 14 |
 | Open research gaps | 22 |
 | Approved decisions | 29 |
 | Mandate coverage rows | 36 |
@@ -90,15 +91,17 @@ VALIDATION PASSED (immediate)
 FIXTURE TESTS PASSED
 ```
 
-Details: [reports/B1_4_END_OF_BATCH_REPORT.md](reports/B1_4_END_OF_BATCH_REPORT.md).
+Both commands exited 0 on 2026-12-21. An earlier run failed only because the B-1.5 end-of-batch report had not yet been written.
+
+Details: [reports/B1_5_END_OF_BATCH_REPORT.md](reports/B1_5_END_OF_BATCH_REPORT.md).
 
 ## Next task required to resume
 
-Wait for explicit authorization:
+Wait for sponsor review and explicit authorization:
 
-> Begin Phase 1 Batch B-1.5 — Company and product discovery only.
+> Begin Phase 1 Batch B-1.6 — Ownership and rebrand reconciliation only.
 
-Do not begin B-1.6+.
+Do not begin B-1.7+.
 Do not begin Phase 2 competitor profiling.
 Do not finalize the workzenX taxonomy.
 Do not implement software.

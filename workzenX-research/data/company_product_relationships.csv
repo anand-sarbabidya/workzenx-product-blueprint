@@ -1,0 +1,225 @@
+relationship_id,company_id,product_id,relationship_type,verification_status,source_ids,notes
+CPR-000001,CO-0001,PR-0001,markets,VERIFIED,SRC-000119,Company associated with the named product on the examined page.
+CPR-000002,CO-0001,PR-0002,markets,VERIFIED,SRC-000119,Company associated with the named product on the examined page.
+CPR-000003,CO-0001,PR-0003,markets,VERIFIED,SRC-000119,Company associated with the named product on the examined page.
+CPR-000004,CO-0001,PR-0004,markets,VERIFIED,SRC-000119,Company associated with the named product on the examined page.
+CPR-000005,CO-0001,PR-0005,markets,VERIFIED,SRC-000119,Company associated with the named product on the examined page.
+CPR-000006,CO-0001,PR-0006,markets,VERIFIED,SRC-000119,Company associated with the named product on the examined page.
+CPR-000007,CO-0001,PR-0007,markets,VERIFIED,SRC-000119,Company associated with the named product on the examined page.
+CPR-000008,CO-0001,PR-0008,markets,VERIFIED,SRC-000119,Company associated with the named product on the examined page.
+CPR-000009,CO-0001,PR-0009,markets,VERIFIED,SRC-000119,Company associated with the named product on the examined page.
+CPR-000010,CO-0001,PR-0010,markets,VERIFIED,SRC-000119,Company associated with the named product on the examined page.
+CPR-000011,CO-0002,PR-0011,markets,PARTIALLY VERIFIED,SRC-000120,Company associated with the named product on the examined page.
+CPR-000012,CO-0002,PR-0012,markets,PARTIALLY VERIFIED,SRC-000120,Company associated with the named product on the examined page.
+CPR-000013,CO-0003,PR-0013,markets,PARTIALLY VERIFIED,SRC-000121,Company associated with the named product on the examined page.
+CPR-000014,CO-0004,PR-0014,markets,VERIFIED,SRC-000122,Company associated with the named product on the examined page.
+CPR-000015,CO-0004,PR-0015,markets,VERIFIED,SRC-000122,Company associated with the named product on the examined page.
+CPR-000016,CO-0004,PR-0016,markets,VERIFIED,SRC-000122,Company associated with the named product on the examined page.
+CPR-000017,CO-0004,PR-0017,markets,VERIFIED,SRC-000122,Company associated with the named product on the examined page.
+CPR-000018,CO-0004,PR-0018,markets,VERIFIED,SRC-000122,Company associated with the named product on the examined page.
+CPR-000019,CO-0005,PR-0019,markets,PARTIALLY VERIFIED,SRC-000123,Company associated with the named product on the examined page.
+CPR-000020,CO-0006,PR-0020,markets,PARTIALLY VERIFIED,SRC-000124,Company associated with the named product on the examined page.
+CPR-000021,CO-0006,PR-0021,markets,PARTIALLY VERIFIED,SRC-000124,Company associated with the named product on the examined page.
+CPR-000022,CO-0007,PR-0022,markets,VERIFIED,SRC-000125,Company associated with the named product on the examined page.
+CPR-000023,CO-0008,PR-0023,markets,VERIFIED,SRC-000126,Company associated with the named product on the examined page.
+CPR-000024,CO-0009,PR-0024,markets,VERIFIED,SRC-000127,Company associated with the named product on the examined page.
+CPR-000025,CO-0010,PR-0025,markets,PARTIALLY VERIFIED,SRC-000128,Company associated with the named product on the examined page.
+CPR-000026,CO-0011,PR-0026,markets,PARTIALLY VERIFIED,SRC-000129,Company associated with the named product on the examined page.
+CPR-000027,CO-0012,PR-0027,markets,VERIFIED,SRC-000130,Company associated with the named product on the examined page.
+CPR-000028,CO-0013,PR-0028,markets,VERIFIED,SRC-000131,Company associated with the named product on the examined page.
+CPR-000029,CO-0014,PR-0029,markets,PARTIALLY VERIFIED,SRC-000132,Company associated with the named product on the examined page.
+CPR-000030,CO-0014,PR-0030,markets,PARTIALLY VERIFIED,SRC-000132,Company associated with the named product on the examined page.
+CPR-000031,CO-0014,PR-0031,markets,PARTIALLY VERIFIED,SRC-000132,Company associated with the named product on the examined page.
+CPR-000032,CO-0014,PR-0032,markets,PARTIALLY VERIFIED,SRC-000132,Company associated with the named product on the examined page.
+CPR-000033,CO-0014,PR-0033,markets,PARTIALLY VERIFIED,SRC-000132,Company associated with the named product on the examined page.
+CPR-000034,CO-0014,PR-0034,markets,PARTIALLY VERIFIED,SRC-000132,Company associated with the named product on the examined page.
+CPR-000035,CO-0014,PR-0035,markets,PARTIALLY VERIFIED,SRC-000132,Company associated with the named product on the examined page.
+CPR-000036,CO-0014,PR-0036,markets,PARTIALLY VERIFIED,SRC-000132,Company associated with the named product on the examined page.
+CPR-000037,CO-0014,PR-0037,markets,PARTIALLY VERIFIED,SRC-000132,Company associated with the named product on the examined page.
+CPR-000038,CO-0014,PR-0038,markets,PARTIALLY VERIFIED,SRC-000132,Company associated with the named product on the examined page.
+CPR-000039,CO-0014,PR-0039,markets,PARTIALLY VERIFIED,SRC-000132,Company associated with the named product on the examined page.
+CPR-000040,CO-0014,PR-0040,markets,PARTIALLY VERIFIED,SRC-000132,Company associated with the named product on the examined page.
+CPR-000041,CO-0014,PR-0041,markets,PARTIALLY VERIFIED,SRC-000132,Company associated with the named product on the examined page.
+CPR-000042,CO-0014,PR-0042,markets,PARTIALLY VERIFIED,SRC-000132,Company associated with the named product on the examined page.
+CPR-000043,CO-0014,PR-0043,markets,PARTIALLY VERIFIED,SRC-000132,Company associated with the named product on the examined page.
+CPR-000044,CO-0014,PR-0044,markets,PARTIALLY VERIFIED,SRC-000132,Company associated with the named product on the examined page.
+CPR-000045,CO-0014,PR-0045,markets,PARTIALLY VERIFIED,SRC-000132,Company associated with the named product on the examined page.
+CPR-000046,CO-0014,PR-0046,markets,PARTIALLY VERIFIED,SRC-000132,Company associated with the named product on the examined page.
+CPR-000047,CO-0014,PR-0047,markets,PARTIALLY VERIFIED,SRC-000132,Company associated with the named product on the examined page.
+CPR-000048,CO-0014,PR-0048,markets,PARTIALLY VERIFIED,SRC-000132,Company associated with the named product on the examined page.
+CPR-000049,CO-0015,PR-0049,markets,VERIFIED,SRC-000133,Company associated with the named product on the examined page.
+CPR-000050,CO-0016,PR-0050,markets,VERIFIED,SRC-000134,Company associated with the named product on the examined page.
+CPR-000051,CO-0017,PR-0051,markets,PARTIALLY VERIFIED,SRC-000135,Company associated with the named product on the examined page.
+CPR-000052,CO-0018,PR-0052,markets,VERIFIED,SRC-000136,Company associated with the named product on the examined page.
+CPR-000053,CO-0018,PR-0053,markets,VERIFIED,SRC-000136,Company associated with the named product on the examined page.
+CPR-000054,CO-0019,PR-0054,markets,PARTIALLY VERIFIED,SRC-000137,Company associated with the named product on the examined page.
+CPR-000055,CO-0019,PR-0055,markets,PARTIALLY VERIFIED,SRC-000137,Company associated with the named product on the examined page.
+CPR-000056,CO-0019,PR-0056,markets,PARTIALLY VERIFIED,SRC-000137,Company associated with the named product on the examined page.
+CPR-000057,CO-0019,PR-0057,markets,PARTIALLY VERIFIED,SRC-000137,Company associated with the named product on the examined page.
+CPR-000058,CO-0019,PR-0058,markets,PARTIALLY VERIFIED,SRC-000137,Company associated with the named product on the examined page.
+CPR-000059,CO-0019,PR-0059,markets,PARTIALLY VERIFIED,SRC-000137,Company associated with the named product on the examined page.
+CPR-000060,CO-0020,PR-0060,markets,VERIFIED,SRC-000138,Company associated with the named product on the examined page.
+CPR-000061,CO-0021,PR-0061,markets,PARTIALLY VERIFIED,SRC-000139,Company associated with the named product on the examined page.
+CPR-000062,CO-0022,PR-0062,markets,PARTIALLY VERIFIED,SRC-000140,Company associated with the named product on the examined page.
+CPR-000063,CO-0022,PR-0063,markets,PARTIALLY VERIFIED,SRC-000140,Company associated with the named product on the examined page.
+CPR-000064,CO-0023,PR-0064,markets,PARTIALLY VERIFIED,SRC-000141,Company associated with the named product on the examined page.
+CPR-000065,CO-0023,PR-0065,markets,PARTIALLY VERIFIED,SRC-000141,Company associated with the named product on the examined page.
+CPR-000066,CO-0023,PR-0066,markets,PARTIALLY VERIFIED,SRC-000141,Company associated with the named product on the examined page.
+CPR-000067,CO-0023,PR-0067,markets,PARTIALLY VERIFIED,SRC-000141,Company associated with the named product on the examined page.
+CPR-000068,CO-0023,PR-0068,markets,PARTIALLY VERIFIED,SRC-000141,Company associated with the named product on the examined page.
+CPR-000069,CO-0023,PR-0069,markets,PARTIALLY VERIFIED,SRC-000141,Company associated with the named product on the examined page.
+CPR-000070,CO-0023,PR-0070,markets,PARTIALLY VERIFIED,SRC-000141,Company associated with the named product on the examined page.
+CPR-000071,CO-0023,PR-0071,markets,PARTIALLY VERIFIED,SRC-000141,Company associated with the named product on the examined page.
+CPR-000072,CO-0023,PR-0072,markets,PARTIALLY VERIFIED,SRC-000141,Company associated with the named product on the examined page.
+CPR-000073,CO-0023,PR-0073,markets,PARTIALLY VERIFIED,SRC-000141,Company associated with the named product on the examined page.
+CPR-000074,CO-0024,PR-0074,markets,PARTIALLY VERIFIED,SRC-000142,Company associated with the named product on the examined page.
+CPR-000075,CO-0024,PR-0075,markets,PARTIALLY VERIFIED,SRC-000142,Company associated with the named product on the examined page.
+CPR-000076,CO-0024,PR-0076,markets,PARTIALLY VERIFIED,SRC-000142,Company associated with the named product on the examined page.
+CPR-000077,CO-0024,PR-0077,markets,PARTIALLY VERIFIED,SRC-000142,Company associated with the named product on the examined page.
+CPR-000078,CO-0024,PR-0078,markets,PARTIALLY VERIFIED,SRC-000142,Company associated with the named product on the examined page.
+CPR-000079,CO-0025,PR-0079,markets,PARTIALLY VERIFIED,SRC-000143,Company associated with the named product on the examined page.
+CPR-000080,CO-0026,PR-0080,markets,PARTIALLY VERIFIED,SRC-000144,Company associated with the named product on the examined page.
+CPR-000081,CO-0027,PR-0081,markets,PARTIALLY VERIFIED,SRC-000145,Company associated with the named product on the examined page.
+CPR-000082,CO-0028,PR-0082,markets,PARTIALLY VERIFIED,SRC-000146,Company associated with the named product on the examined page.
+CPR-000083,CO-0029,PR-0083,markets,PARTIALLY VERIFIED,SRC-000147,Company associated with the named product on the examined page.
+CPR-000084,CO-0030,PR-0084,markets,PARTIALLY VERIFIED,SRC-000148,Company associated with the named product on the examined page.
+CPR-000085,CO-0031,PR-0085,markets,PARTIALLY VERIFIED,SRC-000149,Company associated with the named product on the examined page.
+CPR-000086,CO-0032,PR-0086,markets,PARTIALLY VERIFIED,SRC-000150,Company associated with the named product on the examined page.
+CPR-000087,CO-0032,PR-0087,markets,PARTIALLY VERIFIED,SRC-000150,Company associated with the named product on the examined page.
+CPR-000088,CO-0032,PR-0088,markets,PARTIALLY VERIFIED,SRC-000150,Company associated with the named product on the examined page.
+CPR-000089,CO-0032,PR-0089,markets,PARTIALLY VERIFIED,SRC-000150,Company associated with the named product on the examined page.
+CPR-000090,CO-0033,PR-0090,markets,PARTIALLY VERIFIED,SRC-000151,Company associated with the named product on the examined page.
+CPR-000091,CO-0034,PR-0091,markets,PARTIALLY VERIFIED,SRC-000152,Company associated with the named product on the examined page.
+CPR-000092,CO-0035,PR-0092,markets,PARTIALLY VERIFIED,SRC-000153,Company associated with the named product on the examined page.
+CPR-000093,CO-0036,PR-0093,markets,VERIFIED,SRC-000154,Company associated with the named product on the examined page.
+CPR-000094,CO-0037,PR-0094,markets,PARTIALLY VERIFIED,SRC-000155,Company associated with the named product on the examined page.
+CPR-000095,CO-0038,PR-0095,markets,PARTIALLY VERIFIED,SRC-000156,Company associated with the named product on the examined page.
+CPR-000096,CO-0039,PR-0096,markets,PARTIALLY VERIFIED,SRC-000157,Company associated with the named product on the examined page.
+CPR-000097,CO-0040,PR-0097,markets,PARTIALLY VERIFIED,SRC-000158,Company associated with the named product on the examined page.
+CPR-000098,CO-0041,PR-0098,markets,VERIFIED,SRC-000159,Company associated with the named product on the examined page.
+CPR-000099,CO-0041,PR-0099,markets,VERIFIED,SRC-000159,Company associated with the named product on the examined page.
+CPR-000100,CO-0042,PR-0100,markets,PARTIALLY VERIFIED,SRC-000160,Company associated with the named product on the examined page.
+CPR-000101,CO-0043,PR-0101,markets,PARTIALLY VERIFIED,SRC-000161,Company associated with the named product on the examined page.
+CPR-000102,CO-0044,PR-0102,markets,VERIFIED,SRC-000162,Company associated with the named product on the examined page.
+CPR-000103,CO-0045,PR-0103,markets,VERIFIED,SRC-000163,Company associated with the named product on the examined page.
+CPR-000104,CO-0046,PR-0104,markets,PARTIALLY VERIFIED,SRC-000164,Company associated with the named product on the examined page.
+CPR-000105,CO-0047,PR-0105,markets,VERIFIED,SRC-000165,Company associated with the named product on the examined page.
+CPR-000106,CO-0047,PR-0106,markets,VERIFIED,SRC-000165,Company associated with the named product on the examined page.
+CPR-000107,CO-0047,PR-0107,markets,VERIFIED,SRC-000165,Company associated with the named product on the examined page.
+CPR-000108,CO-0047,PR-0108,markets,VERIFIED,SRC-000165,Company associated with the named product on the examined page.
+CPR-000109,CO-0048,PR-0109,markets,VERIFIED,SRC-000166,Company associated with the named product on the examined page.
+CPR-000110,CO-0049,PR-0110,markets,PARTIALLY VERIFIED,SRC-000167,Company associated with the named product on the examined page.
+CPR-000111,CO-0050,PR-0111,markets,PARTIALLY VERIFIED,SRC-000168,Company associated with the named product on the examined page.
+CPR-000112,CO-0051,PR-0112,markets,VERIFIED,SRC-000169,Company associated with the named product on the examined page.
+CPR-000113,CO-0051,PR-0113,markets,VERIFIED,SRC-000169,Company associated with the named product on the examined page.
+CPR-000114,CO-0051,PR-0114,markets,VERIFIED,SRC-000169,Company associated with the named product on the examined page.
+CPR-000115,CO-0052,PR-0115,markets,PARTIALLY VERIFIED,SRC-000170,Company associated with the named product on the examined page.
+CPR-000116,CO-0053,PR-0116,markets,PARTIALLY VERIFIED,SRC-000171,Company associated with the named product on the examined page.
+CPR-000117,CO-0054,PR-0117,markets,PARTIALLY VERIFIED,SRC-000172,Company associated with the named product on the examined page.
+CPR-000118,CO-0055,PR-0118,markets,VERIFIED,SRC-000173,Company associated with the named product on the examined page.
+CPR-000119,CO-0056,PR-0119,markets,PARTIALLY VERIFIED,SRC-000174,Company associated with the named product on the examined page.
+CPR-000120,CO-0057,PR-0120,markets,VERIFIED,SRC-000175,Company associated with the named product on the examined page.
+CPR-000121,CO-0058,PR-0121,markets,PARTIALLY VERIFIED,SRC-000176,Company associated with the named product on the examined page.
+CPR-000122,CO-0059,PR-0122,markets,VERIFIED,SRC-000177,Company associated with the named product on the examined page.
+CPR-000123,CO-0060,PR-0123,markets,PARTIALLY VERIFIED,SRC-000178,Company associated with the named product on the examined page.
+CPR-000124,CO-0061,PR-0124,markets,PARTIALLY VERIFIED,SRC-000179,Company associated with the named product on the examined page.
+CPR-000125,CO-0062,PR-0125,markets,VERIFIED,SRC-000180,Company associated with the named product on the examined page.
+CPR-000126,CO-0063,PR-0126,markets,PARTIALLY VERIFIED,SRC-000181,Company associated with the named product on the examined page.
+CPR-000127,CO-0064,PR-0127,markets,VERIFIED,SRC-000182,Company associated with the named product on the examined page.
+CPR-000128,CO-0065,PR-0128,markets,VERIFIED,SRC-000183,Company associated with the named product on the examined page.
+CPR-000129,CO-0066,PR-0129,markets,VERIFIED,SRC-000184,Company associated with the named product on the examined page.
+CPR-000130,CO-0067,PR-0130,markets,VERIFIED,SRC-000185,Company associated with the named product on the examined page.
+CPR-000131,CO-0067,PR-0131,markets,VERIFIED,SRC-000185,Company associated with the named product on the examined page.
+CPR-000132,CO-0068,PR-0132,markets,VERIFIED,SRC-000186,Company associated with the named product on the examined page.
+CPR-000133,CO-0069,PR-0133,markets,PARTIALLY VERIFIED,SRC-000187,Company associated with the named product on the examined page.
+CPR-000134,CO-0070,PR-0134,markets,PARTIALLY VERIFIED,SRC-000188,Company associated with the named product on the examined page.
+CPR-000135,CO-0071,PR-0135,markets,PARTIALLY VERIFIED,SRC-000189,Company associated with the named product on the examined page.
+CPR-000136,CO-0072,PR-0136,markets,PARTIALLY VERIFIED,SRC-000190,Company associated with the named product on the examined page.
+CPR-000137,CO-0073,PR-0137,markets,PARTIALLY VERIFIED,SRC-000191,Company associated with the named product on the examined page.
+CPR-000138,CO-0074,PR-0138,markets,PARTIALLY VERIFIED,SRC-000192,Company associated with the named product on the examined page.
+CPR-000139,CO-0075,PR-0139,markets,PARTIALLY VERIFIED,SRC-000193,Company associated with the named product on the examined page.
+CPR-000140,CO-0076,PR-0140,markets,PARTIALLY VERIFIED,SRC-000194,Company associated with the named product on the examined page.
+CPR-000141,CO-0076,PR-0141,markets,PARTIALLY VERIFIED,SRC-000194,Company associated with the named product on the examined page.
+CPR-000142,CO-0077,PR-0142,markets,PARTIALLY VERIFIED,SRC-000195,Company associated with the named product on the examined page.
+CPR-000143,CO-0078,PR-0143,markets,PARTIALLY VERIFIED,SRC-000196,Company associated with the named product on the examined page.
+CPR-000144,CO-0078,PR-0144,markets,PARTIALLY VERIFIED,SRC-000196,Company associated with the named product on the examined page.
+CPR-000145,CO-0079,PR-0145,markets,VERIFIED,SRC-000197,Company associated with the named product on the examined page.
+CPR-000146,CO-0080,PR-0146,markets,VERIFIED,SRC-000198,Company associated with the named product on the examined page.
+CPR-000147,CO-0081,PR-0147,markets,VERIFIED,SRC-000199,Company associated with the named product on the examined page.
+CPR-000148,CO-0082,PR-0148,markets,VERIFIED,SRC-000200,Company associated with the named product on the examined page.
+CPR-000149,CO-0083,PR-0149,markets,PARTIALLY VERIFIED,SRC-000201,Company associated with the named product on the examined page.
+CPR-000150,CO-0084,PR-0150,markets,VERIFIED,SRC-000202,Company associated with the named product on the examined page.
+CPR-000151,CO-0084,PR-0151,markets,VERIFIED,SRC-000202,Company associated with the named product on the examined page.
+CPR-000152,CO-0085,PR-0152,markets,PARTIALLY VERIFIED,SRC-000203,Company associated with the named product on the examined page.
+CPR-000153,CO-0085,PR-0153,markets,PARTIALLY VERIFIED,SRC-000203,Company associated with the named product on the examined page.
+CPR-000154,CO-0086,PR-0154,markets,VERIFIED,SRC-000204,Company associated with the named product on the examined page.
+CPR-000155,CO-0086,PR-0155,markets,VERIFIED,SRC-000204,Company associated with the named product on the examined page.
+CPR-000156,CO-0087,PR-0156,markets,VERIFIED,SRC-000205,Company associated with the named product on the examined page.
+CPR-000157,CO-0087,PR-0157,markets,VERIFIED,SRC-000205,Company associated with the named product on the examined page.
+CPR-000158,CO-0087,PR-0158,markets,VERIFIED,SRC-000205,Company associated with the named product on the examined page.
+CPR-000159,CO-0088,PR-0159,markets,VERIFIED,SRC-000206,Company associated with the named product on the examined page.
+CPR-000160,CO-0088,PR-0160,markets,VERIFIED,SRC-000206,Company associated with the named product on the examined page.
+CPR-000161,CO-0088,PR-0161,markets,VERIFIED,SRC-000206,Company associated with the named product on the examined page.
+CPR-000162,CO-0088,PR-0162,markets,VERIFIED,SRC-000206,Company associated with the named product on the examined page.
+CPR-000163,CO-0089,PR-0163,markets,VERIFIED,SRC-000207,Company associated with the named product on the examined page.
+CPR-000164,CO-0090,PR-0164,markets,PARTIALLY VERIFIED,SRC-000208,Company associated with the named product on the examined page.
+CPR-000165,CO-0090,PR-0165,markets,PARTIALLY VERIFIED,SRC-000208,Company associated with the named product on the examined page.
+CPR-000166,CO-0091,PR-0166,markets,VERIFIED,SRC-000209,Company associated with the named product on the examined page.
+CPR-000167,CO-0092,PR-0167,markets,PARTIALLY VERIFIED,SRC-000210,Company associated with the named product on the examined page.
+CPR-000168,CO-0093,PR-0168,markets,PARTIALLY VERIFIED,SRC-000211,Company associated with the named product on the examined page.
+CPR-000169,CO-0094,PR-0169,markets,VERIFIED,SRC-000212,Company associated with the named product on the examined page.
+CPR-000170,CO-0095,PR-0170,markets,VERIFIED,SRC-000213,Company associated with the named product on the examined page.
+CPR-000171,CO-0095,PR-0171,markets,VERIFIED,SRC-000213,Company associated with the named product on the examined page.
+CPR-000172,CO-0096,PR-0172,markets,PARTIALLY VERIFIED,SRC-000214,Company associated with the named product on the examined page.
+CPR-000173,CO-0096,PR-0173,markets,PARTIALLY VERIFIED,SRC-000214,Company associated with the named product on the examined page.
+CPR-000174,CO-0096,PR-0174,markets,PARTIALLY VERIFIED,SRC-000214,Company associated with the named product on the examined page.
+CPR-000175,CO-0097,PR-0175,markets,PARTIALLY VERIFIED,SRC-000215,Company associated with the named product on the examined page.
+CPR-000176,CO-0098,PR-0176,markets,VERIFIED,SRC-000216,Company associated with the named product on the examined page.
+CPR-000177,CO-0099,PR-0177,markets,PARTIALLY VERIFIED,SRC-000217,Company associated with the named product on the examined page.
+CPR-000178,CO-0100,PR-0178,markets,PARTIALLY VERIFIED,SRC-000218,Company associated with the named product on the examined page.
+CPR-000179,CO-0100,PR-0179,markets,PARTIALLY VERIFIED,SRC-000218,Company associated with the named product on the examined page.
+CPR-000180,CO-0100,PR-0180,markets,PARTIALLY VERIFIED,SRC-000218,Company associated with the named product on the examined page.
+CPR-000181,CO-0100,PR-0181,markets,PARTIALLY VERIFIED,SRC-000218,Company associated with the named product on the examined page.
+CPR-000182,CO-0100,PR-0182,markets,PARTIALLY VERIFIED,SRC-000218,Company associated with the named product on the examined page.
+CPR-000183,CO-0100,PR-0183,markets,PARTIALLY VERIFIED,SRC-000218,Company associated with the named product on the examined page.
+CPR-000184,CO-0101,PR-0184,markets,VERIFIED,SRC-000219,Company associated with the named product on the examined page.
+CPR-000185,CO-0102,PR-0185,markets,PARTIALLY VERIFIED,SRC-000220,Company associated with the named product on the examined page.
+CPR-000186,CO-0102,PR-0186,markets,PARTIALLY VERIFIED,SRC-000220,Company associated with the named product on the examined page.
+CPR-000187,CO-0103,PR-0187,markets,PARTIALLY VERIFIED,SRC-000221,Company associated with the named product on the examined page.
+CPR-000188,CO-0104,PR-0188,markets,PARTIALLY VERIFIED,SRC-000222,Company associated with the named product on the examined page.
+CPR-000189,CO-0104,PR-0189,markets,PARTIALLY VERIFIED,SRC-000222,Company associated with the named product on the examined page.
+CPR-000190,CO-0104,PR-0190,markets,PARTIALLY VERIFIED,SRC-000222,Company associated with the named product on the examined page.
+CPR-000191,CO-0105,PR-0191,markets,VERIFIED,SRC-000223,Company associated with the named product on the examined page.
+CPR-000192,CO-0106,PR-0192,markets,PARTIALLY VERIFIED,SRC-000224,Company associated with the named product on the examined page.
+CPR-000193,CO-0107,PR-0193,markets,PARTIALLY VERIFIED,SRC-000225,Company associated with the named product on the examined page.
+CPR-000194,CO-0107,PR-0194,markets,PARTIALLY VERIFIED,SRC-000225,Company associated with the named product on the examined page.
+CPR-000195,CO-0107,PR-0195,markets,PARTIALLY VERIFIED,SRC-000225,Company associated with the named product on the examined page.
+CPR-000196,CO-0108,PR-0196,markets,VERIFIED,SRC-000226,Company associated with the named product on the examined page.
+CPR-000197,CO-0108,PR-0197,markets,VERIFIED,SRC-000226,Company associated with the named product on the examined page.
+CPR-000198,CO-0109,PR-0198,markets,VERIFIED,SRC-000227,Company associated with the named product on the examined page.
+CPR-000199,CO-0109,PR-0199,markets,VERIFIED,SRC-000227,Company associated with the named product on the examined page.
+CPR-000200,CO-0097,PR-0200,markets,PARTIALLY VERIFIED,SRC-000243,Company associated with the named product on the examined page.
+CPR-000201,CO-0097,PR-0201,markets,PARTIALLY VERIFIED,SRC-000244,Company associated with the named product on the examined page.
+CPR-000202,CO-0085,PR-0202,markets,VERIFIED,SRC-000245,Company associated with the named product on the examined page.
+CPR-000203,CO-0110,PR-0203,markets,PARTIALLY VERIFIED,SRC-000246,Company associated with the named product on the examined page.
+CPR-000204,CO-0111,PR-0204,markets,VERIFIED,SRC-000247,Company associated with the named product on the examined page.
+CPR-000205,CO-0112,PR-0205,markets,VERIFIED,SRC-000249,Company associated with the named product on the examined page.
+CPR-000206,CO-0113,PR-0206,markets,VERIFIED,SRC-000250,Company associated with the named product on the examined page.
+CPR-000207,CO-0114,PR-0207,markets,VERIFIED,SRC-000251,Company associated with the named product on the examined page.
+CPR-000208,CO-0115,PR-0208,markets,PARTIALLY VERIFIED,SRC-000252,Company associated with the named product on the examined page.
+CPR-000209,CO-0115,PR-0209,markets,PARTIALLY VERIFIED,SRC-000252,Company associated with the named product on the examined page.
+CPR-000210,CO-0115,PR-0210,markets,PARTIALLY VERIFIED,SRC-000252,Company associated with the named product on the examined page.
+CPR-000211,CO-0115,PR-0211,markets,PARTIALLY VERIFIED,SRC-000252,Company associated with the named product on the examined page.
+CPR-000212,CO-0115,PR-0212,markets,PARTIALLY VERIFIED,SRC-000252,Company associated with the named product on the examined page.
+CPR-000213,CO-0115,PR-0213,markets,PARTIALLY VERIFIED,SRC-000252,Company associated with the named product on the examined page.
+CPR-000214,CO-0115,PR-0214,markets,PARTIALLY VERIFIED,SRC-000252,Company associated with the named product on the examined page.
+CPR-000215,CO-0116,PR-0215,markets,VERIFIED,SRC-000253,Company associated with the named product on the examined page.
+CPR-000216,CO-0117,PR-0216,markets,PARTIALLY VERIFIED,SRC-000254,Company associated with the named product on the examined page.
+CPR-000217,CO-0118,PR-0217,markets,PARTIALLY VERIFIED,SRC-000256,Company associated with the named product on the examined page.
+CPR-000218,CO-0119,PR-0218,markets,PARTIALLY VERIFIED,SRC-000257,Company associated with the named product on the examined page.
+CPR-000219,CO-0120,PR-0219,markets,VERIFIED,SRC-000258,Company associated with the named product on the examined page.
+CPR-000220,CO-0121,PR-0220,markets,VERIFIED,SRC-000259,Company associated with the named product on the examined page.
+CPR-000221,CO-0122,PR-0221,markets,PARTIALLY VERIFIED,SRC-000260,Company associated with the named product on the examined page.
+CPR-000222,CO-0123,PR-0222,markets,PARTIALLY VERIFIED,SRC-000261,Company associated with the named product on the examined page.
+CPR-000223,CO-0124,PR-0223,markets,VERIFIED,SRC-000262,Company associated with the named product on the examined page.
+CPR-000224,CO-0125,PR-0224,markets,PARTIALLY VERIFIED,SRC-000263,Company associated with the named product on the examined page.

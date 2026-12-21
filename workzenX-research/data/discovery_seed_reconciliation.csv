@@ -1,0 +1,111 @@
+seed_id,seed_name,mandate_section,disposition,company_id,product_id,verification_status,source_ids,notes
+SEED-0001,Oracle Hospitality OPERA Cloud,5.1,Discovered and included,CO-0001,PR-0001,VERIFIED,SRC-000119,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0002,Mews,5.1,Discovered and included,CO-0002,PR-0011,PARTIALLY VERIFIED,SRC-000120,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0003,Cloudbeds,5.1,Discovered and included,CO-0003,PR-0013,PARTIALLY VERIFIED,SRC-000121,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0004,Agilysys,5.1,Discovered and included,CO-0004,PR-0014,VERIFIED,SRC-000122,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0005,Infor Hospitality,5.1,Discovered and included,CO-0024,PR-0074,PARTIALLY VERIFIED,SRC-000142,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0006,Stayntouch,5.1,Discovered and included,CO-0019,PR-0054,PARTIALLY VERIFIED,SRC-000137,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0007,RMS Cloud,5.1,Included under its current name,CO-0020,PR-0060,VERIFIED,SRC-000138,Examined site uses RMS.
+SEED-0008,Hotelogix,5.1,Discovered and included,CO-0012,PR-0027,VERIFIED,SRC-000130,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0009,eZee Absolute / Yanolja Cloud Solution,5.1,Rebranded product,CO-0005,PR-0019,PARTIALLY VERIFIED,SRC-000123,eZee Absolute recorded as a legacy name.
+SEED-0010,RoomRaccoon,5.1,Discovered and included,CO-0021,PR-0061,PARTIALLY VERIFIED,SRC-000139,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0011,Guestline,5.1,Discovered and included,CO-0017,PR-0051,PARTIALLY VERIFIED,SRC-000135,Acquisition by Access Hospitality is an ownership lead.
+SEED-0012,Protel,5.1,Rebranded product,CO-0006,PR-0020,PARTIALLY VERIFIED,SRC-000124,Examined page says Protel is now Planet.
+SEED-0013,Maestro PMS,5.1,Discovered and included,CO-0046,PR-0104,PARTIALLY VERIFIED,SRC-000164,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0014,WebRezPro,5.1,Discovered and included,CO-0025,PR-0079,PARTIALLY VERIFIED,SRC-000143,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0015,Little Hotelier,5.1,Related brand or subsidiary,CO-0018,PR-0053,VERIFIED,SRC-000136,Not counted as a separate company.
+SEED-0016,HotelKey,5.1,Discovered and included,CO-0036,PR-0093,VERIFIED,SRC-000154,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0017,Shiji,5.1,Discovered and included,CO-0023,PR-0065,PARTIALLY VERIFIED,SRC-000141,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0018,SIHOT,5.1,Discovered and included,CO-0026,PR-0080,PARTIALLY VERIFIED,SRC-000144,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0019,Clock PMS+,5.1,Discovered and included,CO-0027,PR-0081,PARTIALLY VERIFIED,SRC-000145,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0020,Apaleo,5.1,Discovered and included,CO-0022,PR-0062,PARTIALLY VERIFIED,SRC-000140,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0021,innRoad,5.1,Discovered and included,CO-0028,PR-0082,PARTIALLY VERIFIED,SRC-000146,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0022,ThinkReservations,5.1,Discovered and included,CO-0029,PR-0083,PARTIALLY VERIFIED,SRC-000147,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0023,HotelRunner,5.1,Discovered and included,CO-0030,PR-0084,PARTIALLY VERIFIED,SRC-000148,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0024,Actabl,5.2,Discovered and included,CO-0032,PR-0088,PARTIALLY VERIFIED,SRC-000150,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0025,ALICE,5.2,Related brand or subsidiary,CO-0032,PR-0088,PARTIALLY VERIFIED,SRC-000150,Not counted as a separate company.
+SEED-0026,hotelkit,5.2,Discovered and included,CO-0031,PR-0085,PARTIALLY VERIFIED,SRC-000149,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0027,Flexkeeping,5.2,Discovered and included,CO-0037,PR-0094,PARTIALLY VERIFIED,SRC-000155,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0028,Quore,5.2,Discovered and included,CO-0038,PR-0095,PARTIALLY VERIFIED,SRC-000156,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0029,Optii Solutions,5.2,Not yet verified,,,UNVERIFIED,,Official site dropped the connection. Not retried.
+SEED-0030,Unifocus,5.2,Included under its current name,CO-0039,PR-0096,PARTIALLY VERIFIED,SRC-000157,Site spelling is Unifocus.
+SEED-0031,Transcendent,5.2,Related brand or subsidiary,CO-0032,PR-0089,PARTIALLY VERIFIED,SRC-000150,Named on the Alice page; dedicated page not examined.
+SEED-0032,HotSOS,5.2,Related brand or subsidiary,CO-0097,PR-0200,PARTIALLY VERIFIED,SRC-000243,Examined page presents Amadeus HotSOS. Not counted as a separate company.
+SEED-0033,MaintainX,5.2,Discovered and included,CO-0040,PR-0097,PARTIALLY VERIFIED,SRC-000158,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0034,UpKeep,5.2,Discovered and included,CO-0041,PR-0098,VERIFIED,SRC-000159,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0035,Limble CMMS,5.2,Discovered and included,CO-0042,PR-0100,PARTIALLY VERIFIED,SRC-000160,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0036,SafetyCulture,5.2,Rebranded product,CO-0043,PR-0101,PARTIALLY VERIFIED,SRC-000161,Examined site presents Mitti by SafetyCulture.
+SEED-0037,UKG,5.3,Discovered and included,CO-0044,PR-0102,VERIFIED,SRC-000162,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0038,ADP,5.3,Discovered and included,CO-0065,PR-0128,VERIFIED,SRC-000183,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0039,Workday,5.3,Discovered and included,CO-0064,PR-0127,VERIFIED,SRC-000182,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0040,BambooHR,5.3,Discovered and included,CO-0045,PR-0103,VERIFIED,SRC-000163,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0041,Deputy,5.3,Discovered and included,CO-0033,PR-0090,PARTIALLY VERIFIED,SRC-000151,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0042,Connecteam,5.3,Discovered and included,CO-0073,PR-0137,PARTIALLY VERIFIED,SRC-000191,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0043,Homebase,5.3,Not yet verified,,,UNVERIFIED,,Official site timed out. Not retried.
+SEED-0044,When I Work,5.3,Discovered and included,CO-0094,PR-0169,VERIFIED,SRC-000212,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0045,7shifts,5.3,Discovered and included,CO-0034,PR-0091,PARTIALLY VERIFIED,SRC-000152,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0046,Zoho People,5.3,Discovered and included,CO-0072,PR-0136,PARTIALLY VERIFIED,SRC-000190,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0047,Jibble,5.3,Discovered and included,CO-0074,PR-0138,PARTIALLY VERIFIED,SRC-000192,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0048,Time Doctor,5.3,Discovered and included,CO-0110,PR-0203,PARTIALLY VERIFIED,SRC-000246,Official homepage examined.
+SEED-0049,QuickBooks Time,5.3,Related brand or subsidiary,CO-0086,PR-0155,VERIFIED,SRC-000204,Named on the QuickBooks page as included with specified payroll plans.
+SEED-0050,Rippling,5.3,Discovered and included,CO-0093,PR-0168,PARTIALLY VERIFIED,SRC-000211,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0051,Deel,5.3,Discovered and included,CO-0090,PR-0165,PARTIALLY VERIFIED,SRC-000208,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0052,HiBob,5.3,Discovered and included,CO-0091,PR-0166,VERIFIED,SRC-000209,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0053,Darwinbox,5.3,Discovered and included,CO-0092,PR-0167,PARTIALLY VERIFIED,SRC-000210,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0054,Asana,5.4,Discovered and included,CO-0062,PR-0125,VERIFIED,SRC-000180,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0055,Monday.com,5.4,Included under its current name,CO-0063,PR-0126,PARTIALLY VERIFIED,SRC-000181,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0056,ClickUp,5.4,Not yet verified,,,UNVERIFIED,,Official site timed out. Not retried.
+SEED-0057,Jira,5.4,Discovered and included,CO-0078,PR-0143,PARTIALLY VERIFIED,SRC-000196,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0058,Trello,5.4,Related brand or subsidiary,CO-0078,PR-0144,VERIFIED,SRC-000196,"Counted as an Atlassian product, not a separate company."
+SEED-0059,Wrike,5.4,Discovered and included,CO-0081,PR-0147,VERIFIED,SRC-000199,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0060,Smartsheet,5.4,Discovered and included,CO-0079,PR-0145,VERIFIED,SRC-000197,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0061,Microsoft Planner,5.4,Discovered and included,CO-0085,PR-0202,VERIFIED,SRC-000245,Official Planner page examined. Recorded as a Microsoft product.
+SEED-0062,Process Street,5.4,Discovered and included,CO-0083,PR-0149,PARTIALLY VERIFIED,SRC-000201,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0063,Notion,5.4,Discovered and included,CO-0080,PR-0146,VERIFIED,SRC-000198,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0064,Basecamp,5.4,Discovered and included,CO-0082,PR-0148,VERIFIED,SRC-000200,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0065,IDeaS,5.5,Discovered and included,CO-0035,PR-0092,PARTIALLY VERIFIED,SRC-000153,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0066,Duetto,5.5,Discovered and included,CO-0047,PR-0105,VERIFIED,SRC-000165,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0067,SiteMinder,5.5,Discovered and included,CO-0018,PR-0052,VERIFIED,SRC-000136,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0068,Lighthouse,5.5,Included under its current name,CO-0016,PR-0050,VERIFIED,SRC-000134,Former name OTA Insight.
+SEED-0069,RoomPriceGenie,5.5,Discovered and included,CO-0048,PR-0109,VERIFIED,SRC-000166,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0070,RateGain,5.5,Discovered and included,CO-0049,PR-0110,PARTIALLY VERIFIED,SRC-000167,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0071,D-EDGE,5.5,Discovered and included,CO-0050,PR-0111,PARTIALLY VERIFIED,SRC-000168,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0072,STAAH,5.5,Discovered and included,CO-0051,PR-0112,VERIFIED,SRC-000169,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0073,Atomize,5.5,Related brand or subsidiary,CO-0002,PR-0012,PARTIALLY VERIFIED,SRC-000120,Not counted as an independent company.
+SEED-0074,RevControl,5.5,Discovered and included,CO-0111,PR-0204,VERIFIED,SRC-000247 SRC-000248,Official company and product pages examined.
+SEED-0075,SynXis,5.5,Included under its current name,CO-0115,PR-0208,PARTIALLY VERIFIED,SRC-000252,Examined page presents SynXis as an Aven Hospitality product. Not recorded as an Amadeus product.
+SEED-0076,TravelClick,5.5,Related brand or subsidiary,CO-0097,PR-0175,PARTIALLY VERIFIED,SRC-000215,Amadeus page title includes TravelClick; product names not fully examined.
+SEED-0077,SAP,5.6,Discovered and included,CO-0084,PR-0150,VERIFIED,SRC-000202,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0078,Oracle NetSuite,5.6,Related brand or subsidiary,CO-0001,PR-0010,VERIFIED,SRC-000119,Not counted as a separate company.
+SEED-0079,Microsoft Dynamics 365,5.6,Discovered and included,CO-0085,PR-0152,PARTIALLY VERIFIED,SRC-000203,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0080,Odoo,5.6,Discovered and included,CO-0075,PR-0139,PARTIALLY VERIFIED,SRC-000193,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0081,ERPNext,5.6,Discovered and included,CO-0112,PR-0205,VERIFIED,SRC-000249,Official page names ERPNext and Frappe as owner and maintainer.
+SEED-0082,Sage Intacct,5.6,Discovered and included,CO-0087,PR-0156,VERIFIED,SRC-000205,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0083,QuickBooks,5.6,Discovered and included,CO-0086,PR-0154,VERIFIED,SRC-000204,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0084,Xero,5.6,Discovered and included,CO-0066,PR-0129,VERIFIED,SRC-000184,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0085,BirchStreet Systems,5.6,Not yet verified,,,UNVERIFIED,,Official site timed out. Not retried.
+SEED-0086,MarketMan,5.6,Discovered and included,CO-0113,PR-0206,VERIFIED,SRC-000250,Official homepage examined.
+SEED-0087,Fourth,5.6,Discovered and included,CO-0067,PR-0130,VERIFIED,SRC-000185,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0088,Restaurant365,5.6,Discovered and included,CO-0076,PR-0140,PARTIALLY VERIFIED,SRC-000194,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0089,Revinate,5.7,Discovered and included,CO-0052,PR-0115,PARTIALLY VERIFIED,SRC-000170,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0090,Cendyn,5.7,Discovered and included,CO-0053,PR-0116,PARTIALLY VERIFIED,SRC-000171,Product inventory incomplete.
+SEED-0091,Canary Technologies,5.7,Discovered and included,CO-0054,PR-0117,PARTIALLY VERIFIED,SRC-000172,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0092,HiJiffy,5.7,Discovered and included,CO-0071,PR-0135,PARTIALLY VERIFIED,SRC-000189,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0093,Duve,5.7,Discovered and included,CO-0069,PR-0133,PARTIALLY VERIFIED,SRC-000187,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0094,Akia,5.7,Discovered and included,CO-0070,PR-0134,PARTIALLY VERIFIED,SRC-000188,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0095,TrustYou,5.7,Discovered and included,CO-0068,PR-0132,VERIFIED,SRC-000186,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0096,ReviewPro,5.7,Included under its current name,CO-0023,PR-0066,PARTIALLY VERIFIED,SRC-000141,Recorded as a Shiji product. Ownership remains a lead.
+SEED-0097,Medallia,5.7,Discovered and included,CO-0114,PR-0207,VERIFIED,SRC-000251,Official homepage examined.
+SEED-0098,Salesforce,5.7,Discovered and included,CO-0089,PR-0163,VERIFIED,SRC-000207,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0099,HubSpot,5.7,Discovered and included,CO-0088,PR-0159,VERIFIED,SRC-000206,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0100,Oracle MICROS,5.8,Not yet verified,CO-0001,PR-0009,PARTIALLY VERIFIED,SRC-000119,Examined Oracle pages name Simphony. The MICROS name was not stated in the examined page text.
+SEED-0101,Toast,5.8,Discovered and included,CO-0055,PR-0118,VERIFIED,SRC-000173,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0102,Lightspeed,5.8,Discovered and included,CO-0056,PR-0119,PARTIALLY VERIFIED,SRC-000174,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0103,Square,5.8,Related brand or subsidiary,CO-0057,PR-0120,VERIFIED,SRC-000175,"Square recorded under Block, Inc."
+SEED-0104,TouchBistro,5.8,Discovered and included,CO-0077,PR-0142,PARTIALLY VERIFIED,SRC-000195,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0105,SevenRooms,5.8,Discovered and included,CO-0058,PR-0121,PARTIALLY VERIFIED,SRC-000176,Page says SevenRooms is a DoorDash company. Ownership not reconciled.
+SEED-0106,OpenTable,5.8,Discovered and included,CO-0059,PR-0122,VERIFIED,SRC-000177,Page says OpenTable is part of Booking Holdings. Ownership not reconciled.
+SEED-0107,Tripleseat,5.8,Discovered and included,CO-0060,PR-0123,PARTIALLY VERIFIED,SRC-000178,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0108,Event Temple,5.8,Discovered and included,CO-0061,PR-0124,PARTIALLY VERIFIED,SRC-000179,Disposition based on examined official pages or a recorded retrieval limitation.
+SEED-0109,Amadeus Delphi,5.8,Discovered and included,CO-0097,PR-0201,PARTIALLY VERIFIED,SRC-000244,Official Delphi page examined.
+SEED-0110,Book4Time,5.8,Related brand or subsidiary,CO-0004,PR-0017,VERIFIED,SRC-000122,Named on the Agilysys page. Not counted as a separate company.

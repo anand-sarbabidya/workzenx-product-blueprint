@@ -156,4 +156,4 @@ FIXTURE TESTS PASSED
 
 Both commands exited 0.
 
-An earlier immediate-validation run failed because claims `CLM-000038` through `CLM-000047` stored regional requirement identifiers in `requirement_id`, which the validator resolves against `functional_requirements.csv`. Those identifiers were moved to the claim notes. No functional-requirement rows were created. The rerun passed.
+An earlier immediate-validation run failed because claims `CLM-000038` through `CLM-000047` stored regional requirement identifiers in `requirement_id`, which the validator resolves against `functional_requirements.csv`. Those identifiers were first moved to the claim notes. The sponsor later required a structured relationship. The permanent correction is `data/claim_regional_requirements.csv`. No functional-requirement rows were created. Batch B-1.4 research was not reopened.
