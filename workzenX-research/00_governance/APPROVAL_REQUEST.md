@@ -1,8 +1,12 @@
 # Approval request
 
-Phase 0 is ready for review. Phase 1 will not start until this request is explicitly approved.
+Phase 0 remains pending approval. Phase 1 is not authorized.
 
-Please approve or amend each decision.
+Sponsor clarifications were received after the initial Phase 0 package. Proposed amendments are in [phase0_review/PROPOSED_AMENDMENTS.md](phase0_review/PROPOSED_AMENDMENTS.md). DEC-001 through DEC-014 below are still the original Proposed decisions and have not been rewritten in place.
+
+Do not treat this file as approval of the proposed amendments until the sponsor explicitly accepts them.
+
+Please approve, amend, or defer each decision.
 
 ## Decisions
 

@@ -26,6 +26,7 @@ Canonical map of the workzenX research workspace. Update this file when a new ca
 | [00_governance/APPROVAL_REQUEST.md](00_governance/APPROVAL_REQUEST.md) | Decisions required before Phase 1 |
 | [00_governance/IDENTIFIER_SCHEME.md](00_governance/IDENTIFIER_SCHEME.md) | Stable identifier rules |
 | [00_governance/BATCH_REGISTER.md](00_governance/BATCH_REGISTER.md) | Batch assignments and non-overlap rules |
+| [00_governance/phase0_review/README.md](00_governance/phase0_review/README.md) | Independent Phase 0 review package, audit, and proposed amendments |
 
 ## Research folders
 

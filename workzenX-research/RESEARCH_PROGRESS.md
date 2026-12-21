@@ -2,7 +2,8 @@
 
 Last updated: 2026-12-21
 Current phase: Phase 0 — Research planning
-Phase gate: Waiting for explicit approval before Phase 1
+Phase gate: Phase 0 remains pending approval. Phase 1 is not authorized.
+Clarification status: Sponsor clarifications received. Consistency audit and proposed amendments prepared. Pending decisions were not rewritten in place.
 
 ## Completed
 
@@ -15,10 +16,14 @@ Phase gate: Waiting for explicit approval before Phase 1
 | Establish methodology, evidence rules, templates, schemas, and completion criteria | Recorded in the methodology, templates, schemas, and [00_governance/COMPLETION_CRITERIA.md](00_governance/COMPLETION_CRITERIA.md) |
 | Propose workspace structure and execution batches | Recorded in [RESEARCH_PLAN.md](RESEARCH_PLAN.md) |
 | Record decisions that need approval | Recorded in [00_governance/APPROVAL_REQUEST.md](00_governance/APPROVAL_REQUEST.md) |
+| Assess sponsor clarifications | Recorded in [00_governance/phase0_review/CLARIFICATION_ASSESSMENT.md](00_governance/phase0_review/CLARIFICATION_ASSESSMENT.md) |
+| Audit Phase 0 consistency against clarifications | Recorded in [00_governance/phase0_review/CONSISTENCY_AUDIT.md](00_governance/phase0_review/CONSISTENCY_AUDIT.md) |
+| Prepare proposed amendments without applying them | Recorded in [00_governance/phase0_review/PROPOSED_AMENDMENTS.md](00_governance/phase0_review/PROPOSED_AMENDMENTS.md) |
+| Prepare independent review archive and manifest | `workzenX_Phase0_Review.zip` and [00_governance/phase0_review/PHASE0_REVIEW_MANIFEST.csv](00_governance/phase0_review/PHASE0_REVIEW_MANIFEST.csv) |
 
 ## Ongoing
 
-None. Phase 0 deliverables are ready for review.
+None. Waiting for sponsor instructions on the proposed amendments.
 
 ## Pending
 
@@ -66,10 +71,23 @@ The eight tool-assessment sources are listed in [data/sources.csv](data/sources.
 
 ## Next task required to resume
 
-Wait for explicit approval of Phase 0, including the decisions in [00_governance/APPROVAL_REQUEST.md](00_governance/APPROVAL_REQUEST.md).
+Wait for sponsor instructions on the clarification review package.
 
-After approval, start Phase 1 Batch 1.1: standards, associations, and industry-structure discovery. Do not start competitor profiling or the module catalog before that approval.
+Do not begin Phase 1.
+Do not begin competitor research.
+Do not create the final module catalog.
+Do not implement software.
+Do not assume DEC-001 through DEC-014 are approved.
+Do not apply proposed amendments until the sponsor names the decisions or documents to change.
 
-Exact restart instruction:
+Exact restart options:
 
-> Phase 0 is approved. Begin Phase 1 Batch 1.1 only. Read MASTER_INDEX.md, RESEARCH_PROGRESS.md, RESEARCH_PLAN.md, and DECISION_LOG.md before starting. Do not restart Phase 0. Do not begin Phase 2 competitor profiles until the Phase 1 landscape batch is recorded.
+> Apply the proposed amendments to DEC-004, DEC-006, and DEC-013. Add DEC-015 through DEC-019. Update the affected Phase 0 documents. Do not start Phase 1. Regenerate the review ZIP.
+
+or:
+
+> Phase 0 remains pending. Provide revised amendment text before any document changes.
+
+or, only after amendments and Phase 0 are explicitly approved:
+
+> Phase 0 is approved as amended. Begin Phase 1 Batch 1.1 only.

@@ -1,0 +1,94 @@
+relative_file_path,file_size_bytes,file_purpose,current_status,proposed_for_amendment
+workzenX-research/00_governance/APPROVAL_REQUEST.md,3014,Phase 0 governance or decision document,Pending approval; original text retained,Yes
+workzenX-research/00_governance/BATCH_REGISTER.md,2061,Phase 0 governance or decision document,Phase 0 planning artifact,Yes
+workzenX-research/00_governance/CLASSIFICATION_RISKS.md,4624,Phase 0 governance or decision document,Phase 0 planning artifact,Yes
+workzenX-research/00_governance/COMPLETION_CRITERIA.md,3740,Phase 0 governance or decision document,Phase 0 planning artifact,Yes
+workzenX-research/00_governance/DECISION_LOG.md,2738,Phase 0 governance or decision document,Pending approval; original text retained,Yes
+workzenX-research/00_governance/EFFORT_AND_LIMITATIONS.md,1689,Phase 0 governance or decision document,Phase 0 planning artifact,No
+workzenX-research/00_governance/IDENTIFIER_SCHEME.md,1707,Phase 0 governance or decision document,Phase 0 planning artifact,No
+workzenX-research/00_governance/MANDATE_ANALYSIS.md,5220,Phase 0 governance or decision document,Phase 0 planning artifact,Yes
+workzenX-research/00_governance/MISSING_DIMENSIONS.md,4233,Phase 0 governance or decision document,Phase 0 planning artifact,Yes
+workzenX-research/00_governance/TOOL_CAPABILITY_ASSESSMENT.md,4399,Phase 0 governance or decision document,Phase 0 planning artifact,Yes
+workzenX-research/00_governance/phase0_review/AFFECTED_DOCUMENTS.md,4236,Phase 0 clarification review artifact,Review package; amendments not applied,No
+workzenX-research/00_governance/phase0_review/CLARIFICATION_ASSESSMENT.md,3176,Phase 0 clarification review artifact,Review package; amendments not applied,No
+workzenX-research/00_governance/phase0_review/CONSISTENCY_AUDIT.md,6757,Phase 0 clarification review artifact,Review package; amendments not applied,No
+workzenX-research/00_governance/phase0_review/PHASE0_REVIEW_MANIFEST.csv,11284,Review archive file manifest,Review package; amendments not applied,No
+workzenX-research/00_governance/phase0_review/PROPOSED_AMENDMENTS.md,5695,Phase 0 clarification review artifact,Review package; amendments not applied,No
+workzenX-research/00_governance/phase0_review/PROPOSED_CLASSIFICATION_HIERARCHY.md,3353,Phase 0 clarification review artifact,Review package; amendments not applied,No
+workzenX-research/00_governance/phase0_review/PROPOSED_INCLUSION_CRITERIA.md,3874,Phase 0 clarification review artifact,Review package; amendments not applied,No
+workzenX-research/00_governance/phase0_review/PROPOSED_SATURATION_METHODOLOGY.md,3172,Phase 0 clarification review artifact,Review package; amendments not applied,No
+workzenX-research/00_governance/phase0_review/PROPOSED_SOURCE_ALTERNATIVES.md,3342,Phase 0 clarification review artifact,Review package; amendments not applied,No
+workzenX-research/00_governance/phase0_review/README.md,1957,Phase 0 clarification review artifact,Review package; amendments not applied,No
+workzenX-research/00_governance/phase0_review/REMAINING_QUESTIONS.md,2283,Phase 0 clarification review artifact,Review package; amendments not applied,No
+workzenX-research/00_governance/phase0_review/REVIEW_ARCHIVE_NOTES.md,1747,Phase 0 clarification review artifact,Review package; amendments not applied,No
+workzenX-research/01_industry_research/README.md,174,Directory README placeholder,Placeholder; research not started,No
+workzenX-research/02_competitor_research/README.md,148,Directory README placeholder,Placeholder; research not started,No
+workzenX-research/02_competitor_research/companies/README.md,139,Directory README placeholder,Placeholder; research not started,No
+workzenX-research/02_competitor_research/comparisons/README.md,172,Directory README placeholder,Placeholder; research not started,No
+workzenX-research/02_competitor_research/products/README.md,138,Directory README placeholder,Placeholder; research not started,No
+workzenX-research/03_product_taxonomy/README.md,141,Directory README placeholder,Placeholder; research not started,No
+workzenX-research/04_module_specifications/README.md,122,Directory README placeholder,Placeholder; research not started,No
+workzenX-research/05_workflows/README.md,94,Directory README placeholder,Placeholder; research not started,No
+workzenX-research/05_workflows/cross_module_workflows/README.md,123,Directory README placeholder,Placeholder; research not started,No
+workzenX-research/05_workflows/module_workflows/README.md,111,Directory README placeholder,Placeholder; research not started,No
+workzenX-research/05_workflows/submodule_workflows/README.md,117,Directory README placeholder,Placeholder; research not started,No
+workzenX-research/06_use_cases/README.md,91,Directory README placeholder,Placeholder; research not started,No
+workzenX-research/07_business_rules/README.md,94,Directory README placeholder,Placeholder; research not started,No
+workzenX-research/08_roles_and_permissions/README.md,132,Directory README placeholder,Placeholder; research not started,No
+workzenX-research/09_data_and_integrations/README.md,140,Directory README placeholder,Placeholder; research not started,No
+workzenX-research/10_shared_platform/README.md,149,Directory README placeholder,Placeholder; research not started,No
+workzenX-research/11_enterprise_requirements/README.md,131,Directory README placeholder,Placeholder; research not started,No
+workzenX-research/12_market_gap_analysis/README.md,128,Directory README placeholder,Placeholder; research not started,No
+workzenX-research/13_product_packaging/README.md,135,Directory README placeholder,Placeholder; research not started,No
+workzenX-research/14_product_roadmap/README.md,116,Directory README placeholder,Placeholder; research not started,No
+workzenX-research/15_source_registry/README.md,451,Source registry note,Tool-assessment sources only,No
+workzenX-research/15_source_registry/tool-assessment-sources.md,2270,Source registry note,Tool-assessment sources only,No
+workzenX-research/16_validation_and_audits/PHASE0_VALIDATION.md,926,Validation script or report,Phase 0 validation artifact,No
+workzenX-research/16_validation_and_audits/README.md,513,Validation script or report,Phase 0 validation artifact,No
+workzenX-research/16_validation_and_audits/validate_workspace.py,4194,Validation script or report,Phase 0 validation artifact,Yes
+workzenX-research/17_standards_and_regulations/README.md,128,Directory README placeholder,Placeholder; research not started,No
+workzenX-research/18_regional_requirements/README.md,139,Directory README placeholder,Placeholder; research not started,No
+workzenX-research/19_interface_patterns/README.md,126,Directory README placeholder,Placeholder; research not started,No
+workzenX-research/CHANGELOG.md,1251,Phase 0 control document,Phase 0 planning artifact,Yes
+workzenX-research/GLOSSARY.md,2721,Phase 0 control document,Phase 0 planning artifact,Yes
+workzenX-research/MASTER_INDEX.md,6160,Phase 0 control document,Phase 0 planning artifact,Yes
+workzenX-research/README.md,2517,Phase 0 control document,Phase 0 planning artifact,No
+workzenX-research/RESEARCH_METHODOLOGY.md,8360,Phase 0 control document,Pending approval; original text retained,Yes
+workzenX-research/RESEARCH_PLAN.md,8477,Phase 0 control document,Pending approval; original text retained,Yes
+workzenX-research/RESEARCH_PROGRESS.md,4950,Phase 0 control document,Phase 0 planning artifact,Yes
+workzenX-research/data/README.md,152,Structured research dataset,Phase 0 planning artifact,No
+workzenX-research/data/batches.csv,740,Structured research dataset,Headers plus Phase 0 control rows,No
+workzenX-research/data/business_rules.csv,69,Structured research dataset,Headers only; no research rows,No
+workzenX-research/data/companies.csv,153,Structured research dataset,Headers only; no research rows,No
+workzenX-research/data/competitor_feature_matrix.csv,75,Structured research dataset,Headers only; no research rows,No
+workzenX-research/data/data_ownership.csv,91,Structured research dataset,Headers only; no research rows,No
+workzenX-research/data/decisions.csv,1538,Structured research dataset,Headers plus Phase 0 control rows,Yes
+workzenX-research/data/domains.csv,47,Structured research dataset,Headers only; no research rows,No
+workzenX-research/data/features.csv,91,Structured research dataset,Headers only; no research rows,No
+workzenX-research/data/functional_requirements.csv,118,Structured research dataset,Headers only; no research rows,No
+workzenX-research/data/module_dependencies.csv,90,Structured research dataset,Headers only; no research rows,No
+workzenX-research/data/modules.csv,111,Structured research dataset,Headers only; no research rows,No
+workzenX-research/data/nonfunctional_requirements.csv,100,Structured research dataset,Headers only; no research rows,No
+workzenX-research/data/products.csv,143,Structured research dataset,Headers only; no research rows,No
+workzenX-research/data/requirements_traceability.csv,130,Structured research dataset,Headers only; no research rows,No
+workzenX-research/data/research_gaps.csv,749,Structured research dataset,Headers plus Phase 0 control rows,No
+workzenX-research/data/roles_permissions.csv,97,Structured research dataset,Headers only; no research rows,No
+workzenX-research/data/saturation_log.csv,90,Structured research dataset,Headers only; no research rows,Yes
+workzenX-research/data/sources.csv,2640,Structured research dataset,Headers plus Phase 0 control rows,No
+workzenX-research/data/submodules.csv,92,Structured research dataset,Headers only; no research rows,No
+workzenX-research/data/use_cases.csv,103,Structured research dataset,Headers only; no research rows,No
+workzenX-research/data/workflows.csv,96,Structured research dataset,Headers only; no research rows,No
+workzenX-research/reports/README.md,256,Directory README placeholder,Placeholder; research not started,No
+workzenX-research/schemas/README.md,495,Structured dataset schema,Phase 0 template or schema,No
+workzenX-research/schemas/csv_headers.json,3780,Structured dataset schema,Phase 0 template or schema,Yes
+workzenX-research/templates/README.md,930,Documentation template,Phase 0 template or schema,No
+workzenX-research/templates/business_rule.md,363,Documentation template,Phase 0 template or schema,No
+workzenX-research/templates/company_profile.md,813,Documentation template,Phase 0 template or schema,Yes
+workzenX-research/templates/module_specification.md,2884,Documentation template,Phase 0 template or schema,Yes
+workzenX-research/templates/product_profile.md,1137,Documentation template,Phase 0 template or schema,Yes
+workzenX-research/templates/research_gap.md,249,Documentation template,Phase 0 template or schema,No
+workzenX-research/templates/source_record.md,418,Documentation template,Phase 0 template or schema,No
+workzenX-research/templates/standalone_assessment.md,923,Documentation template,Phase 0 template or schema,Yes
+workzenX-research/templates/submodule_specification.md,748,Documentation template,Phase 0 template or schema,Yes
+workzenX-research/templates/use_case.md,620,Documentation template,Phase 0 template or schema,Yes
+workzenX-research/templates/workflow.md,1607,Documentation template,Phase 0 template or schema,Yes

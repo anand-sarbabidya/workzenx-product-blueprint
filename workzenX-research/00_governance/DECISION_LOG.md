@@ -1,5 +1,9 @@
 # Decision log
 
+Phase 0 remains pending. DEC-001 through DEC-014 below are unchanged Proposed decisions.
+
+Clarification-driven amendment proposals are recorded in [phase0_review/PROPOSED_AMENDMENTS.md](phase0_review/PROPOSED_AMENDMENTS.md). Those proposals have not been applied to this log.
+
 | ID | Decision | Status | Date |
 | --- | --- | --- | --- |
 | DEC-001 | Adopt the expanded workspace structure, including governance, templates, schemas, standards, regional requirements, and interface patterns. | Proposed | 2026-12-21 |

@@ -7,19 +7,21 @@ Canonical knowledge base for the workzenX hospitality software research initiati
 | Item | Status |
 | --- | --- |
 | Phase | Phase 0 — Research planning |
-| Phase 0 documents | Ready for review |
-| Phase 1 | Not started. Waiting for explicit approval |
+| Phase 0 documents | Pending approval |
+| Clarification review | Prepared. Amendments proposed, not applied |
+| Phase 1 | Not started. Not authorized |
 | Competitor profiles | Not started |
 | Module catalog | Not started |
 | Application implementation | Out of scope for this initiative stage |
 
 Read these first:
 
-1. [RESEARCH_PLAN.md](RESEARCH_PLAN.md) — plan presented for approval
-2. [00_governance/APPROVAL_REQUEST.md](00_governance/APPROVAL_REQUEST.md) — decisions that need a yes or no
-3. [RESEARCH_PROGRESS.md](RESEARCH_PROGRESS.md) — what is done and what resumes next
-4. [MASTER_INDEX.md](MASTER_INDEX.md) — map of the workspace
-5. [RESEARCH_METHODOLOGY.md](RESEARCH_METHODOLOGY.md) — evidence, classification, and completion rules
+1. [00_governance/phase0_review/README.md](00_governance/phase0_review/README.md) — clarification audit and proposed amendments
+2. [RESEARCH_PLAN.md](RESEARCH_PLAN.md) — original Phase 0 plan
+3. [00_governance/APPROVAL_REQUEST.md](00_governance/APPROVAL_REQUEST.md) — original pending decisions
+4. [RESEARCH_PROGRESS.md](RESEARCH_PROGRESS.md) — what is done and what resumes next
+5. [MASTER_INDEX.md](MASTER_INDEX.md) — map of the workspace
+6. [RESEARCH_METHODOLOGY.md](RESEARCH_METHODOLOGY.md) — evidence, classification, and completion rules
 
 ## What this workspace is for
 
