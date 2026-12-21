@@ -35,7 +35,7 @@ MITEM-0033,final_deliverable,25.33,Consolidated workzenX Product Blueprint,8,lat
 MITEM-0101,mandatory_requirement,1,Multidisciplinary research team roles and serious commercial research intent,0,B-0.1,ORIGINAL + APPROVED mandates,Phase 0 complete,Complete,None
 MITEM-0102,mandatory_requirement,2,Modular independently marketable ecosystem principle,0-7,B-0.5,classification + module specs,Standalone viability criteria,Incomplete,Clarified hospitality-first not exclusive
 MITEM-0103,mandatory_requirement,3,Answer the 17 research questions,1-7,B-1.1+,reports and specs,Phase completion criteria,Incomplete,None
-MITEM-0104,mandatory_requirement,4,Global industry and property-type coverage,1,B-1.3 B-1.4,01_industry_research + regional packs,Regional coverage dimension,Incomplete,Pattern-pack method approved
+MITEM-0104,mandatory_requirement,4,Global industry and property-type coverage,1,B-1.3 B-1.4,01_industry_research + regional packs,Regional coverage dimension,Incomplete,B-1.3 recorded provisional property types and segments; regional packs remain for B-1.4; coverage not exhaustive
 MITEM-0105,mandatory_requirement,5,Competitor research across software categories with ownership reconciliation,2,B-2.x,02_competitor_research,Depth and breadth dimensions,Incomplete,Discovered-capability layer added
 MITEM-0106,mandatory_requirement,5,Minimum planning targets 100 companies 150 products 20 categories,1-2,B-1.5 B-2.x,companies/products/categories,Minima not stopping criteria,Incomplete,DEC-003/016
 MITEM-0107,mandatory_requirement,6,Evidence standards and source registry,0-8,all,sources + claims,Evidence quality dimension,Incomplete,Claims separated from sources

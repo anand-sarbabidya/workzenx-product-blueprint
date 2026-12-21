@@ -1,6 +1,10 @@
 coverage_row_id,dimension,metric_name,current_value,target_or_rule,status,notes
-COV-0001,software_categories,categories_recorded,55,planning target >=20; not a stopping condition,met_planning_target_continue_discovery,55 distinct categories after synonym control
+COV-0001,software_categories,categories_recorded,55,planning target >=20; not a stopping condition,met_planning_target_continue_discovery,"55 categories recorded in B-1.2; B-1.3 added CAT-056, see COV-0008"
 COV-0002,software_categories,hospitality_specific_or_hybrid,41,cover seed hospitality families,strong,counted from hospitality_specific + hybrid
 COV-0003,software_categories,horizontal_categories,14,include horizontal for standalone-capable products,present,
 COV-0004,discovery_passes,independent_passes_completed,4,multiple source-type passes,recorded,PASS-0001 to PASS-0004
 COV-0005,evidence,research_sources_for_categories,SRC-000030 to SRC-000044 plus retained B-1.1 standards sources,traceable sources required,met_for_batch,
+COV-0006,customer_segments,segments_recorded,44,cover mandate segments plus material discoveries; not exhaustive,mandate_segments_recorded,SEG-001 to SEG-044
+COV-0007,operating_models,operating_models_recorded,37,cover authorized operating-model dimensions,authorized_dimensions_recorded,OPM-001 to OPM-037; several remain partially verified or unverified
+COV-0008,software_categories,categories_recorded,56,preserve existing IDs; add only evidenced categories,updated,CAT-056 added for casino and gaming hospitality integration
+COV-0009,relevance_matrix,relevance_rows,4536,map segments and operating models to categories,recorded,Many cells remain Insufficient evidence by rule

@@ -89,6 +89,19 @@ ID_PATTERNS = {
     "coverage_dimensions.csv": ("coverage_row_id", re.compile(r"^COV-\d{4}$")),
     "mandate_coverage.csv": ("mandate_item_id", re.compile(r"^MITEM-\d{4}$")),
     "deliverables.csv": ("deliverable_id", re.compile(r"^DEL-\d{2}$")),
+    "customer_segments.csv": ("segment_id", re.compile(r"^SEG-\d{3}$")),
+    "operating_models.csv": ("operating_model_id", re.compile(r"^OPM-\d{3}$")),
+    "segment_category_relevance.csv": ("relevance_id", re.compile(r"^REL-\d{6}$")),
+    "operating_model_comparisons.csv": ("comparison_id", re.compile(r"^OMC-\d{4}$")),
+}
+
+RELEVANCE_CLASSES = {
+    "Essential",
+    "Commonly required",
+    "Specialized",
+    "Optional",
+    "Not applicable",
+    "Insufficient evidence",
 }
 
 COMPOSITE_UNIQUENESS = {
@@ -97,11 +110,21 @@ COMPOSITE_UNIQUENESS = {
     "commercial_package_memberships.csv": ("offering_id", "member_type", "member_id"),
     "product_capability_mappings.csv": ("product_id", "discovered_capability_id", "feature_id"),
     "competitor_feature_matrix.csv": ("product_id", "discovered_capability_id", "feature_id"),
+    "segment_category_relevance.csv": ("entity_type", "entity_id", "category_id"),
 }
 
 FOREIGN_KEYS = {
     "software_categories.csv": [
         ("parent_category_id", "software_categories.csv", "category_id", False),
+    ],
+    "customer_segments.csv": [
+        ("parent_segment_id", "customer_segments.csv", "segment_id", False),
+    ],
+    "segment_category_relevance.csv": [
+        ("category_id", "software_categories.csv", "category_id", True),
+    ],
+    "operating_model_comparisons.csv": [
+        ("operating_model_id", "operating_models.csv", "operating_model_id", True),
     ],
     "products.csv": [("company_id", "companies.csv", "company_id", True)],
     "submodules.csv": [("module_id", "modules.csv", "module_id", True)],
@@ -273,6 +296,24 @@ class Validator:
                 if value and value not in VERIFICATION_STATUSES:
                     self.fail(f"{name}:{index} unsupported verification_status {value}")
 
+    def check_relevance_entities(self) -> None:
+        segment_ids = self.index("customer_segments.csv", "segment_id")
+        model_ids = self.index("operating_models.csv", "operating_model_id")
+        for index, row in enumerate(self.tables.get("segment_category_relevance.csv", []), start=2):
+            entity_type = row.get("entity_type", "")
+            entity_id = row.get("entity_id", "")
+            relevance = row.get("relevance_class", "")
+            if relevance and relevance not in RELEVANCE_CLASSES:
+                self.fail(f"segment_category_relevance.csv:{index} unsupported relevance_class {relevance}")
+            if entity_type == "customer_segment":
+                if entity_id not in segment_ids:
+                    self.fail(f"segment_category_relevance.csv:{index} unknown segment {entity_id}")
+            elif entity_type == "operating_model":
+                if entity_id not in model_ids:
+                    self.fail(f"segment_category_relevance.csv:{index} unknown operating model {entity_id}")
+            elif entity_type or entity_id:
+                self.fail(f"segment_category_relevance.csv:{index} unsupported entity_type {entity_type}")
+
     def check_comparison_classes(self) -> None:
         for name in ("competitor_feature_matrix.csv", "product_capability_mappings.csv"):
             class_field = "classification" if name == "competitor_feature_matrix.csv" else "availability_classification"
@@ -314,6 +355,10 @@ class Validator:
             "standards_requirements.csv",
             "regional_requirements.csv",
             "software_categories.csv",
+            "customer_segments.csv",
+            "operating_models.csv",
+            "segment_category_relevance.csv",
+            "operating_model_comparisons.csv",
         )
         for name in research_tables:
             for index, row in enumerate(self.tables.get(name, []), start=2):
@@ -438,6 +483,7 @@ class Validator:
         self.check_primary_ids()
         self.check_composite_uniqueness()
         self.check_verification_statuses()
+        self.check_relevance_entities()
         self.check_comparison_classes()
         self.check_source_refs()
         self.check_foreign_keys()

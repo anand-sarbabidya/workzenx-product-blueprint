@@ -2,6 +2,16 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-21 — Phase 1 Batch B-1.3 customer segments and operating models
+
+- Recorded sponsor acceptance of B-1.2; retained open gaps and provisional status of the 55 accepted categories.
+- Executed authorized Batch B-1.3 only.
+- Added customer-segment, operating-model, relevance, and operating-model comparison datasets and B-1.3 research reports.
+- Added research sources for segment and operating-model evidence, claims CLM-000027–CLM-000037, and category CAT-056 without changing earlier category identifiers.
+- Added gaps GAP-0009–GAP-0014 and kept GAP-0001–GAP-0008 open.
+- Did not start B-1.4, taxonomy finalization, or implementation.
+- Ran immediate validation and synthetic fixture tests.
+
 ## 2026-12-21 — Phase 1 Batch B-1.2 software category discovery
 
 - Recorded sponsor acceptance of B-1.1; retained GAP-0001–GAP-0006 as open and assigned to future batches.

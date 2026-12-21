@@ -1,6 +1,6 @@
 # Identifier scheme
 
-Status: Approved under DEC-011 and DEC-029
+Status: Approved under DEC-011 and DEC-029; B-1.3 identifiers added for newly required datasets
 Date: 2026-12-21
 
 Identifiers are permanent. A retired item keeps its identifier and is marked retired. Identifiers are not reused.
@@ -49,6 +49,10 @@ Identifiers are permanent. A retired item keeps its identifier and is marked ret
 | Interface pattern | `IFP-001` | `IFP-001` |
 | Regional pack | `REG-001` | `REG-001` |
 | Saturation pass | `PASS-0001` | `PASS-0001` |
+| Customer segment | `SEG-001` | `SEG-001` |
+| Operating model | `OPM-001` | `OPM-001` |
+| Segment or model to category relevance | `REL-000001` | `REL-000001` |
+| Operating model comparison | `OMC-0001` | `OMC-0001` |
 
 ## Rules
 
