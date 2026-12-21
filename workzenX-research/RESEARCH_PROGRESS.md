@@ -1,8 +1,8 @@
 # Research progress
 
 Last updated: 2026-12-21
-Current phase: Phase 1 Batch B-1.7 complete; ready for independent Phase 1 review
-Phase gate: Phase 0 closed. B-1.1 through B-1.5 accepted by sponsor with open gaps retained. B-1.6 accepted with documented limitations. B-1.7 executed. Phase 1 is not sponsor-approved. Phase 2 is not authorized.
+Current phase: Phase 1 Complete with sponsor-accepted limitations; Batch B-2.P1 complete pending sponsor review
+Phase gate: Phase 0 closed. Phase 1 discovery is Complete with sponsor-accepted limitations. This does not establish saturation, ownership verification, or compliance. The four-product B-2.P1 pilot is complete and awaits sponsor review. Large-scale Phase 2 is not authorized.
 Clarification status: Amendments approved and applied; Phase 0 not reopened
 
 ## Completed
@@ -17,18 +17,21 @@ Clarification status: Amendments approved and applied; Phase 0 not reopened
 | Phase 1 Batch B-1.4 regional requirement patterns | Accepted by sponsor subject to traceability correction; representative coverage only |
 | Phase 1 Batch B-1.5 company and product discovery | Accepted by sponsor as provisional discovery; 125 company records are not a verified independent competitor count |
 | Phase 1 Batch B-1.6 ownership and rebrand reconciliation | Accepted with documented limitations; unresolved ownership retained |
-| Phase 1 Batch B-1.7 landscape consolidation and residual discovery | Complete for independent review; Phase 1 not sponsor-approved |
+| Phase 1 Batch B-1.7 landscape consolidation and residual discovery | Complete |
+| Phase 1 preflight corrections | Complete |
+| Phase 1 discovery closure | Complete with sponsor-accepted limitations |
+| Phase 2 Batch B-2.P1 representative product research pilot | Complete, pending sponsor review |
 
 ## Ongoing
 
-None. Phase 1 is ready for independent review. Waiting for that review and further sponsor authorization.
+Waiting for sponsor review of the B-2.P1 pilot. No further Phase 2 batch is authorized.
 
 ## Pending
 
 | Task | Blocked by |
 | --- | --- |
-| Independent Phase 1 review and sponsor decision | Independent audit and explicit approval |
-| Phase 2 competitor research | Explicit authorization; not started |
+| Large-scale Phase 2 competitor profiling | Not authorized |
+| Taxonomy, specifications, and implementation | Later-phase authorization |
 
 ## Blocked / limited
 
@@ -50,8 +53,8 @@ None. Phase 1 is ready for independent review. Waiting for that review and furth
 | Measure | Count |
 | --- | --- |
 | Discovered companies | 145 |
-| Researched companies | 0 |
-| Verified products | 109 |
+| Researched companies | 4 |
+| Verified products | 110 |
 | Software categories | 56 |
 | Customer segments | 44 |
 | Operating models | 37 |
@@ -65,52 +68,44 @@ None. Phase 1 is ready for independent review. Waiting for that review and furth
 | Identified modules | 0 |
 | Identified submodules | 0 |
 | Identified features | 0 |
-| Discovered capabilities | 0 |
-| Evidence claims | 211 |
+| Discovered capabilities | 42 |
+| Evidence claims | 256 |
 | Documented functional requirements | 0 |
 | Documented workflows | 0 |
 | Documented use cases | 0 |
 | Acceptance criteria | 0 |
 | Documented business rules | 0 |
-| Research sources | 345 |
+| Research sources | 365 |
 | Tool-assessment sources | 8 |
-| Total sources | 353 |
+| Total sources | 373 |
 | Standards requirements rows | 6 |
 | Saturation passes recorded | 16 |
 | Open research gaps | 23 |
 | Approved decisions | 29 |
-| Mandate coverage rows | 36 |
+| Mandate coverage rows | 59 |
 | Final deliverables tracked | 33 |
 
 ## Validation (latest)
 
 ```bash
 python3 16_validation_and_audits/validate_workspace.py --phase immediate
+python3 16_validation_and_audits/validate_workspace.py --phase pre_phase2
 python3 16_validation_and_audits/tests/run_fixture_tests.py
 ```
 
 ```text
 VALIDATION PASSED (immediate)
+VALIDATION PASSED (pre_phase2)
 FIXTURE TESTS PASSED
 ```
 
-```bash
-python3 16_validation_and_audits/validate_workspace.py --phase immediate
-python3 16_validation_and_audits/tests/run_fixture_tests.py
-```
-
-```text
-VALIDATION PASSED (immediate)
-FIXTURE TESTS PASSED
-```
-
-Both commands exited 0 on 2026-12-21 after Batch B-1.7. Details: [reports/PHASE1_FINAL_VALIDATION_REPORT.md](reports/PHASE1_FINAL_VALIDATION_REPORT.md).
+All three commands exited 0 on 2026-12-21 after the B-2.P1 pilot. Details: [reports/B2_P1_VALIDATION_REPORT.md](reports/B2_P1_VALIDATION_REPORT.md).
 
 ## Next task required to resume
 
-Wait for the independent Phase 1 audit and further sponsor authorization.
+Wait for sponsor review of the B-2.P1 pilot.
 
-Do not record Phase 1 sponsor approval before explicit approval.
-Do not begin Phase 2 competitor profiling.
+Do not begin large-scale Phase 2 competitor profiling.
 Do not finalize the workzenX taxonomy.
+Do not assign canonical workzenX feature IDs.
 Do not implement software.

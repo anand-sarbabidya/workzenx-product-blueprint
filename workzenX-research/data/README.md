@@ -4,6 +4,12 @@ Canonical CSV inventory for identifiers and relationships.
 
 Research rows now include Phase 1 sources, claims, categories, segments, operating models, regional requirements, companies, products, and control registers.
 
+Phase 2 assignment and pilot datasets:
+
+- phase2_product_assignments
+- discovered_capabilities
+- product_capability_mappings
+
 B-1.6 reconciliation datasets:
 
 - corporate_groups

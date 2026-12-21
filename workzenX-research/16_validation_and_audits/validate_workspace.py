@@ -141,6 +141,7 @@ ID_PATTERNS = {
     "operating_models.csv": ("operating_model_id", re.compile(r"^OPM-\d{3}$")),
     "segment_category_relevance.csv": ("relevance_id", re.compile(r"^REL-\d{6}$")),
     "operating_model_comparisons.csv": ("comparison_id", re.compile(r"^OMC-\d{4}$")),
+    "phase2_product_assignments.csv": ("assignment_id", re.compile(r"^ASN-\d{6}$")),
 }
 
 RELEVANCE_CLASSES = {
@@ -381,9 +382,7 @@ class Validator:
                         if required:
                             self.fail(f"{name}:{index} missing required FK {column}")
                         continue
-                    # taxonomy/feature FKs may be empty before taxonomy phase
-                    if parent_table in {"domains.csv", "modules.csv", "submodules.csv", "features.csv"} and not parent_ids:
-                        continue
+                    # A provided identifier must resolve even when the target registry is still empty.
                     if value not in parent_ids:
                         self.fail(f"{name}:{index} {column}={value} not found in {parent_table}")
 
@@ -613,6 +612,10 @@ class Validator:
             "ownership_relationships.csv",
             "acquisition_history.csv",
             "product_identity_history.csv",
+            "discovered_capabilities.csv",
+            "product_capability_mappings.csv",
+            "competitor_feature_matrix.csv",
+            "capability_normalization.csv",
         )
         for name in research_tables:
             for index, row in enumerate(self.tables.get(name, []), start=2):
@@ -717,8 +720,14 @@ class Validator:
                     self.fail(f"progress dashboard {label} does not match canonical count {value}")
         batches = {row.get("batch_id", ""): row for row in self.tables.get("batches.csv", [])}
         batch = batches.get("B-1.7", {})
-        if self.is_production and batch.get("status") == "Complete" and "not sponsor-approved" not in batch.get("authorization_status", ""):
-            self.fail("B-1.7 completion must not record Phase 1 sponsor approval")
+        if self.is_production and batch.get("status") == "Complete":
+            authorization = batch.get("authorization_status", "")
+            if "not sponsor-approved" not in authorization and "sponsor-accepted limitations" not in authorization:
+                self.fail("B-1.7 completion must not record Phase 1 sponsor approval")
+        if self.is_production:
+            mandate_rows = self.tables.get("mandate_coverage.csv", [])
+            if f"| Mandate coverage rows | {len(mandate_rows)} |" not in progress:
+                self.fail(f"progress dashboard Mandate coverage rows does not match canonical count {len(mandate_rows)}")
 
     def check_matrix_requires_capability_or_feature(self) -> None:
         for index, row in enumerate(self.tables.get("competitor_feature_matrix.csv", []), start=2):
@@ -843,6 +852,281 @@ class Validator:
             if requirement_id and requirement_id not in regional_ids:
                 self.fail(f"claim_regional_requirements.csv:{index} unknown regional requirement {requirement_id}")
 
+    def check_mandate_coverage_completeness(self) -> None:
+        """Original mandatory mandate records and all 33 final deliverables must remain present."""
+        if not self.is_production:
+            return
+        rows = {row.get("mandate_item_id", ""): row for row in self.tables.get("mandate_coverage.csv", [])}
+        required_deliverables = [f"MITEM-{index:04d}" for index in range(1, 34)]
+        required_requirements = [f"MITEM-{index:04d}" for index in range(101, 127)]
+        for item_id in required_deliverables + required_requirements:
+            row = rows.get(item_id)
+            if not row:
+                self.fail(f"mandate_coverage.csv missing original mandate record {item_id}")
+                continue
+            for field in (
+                "item_type",
+                "original_section",
+                "description",
+                "responsible_phase",
+                "responsible_batch",
+                "canonical_output",
+                "completion_criteria_ref",
+                "current_status",
+            ):
+                if not row.get(field):
+                    self.fail(f"mandate_coverage.csv {item_id} missing {field}")
+        deliverable_ids = self.index("deliverables.csv", "deliverable_id")
+        for index in range(1, 34):
+            deliverable_id = f"DEL-{index:02d}"
+            if deliverable_id not in deliverable_ids:
+                self.fail(f"deliverables.csv missing final deliverable {deliverable_id}")
+        if len(self.tables.get("deliverables.csv", [])) != 33:
+            self.fail("deliverables.csv must contain all 33 final deliverables")
+
+    def check_pre_phase2_competitor_records(self) -> None:
+        """VAL-B2 checks for discovered capabilities, claims, and pre-taxonomy mappings."""
+        companies = {row.get("company_id", ""): row for row in self.tables.get("companies.csv", [])}
+        products = {row.get("product_id", ""): row for row in self.tables.get("products.csv", [])}
+        categories = self.index("software_categories.csv", "category_id")
+        sources = {row.get("source_id", ""): row for row in self.tables.get("sources.csv", [])}
+        relationships = {
+            (row.get("company_id", ""), row.get("product_id", ""))
+            for row in self.tables.get("company_product_relationships.csv", [])
+        }
+        claims = self.tables.get("evidence_claims.csv", [])
+        claims_by_capability: dict[str, list[dict[str, str]]] = defaultdict(list)
+        for claim in claims:
+            capability_id = claim.get("discovered_capability_id", "")
+            if capability_id:
+                claims_by_capability[capability_id].append(claim)
+
+        feature_ids = self.index("features.csv", "feature_id")
+        capability_ids = self.index("discovered_capabilities.csv", "discovered_capability_id")
+        seen_terms: dict[tuple[str, str], str] = {}
+
+        for index, row in enumerate(self.tables.get("discovered_capabilities.csv", []), start=2):
+            capability_id = row.get("discovered_capability_id", "")
+            company_id = row.get("company_id", "")
+            product_id = row.get("product_id", "")
+            category_id = row.get("category_id", "")
+            if not row.get("vendor_term"):
+                self.fail(f"discovered_capabilities.csv:{index} missing vendor terminology")
+            if not row.get("capability_description"):
+                self.fail(f"discovered_capabilities.csv:{index} missing capability description")
+            if company_id and company_id not in companies:
+                self.fail(f"discovered_capabilities.csv:{index} unknown company_id {company_id}")
+            if product_id and product_id not in products:
+                self.fail(f"discovered_capabilities.csv:{index} unknown product_id {product_id}")
+            if category_id and category_id not in categories:
+                self.fail(f"discovered_capabilities.csv:{index} unknown category_id {category_id}")
+            if not category_id:
+                self.fail(f"discovered_capabilities.csv:{index} missing category_id")
+            product = products.get(product_id, {})
+            if product_id and company_id and product.get("company_id") and product.get("company_id") != company_id:
+                self.fail(
+                    f"discovered_capabilities.csv:{index} company_id {company_id} does not match product {product_id}"
+                )
+            if company_id and product_id and (company_id, product_id) not in relationships:
+                self.fail(
+                    f"discovered_capabilities.csv:{index} missing company-product relationship {company_id}/{product_id}"
+                )
+            term_key = (product_id, row.get("vendor_term", "").strip().lower())
+            if term_key[0] and term_key[1]:
+                if term_key in seen_terms:
+                    self.fail(
+                        f"discovered_capabilities.csv:{index} duplicate capability term {row.get('vendor_term')} for {product_id}"
+                    )
+                else:
+                    seen_terms[term_key] = capability_id
+            mapped = split_ids(row.get("mapped_feature_ids", ""))
+            for feature_id in mapped:
+                if feature_id not in feature_ids:
+                    self.fail(
+                        f"discovered_capabilities.csv:{index} mapped_feature_ids {feature_id} not found in features.csv"
+                    )
+            source_ids = split_ids(row.get("source_ids", ""))
+            for source_id in source_ids:
+                if source_id not in sources:
+                    self.fail(f"discovered_capabilities.csv:{index} unknown source_id {source_id}")
+            status = row.get("verification_status", "")
+            if status in {"VERIFIED", "PARTIALLY VERIFIED"}:
+                if not source_ids:
+                    self.fail(f"discovered_capabilities.csv:{index} {status} capability requires source_ids")
+                supporting = claims_by_capability.get(capability_id, [])
+                if not supporting:
+                    self.fail(
+                        f"discovered_capabilities.csv:{index} {status} capability requires a supporting evidence claim"
+                    )
+                precise = False
+                research_support = False
+                tool_only = True
+                for claim in supporting:
+                    claim_sources = split_ids(claim.get("source_ids", ""))
+                    if claim.get("company_id") and claim.get("company_id") != company_id:
+                        self.fail(
+                            f"discovered_capabilities.csv:{index} supporting claim {claim.get('claim_id')} company mismatch"
+                        )
+                    if claim.get("product_id") and claim.get("product_id") != product_id:
+                        self.fail(
+                            f"discovered_capabilities.csv:{index} supporting claim {claim.get('claim_id')} product mismatch"
+                        )
+                    if claim.get("feature_id"):
+                        self.fail(
+                            f"discovered_capabilities.csv:{index} supporting claim {claim.get('claim_id')} assigns a canonical feature ID before taxonomy"
+                        )
+                    overlap = set(claim_sources) & set(source_ids)
+                    purposes = {sources.get(source_id, {}).get("record_purpose", "") for source_id in claim_sources}
+                    if claim_sources and not purposes.issubset({"tool_assessment"}):
+                        tool_only = False
+                    if (
+                        overlap
+                        and claim.get("verification_status") in {"VERIFIED", "PARTIALLY VERIFIED"}
+                        and claim.get("claim_statement")
+                        and any(sources.get(source_id, {}).get("record_purpose") == "research" for source_id in overlap)
+                    ):
+                        precise = True
+                        research_support = True
+                if status == "VERIFIED" and not precise:
+                    self.fail(
+                        f"discovered_capabilities.csv:{index} VERIFIED capability lacks precise supporting evidence"
+                    )
+                if status in {"VERIFIED", "PARTIALLY VERIFIED"} and supporting and tool_only:
+                    self.fail(
+                        f"discovered_capabilities.csv:{index} {status} capability cannot rely only on tool_assessment sources"
+                    )
+                if status in {"VERIFIED", "PARTIALLY VERIFIED"} and supporting and not research_support and not precise:
+                    self.fail(
+                        f"discovered_capabilities.csv:{index} {status} capability source IDs are not tied to a supporting research claim"
+                    )
+
+        for index, row in enumerate(claims, start=2):
+            capability_id = row.get("discovered_capability_id", "")
+            if capability_id and capability_id not in capability_ids:
+                self.fail(f"evidence_claims.csv:{index} unknown discovered_capability_id {capability_id}")
+            if capability_id and row.get("feature_id"):
+                self.fail(
+                    f"evidence_claims.csv:{index} capability claim must not assign canonical feature_id before taxonomy"
+                )
+
+        seen_mappings: set[tuple[str, str]] = set()
+        for index, row in enumerate(self.tables.get("product_capability_mappings.csv", []), start=2):
+            product_id = row.get("product_id", "")
+            capability_id = row.get("discovered_capability_id", "")
+            feature_id = row.get("feature_id", "")
+            classification = row.get("availability_classification", "")
+            if not capability_id and not feature_id:
+                self.fail(f"product_capability_mappings.csv:{index} requires discovered_capability_id or feature_id")
+            if feature_id and feature_id not in feature_ids:
+                self.fail(f"product_capability_mappings.csv:{index} feature_id={feature_id} not found in features.csv")
+            if feature_id and not feature_ids:
+                self.fail(
+                    f"product_capability_mappings.csv:{index} pre-taxonomy mapping cannot reference feature_id {feature_id}"
+                )
+            if capability_id:
+                capability = next(
+                    (
+                        item
+                        for item in self.tables.get("discovered_capabilities.csv", [])
+                        if item.get("discovered_capability_id") == capability_id
+                    ),
+                    None,
+                )
+                if capability is None:
+                    self.fail(f"product_capability_mappings.csv:{index} unknown discovered_capability_id {capability_id}")
+                elif capability.get("product_id") != product_id:
+                    self.fail(
+                        f"product_capability_mappings.csv:{index} capability {capability_id} does not belong to {product_id}"
+                    )
+                key = (product_id, capability_id)
+                if key in seen_mappings:
+                    self.fail(f"product_capability_mappings.csv:{index} duplicate product-capability mapping {key}")
+                seen_mappings.add(key)
+            if not classification:
+                self.fail(f"product_capability_mappings.csv:{index} missing availability_classification")
+            status = row.get("verification_status", "")
+            source_ids = split_ids(row.get("source_ids", ""))
+            if status in {"VERIFIED", "PARTIALLY VERIFIED"}:
+                if not source_ids:
+                    self.fail(f"product_capability_mappings.csv:{index} {status} mapping requires source_ids")
+                purposes = {sources.get(source_id, {}).get("record_purpose", "") for source_id in source_ids}
+                if purposes and purposes.issubset({"tool_assessment"}):
+                    self.fail(
+                        f"product_capability_mappings.csv:{index} {status} mapping cannot rely only on tool_assessment sources"
+                    )
+                capability = next(
+                    (
+                        item
+                        for item in self.tables.get("discovered_capabilities.csv", [])
+                        if item.get("discovered_capability_id") == capability_id
+                    ),
+                    {},
+                )
+                if status == "VERIFIED" and capability.get("verification_status") not in {
+                    "VERIFIED",
+                    "PARTIALLY VERIFIED",
+                }:
+                    self.fail(
+                        f"product_capability_mappings.csv:{index} VERIFIED mapping requires a verified or partially verified capability"
+                    )
+
+        for index, row in enumerate(self.tables.get("competitor_feature_matrix.csv", []), start=2):
+            feature_id = row.get("feature_id", "")
+            if feature_id and feature_id not in feature_ids:
+                self.fail(f"competitor_feature_matrix.csv:{index} feature_id={feature_id} not found in features.csv")
+            capability_id = row.get("discovered_capability_id", "")
+            if capability_id and capability_id not in capability_ids:
+                self.fail(f"competitor_feature_matrix.csv:{index} unknown discovered_capability_id {capability_id}")
+
+        for index, row in enumerate(self.tables.get("capability_normalization.csv", []), start=2):
+            feature_id = row.get("mapped_feature_id", "")
+            if feature_id and feature_id not in feature_ids:
+                self.fail(f"capability_normalization.csv:{index} mapped_feature_id={feature_id} not found in features.csv")
+
+        if self.is_production and self.tables.get("phase2_product_assignments.csv") is not None:
+            assigned_products = [
+                row.get("product_id", "") for row in self.tables.get("phase2_product_assignments.csv", [])
+            ]
+            product_ids = self.index("products.csv", "product_id")
+            if product_ids and set(assigned_products) != product_ids:
+                missing = sorted(product_ids - set(assigned_products))
+                extra = sorted(set(assigned_products) - product_ids)
+                if missing:
+                    self.fail(f"phase2_product_assignments.csv missing products: {', '.join(missing[:12])}")
+                if extra:
+                    self.fail(f"phase2_product_assignments.csv unknown products: {', '.join(extra[:12])}")
+            if len(assigned_products) != len(set(assigned_products)):
+                self.fail("phase2_product_assignments.csv has more than one assignment for a product")
+            batch_ids = self.index("batches.csv", "batch_id")
+            company_ids = self.index("companies.csv", "company_id")
+            for index, row in enumerate(self.tables.get("phase2_product_assignments.csv", []), start=2):
+                if row.get("company_id") not in company_ids:
+                    self.fail(f"phase2_product_assignments.csv:{index} unknown company_id {row.get('company_id')}")
+                product = products.get(row.get("product_id", ""), {})
+                if product and product.get("company_id") != row.get("company_id"):
+                    self.fail(
+                        f"phase2_product_assignments.csv:{index} company_id does not match product {row.get('product_id')}"
+                    )
+                if row.get("phase2_batch_id") not in batch_ids:
+                    self.fail(
+                        f"phase2_product_assignments.csv:{index} unknown phase2_batch_id {row.get('phase2_batch_id')}"
+                    )
+                if row.get("primary_category_id") not in categories:
+                    self.fail(
+                        f"phase2_product_assignments.csv:{index} unknown primary_category_id {row.get('primary_category_id')}"
+                    )
+                for field in (
+                    "research_priority",
+                    "investigation_depth",
+                    "identity_verification_requirements",
+                    "evidence_requirements",
+                    "research_status",
+                    "completion_criteria",
+                    "dependencies",
+                ):
+                    if not row.get(field):
+                        self.fail(f"phase2_product_assignments.csv:{index} missing {field}")
+
     def run_immediate(self) -> None:
         if self.is_production:
             self.check_required_control_files()
@@ -868,6 +1152,7 @@ class Validator:
             self.check_links()
             self.check_progress_counts()
             self.check_company_product_discovery()
+            self.check_mandate_coverage_completeness()
 
     def run_pre_phase2(self) -> None:
         # Stronger checks once competitor rows exist; still safe when empty.
@@ -875,6 +1160,7 @@ class Validator:
         for index, row in enumerate(self.tables.get("products.csv", []), start=2):
             if row.get("company_id") and row["company_id"] not in self.index("companies.csv", "company_id"):
                 self.fail(f"products.csv:{index} company_id not found")
+        self.check_pre_phase2_competitor_records()
 
     def run_taxonomy(self) -> None:
         self.run_pre_phase2()

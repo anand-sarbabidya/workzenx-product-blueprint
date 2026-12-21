@@ -270,11 +270,99 @@ def test_valid(schema: dict[str, list[str]]) -> list[str]:
     return failures
 
 
+def _capability_fixture(schema: dict[str, list[str]], data_dir: Path, *, verified_without_claim: bool = False, mismatched: bool = False, tool_only: bool = False, feature_id: str = "") -> None:
+    base_tables(schema, data_dir)
+    source_purpose = "tool_assessment" if tool_only else "research"
+    write_table(
+        data_dir / "sources.csv",
+        schema["sources.csv"],
+        [["SRC-000001", "Acme", "Prod", "Doc", "https://example.com", "docs", "", "2026-12-21", "", "summary", "High", "VERIFIED", "retrieved", source_purpose]],
+    )
+    write_table(
+        data_dir / "companies.csv",
+        schema["companies.csv"],
+        [
+            ["CO-0001", "Acme", "Acme", "", "", "US", "https://example.com", "active", "B-1.1", "draft", "SRC-000001", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+            ["CO-0002", "Beta", "Beta", "", "", "US", "https://example.com/b", "active", "B-1.1", "draft", "SRC-000001", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ],
+    )
+    write_table(
+        data_dir / "software_categories.csv",
+        schema["software_categories.csv"],
+        [[
+            "CAT-001", "Attendance", "", "broad_market_category", "horizontal", "time tracking", "Time tracking systems",
+            "Capture labor time", "Missed punches", "Employers", "Cross-industry", "Hotel staff timekeeping",
+            "General workforce timekeeping", "Clock in/out; rules; exports", "Example Time Co", "", "high",
+            "Horizontal standalone candidate", "investigated", "VERIFIED", "SRC-000001", "", "fixture row",
+        ]],
+    )
+    write_table(
+        data_dir / "products.csv",
+        schema["products.csv"],
+        [
+            ["PR-0001", "CO-0001", "Prod", "", "active", "CAT-001", "cloud", "draft", "VERIFIED", "SRC-000001", "", "", "", "", "", "", "", "", "", "", ""],
+            ["PR-0002", "CO-0002", "Other", "", "active", "CAT-001", "cloud", "draft", "VERIFIED", "SRC-000001", "", "", "", "", "", "", "", "", "", "", ""],
+        ],
+    )
+    write_table(
+        data_dir / "company_product_relationships.csv",
+        schema["company_product_relationships.csv"],
+        [
+            ["CPR-000001", "CO-0001", "PR-0001", "markets", "VERIFIED", "SRC-000001", ""],
+            ["CPR-000002", "CO-0002", "PR-0002", "markets", "VERIFIED", "SRC-000001", ""],
+        ],
+    )
+    company_id = "CO-0001"
+    product_id = "PR-0002" if mismatched else "PR-0001"
+    write_table(
+        data_dir / "discovered_capabilities.csv",
+        schema["discovered_capabilities.csv"],
+        [["DCAP-000001", company_id, product_id, "Mobile clock in", "Clock in from phone", "CAT-001", "attendance", "cross-industry", "", "", "cloud", "", "SRC-000001", "VERIFIED", "B-2.P1", "pending", feature_id, ""]],
+    )
+    if not verified_without_claim:
+        write_table(
+            data_dir / "evidence_claims.csv",
+            schema["evidence_claims.csv"],
+            [["CLM-000001", "Official docs describe mobile clock in.", "documented product capability", company_id, product_id, "DCAP-000001", "", "", "High", "VERIFIED", "SRC-000001", "2026-12-21", "Help article section Clock in"]],
+        )
+    write_table(
+        data_dir / "product_capability_mappings.csv",
+        schema["product_capability_mappings.csv"],
+        [["PCM-0001", product_id, "DCAP-000001", feature_id, "Native", "SRC-000001", "VERIFIED", ""]],
+    )
+
+
+def test_pre_phase2(schema: dict[str, list[str]]) -> list[str]:
+    failures: list[str] = []
+    cases = [
+        ("verified without claim", {"verified_without_claim": True}, "requires a supporting evidence claim"),
+        ("mismatched company product", {"mismatched": True}, "does not match product"),
+        ("tool assessment only", {"tool_only": True}, "tool_assessment"),
+        ("nonexistent feature", {"feature_id": "FEAT-00001"}, "not found in features.csv"),
+    ]
+    for label, kwargs, needle in cases:
+        with tempfile.TemporaryDirectory() as tmp:
+            data_dir = Path(tmp)
+            _capability_fixture(schema, data_dir, **kwargs)
+            errors = Validator(data_dir, phase="pre_phase2").run()
+            if not any(needle in error for error in errors):
+                failures.append(f"pre_phase2 {label} missing expected error containing {needle}; got={errors}")
+
+    with tempfile.TemporaryDirectory() as tmp:
+        data_dir = Path(tmp)
+        _capability_fixture(schema, data_dir)
+        errors = Validator(data_dir, phase="pre_phase2").run()
+        if errors:
+            failures.append(f"valid pre_phase2 fixture failed: {errors}")
+    return failures
+
+
 def main() -> int:
     schema = json.loads((ROOT / "schemas" / "csv_headers.json").read_text())
     failures = []
     failures.extend(test_invalid(schema))
     failures.extend(test_valid(schema))
+    failures.extend(test_pre_phase2(schema))
     if failures:
         print("FIXTURE TESTS FAILED")
         for failure in failures:

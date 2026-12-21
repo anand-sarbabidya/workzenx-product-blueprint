@@ -733,5 +733,23 @@
     "canonical_product_id",
     "redirect_reason",
     "source_ids"
+  ],
+  "phase2_product_assignments.csv": [
+    "assignment_id",
+    "company_id",
+    "product_id",
+    "phase2_batch_id",
+    "primary_category_id",
+    "secondary_category_ids",
+    "research_priority",
+    "investigation_depth",
+    "identity_verification_requirements",
+    "evidence_requirements",
+    "research_status",
+    "completion_criteria",
+    "dependencies",
+    "exclusion_or_deferral_rationale",
+    "phase1_disposition",
+    "notes"
   ]
 }

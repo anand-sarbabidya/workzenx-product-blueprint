@@ -1,7 +1,7 @@
 # Proposed Phase 2 competitor research execution plan
 
 Date: 2026-12-21
-Status: Proposed only. Phase 2 is not authorized.
+Status: Phase 1 dispositions preserved. Executable assignments are in `data/phase2_product_assignments.csv`. Only Batch B-2.P1 is authorized. Large-scale Phase 2 is not authorized.
 
 This plan uses the reconciled company and product registries. It does not begin detailed profiling or capability extraction.
 
@@ -412,7 +412,7 @@ GAP-0023 ownership, GAP-0007 and GAP-0021 regional coverage, and GAP-0008 catego
 | PR-0222 OASIS | Identity verification before detailed profiling | Product discovery verification remains partial. |
 | PR-0223 Honeywell INNCOM Energy Management System | Standard Phase 2 investigation | Current discovered product retained for later authorized investigation. |
 | PR-0224 Sertifi | Identity verification before detailed profiling | Product discovery verification remains partial. |
-| PR-0225 Atomize RMS | Identity verification before any profiling | Transitional Atomize RMS identity. Not a second current competitor count. |
+| PR-0225 Atomize RMS | Current standalone offering; investigate with Mews RMS without a second independent-competitor count | Rendered official help confirms current standalone availability. Shared Mews ownership and the evolution relationship are retained. |
 | PR-0226 Optii | Standard Phase 2 investigation | Current discovered product retained for later authorized investigation. |
 | PR-0227 Homebase | Standard Phase 2 investigation | Current discovered product retained for later authorized investigation. |
 | PR-0228 ClickUp | Standard Phase 2 investigation | Current discovered product retained for later authorized investigation. |

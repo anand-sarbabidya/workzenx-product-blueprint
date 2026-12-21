@@ -37,7 +37,7 @@ Canonical map of the workzenX research workspace. Update this file when a new ca
 | Folder | Current state |
 | --- | --- |
 | [01_industry_research/](01_industry_research/README.md) | B-1.1 through B-1.7 artifacts present |
-| [02_competitor_research/](02_competitor_research/README.md) | Not started |
+| [02_competitor_research/](02_competitor_research/README.md) | B-2.P1 pilot profiles only; large-scale Phase 2 not authorized |
 | [03_product_taxonomy/](03_product_taxonomy/README.md) | Not started |
 | [04_module_specifications/](04_module_specifications/README.md) | Not started |
 | [05_workflows/](05_workflows/README.md) | Not started |
@@ -76,7 +76,7 @@ Canonical inventory files in [data/](data/):
 - jurisdiction_register, regional_requirements, regional_applicability, localization_requirements, regional_discovery_leads, claim_regional_requirements, standards_requirements
 - requirements_traceability, sources, research_gaps
 - batches, decisions, saturation_log, coverage_dimensions
-- mandate_coverage, deliverables
+- mandate_coverage, deliverables, phase2_product_assignments
 
 ## Templates and schemas
 

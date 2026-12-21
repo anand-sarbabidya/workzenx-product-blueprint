@@ -6,10 +6,10 @@ Canonical knowledge base for the workzenX hospitality software research initiati
 
 | Item | Status |
 | --- | --- |
-| Phase | Phase 1 in progress |
+| Phase | Phase 1 closed for discovery; B-2.P1 pilot complete pending sponsor review |
 | Decisions DEC-001 to DEC-029 | Approved and recorded |
-| Phase 1 | B-1.7 complete and ready for independent review; Phase 1 not sponsor-approved; Phase 2 not authorized |
-| Competitor profiles | Not started |
+| Phase 1 | Complete with sponsor-accepted limitations; gaps remain open |
+| Competitor profiles | B-2.P1 pilot only; awaiting sponsor review |
 | Final module catalog | Not started |
 | Application implementation | Out of scope |
 

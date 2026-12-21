@@ -1,1 +1,43 @@
 mapping_id,product_id,discovered_capability_id,feature_id,availability_classification,source_ids,verification_status,notes
+PCM-0001,PR-0001,DCAP-000001,,Native,SRC-000362 SRC-000363,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0002,PR-0001,DCAP-000002,,Native,SRC-000362 SRC-000363,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0003,PR-0001,DCAP-000003,,Native,SRC-000362,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0004,PR-0001,DCAP-000004,,Native,SRC-000362 SRC-000363,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0005,PR-0001,DCAP-000005,,Native,SRC-000362,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0006,PR-0001,DCAP-000006,,Native,SRC-000362 SRC-000363,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0007,PR-0001,DCAP-000007,,Native,SRC-000362,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0008,PR-0001,DCAP-000008,,Native,SRC-000362,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0009,PR-0001,DCAP-000009,,Native,SRC-000362 SRC-000361,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0010,PR-0001,DCAP-000010,,Native,SRC-000362,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0011,PR-0001,DCAP-000011,,Native,SRC-000362 SRC-000363,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0012,PR-0001,DCAP-000012,,Native,SRC-000362,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0013,PR-0001,DCAP-000013,,Native,SRC-000362 SRC-000363,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0014,PR-0001,DCAP-000014,,Available through integration,SRC-000362 SRC-000363,VERIFIED,Pre-taxonomy mapping. Available through integration. No canonical workzenX feature ID assigned.
+PCM-0015,PR-0001,DCAP-000015,,Native,SRC-000362 SRC-000361,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0016,PR-0001,DCAP-000016,,Limited or partial support,SRC-000362,VERIFIED,Pre-taxonomy mapping. Limited or partial support. No canonical workzenX feature ID assigned.
+PCM-0017,PR-0226,DCAP-000017,,Native,SRC-000364,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0018,PR-0226,DCAP-000018,,Native,SRC-000364,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0019,PR-0226,DCAP-000019,,Native,SRC-000364,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0020,PR-0226,DCAP-000020,,Native,SRC-000364,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0021,PR-0226,DCAP-000021,,Native,SRC-000364,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0022,PR-0226,DCAP-000022,,Available through integration,SRC-000364 SRC-000365,VERIFIED,Pre-taxonomy mapping. Available through integration. No canonical workzenX feature ID assigned.
+PCM-0023,PR-0226,DCAP-000023,,Available through integration,SRC-000367,VERIFIED,Pre-taxonomy mapping. Available through integration. No canonical workzenX feature ID assigned.
+PCM-0024,PR-0226,DCAP-000024,,Native,SRC-000366,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0025,PR-0226,DCAP-000025,,Native,SRC-000364,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0026,PR-0226,DCAP-000026,,Native,SRC-000364,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0027,PR-0227,DCAP-000027,,Native,SRC-000368,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0028,PR-0227,DCAP-000028,,Available through integration,SRC-000368,VERIFIED,Pre-taxonomy mapping. Available through integration. No canonical workzenX feature ID assigned.
+PCM-0029,PR-0227,DCAP-000029,,Native,SRC-000371,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0030,PR-0227,DCAP-000030,,Native,SRC-000369,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0031,PR-0227,DCAP-000031,,Native,SRC-000369,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0032,PR-0227,DCAP-000032,,Native,SRC-000369,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0033,PR-0227,DCAP-000033,,Native,SRC-000370,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0034,PR-0227,DCAP-000034,,Native,SRC-000372,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0035,PR-0228,DCAP-000035,,Native,SRC-000373,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0036,PR-0228,DCAP-000036,,Native,SRC-000373,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0037,PR-0228,DCAP-000037,,Native,SRC-000374,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0038,PR-0228,DCAP-000038,,Native,SRC-000375,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0039,PR-0228,DCAP-000039,,Native,SRC-000376,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0040,PR-0228,DCAP-000040,,Native,SRC-000373,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0041,PR-0228,DCAP-000041,,Native,SRC-000373,VERIFIED,Pre-taxonomy mapping. Native. No canonical workzenX feature ID assigned.
+PCM-0042,PR-0228,DCAP-000042,,Available through integration,SRC-000375,VERIFIED,Pre-taxonomy mapping. Available through integration. No canonical workzenX feature ID assigned.

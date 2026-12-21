@@ -2,6 +2,23 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-21 — Batch B-2.P1 representative product research pilot
+
+- Profiled only PR-0001, PR-0226, PR-0227, and PR-0228 from examined official documentation.
+- Recorded 42 discovered capabilities with supporting claims. No canonical workzenX feature IDs were assigned.
+- Research sources are 365. Evidence claims are 256. All 23 gaps remain open.
+- Immediate validation, pre_phase2 validation, and fixture tests passed.
+- Large-scale Phase 2 remains unauthorized. The pilot awaits sponsor review.
+
+## 2026-12-21 — Phase 1 preflight corrections and discovery closure
+
+- Restored mandate coverage records MITEM-0104 through MITEM-0126. Canonical coverage is 59 rows. The original mandate was not modified.
+- Implemented VAL-B2 pre_phase2 validation and synthetic fixture tests.
+- Reclassified PR-0225 Atomize RMS by Mews as a current standalone offering after the official help article was rendered and examined. Embedded Mews RMS remains PR-0012. The two records are not independent competitors.
+- Recorded Phase 1 as Complete with sponsor-accepted limitations. This does not establish saturation, ownership verification, product verification, or compliance. All 23 gaps remain open.
+- Created one Phase 2 assignment for every product. Only B-2.P1 is authorized.
+- Current product records are 248. Research sources are 349. Evidence claims are 214.
+
 ## 2026-12-21 — Phase 1 Batch B-1.7 landscape consolidation and residual discovery
 
 - Recorded sponsor acceptance of B-1.6 with documented limitations. Acceptance does not establish complete ownership verification, a verified independent-competitor count, or complete product identity reconciliation. All 23 gaps retained.

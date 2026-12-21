@@ -71,7 +71,7 @@ SEED-0069,RoomPriceGenie,5.5,Discovered and included,CO-0048,PR-0109,VERIFIED,SR
 SEED-0070,RateGain,5.5,Discovered and included,CO-0049,PR-0110,PARTIALLY VERIFIED,SRC-000167,Disposition based on examined official pages or a recorded retrieval limitation.
 SEED-0071,D-EDGE,5.5,Discovered and included,CO-0050,PR-0111,PARTIALLY VERIFIED,SRC-000168,Disposition based on examined official pages or a recorded retrieval limitation.
 SEED-0072,STAAH,5.5,Discovered and included,CO-0051,PR-0112,VERIFIED,SRC-000169,Disposition based on examined official pages or a recorded retrieval limitation.
-SEED-0073,Atomize,5.5,Related brand or product evolution,CO-0002,PR-0225,VERIFIED,SRC-000307 SRC-000308,"Atomize RMS retained as a historical product identity. Current embedded product is Mews RMS, PR-0012. Not a simple rename."
+SEED-0073,Atomize,5.5,Related brand or product evolution,CO-0002,PR-0225,VERIFIED,SRC-000307 SRC-000308 SRC-000357 SRC-000358,"Atomize RMS by Mews remains a current standalone offering, PR-0225. Embedded Mews RMS is PR-0012. Not a simple rename and not two independent competitors."
 SEED-0074,RevControl,5.5,Discovered and included,CO-0111,PR-0204,VERIFIED,SRC-000247 SRC-000248,Official company and product pages examined.
 SEED-0075,SynXis,5.5,Included under its current name,CO-0115,PR-0208,PARTIALLY VERIFIED,SRC-000252,Examined page presents SynXis as an Aven Hospitality product. Not recorded as an Amadeus product.
 SEED-0076,TravelClick,5.5,Related brand or subsidiary,CO-0097,PR-0175,PARTIALLY VERIFIED,SRC-000215,Amadeus page title includes TravelClick; product names not fully examined.

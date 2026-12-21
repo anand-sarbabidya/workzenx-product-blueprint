@@ -1,7 +1,7 @@
 identity_id,product_id,company_id,former_name,current_name,identity_event,record_status,source_ids,notes
 PIH-0001,PR-0019,CO-0005,eZee Absolute,Yanolja Cloud Solution hospitality platform,rebrand,current,SRC-000265,Former product name retained.
 PIH-0002,PR-0020,CO-0006,Protel,Protel Cloud PMS,continuing_product_after_company_brand_transition,current,SRC-000266 SRC-000311 SRC-000312,Company brand is now Planet. Product name Protel Cloud PMS continues.
-PIH-0003,PR-0225,CO-0002,Atomize RMS,Mews RMS,product_evolution_standalone_to_embedded,historical,SRC-000307 SRC-000308 SRC-000309,Not a simple rename. Historical Atomize RMS is PR-0225. Current embedded product is PR-0012.
+PIH-0003,PR-0225,CO-0002,Atomize RMS,Atomize RMS by Mews,product_evolution_standalone_and_embedded_offerings,current,SRC-000307 SRC-000308 SRC-000357 SRC-000358,Not a simple rename. PR-0225 is the current standalone Atomize RMS by Mews offering. PR-0012 is the embedded Mews RMS product. Both are Mews-owned. Existing Mews Operations customers migrate in stages.
 PIH-0004,PR-0050,CO-0016,OTA Insight,Lighthouse,rebrand,current,SRC-000297,
 PIH-0005,PR-0101,CO-0043,SafetyCulture,Mitti,rebrand,current,SRC-000271 SRC-000313 SRC-000314,Company and product brand transition. Legal entity name was not stated.
 PIH-0006,PR-0120,CO-0057,Square,Square for Restaurants,brand_retained_after_corporate_rename,current,SRC-000282,Square remains the seller brand.

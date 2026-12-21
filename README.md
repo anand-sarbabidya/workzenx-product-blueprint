@@ -6,4 +6,4 @@ The current work is research and requirements planning. It does not include appl
 
 Start with [workzenX-research/README.md](workzenX-research/README.md).
 
-Phase 0 remediation is complete. The review snapshot is `workzenX_Phase0_Review.zip`. Phase 1 has not started and awaits explicit authorization of Batch 1.1.
+Phase 1 discovery is Complete with sponsor-accepted limitations. The independent review snapshot is `workzenX_Phase1_Review.zip`. The four-product Phase 2 pilot is complete and awaits sponsor review. Large-scale Phase 2 is not authorized.

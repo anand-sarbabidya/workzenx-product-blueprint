@@ -28,8 +28,9 @@ Phase 0: Approved and closed
 | B-1.4 | 1 | Regional difference patterns | Complete | Accepted by sponsor 2026-12-21 subject to traceability correction; gaps remain open |
 | B-1.5 | 1 | Company and product discovery | Complete | Accepted by sponsor 2026-12-21 as provisional discovery; 125 company records are not a verified independent competitor count |
 | B-1.6 | 1 | Ownership and rebrand reconciliation | Complete | Accepted by sponsor 2026-12-21 with documented limitations; 23 gaps retained |
-| B-1.7 | 1 | Landscape consolidation and targeted residual discovery | Complete | Authorized and executed; Phase 1 ready for independent review and not sponsor-approved; Phase 2 not authorized |
-| B-2.A to B-2.J | 2 | Competitor category batches and discovered capabilities | Not started | Not authorized |
+| B-1.7 | 1 | Landscape consolidation and targeted residual discovery | Complete | Phase 1 recorded Complete with sponsor-accepted limitations after preflight corrections. Limitations and 23 gaps remain. |
+| B-2.P1 | 2 | Representative product research pilot | Complete, pending sponsor review | Authorized and executed only for PR-0001, PR-0226, PR-0227, and PR-0228 |
+| B-2.B1 to B-2.B4 | 2 | Planned category research batches | Not started | Not authorized |
 | B-3.1 to B-3.4 | 3 | Taxonomy and capability mapping | Not started | Not authorized |
 | B-4.x | 4 | Module specification batches | Not started | Not authorized |
 | B-5.x | 5 | Workflow and use-case batches | Not started | Not authorized |
@@ -41,7 +42,7 @@ Phase 0: Approved and closed
 
 | Backlog ID | Required before | Improvement |
 | --- | --- | --- |
-| VAL-B2 | Phase 2 competitor rows | Comprehensive foreign-key validation across discovered capabilities, claims, mappings, and matrix rows |
+| VAL-B2 | Phase 2 competitor rows | Implemented in pre_phase2: capability evidence, company-product consistency, research-purpose sources, mapping integrity, and unresolved feature-ID rejection |
 | VAL-B3 | Phase 3 taxonomy population | Taxonomy relationship integrity: domain-module-submodule-feature ownership and placement consistency |
 | VAL-B4 | Phase 4 specifications | Specification completeness checks against template-required sections |
 | VAL-B5 | Phase 5 workflows and use cases | Traceability coverage and Mermaid syntax validation for workflow diagrams |
