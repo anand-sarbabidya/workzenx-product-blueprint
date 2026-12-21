@@ -1,6 +1,6 @@
 # Batch register and phase gates
 
-Status: Updated 2026-12-21 after B-1.4 acceptance and B-1.5 execution
+Status: Updated 2026-12-21 after B-1.5 acceptance and B-1.6 execution
 Phase 0: Approved and closed
 
 ## Authorization rules
@@ -26,8 +26,8 @@ Phase 0: Approved and closed
 | B-1.2 | 1 | Software category discovery | Complete | Accepted by sponsor 2026-12-21; gaps remain open; categories remain provisional |
 | B-1.3 | 1 | Segments and operating models | Complete | Accepted by sponsor 2026-12-21; gaps remain open; relevance rows retain individual evidence status |
 | B-1.4 | 1 | Regional difference patterns | Complete | Accepted by sponsor 2026-12-21 subject to traceability correction; gaps remain open |
-| B-1.5 | 1 | Company and product discovery | Complete | Authorized and executed; ownership not reconciled; B-1.6 not started |
-| B-1.6 | 1 | Ownership and rebrand reconciliation | Not started | Not authorized |
+| B-1.5 | 1 | Company and product discovery | Complete | Accepted by sponsor 2026-12-21 as provisional discovery; 125 company records are not a verified independent competitor count |
+| B-1.6 | 1 | Ownership and rebrand reconciliation | Complete | Authorized and executed; unresolved ultimate ownership retained; B-1.7 not started |
 | B-1.7 | 1 | Landscape consolidation | Not started | Not authorized |
 | B-2.A to B-2.J | 2 | Competitor category batches and discovered capabilities | Not started | Not authorized |
 | B-3.1 to B-3.4 | 3 | Taxonomy and capability mapping | Not started | Not authorized |
@@ -78,3 +78,4 @@ Batch acceptance closed those batches only. Acceptance did not close unresolved 
 | GAP-0020 | later privacy residual; specialist legal review |
 | GAP-0021 | B-1.5 and later regional residual |
 | GAP-0022 | specialist legal review before any compliance claim; sponsor approval required before a compliance claim |
+| GAP-0023 | B-1.7 or later authorized ownership follow-up; unresolved ownership is not independence |

@@ -1,0 +1,23 @@
+group_id,group_name,canonical_company_id,group_type,ownership_status,source_ids,verification_status,notes
+CG-0001,Oracle,CO-0001,operating corporate group,ultimate_ownership_unresolved,SRC-000279 SRC-000280,PARTIALLY VERIFIED,Oracle is the recorded operating group for CO-0001. Ultimate owner not reconciled.
+CG-0002,Yanolja Group,,corporate group,stake_percentage_unresolved,SRC-000264 SRC-000265,PARTIALLY VERIFIED,YCS is part of Yanolja Group. Stake percentage unresolved. Yanolja is not a separate company record.
+CG-0003,Planet,CO-0006,majority-owned operating group,majority_owners_named,SRC-000267,VERIFIED,Majority owners Advent International and Eurazeo named. Not counted as an independent group.
+CG-0004,The Access Group,,corporate group,owner_named,SRC-000268,VERIFIED,Owner of Guestline after completed acquisition. Not a discovered software-company record.
+CG-0005,SiteMinder,CO-0018,operating corporate group,ultimate_ownership_unresolved,SRC-000298,PARTIALLY VERIFIED,Little Hotelier is a brand of this group.
+CG-0006,Shiji Group,CO-0023,operating corporate group,ultimate_ownership_unresolved,SRC-000270,PARTIALLY VERIFIED,Holds a majority stake in ReviewPro.
+CG-0007,ASG / Actabl,CO-0032,operating corporate group,ultimate_controller_unresolved,SRC-000294 SRC-000295,PARTIALLY VERIFIED,Alpine Software Group named as capital partner. Acadia not treated as owner.
+CG-0008,SAS,,corporate group,owner_named,SRC-000296,VERIFIED,Owner of IDeaS. Not a discovered company record.
+CG-0009,GrowthCurve Capital,,private equity owner,owner_named,SRC-000273,VERIFIED,Named owner of Duetto.
+CG-0010,DoorDash,,corporate group,owner_named,SRC-000276,VERIFIED,Completed acquisition of SevenRooms.
+CG-0011,Booking Holdings,,corporate group,owner_named,SRC-000277,VERIFIED,OpenTable is part of Booking Holdings.
+CG-0012,Block,CO-0057,operating corporate group,ultimate_ownership_unresolved,SRC-000282,PARTIALLY VERIFIED,Square is a Block brand.
+CG-0013,Salesforce,CO-0089,operating corporate group,ultimate_ownership_unresolved,SRC-000284,PARTIALLY VERIFIED,Parent of MuleSoft.
+CG-0014,Amadeus,CO-0097,operating corporate group,ultimate_ownership_unresolved,SRC-000291 SRC-000292,PARTIALLY VERIFIED,Hospitality business recorded as CO-0097. Legal-entity boundary unresolved.
+CG-0015,Trip.com Group,,corporate group,owner_named,SRC-000299,VERIFIED,Wholly owns 中软好泰.
+CG-0016,TPG,,private equity owner,owner_named,SRC-000278,VERIFIED,"Acquired Sabre Hospitality Solutions, later Aven Hospitality."
+CG-0017,Xplor,,corporate group,owner_named,SRC-000290,VERIFIED,Merged with Clubessential Holdings. Clubessential identifier retained.
+CG-0018,ASSA ABLOY,,corporate group,owner_named,SRC-000288,VERIFIED,Acquired SKIDATA business.
+CG-0019,Flywire,,corporate group,owner_named,SRC-000286,VERIFIED,Announced acquisition of Sertifi.
+CG-0020,"Tap Co., Ltd.",CO-0015,operating corporate group,ultimate_ownership_unresolved,SRC-000301,PARTIALLY VERIFIED,Has named affiliates. Ultimate owner unresolved.
+CG-0021,Marlin Equity Partners,,investment backer,percentage_unresolved,SRC-000304,PARTIALLY VERIFIED,Fourth says it is backed by Marlin. Percentage not stated.
+CG-0022,Advent International and Eurazeo,,majority owners,percentages_unresolved,SRC-000267,PARTIALLY VERIFIED,Named majority owners of Planet.

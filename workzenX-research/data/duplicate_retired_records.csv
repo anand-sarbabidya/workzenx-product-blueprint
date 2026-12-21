@@ -1,0 +1,2 @@
+register_id,record_type,retired_or_duplicate_id,surviving_id,disposition,reason,source_ids,notes
+DRR-0001,product,PR-0034,PR-0030,retired,Mobile client of DJUBO PMS. Retirement decision from B-1.5 retained.,SRC-000132,Identifier preserved. No company identifier was retired in B-1.6.

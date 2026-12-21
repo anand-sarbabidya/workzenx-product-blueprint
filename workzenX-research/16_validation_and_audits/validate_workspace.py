@@ -38,6 +38,32 @@ APPLICABILITY_STATUSES = {
     "not applicable",
     "insufficient evidence",
 }
+OWNERSHIP_RELATIONSHIP_TYPES = {
+    "group_membership",
+    "majority_ownership",
+    "majority_stake",
+    "completed_acquisition",
+    "announced_acquisition",
+    "stated_acquisition",
+    "brand_relationship",
+    "capital_partner",
+    "owned_subsidiary",
+    "private_equity_ownership",
+    "part_of_group",
+    "investment_backing",
+    "wholly_owned_subsidiary",
+    "commercial_ecosystem_relationship",
+    "historical_ownership",
+    "merger",
+    "product_ownership",
+    "product_line_acquisition",
+    "asset_purchase",
+    "subsidiary",
+    "named_affiliate",
+    "corporate_rename",
+    "brand_and_subsidiary_structure",
+}
+
 COMPARISON_CLASSES = {
     "Native",
     "Available through integration",
@@ -95,6 +121,12 @@ ID_PATTERNS = {
     "company_product_relationships.csv": ("relationship_id", re.compile(r"^CPR-\d{6}$")),
     "discovery_seed_reconciliation.csv": ("seed_id", re.compile(r"^SEED-\d{4}$")),
     "ownership_research_leads.csv": ("lead_id", re.compile(r"^OWN-\d{4}$")),
+    "corporate_groups.csv": ("group_id", re.compile(r"^CG-\d{4}$")),
+    "ownership_relationships.csv": ("relationship_id", re.compile(r"^OWR-\d{6}$")),
+    "acquisition_history.csv": ("acquisition_id", re.compile(r"^ACQ-\d{4}$")),
+    "product_identity_history.csv": ("identity_id", re.compile(r"^PIH-\d{4}$")),
+    "duplicate_retired_records.csv": ("register_id", re.compile(r"^DRR-\d{4}$")),
+    "identifier_aliases.csv": ("alias_id", re.compile(r"^ALS-\d{4}$")),
     "standards_requirements.csv": ("standard_requirement_id", re.compile(r"^STDREQ-\d{4}$")),
     "requirements_traceability.csv": ("trace_id", re.compile(r"^TR-\d{6}$")),
     "sources.csv": ("source_id", re.compile(r"^SRC-\d{6}$")),
@@ -184,6 +216,26 @@ FOREIGN_KEYS = {
     "ownership_research_leads.csv": [
         ("company_id", "companies.csv", "company_id", False),
         ("product_id", "products.csv", "product_id", False),
+    ],
+    "corporate_groups.csv": [
+        ("canonical_company_id", "companies.csv", "company_id", False),
+    ],
+    "ownership_relationships.csv": [
+        ("company_id", "companies.csv", "company_id", True),
+        ("parent_company_id", "companies.csv", "company_id", False),
+        ("group_id", "corporate_groups.csv", "group_id", False),
+    ],
+    "acquisition_history.csv": [
+        ("company_id", "companies.csv", "company_id", False),
+        ("product_id", "products.csv", "product_id", False),
+    ],
+    "product_identity_history.csv": [
+        ("product_id", "products.csv", "product_id", True),
+        ("company_id", "companies.csv", "company_id", True),
+    ],
+    "identifier_aliases.csv": [
+        ("canonical_company_id", "companies.csv", "company_id", False),
+        ("canonical_product_id", "products.csv", "product_id", False),
     ],
     "submodules.csv": [("module_id", "modules.csv", "module_id", True)],
     "features.csv": [("submodule_id", "submodules.csv", "submodule_id", True)],
@@ -408,6 +460,104 @@ class Validator:
                 seen.add(current)
                 current = parents.get(current, "")
 
+    def check_ownership_reconciliation(self) -> None:
+        """B-1.6 ownership, alias, retired-record, and duplicate-identity checks."""
+        company_ids = self.index("companies.csv", "company_id")
+        product_ids = self.index("products.csv", "product_id")
+        products = {row.get("product_id", ""): row for row in self.tables.get("products.csv", [])}
+        companies = self.tables.get("companies.csv", [])
+
+        names: dict[str, str] = {}
+        for index, row in enumerate(companies, start=2):
+            key = (row.get("display_name", "").strip().lower(), row.get("website", "").strip().lower())
+            if not key[0]:
+                continue
+            if key in names:
+                self.fail(
+                    f"companies.csv:{index} duplicate canonical identity {row.get('display_name')} / {row.get('website')}"
+                )
+            else:
+                names[key] = row.get("company_id", "")
+
+        product_names: dict[tuple[str, str], str] = {}
+        for index, row in enumerate(self.tables.get("products.csv", []), start=2):
+            if row.get("product_status") == "retired":
+                continue
+            key = (row.get("company_id", ""), row.get("product_name", "").strip().lower())
+            if not key[1]:
+                continue
+            if key in product_names:
+                self.fail(f"products.csv:{index} duplicate current product name {row.get('product_name')}")
+            else:
+                product_names[key] = row.get("product_id", "")
+
+        parent_links = {
+            row.get("company_id", ""): row.get("parent_company_id", "")
+            for row in self.tables.get("ownership_relationships.csv", [])
+            if row.get("parent_company_id")
+            and row.get("relationship_status") not in {"ended", "historical"}
+        }
+        for start in parent_links:
+            seen: set[str] = set()
+            current = start
+            while current:
+                if current in seen:
+                    self.fail(f"ownership_relationships.csv ownership cycle involving {current}")
+                    break
+                seen.add(current)
+                current = parent_links.get(current, "")
+
+        for index, row in enumerate(self.tables.get("ownership_relationships.csv", []), start=2):
+            rel_type = row.get("relationship_type", "")
+            if rel_type and rel_type not in OWNERSHIP_RELATIONSHIP_TYPES:
+                self.fail(f"ownership_relationships.csv:{index} unsupported relationship_type {rel_type}")
+            if row.get("company_id") and row.get("parent_company_id") and row["company_id"] == row["parent_company_id"]:
+                self.fail(f"ownership_relationships.csv:{index} company cannot own itself")
+            if row.get("verification_status") in {"VERIFIED", "PARTIALLY VERIFIED"} and not row.get("source_ids"):
+                self.fail(f"ownership_relationships.csv:{index} verified relationship requires source_ids")
+
+        retired_ids = set()
+        for index, row in enumerate(self.tables.get("duplicate_retired_records.csv", []), start=2):
+            retired_id = row.get("retired_or_duplicate_id", "")
+            surviving_id = row.get("surviving_id", "")
+            record_type = row.get("record_type", "")
+            if record_type == "product":
+                if retired_id not in product_ids:
+                    self.fail(f"duplicate_retired_records.csv:{index} unknown retired product {retired_id}")
+                elif products.get(retired_id, {}).get("product_status") != "retired" and row.get("disposition") == "retired":
+                    self.fail(f"duplicate_retired_records.csv:{index} {retired_id} is not marked retired")
+                if surviving_id and surviving_id not in product_ids:
+                    self.fail(f"duplicate_retired_records.csv:{index} unknown surviving product {surviving_id}")
+                retired_ids.add(retired_id)
+            elif record_type == "company":
+                if retired_id not in company_ids:
+                    self.fail(f"duplicate_retired_records.csv:{index} unknown retired company {retired_id}")
+                if surviving_id and surviving_id not in company_ids:
+                    self.fail(f"duplicate_retired_records.csv:{index} unknown surviving company {surviving_id}")
+
+        for index, row in enumerate(self.tables.get("identifier_aliases.csv", []), start=2):
+            company_id = row.get("canonical_company_id", "")
+            product_id = row.get("canonical_product_id", "")
+            if not company_id and not product_id:
+                self.fail(f"identifier_aliases.csv:{index} alias requires a canonical company or product")
+            if row.get("alias_value") in {company_id, product_id} and row.get("alias_type") != "retired_identifier":
+                self.fail(f"identifier_aliases.csv:{index} alias points to itself")
+
+        if self.is_production and self.tables.get("companies.csv"):
+            coverage = {
+                row.get("coverage_row_id", ""): row
+                for row in self.tables.get("coverage_dimensions.csv", [])
+            }
+            company_cov = coverage.get("COV-0013", {})
+            if company_cov and company_cov.get("current_value") != str(len(companies)):
+                self.fail("coverage_dimensions.csv COV-0013 does not match companies.csv row count")
+            product_cov = coverage.get("COV-0014", {})
+            current_products = [
+                row for row in self.tables.get("products.csv", []) if row.get("product_status") == "current"
+            ]
+            if product_cov and product_cov.get("current_value") != str(len(current_products)):
+                self.fail("coverage_dimensions.csv COV-0014 does not match current product count")
+
     def source_purpose(self, source_id: str) -> str:
         for row in self.tables.get("sources.csv", []):
             if row.get("source_id") == source_id:
@@ -436,6 +586,10 @@ class Validator:
             "company_product_relationships.csv",
             "discovery_seed_reconciliation.csv",
             "ownership_research_leads.csv",
+            "corporate_groups.csv",
+            "ownership_relationships.csv",
+            "acquisition_history.csv",
+            "product_identity_history.csv",
         )
         for name in research_tables:
             for index, row in enumerate(self.tables.get(name, []), start=2):
@@ -639,6 +793,7 @@ class Validator:
         self.check_source_refs()
         self.check_foreign_keys()
         self.check_company_ownership_cycles()
+        self.check_ownership_reconciliation()
         self.check_tool_assessment_separation()
         self.check_evidence_claim_references()
         if self.is_production:

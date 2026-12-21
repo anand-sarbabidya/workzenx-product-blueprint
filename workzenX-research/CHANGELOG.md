@@ -2,6 +2,17 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-21 — Phase 1 Batch B-1.6 ownership and rebrand reconciliation
+
+- Recorded sponsor acceptance of B-1.5 as provisional market-discovery research. The 125 company records are not a verified independent competitor count. The regional evidence-traceability correction remains subject to the final Phase 1 integrity audit. Original 22 gaps retained.
+- Executed authorized Batch B-1.6 only.
+- Investigated ownership leads OWN-0001 through OWN-0029 and screened all 125 company records and 223 current product records.
+- Added corporate-group, ownership-relationship, acquisition-history, product-identity, duplicate-retired, and identifier-alias registers. Retained all company and product identifiers. PR-0034 remains retired.
+- Recorded 0 verified independent corporate groups and 110 company records with unresolved ultimate ownership. Added GAP-0023 and left it open.
+- Added sources SRC-000264 through SRC-000306 and claims CLM-000180 through CLM-000195.
+- Did not start B-1.7, Phase 2 profiling, taxonomy finalization, or implementation.
+- Ran immediate validation and synthetic fixture tests.
+
 ## 2026-12-21 — Phase 1 Batch B-1.5 company and product discovery
 
 - Recorded sponsor acceptance of B-1.4 as provisional research input. Retained all 22 open gaps. Acceptance does not establish compliance, waive unresolved requirements, or confirm universal jurisdiction coverage.

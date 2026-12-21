@@ -1,0 +1,35 @@
+relationship_id,company_id,parent_company_id,group_id,related_party_name,relationship_type,relationship_status,verification_status,source_ids,announcement_date,effective_or_completion_date,remaining_uncertainty
+OWR-000001,CO-0005,,CG-0002,Yanolja Group,group_membership,current,PARTIALLY VERIFIED,SRC-000264 SRC-000265,2019,,Stake percentage not stated. Not recorded as 100 percent ownership.
+OWR-000002,CO-0006,,CG-0022,Advent International and Eurazeo,majority_ownership,current,VERIFIED,SRC-000267,,,Percentages not stated.
+OWR-000003,CO-0017,,CG-0004,The Access Group,completed_acquisition,current,VERIFIED,SRC-000268,2023-07-11,2023-07-11,Guestline remains a separate company record.
+OWR-000004,CO-0018,,CG-0005,SiteMinder,brand_relationship,current,VERIFIED,SRC-000298,,,"Little Hotelier is a brand, not a company record."
+OWR-000005,CO-0023,,CG-0006,Shiji Group,majority_stake,current_as_announced,VERIFIED,SRC-000270,2017-01-16,,Majority stake announced in 2017. Later percentage not re-examined.
+OWR-000006,CO-0032,,CG-0007,Alpine Software Group,capital_partner,current,PARTIALLY VERIFIED,SRC-000294,2019,,Capital partner is not automatically recorded as sole owner. Acadia not treated as owner.
+OWR-000007,CO-0035,,CG-0008,SAS,owned_subsidiary,current,VERIFIED,SRC-000296,2008,,About page says now owned by SAS and SAS acquired IDeaS in 2008.
+OWR-000008,CO-0047,,CG-0009,GrowthCurve Capital,private_equity_ownership,current,VERIFIED,SRC-000273,,,Release says GrowthCurve acquired Duetto the prior year.
+OWR-000009,CO-0058,,CG-0010,DoorDash,completed_acquisition,current,VERIFIED,SRC-000276,2025-06-13,2025-06-13,Percentage not stated on examined DoorDash page.
+OWR-000010,CO-0059,,CG-0011,"Booking Holdings, Inc.",part_of_group,current,VERIFIED,SRC-000277,,,Brand page says part of Booking Holdings.
+OWR-000011,CO-0067,,CG-0021,Marlin Equity Partners,investment_backing,current,PARTIALLY VERIFIED,SRC-000304,2019-07,,Backed by is not treated as a stated ownership percentage.
+OWR-000012,CO-0108,,CG-0015,Trip.com Group,wholly_owned_subsidiary,current,VERIFIED,SRC-000299,,,Official introduction states wholly owned subsidiary.
+OWR-000013,CO-0109,,,Meituan,commercial_ecosystem_relationship,current,PARTIALLY VERIFIED,SRC-000300,,,Not recorded as ownership.
+OWR-000014,CO-0115,,CG-0016,TPG,completed_acquisition,current,VERIFIED,SRC-000278,2025-04,2025-07-03,Sabre is historical owner after the sale closed.
+OWR-000015,CO-0115,,,Sabre,historical_ownership,ended,VERIFIED,SRC-000278,2005,2025-07-03,Historical ownership ended when the sale to TPG closed.
+OWR-000016,CO-0117,,CG-0017,Xplor,merger,current,VERIFIED,SRC-000290,2025-09-16,2026-03-30,Announcement and close distinguished. Legal-entity survival not stated.
+OWR-000017,CO-0118,,CG-0018,ASSA ABLOY,completed_acquisition,current,VERIFIED,SRC-000287 SRC-000288,2024-07-22,2024-09-13,Agreement and seller closing announcement distinguished.
+OWR-000018,CO-0122,CO-0089,CG-0013,Salesforce,wholly_owned_subsidiary,current,VERIFIED,SRC-000284,2018-05-02,2018-05-02,"Parent company record exists, so parent_company_id is set."
+OWR-000019,CO-0125,,CG-0019,Flywire,stated_acquisition,current,VERIFIED,SRC-000286,2025-02-25,,Flywire stated that it has acquired Sertifi. The examined page does not state the legal closing date.
+OWR-000020,CO-0001,,CG-0001,Oracle,product_ownership,current,VERIFIED,SRC-000279,2016-11-07,2016-11-07,"NetSuite is an Oracle product brand, not a separate company record."
+OWR-000021,CO-0002,,,Atomize,product_line_acquisition,current,VERIFIED,SRC-000269,2024-11-21,,Atomize was not a separate company record.
+OWR-000022,CO-0004,,,"Book4Time, Inc.",completed_acquisition,current,VERIFIED,SRC-000272,2024-08-20,2024-08-20,Book4Time is a product brand under CO-0004.
+OWR-000023,CO-0047,,,HotStats,announced_acquisition,announced,VERIFIED,SRC-000273,2025-04-09,,Duetto announced the HotStats acquisition. A separate completion statement was not examined. HotStats remains product PR-0108.
+OWR-000024,CO-0049,,,Adara Inc.,asset_purchase,current,VERIFIED,SRC-000275,2023-01-03,2023-01-09,"Asset purchase, not recorded as acquisition of the Adara legal entity."
+OWR-000025,CO-0078,,,"Trello, Inc.",completed_acquisition,current,VERIFIED,SRC-000283,2017-02-03,2017-02-03,Trello remains product PR-0144.
+OWR-000026,CO-0121,,,Auth0,completed_acquisition,current,VERIFIED,SRC-000285,2021-05-03,2021-05-03,Auth0 is not a separate company record.
+OWR-000027,CO-0001,,,MICROS Systems,completed_acquisition,historical_and_current_group,VERIFIED,SRC-000280,2014-06,2014-09-08,Current product page did not restate the MICROS name.
+OWR-000028,CO-0097,,CG-0014,Amadeus,completed_acquisition,current,VERIFIED,SRC-000291,2018-10-04,2018-10-04,TravelClick acquisition completed.
+OWR-000029,CO-0097,,CG-0014,Amadeus,completed_acquisition,current,VERIFIED,SRC-000292,2013-12-18,2014-02-05,Newmarket acquisition brought HotSOS and Delphi history into the later Amadeus portfolio statements.
+OWR-000030,CO-0015,,CG-0020,"Tap Co., Ltd.",subsidiary,current,VERIFIED,SRC-000302 SRC-000303,,,Gent and TAP Hospitality Vietnam verified as 100 percent subsidiaries. They are not company records.
+OWR-000031,CO-0015,,CG-0020,"Dalian PROCX Software Co., Ltd.",named_affiliate,current,PARTIALLY VERIFIED,SRC-000301,,,Named affiliate. Ownership percentage not stated on examined pages.
+OWR-000032,CO-0057,,CG-0012,Block,corporate_rename,current,VERIFIED,SRC-000282,2021-12-01,,Square remains the seller brand.
+OWR-000033,CO-0112,,,Frappe,product_ownership,current,VERIFIED,SRC-000249 SRC-000305,,,ERPNext is a Frappe product.
+OWR-000034,CO-0032,,CG-0007,Actabl,brand_and_subsidiary_structure,current,VERIFIED,SRC-000295,,,Privacy policy lists wholly owned subsidiaries under the Actabl trading name.

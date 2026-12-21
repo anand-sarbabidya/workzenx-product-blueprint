@@ -64,6 +64,12 @@ Identifiers are permanent. A retired item keeps its identifier and is marked ret
 | Company product relationship | `CPR-000001` | `CPR-000001` |
 | Discovery seed | `SEED-0001` | `SEED-0001` |
 | Ownership research lead | `OWN-0001` | `OWN-0001` |
+| Corporate group | `CG-0001` | `CG-0001` |
+| Ownership relationship | `OWR-000001` | `OWR-000001` |
+| Acquisition or merger | `ACQ-0001` | `ACQ-0001` |
+| Product identity history | `PIH-0001` | `PIH-0001` |
+| Duplicate or retired record | `DRR-0001` | `DRR-0001` |
+| Identifier alias | `ALS-0001` | `ALS-0001` |
 
 ## Rules
 

@@ -1,0 +1,17 @@
+alias_id,alias_value,alias_type,canonical_company_id,canonical_product_id,redirect_reason,source_ids
+ALS-0001,eZee,company_alias,CO-0005,,former company brand,SRC-000265
+ALS-0002,eZee Technosys,company_alias,CO-0005,,former company name,SRC-000265
+ALS-0003,Protel,company_alias,CO-0006,,former company brand,SRC-000266
+ALS-0004,OTA Insight,company_alias,CO-0016,,former company name,SRC-000297
+ALS-0005,SafetyCulture,company_alias,CO-0043,,former company name,SRC-000271
+ALS-0006,"Square, Inc.",company_alias,CO-0057,,former legal name,SRC-000282
+ALS-0007,Square,brand_alias,CO-0057,PR-0120,seller brand,SRC-000282
+ALS-0008,Sabre Hospitality Solutions,company_alias,CO-0115,,historical company name,SRC-000278
+ALS-0009,Hospitality Solutions,company_alias,CO-0115,,temporary company name,SRC-000278
+ALS-0010,Little Hotelier,brand_alias,CO-0018,PR-0053,related brand,SRC-000298
+ALS-0011,Atomize,product_alias,CO-0002,PR-0012,former product identity,SRC-000269
+ALS-0012,Amadeus Sales & Catering,product_alias,CO-0097,PR-0201,former product name,SRC-000293
+ALS-0013,PR-0034,retired_identifier,CO-0014,PR-0030,retired mobile client redirects to DJUBO PMS,SRC-000132
+ALS-0014,ReviewPro,product_alias,CO-0023,PR-0066,alternate capitalization,SRC-000270
+ALS-0015,NetSuite,brand_alias,CO-0001,PR-0010,acquired product brand,SRC-000279
+ALS-0016,MICROS,historical_name,CO-0001,PR-0009,historical acquisition name; current product name not confirmed,SRC-000280

@@ -1,0 +1,24 @@
+acquisition_id,acquirer_name,target_name,company_id,product_id,transaction_type,transaction_status,announcement_date,completion_date,source_ids,notes
+ACQ-0001,Yanolja,eZee,CO-0005,,stake_or_acquisition,announced_and_later_described_as_group_membership,2019-09,,SRC-000264 SRC-000265,Percentage unresolved.
+ACQ-0002,The Access Group,Guestline,CO-0017,,completed_acquisition,completed,2023-07-11,2023-07-11,SRC-000268,
+ACQ-0003,Mews,Atomize,CO-0002,PR-0012,announced_acquisition,announced_and_described_as_part_of_mews,2024-11-21,,SRC-000269,Separate completion filing not examined.
+ACQ-0004,Shiji,ReviewPro,CO-0023,PR-0066,majority_stake,announced,2017-01-16,,SRC-000270,Not recorded as 100 percent.
+ACQ-0005,"Agilysys, Inc.","Book4Time, Inc.",CO-0004,PR-0017,completed_acquisition,closed,2024-08-20,2024-08-20,SRC-000272,
+ACQ-0006,Duetto,HotStats,CO-0047,PR-0108,announced_acquisition,announced,2025-04-09,,SRC-000273,Terms not disclosed.
+ACQ-0007,GrowthCurve Capital,Duetto,CO-0047,,acquisition,stated_as_completed_prior_year,,,SRC-000273,Exact completion date not stated on the examined release.
+ACQ-0008,RateGain,Adara Inc. assets,CO-0049,,asset_purchase,completed,2023-01-03,2023-01-09,SRC-000274 SRC-000275,Legal entity acquisition not recorded.
+ACQ-0009,DoorDash,SevenRooms,CO-0058,PR-0121,completed_acquisition,completed,2025-06-13,2025-06-13,SRC-000276,Percentage not stated on examined page.
+ACQ-0010,Oracle,NetSuite,CO-0001,PR-0010,completed_acquisition,became_official,2016-11-07,2016-11-07,SRC-000279,
+ACQ-0011,Oracle,MICROS Systems,CO-0001,PR-0009,completed_acquisition,completed,2014-06-23,2014-09-08,SRC-000279 SRC-000280,Current MICROS product name not restated.
+ACQ-0012,Atlassian,"Trello, Inc.",CO-0078,PR-0144,completed_acquisition,completed,2017-02-03,2017-02-03,SRC-000283,
+ACQ-0013,Salesforce,MuleSoft,CO-0122,PR-0221,completed_acquisition,completed,2018-05-02,2018-05-02,SRC-000284,
+ACQ-0014,Okta,Auth0,CO-0121,,completed_acquisition,completed,2021-05-03,2021-05-03,SRC-000285,
+ACQ-0015,Flywire,Sertifi,CO-0125,PR-0224,stated_acquisition,acquired_closing_date_unstated,2025-02-25,,SRC-000286,Flywire stated that it has acquired Sertifi. Closing date not stated on the examined page.
+ACQ-0016,ASSA ABLOY,SKIDATA,CO-0118,PR-0217,acquisition,completed,2024-07-22,2024-09-13,SRC-000287 SRC-000288,Announcement and closing recorded separately.
+ACQ-0017,Xplor,Clubessential Holdings,CO-0117,PR-0216,merger,closed,2025-09-16,2026-03-30,SRC-000290,Legal-entity survival not stated.
+ACQ-0018,Amadeus,TravelClick,CO-0097,,completed_acquisition,completed,2018-10-04,2018-10-04,SRC-000291,
+ACQ-0019,Amadeus,Newmarket International,CO-0097,PR-0200,completed_acquisition,completed,2013-12-18,2014-02-05,SRC-000292,HotSOS and Delphi current naming supported by later portfolio statement.
+ACQ-0020,TPG,Sabre Hospitality Solutions,CO-0115,PR-0208,completed_acquisition,completed,2025-04,2025-07-03,SRC-000278,"Later rebranded Hospitality Solutions, then Aven Hospitality."
+ACQ-0021,Sabre,SynXis Corporation,CO-0115,PR-0208,historical_acquisition,historical,2005,,SRC-000278,Historical. Not current parent.
+ACQ-0022,SAS,IDeaS,CO-0035,,acquisition,stated_as_acquired,2008,,SRC-000296,Exact day not stated on examined about page.
+ACQ-0023,Fourth and HotSchedules,merged company,CO-0067,PR-0130,merger,stated_as_merged,2019-07,,SRC-000304,Marlin backing percentage not stated.

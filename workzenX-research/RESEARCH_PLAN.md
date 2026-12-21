@@ -99,6 +99,14 @@ Accepted by sponsor. Segments, operating models, and relevance mappings remain r
 
 Complete. Coverage is representative, not equal legal coverage of every country. Report: [reports/B1_4_END_OF_BATCH_REPORT.md](reports/B1_4_END_OF_BATCH_REPORT.md).
 
+**Phase 1 Batch B-1.5 — Company and product discovery**
+
+Accepted by sponsor as provisional market-discovery research. The 125 company records are not a verified independent competitor count. Report: [reports/B1_5_END_OF_BATCH_REPORT.md](reports/B1_5_END_OF_BATCH_REPORT.md).
+
+**Phase 1 Batch B-1.6 — Ownership, acquisition, rebranding, and duplicate reconciliation**
+
+Complete. Unresolved ultimate ownership was retained and was not treated as independence. Report: [reports/B1_6_END_OF_BATCH_REPORT.md](reports/B1_6_END_OF_BATCH_REPORT.md).
+
 **Recommended next authorization**
 
-Phase 1 Batch B-1.5 — Company and product discovery.
+Phase 1 Batch B-1.7 — Landscape consolidation. Not authorized.

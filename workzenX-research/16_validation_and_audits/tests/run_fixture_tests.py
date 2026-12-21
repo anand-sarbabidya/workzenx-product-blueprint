@@ -115,6 +115,24 @@ def test_invalid(schema: dict[str, list[str]]) -> list[str]:
             schema["standards_requirements.csv"],
             [["STDREQ-0001", "PCI", "PCI DSS", "Protect account data", "payments", "SRC-000002", "VERIFIED", ""]],
         )
+        write_table(
+            data_dir / "companies.csv",
+            schema["companies.csv"],
+            [
+                ["CO-0001", "Acme", "Acme", "CO-0002", "", "", "https://example.com/a", "active", "B-1.1", "draft", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+                ["CO-0002", "Beta", "Beta", "CO-0001", "", "", "https://example.com/b", "active", "B-1.1", "draft", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+            ],
+        )
+        write_table(
+            data_dir / "ownership_relationships.csv",
+            schema["ownership_relationships.csv"],
+            [["OWR-000001", "CO-0001", "", "", "Unknown", "not_a_valid_type", "current", "VERIFIED", "SRC-000001", "", "", ""]],
+        )
+        write_table(
+            data_dir / "identifier_aliases.csv",
+            schema["identifier_aliases.csv"],
+            [["ALS-0001", "Old name", "company_alias", "", "", "missing canonical target", "SRC-000001"]],
+        )
 
         validator = Validator(data_dir, phase="immediate")
         errors = validator.run()
@@ -127,6 +145,9 @@ def test_invalid(schema: dict[str, list[str]]) -> list[str]:
             "requires discovered_capability_id or feature_id",
             "cannot rely only on tool_assessment sources",
             "company_id=CO-7777 not found",
+            "ownership cycle involving",
+            "unsupported relationship_type not_a_valid_type",
+            "alias requires a canonical company or product",
         ]
         for needle in expected_substrings:
             if not any(needle in error for error in errors):

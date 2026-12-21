@@ -98,7 +98,7 @@ SEED-0096,ReviewPro,5.7,Included under its current name,CO-0023,PR-0066,PARTIALL
 SEED-0097,Medallia,5.7,Discovered and included,CO-0114,PR-0207,VERIFIED,SRC-000251,Official homepage examined.
 SEED-0098,Salesforce,5.7,Discovered and included,CO-0089,PR-0163,VERIFIED,SRC-000207,Disposition based on examined official pages or a recorded retrieval limitation.
 SEED-0099,HubSpot,5.7,Discovered and included,CO-0088,PR-0159,VERIFIED,SRC-000206,Disposition based on examined official pages or a recorded retrieval limitation.
-SEED-0100,Oracle MICROS,5.8,Not yet verified,CO-0001,PR-0009,PARTIALLY VERIFIED,SRC-000119,Examined Oracle pages name Simphony. The MICROS name was not stated in the examined page text.
+SEED-0100,Oracle MICROS,5.8,Not yet verified,CO-0001,PR-0009,PARTIALLY VERIFIED,SRC-000119 SRC-000280 SRC-000281,B-1.6 recorded Oracle completion of the MICROS Systems acquisition on 2014-09-08. The re-examined oracle.com/micros page presents Simphony and did not restate the MICROS name. Seed remains not yet verified as a current product identity.
 SEED-0101,Toast,5.8,Discovered and included,CO-0055,PR-0118,VERIFIED,SRC-000173,Disposition based on examined official pages or a recorded retrieval limitation.
 SEED-0102,Lightspeed,5.8,Discovered and included,CO-0056,PR-0119,PARTIALLY VERIFIED,SRC-000174,Disposition based on examined official pages or a recorded retrieval limitation.
 SEED-0103,Square,5.8,Related brand or subsidiary,CO-0057,PR-0120,VERIFIED,SRC-000175,"Square recorded under Block, Inc."

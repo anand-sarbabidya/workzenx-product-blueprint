@@ -666,5 +666,72 @@
     "verification_status",
     "source_ids",
     "notes"
+  ],
+  "corporate_groups.csv": [
+    "group_id",
+    "group_name",
+    "canonical_company_id",
+    "group_type",
+    "ownership_status",
+    "source_ids",
+    "verification_status",
+    "notes"
+  ],
+  "ownership_relationships.csv": [
+    "relationship_id",
+    "company_id",
+    "parent_company_id",
+    "group_id",
+    "related_party_name",
+    "relationship_type",
+    "relationship_status",
+    "verification_status",
+    "source_ids",
+    "announcement_date",
+    "effective_or_completion_date",
+    "remaining_uncertainty"
+  ],
+  "acquisition_history.csv": [
+    "acquisition_id",
+    "acquirer_name",
+    "target_name",
+    "company_id",
+    "product_id",
+    "transaction_type",
+    "transaction_status",
+    "announcement_date",
+    "completion_date",
+    "source_ids",
+    "notes"
+  ],
+  "product_identity_history.csv": [
+    "identity_id",
+    "product_id",
+    "company_id",
+    "former_name",
+    "current_name",
+    "identity_event",
+    "record_status",
+    "source_ids",
+    "notes"
+  ],
+  "duplicate_retired_records.csv": [
+    "register_id",
+    "record_type",
+    "retired_or_duplicate_id",
+    "surviving_id",
+    "disposition",
+    "reason",
+    "source_ids",
+    "notes"
+  ],
+  "identifier_aliases.csv": [
+    "alias_id",
+    "alias_value",
+    "alias_type",
+    "canonical_company_id",
+    "canonical_product_id",
+    "redirect_reason",
+    "source_ids"
   ]
 }
