@@ -557,6 +557,29 @@ class Validator:
             ]
             if product_cov and product_cov.get("current_value") != str(len(current_products)):
                 self.fail("coverage_dimensions.csv COV-0014 does not match current product count")
+            unresolved = [
+                row for row in companies if row.get("ownership_status") == "ultimate_ownership_unresolved"
+            ]
+            unresolved_cov = coverage.get("COV-0017", {})
+            if unresolved_cov and unresolved_cov.get("current_value") != str(len(unresolved)):
+                self.fail("coverage_dimensions.csv COV-0017 does not match unresolved ultimate-ownership count")
+            gap_cov = coverage.get("COV-0033", {})
+            open_gaps = [row for row in self.tables.get("research_gaps.csv", []) if row.get("status") == "open"]
+            if gap_cov and gap_cov.get("current_value") != str(len(open_gaps)):
+                self.fail("coverage_dimensions.csv COV-0033 does not match open research-gap count")
+
+        if self.is_production:
+            allowed_product_statuses = {"current", "retired", "historical", "transitional"}
+            registered_noncurrent = {
+                row.get("retired_or_duplicate_id", "")
+                for row in self.tables.get("duplicate_retired_records.csv", [])
+            }
+            for index, row in enumerate(self.tables.get("products.csv", []), start=2):
+                status = row.get("product_status", "")
+                if status and status not in allowed_product_statuses:
+                    self.fail(f"products.csv:{index} unsupported product_status {status}")
+                if status in {"retired", "historical", "transitional"} and row.get("product_id") not in registered_noncurrent:
+                    self.fail(f"products.csv:{index} non-current product {row.get('product_id')} missing from duplicate_retired_records.csv")
 
     def source_purpose(self, source_id: str) -> str:
         for row in self.tables.get("sources.csv", []):
@@ -683,6 +706,19 @@ class Validator:
             # markdown table formatting varies; soft check by exact pattern used in progress file
             if "| Discovered companies | 0 |" in progress and len(self.tables["companies.csv"]) > 0:
                 self.fail("progress dashboard shows 0 companies but companies.csv has rows")
+        if self.is_production and self.tables.get("companies.csv"):
+            expected = {
+                "Discovered companies": str(len(self.tables.get("companies.csv", []))),
+                "Evidence claims": str(len(self.tables.get("evidence_claims.csv", []))),
+                "Open research gaps": str(sum(1 for row in self.tables.get("research_gaps.csv", []) if row.get("status") == "open")),
+            }
+            for label, value in expected.items():
+                if f"| {label} | {value} |" not in progress:
+                    self.fail(f"progress dashboard {label} does not match canonical count {value}")
+        batches = {row.get("batch_id", ""): row for row in self.tables.get("batches.csv", [])}
+        batch = batches.get("B-1.7", {})
+        if self.is_production and batch.get("status") == "Complete" and "not sponsor-approved" not in batch.get("authorization_status", ""):
+            self.fail("B-1.7 completion must not record Phase 1 sponsor approval")
 
     def check_matrix_requires_capability_or_feature(self) -> None:
         for index, row in enumerate(self.tables.get("competitor_feature_matrix.csv", []), start=2):
@@ -778,6 +814,34 @@ class Validator:
         if self.tables.get("discovery_seed_reconciliation.csv") is not None and companies:
             if len(self.tables.get("discovery_seed_reconciliation.csv", [])) < 110:
                 self.fail("discovery_seed_reconciliation.csv does not cover the original mandate seeds")
+            company_ids = self.index("companies.csv", "company_id")
+            product_ids = self.index("products.csv", "product_id")
+            for index, row in enumerate(self.tables.get("discovery_seed_reconciliation.csv", []), start=2):
+                disposition = row.get("disposition", "")
+                if not disposition:
+                    self.fail(f"discovery_seed_reconciliation.csv:{index} missing disposition")
+                if row.get("company_id") and row["company_id"] not in company_ids:
+                    self.fail(f"discovery_seed_reconciliation.csv:{index} unknown company_id {row['company_id']}")
+                if row.get("product_id") and row["product_id"] not in product_ids:
+                    self.fail(f"discovery_seed_reconciliation.csv:{index} unknown product_id {row['product_id']}")
+                if disposition == "Discovered and included" and (not row.get("company_id") or not row.get("product_id")):
+                    self.fail(f"discovery_seed_reconciliation.csv:{index} included seed requires company_id and product_id")
+
+        segment_ids = self.index("customer_segments.csv", "segment_id")
+        model_ids = self.index("operating_models.csv", "operating_model_id")
+        for index, row in enumerate(self.tables.get("segment_category_relevance.csv", []), start=2):
+            entity_type = row.get("entity_type", "")
+            entity_id = row.get("entity_id", "")
+            if entity_type in {"segment", "customer_segment"} and entity_id and entity_id not in segment_ids:
+                self.fail(f"segment_category_relevance.csv:{index} unknown segment {entity_id}")
+            if entity_type == "operating_model" and entity_id and entity_id not in model_ids:
+                self.fail(f"segment_category_relevance.csv:{index} unknown operating model {entity_id}")
+
+        regional_ids = self.index("regional_requirements.csv", "regional_requirement_id")
+        for index, row in enumerate(self.tables.get("claim_regional_requirements.csv", []), start=2):
+            requirement_id = row.get("regional_requirement_id", "")
+            if requirement_id and requirement_id not in regional_ids:
+                self.fail(f"claim_regional_requirements.csv:{index} unknown regional requirement {requirement_id}")
 
     def run_immediate(self) -> None:
         if self.is_production:

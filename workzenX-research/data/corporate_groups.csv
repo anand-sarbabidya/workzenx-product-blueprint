@@ -21,3 +21,4 @@ CG-0019,Flywire,,corporate group,owner_named,SRC-000286,VERIFIED,Announced acqui
 CG-0020,"Tap Co., Ltd.",CO-0015,operating corporate group,ultimate_ownership_unresolved,SRC-000301,PARTIALLY VERIFIED,Has named affiliates. Ultimate owner unresolved.
 CG-0021,Marlin Equity Partners,,investment backer,percentage_unresolved,SRC-000304,PARTIALLY VERIFIED,Fourth says it is backed by Marlin. Percentage not stated.
 CG-0022,Advent International and Eurazeo,,majority owners,percentages_unresolved,SRC-000267,PARTIALLY VERIFIED,Named majority owners of Planet.
+CG-0023,MCR,,portfolio owner named,percentage_unresolved,SRC-000315,PARTIALLY VERIFIED,Optii about page says Optii is an MCR portfolio company. Percentage not stated. MCR is not a discovered software-company record.

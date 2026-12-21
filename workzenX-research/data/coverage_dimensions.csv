@@ -11,8 +11,25 @@ COV-0009,relevance_matrix,relevance_rows,4536,map segments and operating models 
 COV-0010,jurisdictions,representative_jurisdictions_recorded,20,named jurisdictions across required regions; not equal legal coverage,representative_not_exhaustive,JUR-001 to JUR-020; inclusion is not market entry
 COV-0011,regional_requirements,requirement_patterns_recorded,43,material patterns with named jurisdiction and source,recorded,REGREQ-0001 to REGREQ-0043; several rows insufficient evidence
 COV-0012,regional_applicability,applicability_rows,46,evidence-linked rows only; no cartesian coverage matrix,recorded,Unsupported proximity inferences not added
-COV-0013,companies,company_records,125,planning minimum 100; not a stopping condition,records_retained_independence_unverified,125 company records retained. Not a verified independent competitor count. Ultimate ownership unresolved for most records.
-COV-0014,products,distinct_product_records,223,planning minimum 150; not a stopping condition,minimum_exceeded_discovery_incomplete,Current distinct products. PR-0034 retired as a mobile client and excluded from this count. Editions and tiers not counted.
-COV-0015,software_categories,categories_with_mapped_products,56,cover applicable categories including newly discovered categories,partial,All 56 categories have at least one mapped current product. 20 categories have only one mapped product and remain insufficient for comparison.
-COV-0016,discovery_seeds,original_seeds_reconciled,110,every original seed assigned a disposition,recorded_with_unverified_seeds,"5 seeds remain not yet verified: Optii Solutions, Homebase, ClickUp, BirchStreet Systems, and Oracle MICROS."
-COV-0017,ownership,company_records_with_unresolved_ultimate_ownership,110,do not treat unresolved ownership as independence,incomplete,B-1.6 reconciliation. See ownership relationship registry.
+COV-0013,companies,company_records,145,planning minimum 100; not a stopping condition,records_retained_independence_unverified,145 company records. Not a verified independent competitor count.
+COV-0014,products,distinct_product_records,247,planning minimum 150; not a stopping condition,minimum_exceeded_discovery_incomplete,Current distinct products. PR-0034 retired and PR-0225 transitional are excluded.
+COV-0015,software_categories,categories_with_mapped_products,56,cover applicable categories including newly discovered categories,partial,All 56 categories have at least two mapped providers. Two providers are not complete coverage or saturation.
+COV-0016,discovery_seeds,original_seeds_reconciled,110,every original seed assigned a disposition,recorded,All 110 original seeds have a disposition. The five previously unverified seeds were resolved from examined official pages.
+COV-0017,ownership,company_records_with_unresolved_ultimate_ownership,127,do not treat unresolved ownership as independence,incomplete,Ultimate ownership unresolved. Not treated as independence.
+COV-0018,software_categories,hospitality_specific_categories,19,count hospitality_specific only,recorded,Hybrid categories are counted separately.
+COV-0019,software_categories,hybrid_categories,23,count hybrid only,recorded,
+COV-0020,software_categories,horizontal_categories,14,count horizontal only,recorded,
+COV-0021,companies,confirmed_legal_names,62,blank legal names are not invented,recorded,Legal name counted only when recorded from an examined source.
+COV-0022,companies,verified_headquarters_country,27,office address is not headquarters,recorded,
+COV-0023,companies,verified_company_records,72,discovery verification is not ownership verification,recorded,
+COV-0024,companies,partially_verified_company_records,73,discovery verification is not ownership verification,recorded,
+COV-0025,products,verified_current_products,109,current products only,recorded,
+COV-0026,products,partially_verified_current_products,138,current products only,recorded,
+COV-0027,products,retired_product_records,1,identifiers retained,recorded,PR-0034
+COV-0028,products,transitional_product_records,1,excluded from current count,recorded,PR-0225 Atomize RMS
+COV-0029,ownership,corporate_group_records,23,group records are not independent competitors,recorded,
+COV-0030,ownership,verified_independent_corporate_groups,0,requires an examined source establishing an unowned independent group,incomplete,Zero measures the absence of that finding. It is not a count of independent competitors.
+COV-0031,evidence,research_sources,345,tool-assessment sources counted separately,recorded,
+COV-0032,evidence,evidence_claims,211,claims are not capability profiles,recorded,
+COV-0033,gaps,open_research_gaps,23,gaps remain assigned,recorded,All 23 gaps remain open.
+COV-0034,discovery_passes,saturation_passes_recorded,16,passes are not a saturation declaration,recorded,

@@ -1,9 +1,9 @@
 identity_id,product_id,company_id,former_name,current_name,identity_event,record_status,source_ids,notes
 PIH-0001,PR-0019,CO-0005,eZee Absolute,Yanolja Cloud Solution hospitality platform,rebrand,current,SRC-000265,Former product name retained.
-PIH-0002,PR-0020,CO-0006,Protel,Protel Cloud PMS,brand_transition,current,SRC-000266,Company identity is now Planet. Product name Protel Cloud PMS retained on official page.
-PIH-0003,PR-0012,CO-0002,Atomize,Mews RMS,acquisition_and_rename,current,SRC-000269,Atomize is former identity of the RMS relationship.
+PIH-0002,PR-0020,CO-0006,Protel,Protel Cloud PMS,continuing_product_after_company_brand_transition,current,SRC-000266 SRC-000311 SRC-000312,Company brand is now Planet. Product name Protel Cloud PMS continues.
+PIH-0003,PR-0225,CO-0002,Atomize RMS,Mews RMS,product_evolution_standalone_to_embedded,historical,SRC-000307 SRC-000308 SRC-000309,Not a simple rename. Historical Atomize RMS is PR-0225. Current embedded product is PR-0012.
 PIH-0004,PR-0050,CO-0016,OTA Insight,Lighthouse,rebrand,current,SRC-000297,
-PIH-0005,PR-0101,CO-0043,SafetyCulture,Mitti,rebrand,current,SRC-000271,
+PIH-0005,PR-0101,CO-0043,SafetyCulture,Mitti,rebrand,current,SRC-000271 SRC-000313 SRC-000314,Company and product brand transition. Legal entity name was not stated.
 PIH-0006,PR-0120,CO-0057,Square,Square for Restaurants,brand_retained_after_corporate_rename,current,SRC-000282,Square remains the seller brand.
 PIH-0007,PR-0201,CO-0097,Amadeus Sales & Catering,Delphi,rename,current,SRC-000293,
 PIH-0008,PR-0208,CO-0115,SynXis,SynXis Central Reservation System,platform_retained_after_corporate_rebrand,current,SRC-000278,Sabre Hospitality Solutions and Hospitality Solutions are historical company names.
@@ -15,6 +15,7 @@ PIH-0013,PR-0010,CO-0001,NetSuite,Oracle NetSuite,acquired_product_brand,current
 PIH-0014,PR-0144,CO-0078,Trello,Trello,acquired_product_brand,current,SRC-000283,
 PIH-0015,PR-0130,CO-0067,HotSchedules,HotSchedules,brand_retained_after_merger,current,SRC-000304,
 PIH-0016,PR-0034,CO-0014,DJUBO Mobile App,DJUBO Mobile App,retired_mobile_client,retired,SRC-000132,Retirement and identifier preserved. Source for retirement remains the prior DJUBO examination.
-PIH-0017,PR-0009,CO-0001,MICROS,Simphony Cloud,historical_acquisition_name_unconfirmed,current,SRC-000280 SRC-000281,MICROS name not restated on re-examined page.
+PIH-0017,PR-0009,CO-0001,MICROS,Simphony Cloud,current_official_name_includes_micros,current,SRC-000324,Official documentation names Oracle MICROS Simphony Essentials as an edition. Current product record remains Simphony Cloud.
 PIH-0018,PR-0074,CO-0024,,Infor CloudSuite Hospitality,screened_not_consolidated,current,SRC-000142,Retained pending later identity review. No new official page was used to merge it.
 PIH-0019,PR-0175,CO-0097,,Amadeus Hospitality,screened_portfolio_record,current,SRC-000293,Named HotSOS and Delphi records remain separate. Portfolio record was not retired without a dedicated recount examination.
+PIH-0020,PR-0241,CO-0085,Azure AD,Microsoft Entra ID,rename,current,SRC-000337,Official page says Microsoft Entra ID was formerly Azure AD.

@@ -33,3 +33,7 @@ OWR-000031,CO-0015,,CG-0020,"Dalian PROCX Software Co., Ltd.",named_affiliate,cu
 OWR-000032,CO-0057,,CG-0012,Block,corporate_rename,current,VERIFIED,SRC-000282,2021-12-01,,Square remains the seller brand.
 OWR-000033,CO-0112,,,Frappe,product_ownership,current,VERIFIED,SRC-000249 SRC-000305,,,ERPNext is a Frappe product.
 OWR-000034,CO-0032,,CG-0007,Actabl,brand_and_subsidiary_structure,current,VERIFIED,SRC-000295,,,Privacy policy lists wholly owned subsidiaries under the Actabl trading name.
+OWR-000035,CO-0126,,CG-0023,MCR,investment_backing,current,PARTIALLY VERIFIED,SRC-000315,,,About page says Optii is an MCR portfolio company. Percentage not stated.
+OWR-000036,CO-0145,,CG-0018,ASSA ABLOY,part_of_group,current,VERIFIED,SRC-000343,,,Page says part of ASSA ABLOY Group. Percentage not stated.
+OWR-000037,CO-0053,,,Knowland,product_ownership,current,VERIFIED,SRC-000344,,,"Knowland is recorded as a Cendyn product, not a separate company."
+OWR-000038,CO-0023,,,Li Zhongchu,majority_stake,current,PARTIALLY VERIFIED,SRC-000355,,,Official about page names Li Zhongchu as Controlling Shareholder. Percentage not stated.

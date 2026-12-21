@@ -2,6 +2,18 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-21 — Phase 1 Batch B-1.7 landscape consolidation and residual discovery
+
+- Recorded sponsor acceptance of B-1.6 with documented limitations. Acceptance does not establish complete ownership verification, a verified independent-competitor count, or complete product identity reconciliation. All 23 gaps retained.
+- Executed authorized Batch B-1.7 only.
+- Corrected Atomize RMS and Mews RMS as a product-evolution relationship, retained Protel Cloud PMS after the Planet brand transition, and separated Mitti company brand, legal name, and product identity.
+- Resolved Optii, Homebase, ClickUp, BirchStreet, and Oracle MICROS seed dispositions without duplicate company records.
+- Added residual discovery records and updated category coverage. Every category now has at least two mapped providers. This is not saturation.
+- Company records are 145. Current product records are 247. Ultimate ownership remains unresolved for 127 company records. Verified independent corporate groups remain 0.
+- Added sources through SRC-000356 and claims through CLM-000211.
+- Phase 1 is ready for independent review and is not sponsor-approved. Phase 2 was not started.
+- Ran immediate validation and synthetic fixture tests.
+
 ## 2026-12-21 — Phase 1 Batch B-1.6 ownership and rebrand reconciliation
 
 - Recorded sponsor acceptance of B-1.5 as provisional market-discovery research. The 125 company records are not a verified independent competitor count. The regional evidence-traceability correction remains subject to the final Phase 1 integrity audit. Original 22 gaps retained.

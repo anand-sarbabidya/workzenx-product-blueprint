@@ -1,6 +1,6 @@
 # Batch register and phase gates
 
-Status: Updated 2026-12-21 after B-1.5 acceptance and B-1.6 execution
+Status: Updated 2026-12-21 after B-1.6 acceptance and B-1.7 execution
 Phase 0: Approved and closed
 
 ## Authorization rules
@@ -27,8 +27,8 @@ Phase 0: Approved and closed
 | B-1.3 | 1 | Segments and operating models | Complete | Accepted by sponsor 2026-12-21; gaps remain open; relevance rows retain individual evidence status |
 | B-1.4 | 1 | Regional difference patterns | Complete | Accepted by sponsor 2026-12-21 subject to traceability correction; gaps remain open |
 | B-1.5 | 1 | Company and product discovery | Complete | Accepted by sponsor 2026-12-21 as provisional discovery; 125 company records are not a verified independent competitor count |
-| B-1.6 | 1 | Ownership and rebrand reconciliation | Complete | Authorized and executed; unresolved ultimate ownership retained; B-1.7 not started |
-| B-1.7 | 1 | Landscape consolidation | Not started | Not authorized |
+| B-1.6 | 1 | Ownership and rebrand reconciliation | Complete | Accepted by sponsor 2026-12-21 with documented limitations; 23 gaps retained |
+| B-1.7 | 1 | Landscape consolidation and targeted residual discovery | Complete | Authorized and executed; Phase 1 ready for independent review and not sponsor-approved; Phase 2 not authorized |
 | B-2.A to B-2.J | 2 | Competitor category batches and discovered capabilities | Not started | Not authorized |
 | B-3.1 to B-3.4 | 3 | Taxonomy and capability mapping | Not started | Not authorized |
 | B-4.x | 4 | Module specification batches | Not started | Not authorized |

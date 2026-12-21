@@ -9,9 +9,13 @@ ALS-0007,Square,brand_alias,CO-0057,PR-0120,seller brand,SRC-000282
 ALS-0008,Sabre Hospitality Solutions,company_alias,CO-0115,,historical company name,SRC-000278
 ALS-0009,Hospitality Solutions,company_alias,CO-0115,,temporary company name,SRC-000278
 ALS-0010,Little Hotelier,brand_alias,CO-0018,PR-0053,related brand,SRC-000298
-ALS-0011,Atomize,product_alias,CO-0002,PR-0012,former product identity,SRC-000269
+ALS-0011,Atomize,product_alias,CO-0002,PR-0225,historical standalone product identity; current embedded product is PR-0012,SRC-000308
 ALS-0012,Amadeus Sales & Catering,product_alias,CO-0097,PR-0201,former product name,SRC-000293
 ALS-0013,PR-0034,retired_identifier,CO-0014,PR-0030,retired mobile client redirects to DJUBO PMS,SRC-000132
 ALS-0014,ReviewPro,product_alias,CO-0023,PR-0066,alternate capitalization,SRC-000270
 ALS-0015,NetSuite,brand_alias,CO-0001,PR-0010,acquired product brand,SRC-000279
-ALS-0016,MICROS,historical_name,CO-0001,PR-0009,historical acquisition name; current product name not confirmed,SRC-000280
+ALS-0016,MICROS,historical_name,CO-0001,PR-0009,current official naming includes Oracle MICROS Simphony; edition not a separate product,SRC-000324
+ALS-0017,Atomize RMS,historical_name,CO-0002,PR-0225,historical standalone RMS identity,SRC-000308
+ALS-0018,Azure AD,product_alias,CO-0085,PR-0241,former product name,SRC-000337
+ALS-0019,Knowland by Cendyn,product_alias,CO-0053,PR-0247,branded product name of existing company,SRC-000344
+ALS-0020,"Pioneer Works, Inc.",company_alias,CO-0127,,legal name stated on official pages,SRC-000317

@@ -8,7 +8,7 @@ Canonical knowledge base for the workzenX hospitality software research initiati
 | --- | --- |
 | Phase | Phase 1 in progress |
 | Decisions DEC-001 to DEC-029 | Approved and recorded |
-| Phase 1 | B-1.1 through B-1.5 accepted; B-1.6 complete; B-1.7 not authorized |
+| Phase 1 | B-1.7 complete and ready for independent review; Phase 1 not sponsor-approved; Phase 2 not authorized |
 | Competitor profiles | Not started |
 | Final module catalog | Not started |
 | Application implementation | Out of scope |

@@ -27,7 +27,7 @@ SEED-0025,ALICE,5.2,Related brand or subsidiary,CO-0032,PR-0088,PARTIALLY VERIFI
 SEED-0026,hotelkit,5.2,Discovered and included,CO-0031,PR-0085,PARTIALLY VERIFIED,SRC-000149,Disposition based on examined official pages or a recorded retrieval limitation.
 SEED-0027,Flexkeeping,5.2,Discovered and included,CO-0037,PR-0094,PARTIALLY VERIFIED,SRC-000155,Disposition based on examined official pages or a recorded retrieval limitation.
 SEED-0028,Quore,5.2,Discovered and included,CO-0038,PR-0095,PARTIALLY VERIFIED,SRC-000156,Disposition based on examined official pages or a recorded retrieval limitation.
-SEED-0029,Optii Solutions,5.2,Not yet verified,,,UNVERIFIED,,Official site dropped the connection. Not retried.
+SEED-0029,Optii Solutions,5.2,Discovered and included,CO-0126,PR-0226,VERIFIED,SRC-000315 SRC-000316,Official Optii about and homepage examined. Counted as one hotel operations platform.
 SEED-0030,Unifocus,5.2,Included under its current name,CO-0039,PR-0096,PARTIALLY VERIFIED,SRC-000157,Site spelling is Unifocus.
 SEED-0031,Transcendent,5.2,Related brand or subsidiary,CO-0032,PR-0089,PARTIALLY VERIFIED,SRC-000150,Named on the Alice page; dedicated page not examined.
 SEED-0032,HotSOS,5.2,Related brand or subsidiary,CO-0097,PR-0200,PARTIALLY VERIFIED,SRC-000243,Examined page presents Amadeus HotSOS. Not counted as a separate company.
@@ -41,7 +41,7 @@ SEED-0039,Workday,5.3,Discovered and included,CO-0064,PR-0127,VERIFIED,SRC-00018
 SEED-0040,BambooHR,5.3,Discovered and included,CO-0045,PR-0103,VERIFIED,SRC-000163,Disposition based on examined official pages or a recorded retrieval limitation.
 SEED-0041,Deputy,5.3,Discovered and included,CO-0033,PR-0090,PARTIALLY VERIFIED,SRC-000151,Disposition based on examined official pages or a recorded retrieval limitation.
 SEED-0042,Connecteam,5.3,Discovered and included,CO-0073,PR-0137,PARTIALLY VERIFIED,SRC-000191,Disposition based on examined official pages or a recorded retrieval limitation.
-SEED-0043,Homebase,5.3,Not yet verified,,,UNVERIFIED,,Official site timed out. Not retried.
+SEED-0043,Homebase,5.3,Discovered and included,CO-0127,PR-0227,VERIFIED,SRC-000317 SRC-000318,"Official Homebase homepage and help article examined. Legal name Pioneer Works, Inc. Time clocks were not counted as separate products."
 SEED-0044,When I Work,5.3,Discovered and included,CO-0094,PR-0169,VERIFIED,SRC-000212,Disposition based on examined official pages or a recorded retrieval limitation.
 SEED-0045,7shifts,5.3,Discovered and included,CO-0034,PR-0091,PARTIALLY VERIFIED,SRC-000152,Disposition based on examined official pages or a recorded retrieval limitation.
 SEED-0046,Zoho People,5.3,Discovered and included,CO-0072,PR-0136,PARTIALLY VERIFIED,SRC-000190,Disposition based on examined official pages or a recorded retrieval limitation.
@@ -54,7 +54,7 @@ SEED-0052,HiBob,5.3,Discovered and included,CO-0091,PR-0166,VERIFIED,SRC-000209,
 SEED-0053,Darwinbox,5.3,Discovered and included,CO-0092,PR-0167,PARTIALLY VERIFIED,SRC-000210,Disposition based on examined official pages or a recorded retrieval limitation.
 SEED-0054,Asana,5.4,Discovered and included,CO-0062,PR-0125,VERIFIED,SRC-000180,Disposition based on examined official pages or a recorded retrieval limitation.
 SEED-0055,Monday.com,5.4,Included under its current name,CO-0063,PR-0126,PARTIALLY VERIFIED,SRC-000181,Disposition based on examined official pages or a recorded retrieval limitation.
-SEED-0056,ClickUp,5.4,Not yet verified,,,UNVERIFIED,,Official site timed out. Not retried.
+SEED-0056,ClickUp,5.4,Discovered and included,CO-0128,PR-0228,VERIFIED,SRC-000319 SRC-000320 SRC-000321,"Mandated ClickUp page timed out initially and was retrieved on retry. Official about, help, and project-management pages were examined. Counted as one work platform."
 SEED-0057,Jira,5.4,Discovered and included,CO-0078,PR-0143,PARTIALLY VERIFIED,SRC-000196,Disposition based on examined official pages or a recorded retrieval limitation.
 SEED-0058,Trello,5.4,Related brand or subsidiary,CO-0078,PR-0144,VERIFIED,SRC-000196,"Counted as an Atlassian product, not a separate company."
 SEED-0059,Wrike,5.4,Discovered and included,CO-0081,PR-0147,VERIFIED,SRC-000199,Disposition based on examined official pages or a recorded retrieval limitation.
@@ -71,7 +71,7 @@ SEED-0069,RoomPriceGenie,5.5,Discovered and included,CO-0048,PR-0109,VERIFIED,SR
 SEED-0070,RateGain,5.5,Discovered and included,CO-0049,PR-0110,PARTIALLY VERIFIED,SRC-000167,Disposition based on examined official pages or a recorded retrieval limitation.
 SEED-0071,D-EDGE,5.5,Discovered and included,CO-0050,PR-0111,PARTIALLY VERIFIED,SRC-000168,Disposition based on examined official pages or a recorded retrieval limitation.
 SEED-0072,STAAH,5.5,Discovered and included,CO-0051,PR-0112,VERIFIED,SRC-000169,Disposition based on examined official pages or a recorded retrieval limitation.
-SEED-0073,Atomize,5.5,Related brand or subsidiary,CO-0002,PR-0012,PARTIALLY VERIFIED,SRC-000120,Not counted as an independent company.
+SEED-0073,Atomize,5.5,Related brand or product evolution,CO-0002,PR-0225,VERIFIED,SRC-000307 SRC-000308,"Atomize RMS retained as a historical product identity. Current embedded product is Mews RMS, PR-0012. Not a simple rename."
 SEED-0074,RevControl,5.5,Discovered and included,CO-0111,PR-0204,VERIFIED,SRC-000247 SRC-000248,Official company and product pages examined.
 SEED-0075,SynXis,5.5,Included under its current name,CO-0115,PR-0208,PARTIALLY VERIFIED,SRC-000252,Examined page presents SynXis as an Aven Hospitality product. Not recorded as an Amadeus product.
 SEED-0076,TravelClick,5.5,Related brand or subsidiary,CO-0097,PR-0175,PARTIALLY VERIFIED,SRC-000215,Amadeus page title includes TravelClick; product names not fully examined.
@@ -83,7 +83,7 @@ SEED-0081,ERPNext,5.6,Discovered and included,CO-0112,PR-0205,VERIFIED,SRC-00024
 SEED-0082,Sage Intacct,5.6,Discovered and included,CO-0087,PR-0156,VERIFIED,SRC-000205,Disposition based on examined official pages or a recorded retrieval limitation.
 SEED-0083,QuickBooks,5.6,Discovered and included,CO-0086,PR-0154,VERIFIED,SRC-000204,Disposition based on examined official pages or a recorded retrieval limitation.
 SEED-0084,Xero,5.6,Discovered and included,CO-0066,PR-0129,VERIFIED,SRC-000184,Disposition based on examined official pages or a recorded retrieval limitation.
-SEED-0085,BirchStreet Systems,5.6,Not yet verified,,,UNVERIFIED,,Official site timed out. Not retried.
+SEED-0085,BirchStreet Systems,5.6,Discovered and included,CO-0129,PR-0229,VERIFIED,SRC-000322 SRC-000323,Mandated SSO page had no usable content. Official BirchStreet homepage was examined. Counted as one hospitality operations platform.
 SEED-0086,MarketMan,5.6,Discovered and included,CO-0113,PR-0206,VERIFIED,SRC-000250,Official homepage examined.
 SEED-0087,Fourth,5.6,Discovered and included,CO-0067,PR-0130,VERIFIED,SRC-000185,Disposition based on examined official pages or a recorded retrieval limitation.
 SEED-0088,Restaurant365,5.6,Discovered and included,CO-0076,PR-0140,PARTIALLY VERIFIED,SRC-000194,Disposition based on examined official pages or a recorded retrieval limitation.
@@ -98,7 +98,7 @@ SEED-0096,ReviewPro,5.7,Included under its current name,CO-0023,PR-0066,PARTIALL
 SEED-0097,Medallia,5.7,Discovered and included,CO-0114,PR-0207,VERIFIED,SRC-000251,Official homepage examined.
 SEED-0098,Salesforce,5.7,Discovered and included,CO-0089,PR-0163,VERIFIED,SRC-000207,Disposition based on examined official pages or a recorded retrieval limitation.
 SEED-0099,HubSpot,5.7,Discovered and included,CO-0088,PR-0159,VERIFIED,SRC-000206,Disposition based on examined official pages or a recorded retrieval limitation.
-SEED-0100,Oracle MICROS,5.8,Not yet verified,CO-0001,PR-0009,PARTIALLY VERIFIED,SRC-000119 SRC-000280 SRC-000281,B-1.6 recorded Oracle completion of the MICROS Systems acquisition on 2014-09-08. The re-examined oracle.com/micros page presents Simphony and did not restate the MICROS name. Seed remains not yet verified as a current product identity.
+SEED-0100,Oracle MICROS,5.8,Discovered and included,CO-0001,PR-0009,VERIFIED,SRC-000280 SRC-000324,Official documentation names Oracle MICROS Simphony Essentials as an edition of the Simphony Cloud Service. Edition not counted as a separate product. Existing Oracle and Simphony records retained.
 SEED-0101,Toast,5.8,Discovered and included,CO-0055,PR-0118,VERIFIED,SRC-000173,Disposition based on examined official pages or a recorded retrieval limitation.
 SEED-0102,Lightspeed,5.8,Discovered and included,CO-0056,PR-0119,PARTIALLY VERIFIED,SRC-000174,Disposition based on examined official pages or a recorded retrieval limitation.
 SEED-0103,Square,5.8,Related brand or subsidiary,CO-0057,PR-0120,VERIFIED,SRC-000175,"Square recorded under Block, Inc."
