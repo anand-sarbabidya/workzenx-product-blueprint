@@ -229,3 +229,48 @@ These additions do not create provisional R3 predecessors. They are recorded in 
 - FEAT-00400 Respond to guest feedback: parent SUB-0024, owner MOD-016. Collection without a response path cannot complete reputation handling.
 - FEAT-00401 Escalate a guest complaint: parent SUB-0024, owner MOD-016. A complaint may need escalation beyond the feedback record.
 - FEAT-00402 Close reviewed feedback: parent SUB-0024, owner MOD-016. Feedback needs a close state after response or escalation follow-up.
+
+## tranche_7 controlled specification changes
+
+- SUB-0086 Recipes, food cost, and outlet exceptions: parent MOD-017. Controlled submodule addition for functional decomposition.
+- FEAT-00403 Open a restaurant service period: parent SUB-0025, owner MOD-017. Outlet service needs a service period. The baseline feature names restaurant management only broadly.
+- FEAT-00404 Seat a restaurant table: parent SUB-0025, owner MOD-017. Service needs table seating distinct from payment.
+- FEAT-00405 Send a kitchen ticket: parent SUB-0025, owner MOD-017. FSEED-085 remains unresolved. Intended kitchen ticket send is specified.
+- FEAT-00406 Mark a kitchen ticket prepared: parent SUB-0025, owner MOD-017. Kitchen completion needs a prepared state.
+- FEAT-00407 Maintain a recipe reference: parent SUB-0086, owner MOD-017. FSEED-087 remains unresolved. Intended recipe reference is specified.
+- FEAT-00408 Record an intended food cost: parent SUB-0086, owner MOD-017. FSEED-088 remains unresolved. A food-cost amount can be stored without an approved costing method.
+- FEAT-00409 Record outlet waste: parent SUB-0086, owner MOD-017. FSEED-082 remains unresolved. Waste recording is intended functionality.
+- FEAT-00410 Record a room-service order: parent SUB-0086, owner MOD-017. FSEED-090 remains unresolved. Room service is intended functionality.
+- FEAT-00411 Record a minibar posting: parent SUB-0086, owner MOD-017. FSEED-091 remains unresolved. Minibar posting is intended functionality.
+- FEAT-00412 Open an outlet check: parent SUB-0026, owner MOD-018. Payment needs a check. Baseline names payment and menu maintenance.
+- FEAT-00413 Add an item to a check: parent SUB-0026, owner MOD-018. A check needs lines before payment.
+- FEAT-00414 Void an outlet check: parent SUB-0026, owner MOD-018. An incorrect check needs a void with retained history.
+- FEAT-00415 Modify a dining reservation: parent SUB-0027, owner MOD-019. A booked reservation needs modification.
+- FEAT-00416 Cancel a dining reservation: parent SUB-0027, owner MOD-019. Cancellation needs a retained record and reason.
+- FEAT-00417 Seat a dining reservation: parent SUB-0027, owner MOD-019. Arrival needs a seated state distinct from booking.
+- FEAT-00418 Assign a spa therapist: parent SUB-0028, owner MOD-020. Scheduling needs an assignee when the service requires a therapist.
+- FEAT-00419 Complete a spa appointment: parent SUB-0028, owner MOD-020. A scheduled service needs completion.
+- FEAT-00420 Cancel a spa appointment: parent SUB-0028, owner MOD-020. Cancellation frees the therapist time.
+- FEAT-00421 Book a tee time: parent SUB-0029, owner MOD-021. A tee sheet needs bookings.
+- FEAT-00422 Check in a tee time: parent SUB-0029, owner MOD-021. Arrival needs check-in.
+- FEAT-00423 Cancel a tee time: parent SUB-0029, owner MOD-021. Cancellation reopens the tee time.
+- FEAT-00424 Hold function space for an event: parent SUB-0030, owner MOD-022. An event needs a space hold to avoid conflicts.
+- FEAT-00425 Confirm an event: parent SUB-0030, owner MOD-022. An inquiry needs a definite state.
+- FEAT-00426 Record an intended event contract reference: parent SUB-0030, owner MOD-022. FSEED-080 remains unresolved. A contract reference can be stored without closing the seed.
+- FEAT-00427 Record an intended catering request: parent SUB-0030, owner MOD-022. FSEED-095 remains unresolved. A catering request can be stored without a production procedure.
+- FEAT-00428 Convert a group opportunity to an event: parent SUB-0031, owner MOD-022. An opportunity needs a conversion path.
+- FEAT-00429 Maintain a training course: parent SUB-0054, owner MOD-035. Assignment needs a course catalog.
+- FEAT-00430 Record training completion: parent SUB-0054, owner MOD-035. Assignment needs a completion record.
+- FEAT-00431 Identify overdue training: parent SUB-0054, owner MOD-035. Managers need overdue visibility.
+- FEAT-00432 Renew a membership: parent SUB-0065, owner MOD-043. Membership operations need renewal.
+- FEAT-00433 Suspend a membership: parent SUB-0065, owner MOD-043. Access control needs suspension.
+- FEAT-00434 Check membership access: parent SUB-0065, owner MOD-043. Club operation needs an access decision.
+- FEAT-00435 Record parking entry: parent SUB-0066, owner MOD-044. Access control needs an entry ticket.
+- FEAT-00436 Record parking exit: parent SUB-0066, owner MOD-044. A ticket needs a close on exit.
+- FEAT-00437 Record parking payment: parent SUB-0066, owner MOD-044. Payment control needs a payment state on the ticket.
+- FEAT-00438 Revoke an access credential: parent SUB-0067, owner MOD-045. Issued access needs revocation.
+- FEAT-00439 End a guest Wi-Fi grant: parent SUB-0068, owner MOD-045. A grant needs an end state.
+- FEAT-00440 Record an energy-control override: parent SUB-0069, owner MOD-046. Automatic mode needs a recorded manual override.
+- FEAT-00441 Correct a sustainability reading: parent SUB-0070, owner MOD-046. A collected reading needs a controlled correction.
+- FEAT-00442 Match a casino guest to a hospitality guest: parent SUB-0071, owner MOD-047. Exchange needs a match. Baseline names exchange only.
+- FEAT-00443 Record a failed casino guest match: parent SUB-0071, owner MOD-047. Failed matches must remain visible.

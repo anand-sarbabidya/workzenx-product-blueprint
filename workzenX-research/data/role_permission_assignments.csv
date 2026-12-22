@@ -73,3 +73,15 @@ RPA-0071,ROLE-046,PERM-0064,MOD-013,Profiles and pipelines in authorized busines
 RPA-0072,ROLE-047,PERM-0065,MOD-014,Loyalty members in authorized businesses,May accept or reject a loyalty claim,Tranche 6 draft assignment.
 RPA-0073,ROLE-048,PERM-0066,MOD-015,Guest communications in authorized businesses,May authorize a bulk guest message,Tranche 6 draft assignment.
 RPA-0074,ROLE-049,PERM-0067,MOD-016,Feedback in authorized businesses,May close escalated feedback,Tranche 6 draft assignment.
+RPA-0075,ROLE-050,PERM-0068,MOD-017,Restaurant service and tickets for authorized outlets,May void a sent kitchen ticket,Tranche 7 draft assignment.
+RPA-0076,ROLE-052,PERM-0069,MOD-018,Checks and menu items for authorized outlets,May void an unpaid check,Tranche 7 draft assignment.
+RPA-0077,ROLE-053,PERM-0070,MOD-019,Dining reservations for authorized outlets,No fee-waiver authority,Tranche 7 draft assignment.
+RPA-0078,ROLE-054,PERM-0071,MOD-020,Spa appointments for authorized businesses,No approval authority,Tranche 7 draft assignment.
+RPA-0079,ROLE-055,PERM-0072,MOD-021,Tee sheets for authorized courses,May move a booked tee time,Tranche 7 draft assignment.
+RPA-0080,ROLE-056,PERM-0073,MOD-022,Events and opportunities for authorized businesses,May confirm an event,Tranche 7 draft assignment.
+RPA-0081,ROLE-057,PERM-0074,MOD-035,Courses and assignments for authorized businesses,May waive a required course,Tranche 7 draft assignment.
+RPA-0082,ROLE-058,PERM-0075,MOD-043,Memberships for authorized businesses,May suspend or reinstate a membership when acting as manager,Tranche 7 draft assignment.
+RPA-0083,ROLE-059,PERM-0076,MOD-044,Parking tickets for authorized locations,May waive a parking fee when acting as supervisor,Tranche 7 draft assignment.
+RPA-0084,ROLE-060,PERM-0077,MOD-045,"Credentials and Wi-Fi grants for authorized businesses, excluding secrets",May revoke staff access when acting as supervisor,Tranche 7 draft assignment.
+RPA-0085,ROLE-061,PERM-0078,MOD-046,Energy states and readings for authorized businesses,May record an energy override,Tranche 7 draft assignment.
+RPA-0086,ROLE-062,PERM-0079,MOD-047,Guest match and exchange records for authorized businesses,May confirm a disputed match when acting as supervisor,Tranche 7 draft assignment.

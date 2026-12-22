@@ -388,3 +388,62 @@ BR-00386,Cancellation retains the wake-up history and stops the scheduled call.,
 BR-00387,A response belongs to one feedback item and does not delete the original comment.,SUB-0024,confirmed_constraint,PROPOSED,
 BR-00388,Escalation creates a follow-up record. Escalation timing is business configuration.,SUB-0024,configurable_policy,PROPOSED,
 BR-00389,Closing feedback retains the response and escalation history.,SUB-0024,confirmed_constraint,PROPOSED,
+BR-00390,A room key credential belongs to one business and one room or access point.,SUB-0067,confirmed_constraint,PARTIALLY VERIFIED,SRC-000362 SRC-000483
+BR-00391,An outlet payment belongs to one check and one business. Menu items used on a check retain their sale history.,SUB-0026,confirmed_constraint,VERIFIED,SRC-000522
+BR-00392,"A dining reservation belongs to one outlet and records date, time, party size, and contact.",SUB-0027,confirmed_constraint,PARTIALLY VERIFIED,SRC-000559
+BR-00393,Guest and staff access grants are distinct. A grant applies only to configured access points.,SUB-0067,confirmed_constraint,PARTIALLY VERIFIED,SRC-000568
+BR-00394,A spa appointment belongs to one business and reserves a service time.,SUB-0028,confirmed_constraint,PARTIALLY VERIFIED,SRC-000570
+BR-00395,An event belongs to one business and records date and location or function space.,SUB-0030,confirmed_constraint,PARTIALLY VERIFIED,SRC-000571
+BR-00396,A membership belongs to one club business and has an operational state.,SUB-0065,confirmed_constraint,PARTIALLY VERIFIED,SRC-000572
+BR-00397,A training assignment belongs to one learner and one business.,SUB-0054,confirmed_constraint,PARTIALLY VERIFIED,SRC-000576
+BR-00398,An identified opportunity is a sales record. It does not create a definite event by itself.,SUB-0031,configurable_policy,PARTIALLY VERIFIED,SRC-000579
+BR-00399,Each course has its own tee sheet. A booking belongs to one course and one tee time.,SUB-0029,confirmed_constraint,PARTIALLY VERIFIED,SRC-000543 SRC-000544
+BR-00400,A parking ticket belongs to one location. Exit follows the configured payment rule.,SUB-0066,confirmed_constraint,PARTIALLY VERIFIED,SRC-000580
+BR-00401,Guestroom energy mode follows business configuration. Occupied and vacant rooms may use different modes.,SUB-0069,configurable_policy,PARTIALLY VERIFIED,SRC-000581
+BR-00402,"A sustainability data point belongs to one business, category, and period.",SUB-0070,confirmed_constraint,PARTIALLY VERIFIED,SRC-000582
+BR-00403,Media presentation and Wi-Fi grants belong to one business.,SUB-0068,confirmed_constraint,PARTIALLY VERIFIED,SRC-000583
+BR-00404,Restaurant management covers service and kitchen coordination. The baseline feature remains proposed because competitor procedure evidence was incomplete. Missing documentation does not exclude the function.,SUB-0025,unresolved_decision,PROPOSED,
+BR-00405,Casino and hotel guest exchange is proposed functionality. Licensing and privacy constraints remain unresolved. The exchange does not operate gaming.,SUB-0071,unresolved_decision,PROPOSED,
+BR-00406,An archived menu item cannot be added to a new check. Historical check lines remain.,SUB-0026,confirmed_constraint,VERIFIED,SRC-000523
+BR-00407,A Wi-Fi grant is active only for its configured period or until ended.,SUB-0068,confirmed_constraint,PARTIALLY VERIFIED,SRC-000584
+BR-00408,A service period belongs to one outlet and one business. Tickets are accepted only while the period is open.,SUB-0025,confirmed_constraint,PROPOSED,
+BR-00409,A seated table belongs to one outlet. A table already seated cannot be seated again.,SUB-0025,confirmed_constraint,PROPOSED,
+BR-00410,Kitchen management remains an unresolved mandate seed. A sent ticket is the intended kitchen handoff and does not close FSEED-085.,SUB-0025,unresolved_decision,PROPOSED,
+BR-00411,Kitchen completion remains part of unresolved FSEED-085. Prepared status does not settle the check.,SUB-0025,unresolved_decision,PROPOSED,
+BR-00412,Recipe management remains an unresolved mandate seed. A recipe reference does not close FSEED-087.,SUB-0086,unresolved_decision,PROPOSED,
+BR-00413,Food cost management remains an unresolved mandate seed. The stored amount is not an approved costing method.,SUB-0086,unresolved_decision,PROPOSED,
+BR-00414,Waste management remains an unresolved mandate seed. A waste record does not close FSEED-082.,SUB-0086,unresolved_decision,PROPOSED,
+BR-00415,Room service remains an unresolved mandate seed. The order stores a room reference and does not close FSEED-090.,SUB-0086,unresolved_decision,PROPOSED,
+BR-00416,Minibar management remains an unresolved mandate seed. The posting does not close FSEED-091.,SUB-0086,unresolved_decision,PROPOSED,
+BR-00417,A check belongs to one outlet and remains open until paid or voided.,SUB-0026,confirmed_constraint,PROPOSED,
+BR-00418,A check line stores the item and the price used at the time of sale.,SUB-0026,confirmed_constraint,PROPOSED,
+BR-00419,A void retains the check history and does not delete the lines.,SUB-0026,confirmed_constraint,PROPOSED,
+BR-00420,Modification keeps the reservation identity and records the new time or party size.,SUB-0027,confirmed_constraint,PROPOSED,
+BR-00421,Cancellation retains history and frees the held capacity.,SUB-0027,confirmed_constraint,PROPOSED,
+BR-00422,Seating is allowed only for a booked or modified reservation.,SUB-0027,confirmed_constraint,PROPOSED,
+BR-00423,A therapist may be assigned only when free and eligible for the service.,SUB-0028,confirmed_constraint,PROPOSED,
+BR-00424,Completion records delivery and does not itself take payment.,SUB-0028,confirmed_constraint,PROPOSED,
+BR-00425,Cancellation retains history and releases the reserved time.,SUB-0028,confirmed_constraint,PROPOSED,
+BR-00426,A booked tee time cannot be booked again for the same course and time.,SUB-0029,confirmed_constraint,PROPOSED,
+BR-00427,Check-in is allowed only for a booked tee time.,SUB-0029,confirmed_constraint,PROPOSED,
+BR-00428,Cancellation retains history and returns the tee time to open.,SUB-0029,confirmed_constraint,PROPOSED,
+BR-00429,A space hold belongs to one event. A conflicting hold on the same space and time is refused.,SUB-0030,confirmed_constraint,PROPOSED,
+BR-00430,Confirmation records the event as definite. Whether confirmation requires approval is business configuration.,SUB-0030,configurable_policy,PROPOSED,
+BR-00431,Contract management remains an unresolved mandate seed. A reference does not close FSEED-080.,SUB-0030,unresolved_decision,PROPOSED,
+BR-00432,Catering management remains an unresolved mandate seed. The request does not close FSEED-095.,SUB-0030,unresolved_decision,PROPOSED,
+BR-00433,Conversion creates or links an event and marks the opportunity converted.,SUB-0031,confirmed_constraint,PROPOSED,
+BR-00434,A course belongs to one business and can be assigned only while active.,SUB-0054,confirmed_constraint,PROPOSED,
+BR-00435,Completion is recorded only against an open assignment.,SUB-0054,confirmed_constraint,PROPOSED,
+BR-00436,Overdue identification uses the configured due date. No statutory deadline is defined.,SUB-0054,configurable_policy,PROPOSED,
+BR-00437,Renewal extends the membership term and keeps the membership identity.,SUB-0065,confirmed_constraint,PROPOSED,
+BR-00438,A suspended membership cannot pass an access check.,SUB-0065,confirmed_constraint,PROPOSED,
+BR-00439,Access is allowed only for an active membership in the same business.,SUB-0065,confirmed_constraint,PROPOSED,
+BR-00440,An entry ticket belongs to one parking location.,SUB-0066,confirmed_constraint,PROPOSED,
+BR-00441,Exit closes the ticket. An unpaid ticket cannot exit when payment is required.,SUB-0066,confirmed_constraint,PROPOSED,
+BR-00442,Payment belongs to one ticket. Recording payment does not itself open a hotel folio.,SUB-0066,confirmed_constraint,PROPOSED,
+BR-00443,A revoked credential is refused on later access checks.,SUB-0067,confirmed_constraint,PROPOSED,
+BR-00444,An ended grant refuses a new session.,SUB-0068,confirmed_constraint,PROPOSED,
+BR-00445,An override records the actor and remains until released.,SUB-0069,confirmed_constraint,PROPOSED,
+BR-00446,A correction supersedes the previous reading and does not delete it.,SUB-0070,confirmed_constraint,PROPOSED,
+BR-00447,A match belongs to one business. An unmatched reference cannot be exchanged.,SUB-0071,confirmed_constraint,PROPOSED,
+BR-00448,A failed match does not create a hospitality profile or stay.,SUB-0071,confirmed_constraint,PROPOSED,

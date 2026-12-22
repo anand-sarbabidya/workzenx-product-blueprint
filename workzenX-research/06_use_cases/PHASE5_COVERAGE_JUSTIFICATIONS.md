@@ -1,0 +1,112 @@
+# Phase 5 requirement coverage justifications
+
+Status: Draft. These requirements have workflow coverage. A dedicated use case is not added because the earlier reconciliation already records why a separate user journey is not required.
+
+- FR-000018 FEAT-00077 workflow WF-00008: FEAT-00077 covered by justification
+- FR-000030 FEAT-00115 workflow WF-00003: FEAT-00115 covered by justification
+- FR-000043 FEAT-00187 workflow WF-00002: FEAT-00187 covered by justification
+- FR-000086 FEAT-00022 workflow WF-00043: FEAT-00022 | FR-000086 | WF-00043 | Language selection is a shared-service behavior used by signed-in users. It does not need a separate business journey.
+- FR-000097 FEAT-00070 workflow WF-00040: FEAT-00070 | FR-000097 | WF-00040 | Change-history review is a shared-service control used after protected actions already covered by module use cases.
+- FR-000098 FEAT-00073 workflow WF-00041: FEAT-00073 | FR-000098 | WF-00041 | Export is a shared-service operation used when a module must return records.
+- FR-000103 FEAT-00086 workflow WF-00043: FEAT-00086 | FR-000103 | WF-00043 | Mobile access is a channel for functions already covered by module use cases.
+- FR-000108 FEAT-00178 workflow WF-00041: FEAT-00178 | FR-000108 | WF-00041 | Scheduled export is a configuration of the same export service.
+- FR-000110 FEAT-00193 workflow WF-00039: FEAT-00193 | FR-000110 | WF-00039 | Notification delivery is a shared-service consequence of assignment, approval, and status events.
+- FR-000111 FEAT-00194 workflow WF-00042: FEAT-00194 | FR-000111 | WF-00042 | Report production is a shared-service operation. Business and consolidated scope are specified in the reporting workflow.
+- FR-000128 FEAT-00004 workflow WF-00056: FEAT-00004 | FR-000128 | supporting operation specified with SUB-0006; no separate user journey is required.
+- FR-000131 FEAT-00007 workflow WF-00059: FEAT-00007 | FR-000131 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FR-000134 FEAT-00010 workflow WF-00064: FEAT-00010 | FR-000134 | supporting operation specified with SUB-0010; no separate user journey is required.
+- FR-000136 FEAT-00017 workflow WF-00067: FEAT-00017 | FR-000136 | supporting operation specified with SUB-0012; no separate user journey is required.
+- FR-000139 FEAT-00037 workflow WF-00055: FEAT-00037 | FR-000139 | supporting operation specified with SUB-0005; no separate user journey is required.
+- FR-000140 FEAT-00038 workflow WF-00064: FEAT-00038 | FR-000140 | supporting operation specified with SUB-0010; no separate user journey is required.
+- FR-000142 FEAT-00040 workflow WF-00064: FEAT-00040 | FR-000142 | supporting operation specified with SUB-0010; no separate user journey is required.
+- FR-000144 FEAT-00042 workflow WF-00065: FEAT-00042 | FR-000144 | supporting operation specified with SUB-0011; no separate user journey is required.
+- FR-000147 FEAT-00045 workflow WF-00061: FEAT-00045 | FR-000147 | supporting operation specified with SUB-0009; no separate user journey is required.
+- FR-000148 FEAT-00046 workflow WF-00067: FEAT-00046 | FR-000148 | supporting operation specified with SUB-0012; no separate user journey is required.
+- FR-000150 FEAT-00048 workflow WF-00070: FEAT-00048 | FR-000150 | supporting operation specified with SUB-0038; no separate user journey is required.
+- FR-000152 FEAT-00064 workflow WF-00065: FEAT-00064 | FR-000152 | supporting operation specified with SUB-0011; no separate user journey is required.
+- FR-000153 FEAT-00066 workflow WF-00053: FEAT-00066 | FR-000153 | supporting operation specified with SUB-0004; no separate user journey is required.
+- FR-000154 FEAT-00067 workflow WF-00068: FEAT-00067 | FR-000154 | supporting operation specified with SUB-0013; no separate user journey is required.
+- FR-000156 FEAT-00071 workflow WF-00071: FEAT-00071 | FR-000156 | supporting operation specified with SUB-0039; no separate user journey is required.
+- FR-000157 FEAT-00072 workflow WF-00071: FEAT-00072 | FR-000157 | supporting operation specified with SUB-0039; no separate user journey is required.
+- FR-000158 FEAT-00074 workflow WF-00065: FEAT-00074 | FR-000158 | supporting operation specified with SUB-0011; no separate user journey is required.
+- FR-000159 FEAT-00078 workflow WF-00068: FEAT-00078 | FR-000159 | supporting operation specified with SUB-0013; no separate user journey is required.
+- FR-000160 FEAT-00087 workflow WF-00059: FEAT-00087 | FR-000160 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FR-000161 FEAT-00089 workflow WF-00064: FEAT-00089 | FR-000161 | supporting operation specified with SUB-0010; no separate user journey is required.
+- FR-000163 FEAT-00091 workflow WF-00055: FEAT-00091 | FR-000163 | supporting operation specified with SUB-0005; no separate user journey is required.
+- FR-000164 FEAT-00092 workflow WF-00057: FEAT-00092 | FR-000164 | supporting operation specified with SUB-0007; no separate user journey is required.
+- FR-000165 FEAT-00093 workflow WF-00055: FEAT-00093 | FR-000165 | supporting operation specified with SUB-0005; no separate user journey is required.
+- FR-000166 FEAT-00094 workflow WF-00059: FEAT-00094 | FR-000166 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FR-000167 FEAT-00095 workflow WF-00067: FEAT-00095 | FR-000167 | supporting operation specified with SUB-0012; no separate user journey is required.
+- FR-000168 FEAT-00110 workflow WF-00059: FEAT-00110 | FR-000168 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FR-000169 FEAT-00136 workflow WF-00070: FEAT-00136 | FR-000169 | supporting operation specified with SUB-0038; no separate user journey is required.
+- FR-000170 FEAT-00159 workflow WF-00051: FEAT-00159 | FR-000170 | supporting operation specified with SUB-0002; no separate user journey is required.
+- FR-000171 FEAT-00160 workflow WF-00059: FEAT-00160 | FR-000171 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FR-000172 FEAT-00161 workflow WF-00059: FEAT-00161 | FR-000172 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FR-000173 FEAT-00162 workflow WF-00059: FEAT-00162 | FR-000173 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FR-000174 FEAT-00163 workflow WF-00059: FEAT-00163 | FR-000174 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FR-000175 FEAT-00164 workflow WF-00052: FEAT-00164 | FR-000175 | supporting operation specified with SUB-0003; no separate user journey is required.
+- FR-000176 FEAT-00165 workflow WF-00052: FEAT-00165 | FR-000176 | supporting operation specified with SUB-0003; no separate user journey is required.
+- FR-000177 FEAT-00166 workflow WF-00052: FEAT-00166 | FR-000177 | supporting operation specified with SUB-0003; no separate user journey is required.
+- FR-000178 FEAT-00167 workflow WF-00052: FEAT-00167 | FR-000178 | supporting operation specified with SUB-0003; no separate user journey is required.
+- FR-000179 FEAT-00176 workflow WF-00055: FEAT-00176 | FR-000179 | supporting operation specified with SUB-0005; no separate user journey is required.
+- FR-000181 FEAT-00179 workflow WF-00065: FEAT-00179 | FR-000181 | supporting operation specified with SUB-0011; no separate user journey is required.
+- FR-000182 FEAT-00180 workflow WF-00067: FEAT-00180 | FR-000182 | supporting operation specified with SUB-0012; no separate user journey is required.
+- FR-000183 FEAT-00181 workflow WF-00067: FEAT-00181 | FR-000183 | supporting operation specified with SUB-0012; no separate user journey is required.
+- FR-000184 FEAT-00182 workflow WF-00070: FEAT-00182 | FR-000184 | supporting operation specified with SUB-0038; no separate user journey is required.
+- FR-000185 FEAT-00188 workflow WF-00070: FEAT-00188 | FR-000185 | supporting operation specified with SUB-0038; no separate user journey is required.
+- FR-000186 FEAT-00190 workflow WF-00053: FEAT-00190 | FR-000186 | supporting operation specified with SUB-0004; no separate user journey is required.
+- FR-000187 FEAT-00191 workflow WF-00053: FEAT-00191 | FR-000187 | supporting operation specified with SUB-0004; no separate user journey is required.
+- FR-000189 FEAT-00252 workflow WF-00049: FEAT-00252 | FR-000189 | supporting operation specified with SUB-0001; no separate user journey is required.
+- FR-000191 FEAT-00254 workflow WF-00049: FEAT-00254 | FR-000191 | supporting operation specified with SUB-0001; no separate user journey is required.
+- FR-000193 FEAT-00256 workflow WF-00049: FEAT-00256 | FR-000193 | supporting operation specified with SUB-0001; no separate user journey is required.
+- FR-000194 FEAT-00257 workflow WF-00049: FEAT-00257 | FR-000194 | supporting operation specified with SUB-0001; no separate user journey is required.
+- FR-000199 FEAT-00262 workflow WF-00049: FEAT-00262 | FR-000199 | supporting operation specified with SUB-0001; no separate user journey is required.
+- FR-000200 FEAT-00263 workflow WF-00051: FEAT-00263 | FR-000200 | supporting operation specified with SUB-0002; no separate user journey is required.
+- FR-000202 FEAT-00265 workflow WF-00051: FEAT-00265 | FR-000202 | supporting operation specified with SUB-0002; no separate user journey is required.
+- FR-000203 FEAT-00266 workflow WF-00051: FEAT-00266 | FR-000203 | supporting operation specified with SUB-0002; no separate user journey is required.
+- FR-000204 FEAT-00267 workflow WF-00051: FEAT-00267 | FR-000204 | supporting operation specified with SUB-0002; no separate user journey is required.
+- FR-000205 FEAT-00268 workflow WF-00051: FEAT-00268 | FR-000205 | supporting operation specified with SUB-0002; no separate user journey is required.
+- FR-000206 FEAT-00269 workflow WF-00051: FEAT-00269 | FR-000206 | supporting operation specified with SUB-0002; no separate user journey is required.
+- FR-000208 FEAT-00271 workflow WF-00052: FEAT-00271 | FR-000208 | supporting operation specified with SUB-0003; no separate user journey is required.
+- FR-000209 FEAT-00272 workflow WF-00052: FEAT-00272 | FR-000209 | supporting operation specified with SUB-0003; no separate user journey is required.
+- FR-000212 FEAT-00275 workflow WF-00055: FEAT-00275 | FR-000212 | supporting operation specified with SUB-0005; no separate user journey is required.
+- FR-000213 FEAT-00276 workflow WF-00055: FEAT-00276 | FR-000213 | supporting operation specified with SUB-0005; no separate user journey is required.
+- FR-000214 FEAT-00277 workflow WF-00055: FEAT-00277 | FR-000214 | supporting operation specified with SUB-0005; no separate user journey is required.
+- FR-000215 FEAT-00278 workflow WF-00055: FEAT-00278 | FR-000215 | supporting operation specified with SUB-0005; no separate user journey is required.
+- FR-000216 FEAT-00279 workflow WF-00055: FEAT-00279 | FR-000216 | supporting operation specified with SUB-0005; no separate user journey is required.
+- FR-000217 FEAT-00280 workflow WF-00055: FEAT-00280 | FR-000217 | supporting operation specified with SUB-0005; no separate user journey is required.
+- FR-000218 FEAT-00281 workflow WF-00055: FEAT-00281 | FR-000218 | supporting operation specified with SUB-0005; no separate user journey is required.
+- FR-000219 FEAT-00282 workflow WF-00055: FEAT-00282 | FR-000219 | supporting operation specified with SUB-0005; no separate user journey is required.
+- FR-000220 FEAT-00283 workflow WF-00056: FEAT-00283 | FR-000220 | supporting operation specified with SUB-0006; no separate user journey is required.
+- FR-000221 FEAT-00284 workflow WF-00057: FEAT-00284 | FR-000221 | supporting operation specified with SUB-0007; no separate user journey is required.
+- FR-000222 FEAT-00285 workflow WF-00057: FEAT-00285 | FR-000222 | supporting operation specified with SUB-0007; no separate user journey is required.
+- FR-000223 FEAT-00286 workflow WF-00059: FEAT-00286 | FR-000223 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FR-000224 FEAT-00287 workflow WF-00059: FEAT-00287 | FR-000224 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FR-000225 FEAT-00288 workflow WF-00059: FEAT-00288 | FR-000225 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FR-000227 FEAT-00290 workflow WF-00059: FEAT-00290 | FR-000227 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FR-000228 FEAT-00291 workflow WF-00059: FEAT-00291 | FR-000228 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FR-000229 FEAT-00292 workflow WF-00059: FEAT-00292 | FR-000229 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FR-000230 FEAT-00293 workflow WF-00059: FEAT-00293 | FR-000230 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FR-000231 FEAT-00294 workflow WF-00059: FEAT-00294 | FR-000231 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FR-000232 FEAT-00295 workflow WF-00061: FEAT-00295 | FR-000232 | supporting operation specified with SUB-0009; no separate user journey is required.
+- FR-000233 FEAT-00296 workflow WF-00061: FEAT-00296 | FR-000233 | supporting operation specified with SUB-0009; no separate user journey is required.
+- FR-000238 FEAT-00301 workflow WF-00061: FEAT-00301 | FR-000238 | supporting operation specified with SUB-0009; no separate user journey is required.
+- FR-000239 FEAT-00302 workflow WF-00064: FEAT-00302 | FR-000239 | supporting operation specified with SUB-0010; no separate user journey is required.
+- FR-000240 FEAT-00303 workflow WF-00064: FEAT-00303 | FR-000240 | supporting operation specified with SUB-0010; no separate user journey is required.
+- FR-000243 FEAT-00306 workflow WF-00064: FEAT-00306 | FR-000243 | supporting operation specified with SUB-0010; no separate user journey is required.
+- FR-000244 FEAT-00307 workflow WF-00064: FEAT-00307 | FR-000244 | supporting operation specified with SUB-0010; no separate user journey is required.
+- FR-000245 FEAT-00308 workflow WF-00064: FEAT-00308 | FR-000245 | supporting operation specified with SUB-0010; no separate user journey is required.
+- FR-000248 FEAT-00311 workflow WF-00065: FEAT-00311 | FR-000248 | supporting operation specified with SUB-0011; no separate user journey is required.
+- FR-000249 FEAT-00312 workflow WF-00065: FEAT-00312 | FR-000249 | supporting operation specified with SUB-0011; no separate user journey is required.
+- FR-000250 FEAT-00313 workflow WF-00065: FEAT-00313 | FR-000250 | supporting operation specified with SUB-0011; no separate user journey is required.
+- FR-000252 FEAT-00315 workflow WF-00067: FEAT-00315 | FR-000252 | supporting operation specified with SUB-0012; no separate user journey is required.
+- FR-000253 FEAT-00316 workflow WF-00067: FEAT-00316 | FR-000253 | supporting operation specified with SUB-0012; no separate user journey is required.
+- FR-000255 FEAT-00318 workflow WF-00067: FEAT-00318 | FR-000255 | supporting operation specified with SUB-0012; no separate user journey is required.
+- FR-000257 FEAT-00320 workflow WF-00068: FEAT-00320 | FR-000257 | supporting operation specified with SUB-0013; no separate user journey is required.
+- FR-000258 FEAT-00321 workflow WF-00068: FEAT-00321 | FR-000258 | supporting operation specified with SUB-0013; no separate user journey is required.
+- FR-000259 FEAT-00322 workflow WF-00068: FEAT-00322 | FR-000259 | supporting operation specified with SUB-0013; no separate user journey is required.
+- FR-000262 FEAT-00325 workflow WF-00070: FEAT-00325 | FR-000262 | supporting operation specified with SUB-0038; no separate user journey is required.
+- FR-000263 FEAT-00326 workflow WF-00070: FEAT-00326 | FR-000263 | supporting operation specified with SUB-0038; no separate user journey is required.
+- FR-000264 FEAT-00327 workflow WF-00070: FEAT-00327 | FR-000264 | supporting operation specified with SUB-0038; no separate user journey is required.
+- FR-000267 FEAT-00330 workflow WF-00070: FEAT-00330 | FR-000267 | supporting operation specified with SUB-0038; no separate user journey is required.
+- FR-000268 FEAT-00331 workflow WF-00071: FEAT-00331 | FR-000268 | supporting operation specified with SUB-0039; no separate user journey is required.

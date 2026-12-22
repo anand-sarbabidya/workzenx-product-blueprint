@@ -2,6 +2,14 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-22 — Phase 4 and Phase 5 documentation drafts for the complete baseline
+
+- Drafted Tranche 7 outlet and specialist specifications, including SUB-0086 and FEAT-00403 through FEAT-00443.
+- Recorded the Phase 4 documentation gate for all 59 modules. Draft completeness is not approval or implementation readiness.
+- Preserved the existing 81 workflows and 47 use cases and added workflows and use cases for the expanded baseline.
+- Kept all 26 research gaps, the unresolved mandate seeds, and MBD-001 through MBD-010 open.
+- Did not start the visual workflow package, Phase 6, Phase 7, Phase 8, architecture, pricing, or implementation.
+
 ## 2026-12-22 — Phase 4 Tranche 6 commercial and guest management drafts
 
 - Drafted specifications for channel management, direct booking, central reservations, revenue, hotel content, market intelligence, CRM, loyalty, guest communication, and reputation.

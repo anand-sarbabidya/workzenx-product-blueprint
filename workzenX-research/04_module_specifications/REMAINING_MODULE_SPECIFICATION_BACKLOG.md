@@ -45,20 +45,8 @@ Tranche 1 through Tranche 4 drafts do not yet specify every business module. Dra
 
 ## Modules not in this specification tranche
 
-- MOD-017 Restaurant management: baseline approved, specification not started.
-- MOD-018 Point of sale: baseline approved, specification not started.
-- MOD-019 Dining reservations: baseline approved, specification not started.
-- MOD-020 Spa and wellness: baseline approved, specification not started.
-- MOD-021 Golf and recreation: baseline approved, specification not started.
-- MOD-022 Sales and event management: baseline approved, specification not started.
-- MOD-035 Learning management: baseline approved, specification not started.
-- MOD-043 Membership and club management: baseline approved, specification not started.
-- MOD-044 Parking and valet: baseline approved, specification not started.
-- MOD-045 Guest technology and access: baseline approved, specification not started.
-- MOD-046 Sustainability and energy: baseline approved, specification not started.
-- MOD-047 Casino hospitality integration: baseline approved, specification not started.
 
-Remaining unstarted modules after Tranche 6: 12. Tranches 4 through 6 draft specifications are saved. Tranche 7 remains. Drafts are not approval.
+Remaining unstarted modules after Tranche 7: 0. All 59 canonical modules have draft specification documents. Drafts are not stakeholder approval and are not implementation-ready. Unresolved mandate seeds remain listed above.
 
 ## Tranche 3 development backlog
 

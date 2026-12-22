@@ -48,3 +48,16 @@ ROLE-046,CRM clerk,business,"Maintains profiles, pipelines, and sales activity."
 ROLE-047,Loyalty clerk,business,Enrolls members and processes loyalty claims.,Tranche 6 draft role.
 ROLE-048,Guest service agent,business,Sends guest messages and maintains itineraries.,Tranche 6 draft role.
 ROLE-049,Feedback manager,business,Responds to and escalates guest feedback.,Tranche 6 draft role.
+ROLE-050,Restaurant manager,business,Opens service and reviews outlet exceptions.,Tranche 7 draft role.
+ROLE-051,Restaurant server,business,Seats tables and sends kitchen tickets.,Tranche 7 draft role.
+ROLE-052,Outlet cashier,business,Opens checks and takes outlet payment.,Tranche 7 draft role.
+ROLE-053,Dining host,business,Books and seats dining reservations.,Tranche 7 draft role.
+ROLE-054,Spa receptionist,business,Schedules spa appointments.,Tranche 7 draft role.
+ROLE-055,Golf starter,business,Books and checks in tee times.,Tranche 7 draft role.
+ROLE-056,Event manager,business,Creates events and holds function space.,Tranche 7 draft role.
+ROLE-057,Training coordinator,business,Maintains courses and assigns training.,Tranche 7 draft role.
+ROLE-058,Membership clerk,business,Enrolls and renews memberships.,Tranche 7 draft role.
+ROLE-059,Valet attendant,business,Records parking entry and exit.,Tranche 7 draft role.
+ROLE-060,Access clerk,business,Issues and revokes access credentials.,Tranche 7 draft role.
+ROLE-061,Sustainability clerk,business,Records energy overrides and sustainability readings.,Tranche 7 draft role.
+ROLE-062,Casino integration clerk,business,Matches and exchanges casino and hospitality guest references.,Tranche 7 draft role.

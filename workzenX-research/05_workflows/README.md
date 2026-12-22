@@ -1,6 +1,6 @@
 # 05_workflows
 
-Draft Phase 5 workflows for Tranche 1 and Tranche 2. These records are distinct from Phase 4 specifications.
+Draft Phase 5 workflows for the complete specification baseline. Existing workflows are preserved. These records are distinct from Phase 4 specifications. See [PHASE5_WORKFLOW_CATALOG.md](PHASE5_WORKFLOW_CATALOG.md).
 
 - [module_workflows/](module_workflows/)
 - [submodule_workflows/](submodule_workflows/)

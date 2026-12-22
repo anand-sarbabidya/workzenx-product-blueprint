@@ -81,3 +81,16 @@ DEP-0079,MOD-013,MOD-050,required,yes,Block profile creation and record the miss
 DEP-0080,MOD-014,MOD-013,optional,no,Enroll the member with a local member reference.,CRM profile is optional for loyalty enrollment.
 DEP-0081,MOD-015,MOD-003,optional,no,Use the guest contact stored on the communication.,Reservation link is optional.
 DEP-0082,MOD-016,MOD-013,optional,no,Store feedback without a CRM profile link.,Profile link is optional.
+DEP-0083,MOD-017,MOD-018,optional,no,Keep the kitchen ticket and leave settlement pending.,Point of sale settles the check when active.
+DEP-0084,MOD-018,MOD-039,optional,no,Record the outlet payment locally on the check.,Payment management is optional for a standalone check.
+DEP-0085,MOD-019,MOD-017,optional,no,Seat the reservation without a restaurant table record.,Table service is optional.
+DEP-0086,MOD-020,MOD-013,optional,no,Store the guest name on the appointment.,CRM profile is optional.
+DEP-0087,MOD-021,MOD-043,optional,no,Book the tee time without a membership check.,Membership is optional for golf booking.
+DEP-0088,MOD-022,MOD-013,optional,no,Store the event contact on the event.,CRM is optional for event creation.
+DEP-0089,MOD-035,MOD-023,optional,no,Assign training to a local learner reference.,Employee master is optional.
+DEP-0090,MOD-043,MOD-039,optional,no,Record membership without a payment reference.,Dues payment is optional in this draft.
+DEP-0091,MOD-044,MOD-039,optional,no,Record parking payment on the ticket.,Payment management is optional.
+DEP-0092,MOD-045,MOD-002,optional,no,Use a local room or door reference.,Room management is optional.
+DEP-0093,MOD-046,MOD-002,optional,no,Use a local room or meter reference.,Room occupancy is optional.
+DEP-0094,MOD-047,MOD-013,optional,no,Match against a local hospitality guest reference.,CRM is optional for guest matching.
+DEP-0095,MOD-017,MOD-050,required,yes,Block restaurant service and record the missing business context.,An outlet belongs to a business.

@@ -401,3 +401,44 @@ FEAT-00399,SUB-0023,Cancel a wake-up call,MOD-015,PROPOSED,,A scheduled wake-up 
 FEAT-00400,SUB-0024,Respond to guest feedback,MOD-016,PROPOSED,,Collection without a response path cannot complete reputation handling.
 FEAT-00401,SUB-0024,Escalate a guest complaint,MOD-016,PROPOSED,,A complaint may need escalation beyond the feedback record.
 FEAT-00402,SUB-0024,Close reviewed feedback,MOD-016,PROPOSED,,Feedback needs a close state after response or escalation follow-up.
+FEAT-00403,SUB-0025,Open a restaurant service period,MOD-017,PROPOSED,,Outlet service needs a service period. The baseline feature names restaurant management only broadly.
+FEAT-00404,SUB-0025,Seat a restaurant table,MOD-017,PROPOSED,,Service needs table seating distinct from payment.
+FEAT-00405,SUB-0025,Send a kitchen ticket,MOD-017,PROPOSED,,FSEED-085 remains unresolved. Intended kitchen ticket send is specified.
+FEAT-00406,SUB-0025,Mark a kitchen ticket prepared,MOD-017,PROPOSED,,Kitchen completion needs a prepared state.
+FEAT-00407,SUB-0086,Maintain a recipe reference,MOD-017,PROPOSED,,FSEED-087 remains unresolved. Intended recipe reference is specified.
+FEAT-00408,SUB-0086,Record an intended food cost,MOD-017,PROPOSED,,FSEED-088 remains unresolved. A food-cost amount can be stored without an approved costing method.
+FEAT-00409,SUB-0086,Record outlet waste,MOD-017,PROPOSED,,FSEED-082 remains unresolved. Waste recording is intended functionality.
+FEAT-00410,SUB-0086,Record a room-service order,MOD-017,PROPOSED,,FSEED-090 remains unresolved. Room service is intended functionality.
+FEAT-00411,SUB-0086,Record a minibar posting,MOD-017,PROPOSED,,FSEED-091 remains unresolved. Minibar posting is intended functionality.
+FEAT-00412,SUB-0026,Open an outlet check,MOD-018,PROPOSED,,Payment needs a check. Baseline names payment and menu maintenance.
+FEAT-00413,SUB-0026,Add an item to a check,MOD-018,PROPOSED,,A check needs lines before payment.
+FEAT-00414,SUB-0026,Void an outlet check,MOD-018,PROPOSED,,An incorrect check needs a void with retained history.
+FEAT-00415,SUB-0027,Modify a dining reservation,MOD-019,PROPOSED,,A booked reservation needs modification.
+FEAT-00416,SUB-0027,Cancel a dining reservation,MOD-019,PROPOSED,,Cancellation needs a retained record and reason.
+FEAT-00417,SUB-0027,Seat a dining reservation,MOD-019,PROPOSED,,Arrival needs a seated state distinct from booking.
+FEAT-00418,SUB-0028,Assign a spa therapist,MOD-020,PROPOSED,,Scheduling needs an assignee when the service requires a therapist.
+FEAT-00419,SUB-0028,Complete a spa appointment,MOD-020,PROPOSED,,A scheduled service needs completion.
+FEAT-00420,SUB-0028,Cancel a spa appointment,MOD-020,PROPOSED,,Cancellation frees the therapist time.
+FEAT-00421,SUB-0029,Book a tee time,MOD-021,PROPOSED,,A tee sheet needs bookings.
+FEAT-00422,SUB-0029,Check in a tee time,MOD-021,PROPOSED,,Arrival needs check-in.
+FEAT-00423,SUB-0029,Cancel a tee time,MOD-021,PROPOSED,,Cancellation reopens the tee time.
+FEAT-00424,SUB-0030,Hold function space for an event,MOD-022,PROPOSED,,An event needs a space hold to avoid conflicts.
+FEAT-00425,SUB-0030,Confirm an event,MOD-022,PROPOSED,,An inquiry needs a definite state.
+FEAT-00426,SUB-0030,Record an intended event contract reference,MOD-022,PROPOSED,,FSEED-080 remains unresolved. A contract reference can be stored without closing the seed.
+FEAT-00427,SUB-0030,Record an intended catering request,MOD-022,PROPOSED,,FSEED-095 remains unresolved. A catering request can be stored without a production procedure.
+FEAT-00428,SUB-0031,Convert a group opportunity to an event,MOD-022,PROPOSED,,An opportunity needs a conversion path.
+FEAT-00429,SUB-0054,Maintain a training course,MOD-035,PROPOSED,,Assignment needs a course catalog.
+FEAT-00430,SUB-0054,Record training completion,MOD-035,PROPOSED,,Assignment needs a completion record.
+FEAT-00431,SUB-0054,Identify overdue training,MOD-035,PROPOSED,,Managers need overdue visibility.
+FEAT-00432,SUB-0065,Renew a membership,MOD-043,PROPOSED,,Membership operations need renewal.
+FEAT-00433,SUB-0065,Suspend a membership,MOD-043,PROPOSED,,Access control needs suspension.
+FEAT-00434,SUB-0065,Check membership access,MOD-043,PROPOSED,,Club operation needs an access decision.
+FEAT-00435,SUB-0066,Record parking entry,MOD-044,PROPOSED,,Access control needs an entry ticket.
+FEAT-00436,SUB-0066,Record parking exit,MOD-044,PROPOSED,,A ticket needs a close on exit.
+FEAT-00437,SUB-0066,Record parking payment,MOD-044,PROPOSED,,Payment control needs a payment state on the ticket.
+FEAT-00438,SUB-0067,Revoke an access credential,MOD-045,PROPOSED,,Issued access needs revocation.
+FEAT-00439,SUB-0068,End a guest Wi-Fi grant,MOD-045,PROPOSED,,A grant needs an end state.
+FEAT-00440,SUB-0069,Record an energy-control override,MOD-046,PROPOSED,,Automatic mode needs a recorded manual override.
+FEAT-00441,SUB-0070,Correct a sustainability reading,MOD-046,PROPOSED,,A collected reading needs a controlled correction.
+FEAT-00442,SUB-0071,Match a casino guest to a hospitality guest,MOD-047,PROPOSED,,Exchange needs a match. Baseline names exchange only.
+FEAT-00443,SUB-0071,Record a failed casino guest match,MOD-047,PROPOSED,,Failed matches must remain visible.

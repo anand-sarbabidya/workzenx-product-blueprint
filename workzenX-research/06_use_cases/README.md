@@ -1,6 +1,8 @@
 # 06_use_cases
 
-Draft Phase 5 use cases for Tranche 1 and Tranche 2.
+Draft Phase 5 use cases for the complete specification baseline. Existing use cases are preserved.
 
 - [USE_CASE_CATALOG.md](USE_CASE_CATALOG.md)
 - [MULTI_BUSINESS_DEMONSTRATION_USE_CASES.md](MULTI_BUSINESS_DEMONSTRATION_USE_CASES.md)
+- [USE_CASE_COVERAGE_RECONCILIATION.md](USE_CASE_COVERAGE_RECONCILIATION.md)
+- [PHASE5_COVERAGE_JUSTIFICATIONS.md](PHASE5_COVERAGE_JUSTIFICATIONS.md)

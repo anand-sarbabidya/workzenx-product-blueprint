@@ -66,3 +66,15 @@ PERM-0064,Manage CRM,business,"Maintain profiles, pipelines, and activities.",Tr
 PERM-0065,Manage loyalty,business,Enroll members and decide claims.,Tranche 6 draft permission.
 PERM-0066,Manage guest communication,business,"Send messages, schedule wake-up calls, and maintain itineraries.",Tranche 6 draft permission.
 PERM-0067,Manage guest feedback,business,"Collect, respond to, and close feedback.",Tranche 6 draft permission.
+PERM-0068,Manage restaurant service,business,"Open service, seat tables, and send kitchen tickets.",Tranche 7 draft permission.
+PERM-0069,Manage outlet checks,business,"Open, pay, and void outlet checks.",Tranche 7 draft permission.
+PERM-0070,Manage dining reservations,business,"Book, modify, cancel, and seat dining reservations.",Tranche 7 draft permission.
+PERM-0071,Manage spa appointments,business,"Schedule, assign, complete, and cancel spa appointments.",Tranche 7 draft permission.
+PERM-0072,Manage tee sheet,business,"Book, check in, and cancel tee times.",Tranche 7 draft permission.
+PERM-0073,Manage events,business,"Create events, hold space, and convert opportunities.",Tranche 7 draft permission.
+PERM-0074,Manage training,business,Maintain courses and record completion.,Tranche 7 draft permission.
+PERM-0075,Manage membership,business,"Enroll, renew, suspend, and check membership access.",Tranche 7 draft permission.
+PERM-0076,Manage parking,business,"Record parking entry, payment, and exit.",Tranche 7 draft permission.
+PERM-0077,Manage guest access,business,"Issue, grant, and revoke guest technology access.",Tranche 7 draft permission.
+PERM-0078,Manage sustainability records,business,Control energy modes and record sustainability readings.,Tranche 7 draft permission.
+PERM-0079,Manage casino hospitality exchange,business,Match and exchange casino and hospitality guest references.,Tranche 7 draft permission.

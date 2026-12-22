@@ -383,3 +383,62 @@ FR-000381,MOD-015,SUB-0023,FEAT-00399,The system shall allow an authorized user 
 FR-000382,MOD-016,SUB-0024,FEAT-00400,The system shall allow an authorized user to record a response to guest feedback.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00400,
 FR-000383,MOD-016,SUB-0024,FEAT-00401,The system shall escalate a guest complaint for follow-up.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00401,
 FR-000384,MOD-016,SUB-0024,FEAT-00402,The system shall allow an authorized user to close reviewed guest feedback.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00402,
+FR-000385,MOD-045,SUB-0067,FEAT-00068,The system shall encode or issue a room key.,tranche_7,PARTIALLY VERIFIED,competitor_evidence,FEAT-00068,SRC-000362 SRC-000483
+FR-000386,MOD-018,SUB-0026,FEAT-00111,The system shall take an outlet payment and maintain menu items.,tranche_7,VERIFIED,competitor_evidence,FEAT-00111,SRC-000522
+FR-000387,MOD-019,SUB-0027,FEAT-00124,The system shall book a dining reservation.,tranche_7,PARTIALLY VERIFIED,competitor_evidence,FEAT-00124,SRC-000559
+FR-000388,MOD-045,SUB-0067,FEAT-00130,The system shall manage guest and staff access.,tranche_7,PARTIALLY VERIFIED,competitor_evidence,FEAT-00130,SRC-000568
+FR-000389,MOD-020,SUB-0028,FEAT-00132,The system shall schedule a spa service.,tranche_7,PARTIALLY VERIFIED,competitor_evidence,FEAT-00132,SRC-000570
+FR-000390,MOD-022,SUB-0030,FEAT-00133,The system shall create an event.,tranche_7,PARTIALLY VERIFIED,competitor_evidence,FEAT-00133,SRC-000571
+FR-000391,MOD-043,SUB-0065,FEAT-00134,The system shall manage club membership operations.,tranche_7,PARTIALLY VERIFIED,competitor_evidence,FEAT-00134,SRC-000572
+FR-000392,MOD-035,SUB-0054,FEAT-00137,The system shall assign hospitality training.,tranche_7,PARTIALLY VERIFIED,competitor_evidence,FEAT-00137,SRC-000576
+FR-000393,MOD-022,SUB-0031,FEAT-00140,The system shall identify a group meeting opportunity.,tranche_7,PARTIALLY VERIFIED,competitor_evidence,FEAT-00140,SRC-000579
+FR-000394,MOD-021,SUB-0029,FEAT-00141,The system shall operate a golf tee sheet and multi-course operation.,tranche_7,PARTIALLY VERIFIED,competitor_evidence,FEAT-00141,SRC-000543 SRC-000544
+FR-000395,MOD-044,SUB-0066,FEAT-00142,The system shall control parking access and payment.,tranche_7,PARTIALLY VERIFIED,competitor_evidence,FEAT-00142,SRC-000580
+FR-000396,MOD-046,SUB-0069,FEAT-00143,The system shall control guestroom energy use.,tranche_7,PARTIALLY VERIFIED,competitor_evidence,FEAT-00143,SRC-000581
+FR-000397,MOD-046,SUB-0070,FEAT-00144,The system shall collect hotel sustainability data.,tranche_7,PARTIALLY VERIFIED,competitor_evidence,FEAT-00144,SRC-000582
+FR-000398,MOD-045,SUB-0068,FEAT-00145,The system shall present in-room media and manage guest Wi-Fi.,tranche_7,PARTIALLY VERIFIED,competitor_evidence,FEAT-00145,SRC-000583
+FR-000399,MOD-017,SUB-0025,FEAT-00149,The system shall represent restaurant management beyond the register.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00149,
+FR-000400,MOD-047,SUB-0071,FEAT-00151,The system shall exchange casino and hotel guest data.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00151,
+FR-000401,MOD-018,SUB-0026,FEAT-00168,The system shall add or archive a menu item.,tranche_7,VERIFIED,competitor_evidence,FEAT-00168,SRC-000523
+FR-000402,MOD-045,SUB-0068,FEAT-00169,The system shall manage guest Wi-Fi access.,tranche_7,PARTIALLY VERIFIED,competitor_evidence,FEAT-00169,SRC-000584
+FR-000403,MOD-017,SUB-0025,FEAT-00403,The system shall open a restaurant service period for an outlet.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00403,
+FR-000404,MOD-017,SUB-0025,FEAT-00404,The system shall seat a party at a restaurant table.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00404,
+FR-000405,MOD-017,SUB-0025,FEAT-00405,The system shall send ordered items to the kitchen as a ticket.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00405,
+FR-000406,MOD-017,SUB-0025,FEAT-00406,The system shall mark a kitchen ticket prepared.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00406,
+FR-000407,MOD-017,SUB-0086,FEAT-00407,The system shall maintain a recipe reference for a menu item.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00407,
+FR-000408,MOD-017,SUB-0086,FEAT-00408,The system shall record an intended food-cost amount for a menu item.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00408,
+FR-000409,MOD-017,SUB-0086,FEAT-00409,The system shall record outlet waste for a business.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00409,
+FR-000410,MOD-017,SUB-0086,FEAT-00410,The system shall record a room-service order.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00410,
+FR-000411,MOD-017,SUB-0086,FEAT-00411,The system shall record a minibar posting.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00411,
+FR-000412,MOD-018,SUB-0026,FEAT-00412,The system shall open an outlet check.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00412,
+FR-000413,MOD-018,SUB-0026,FEAT-00413,The system shall add an active menu item to an open check.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00413,
+FR-000414,MOD-018,SUB-0026,FEAT-00414,The system shall allow an authorized user to void an outlet check.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00414,
+FR-000415,MOD-019,SUB-0027,FEAT-00415,The system shall allow an authorized user to modify a dining reservation.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00415,
+FR-000416,MOD-019,SUB-0027,FEAT-00416,The system shall allow cancellation of a dining reservation with a reason.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00416,
+FR-000417,MOD-019,SUB-0027,FEAT-00417,The system shall seat a booked dining reservation.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00417,
+FR-000418,MOD-020,SUB-0028,FEAT-00418,The system shall assign an eligible therapist to a spa appointment.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00418,
+FR-000419,MOD-020,SUB-0028,FEAT-00419,The system shall complete a spa appointment.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00419,
+FR-000420,MOD-020,SUB-0028,FEAT-00420,The system shall cancel a spa appointment with a reason.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00420,
+FR-000421,MOD-021,SUB-0029,FEAT-00421,The system shall book an open tee time.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00421,
+FR-000422,MOD-021,SUB-0029,FEAT-00422,The system shall check in a booked tee time.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00422,
+FR-000423,MOD-021,SUB-0029,FEAT-00423,The system shall cancel a booked tee time.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00423,
+FR-000424,MOD-022,SUB-0030,FEAT-00424,The system shall hold function space for an event.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00424,
+FR-000425,MOD-022,SUB-0030,FEAT-00425,The system shall confirm an event.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00425,
+FR-000426,MOD-022,SUB-0030,FEAT-00426,The system shall record an intended contract reference on an event.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00426,
+FR-000427,MOD-022,SUB-0030,FEAT-00427,The system shall record an intended catering request for an event.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00427,
+FR-000428,MOD-022,SUB-0031,FEAT-00428,The system shall convert a group opportunity into an event.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00428,
+FR-000429,MOD-035,SUB-0054,FEAT-00429,The system shall maintain a training course for a business.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00429,
+FR-000430,MOD-035,SUB-0054,FEAT-00430,The system shall record completion of an assigned training course.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00430,
+FR-000431,MOD-035,SUB-0054,FEAT-00431,The system shall identify an assigned training course that is past its due date and incomplete.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00431,
+FR-000432,MOD-043,SUB-0065,FEAT-00432,The system shall renew an eligible membership.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00432,
+FR-000433,MOD-043,SUB-0065,FEAT-00433,The system shall suspend a membership.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00433,
+FR-000434,MOD-043,SUB-0065,FEAT-00434,The system shall check whether a membership is active for access.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00434,
+FR-000435,MOD-044,SUB-0066,FEAT-00435,The system shall record parking entry and create a ticket.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00435,
+FR-000436,MOD-044,SUB-0066,FEAT-00436,The system shall record parking exit for an eligible ticket.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00436,
+FR-000437,MOD-044,SUB-0066,FEAT-00437,The system shall record payment against a parking ticket.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00437,
+FR-000438,MOD-045,SUB-0067,FEAT-00438,The system shall revoke an access credential.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00438,
+FR-000439,MOD-045,SUB-0068,FEAT-00439,The system shall end a guest Wi-Fi grant.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00439,
+FR-000440,MOD-046,SUB-0069,FEAT-00440,The system shall record a manual guestroom energy override.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00440,
+FR-000441,MOD-046,SUB-0070,FEAT-00441,The system shall correct a sustainability reading while retaining the previous value.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00441,
+FR-000442,MOD-047,SUB-0071,FEAT-00442,The system shall match a casino guest reference to a hospitality guest reference.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00442,
+FR-000443,MOD-047,SUB-0071,FEAT-00443,The system shall record a failed casino and hospitality guest match.,tranche_7,PROPOSED,stakeholder_requirement,FEAT-00443,
