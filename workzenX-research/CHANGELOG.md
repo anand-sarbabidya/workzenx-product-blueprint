@@ -2,6 +2,12 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-22 — Phase 4 Tranche 6 commercial and guest management drafts
+
+- Drafted specifications for channel management, direct booking, central reservations, revenue, hotel content, market intelligence, CRM, loyalty, guest communication, and reputation.
+- Added FEAT-00379 through FEAT-00402. Multi-business sharing and guest-portal seeds remain unresolved.
+- Phase 5 workflows for these modules remain deferred until the Phase 4 documentation gate.
+
 ## 2026-12-22 — Phase 4 Tranche 5 finance and performance drafts
 
 - Drafted specifications for accounting, expenses, budgeting, payment management, business intelligence, and payment integration.

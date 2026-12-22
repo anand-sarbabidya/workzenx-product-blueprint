@@ -56,3 +56,13 @@ PERM-0054,Manage payments,business,"Record, void, and refund business payments."
 PERM-0055,Review payment risk,business,"Hold, release, or reject payments under review.",Tranche 5 draft permission.
 PERM-0056,Run business reports,business,Define and run reports for authorized businesses.,Tranche 5 draft permission.
 PERM-0057,Manage payment providers,business,Connect providers and review payment exchanges.,Tranche 5 draft permission.
+PERM-0058,Manage channels,business,Publish and map channel inventory.,Tranche 6 draft permission.
+PERM-0059,Manage direct booking,business,Publish widgets and review booking requests.,Tranche 6 draft permission.
+PERM-0060,Manage central reservations,business,"Create, modify, cancel, and hand off central reservations.",Tranche 6 draft permission.
+PERM-0061,Manage prices,business,"Set, approve, and release prices.",Tranche 6 draft permission.
+PERM-0062,Manage hotel content,business,Version and distribute hotel content.,Tranche 6 draft permission.
+PERM-0063,Review market rates,business,Record observations and parity reviews.,Tranche 6 draft permission.
+PERM-0064,Manage CRM,business,"Maintain profiles, pipelines, and activities.",Tranche 6 draft permission.
+PERM-0065,Manage loyalty,business,Enroll members and decide claims.,Tranche 6 draft permission.
+PERM-0066,Manage guest communication,business,"Send messages, schedule wake-up calls, and maintain itineraries.",Tranche 6 draft permission.
+PERM-0067,Manage guest feedback,business,"Collect, respond to, and close feedback.",Tranche 6 draft permission.

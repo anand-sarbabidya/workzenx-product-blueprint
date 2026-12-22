@@ -12,17 +12,17 @@ SUB-0010,MOD-005,Folio charges and adjustments,MOD-005,tranche3_draft,Promoted f
 SUB-0011,MOD-005,Folio settlement and invoicing,MOD-005,tranche3_draft,Promoted from R3S-011.
 SUB-0012,MOD-006,Cleaning assignment and status,MOD-006,tranche3_draft,Promoted from R3S-012.
 SUB-0013,MOD-006,Housekeeping inspection and exceptions,MOD-006,tranche3_draft,Promoted from R3S-013.
-SUB-0014,MOD-007,Channel inventory publication,MOD-007,baseline_approved_not_fully_specified,Promoted from R3S-014.
-SUB-0015,MOD-008,Booking engine,MOD-008,baseline_approved_not_fully_specified,Promoted from R3S-015.
-SUB-0016,MOD-009,Central reservation intake,MOD-009,baseline_approved_not_fully_specified,Promoted from R3S-016.
-SUB-0017,MOD-010,Price controls and upload,MOD-010,baseline_approved_not_fully_specified,Promoted from R3S-017.
-SUB-0018,MOD-011,Content and media,MOD-011,baseline_approved_not_fully_specified,Promoted from R3S-018.
-SUB-0019,MOD-012,Market comparison and parity,MOD-012,baseline_approved_not_fully_specified,Promoted from R3S-019.
-SUB-0020,MOD-013,Customer and account profiles,MOD-013,baseline_approved_not_fully_specified,Promoted from R3S-020.
-SUB-0021,MOD-013,"Pipelines, campaigns, and sales activity",MOD-013,baseline_approved_not_fully_specified,Promoted from R3S-021.
-SUB-0022,MOD-014,"Tiers, awards, and claims",MOD-014,baseline_approved_not_fully_specified,Promoted from R3S-022.
-SUB-0023,MOD-015,Guest messages and concierge,MOD-015,baseline_approved_not_fully_specified,Promoted from R3S-023.
-SUB-0024,MOD-016,Reviews and feedback,MOD-016,baseline_approved_not_fully_specified,Promoted from R3S-024.
+SUB-0014,MOD-007,Channel inventory publication,MOD-007,tranche6_draft,Promoted from R3S-014.
+SUB-0015,MOD-008,Booking engine,MOD-008,tranche6_draft,Promoted from R3S-015.
+SUB-0016,MOD-009,Central reservation intake,MOD-009,tranche6_draft,Promoted from R3S-016.
+SUB-0017,MOD-010,Price controls and upload,MOD-010,tranche6_draft,Promoted from R3S-017.
+SUB-0018,MOD-011,Content and media,MOD-011,tranche6_draft,Promoted from R3S-018.
+SUB-0019,MOD-012,Market comparison and parity,MOD-012,tranche6_draft,Promoted from R3S-019.
+SUB-0020,MOD-013,Customer and account profiles,MOD-013,tranche6_draft,Promoted from R3S-020.
+SUB-0021,MOD-013,"Pipelines, campaigns, and sales activity",MOD-013,tranche6_draft,Promoted from R3S-021.
+SUB-0022,MOD-014,"Tiers, awards, and claims",MOD-014,tranche6_draft,Promoted from R3S-022.
+SUB-0023,MOD-015,Guest messages and concierge,MOD-015,tranche6_draft,Promoted from R3S-023.
+SUB-0024,MOD-016,Reviews and feedback,MOD-016,tranche6_draft,Promoted from R3S-024.
 SUB-0025,MOD-017,Restaurant operations,MOD-017,baseline_approved_not_fully_specified,Promoted from R3S-025.
 SUB-0026,MOD-018,Outlet checks and menu,MOD-018,baseline_approved_not_fully_specified,Promoted from R3S-026.
 SUB-0027,MOD-019,Dining booking,MOD-019,baseline_approved_not_fully_specified,Promoted from R3S-027.

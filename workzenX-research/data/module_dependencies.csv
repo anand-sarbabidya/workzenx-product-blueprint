@@ -71,3 +71,13 @@ DEP-0069,MOD-039,MOD-058,optional,no,Keep the business payment pending and do no
 DEP-0070,MOD-058,MOD-039,required,yes,Refuse the provider request and record the missing business payment.,A provider request needs a business payment record.
 DEP-0071,MOD-040,MOD-050,required,yes,Block the report and record the missing business context.,Reports are scoped to authorized businesses.
 DEP-0072,MOD-039,MOD-005,optional,no,Record the payment without a folio reference.,Folio settlement may reference a payment.
+DEP-0073,MOD-007,MOD-054,optional,no,Store the publication as pending external send.,External channel send uses the integration gateway when connected.
+DEP-0074,MOD-008,MOD-003,optional,no,Keep the direct booking request pending.,Reservation confirmation is optional for request capture.
+DEP-0075,MOD-009,MOD-003,optional,no,Keep the reservation at the central office.,Property handoff is optional.
+DEP-0076,MOD-010,MOD-007,optional,no,Store released prices without channel publication.,Channel publication is optional.
+DEP-0077,MOD-011,MOD-008,optional,no,Keep published content in content management.,Website distribution is optional.
+DEP-0078,MOD-012,MOD-010,optional,no,Record the observation and mark own-rate comparison unavailable.,Own rate comparison is optional.
+DEP-0079,MOD-013,MOD-050,required,yes,Block profile creation and record the missing business context.,Profiles are scoped to a business while MBD-005 remains open.
+DEP-0080,MOD-014,MOD-013,optional,no,Enroll the member with a local member reference.,CRM profile is optional for loyalty enrollment.
+DEP-0081,MOD-015,MOD-003,optional,no,Use the guest contact stored on the communication.,Reservation link is optional.
+DEP-0082,MOD-016,MOD-013,optional,no,Store feedback without a CRM profile link.,Profile link is optional.

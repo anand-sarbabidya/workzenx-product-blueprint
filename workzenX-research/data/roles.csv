@@ -40,3 +40,11 @@ ROLE-038,Payment cashier,business,Records payment requests and voids.,Tranche 5 
 ROLE-039,Payment reviewer,business,Reviews held payments and refunds.,Tranche 5 draft role.
 ROLE-040,Report analyst,business,Runs and defines business reports.,Tranche 5 draft role.
 ROLE-041,Payment integration administrator,business,Connects providers and reviews payment exchanges.,Tranche 5 draft role.
+ROLE-042,Distribution manager,business,Publishes channel inventory and direct-booking surfaces.,Tranche 6 draft role.
+ROLE-043,Central reservation agent,business,Creates and maintains central reservations.,Tranche 6 draft role.
+ROLE-044,Revenue manager,business,Sets and releases prices and reviews parity.,Tranche 6 draft role.
+ROLE-045,Content editor,business,Maintains and publishes hotel content.,Tranche 6 draft role.
+ROLE-046,CRM clerk,business,"Maintains profiles, pipelines, and sales activity.",Tranche 6 draft role.
+ROLE-047,Loyalty clerk,business,Enrolls members and processes loyalty claims.,Tranche 6 draft role.
+ROLE-048,Guest service agent,business,Sends guest messages and maintains itineraries.,Tranche 6 draft role.
+ROLE-049,Feedback manager,business,Responds to and escalates guest feedback.,Tranche 6 draft role.

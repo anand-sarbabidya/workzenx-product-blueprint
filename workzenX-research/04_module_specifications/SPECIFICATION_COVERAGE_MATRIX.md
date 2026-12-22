@@ -1,6 +1,6 @@
 # Specification coverage matrix
 
-Status: Tranche 1 through Tranche 5 drafts. No module is fully specified, stakeholder-approved for implementation, or implementation-ready.
+Status: Tranche 1 through Tranche 6 drafts. No module is fully specified, stakeholder-approved for implementation, or implementation-ready.
 
 | Feature | Module | Submodule | Requirement | Evidence | Tranche |
 | --- | --- | --- | --- | --- | --- |
@@ -343,4 +343,50 @@ Status: Tranche 1 through Tranche 5 drafts. No module is fully specified, stakeh
 | FEAT-00376 | MOD-058 | SUB-0082 | FR-000336 | PROPOSED | Tranche 5 |
 | FEAT-00377 | MOD-058 | SUB-0082 | FR-000337 | PROPOSED | Tranche 5 |
 | FEAT-00378 | MOD-058 | SUB-0082 | FR-000338 | PROPOSED | Tranche 5 |
+| FEAT-00001 | MOD-013 | SUB-0020 | FR-000339 | VERIFIED | Tranche 6 |
+| FEAT-00016 | MOD-014 | SUB-0022 | FR-000340 | PARTIALLY VERIFIED | Tranche 6 |
+| FEAT-00065 | MOD-015 | SUB-0023 | FR-000341 | VERIFIED | Tranche 6 |
+| FEAT-00088 | MOD-007 | SUB-0014 | FR-000342 | PARTIALLY VERIFIED | Tranche 6 |
+| FEAT-00106 | MOD-009 | SUB-0016 | FR-000343 | PARTIALLY VERIFIED | Tranche 6 |
+| FEAT-00107 | MOD-008 | SUB-0015 | FR-000344 | PARTIALLY VERIFIED | Tranche 6 |
+| FEAT-00108 | MOD-010 | SUB-0017 | FR-000345 | PARTIALLY VERIFIED | Tranche 6 |
+| FEAT-00109 | MOD-013 | SUB-0020 | FR-000346 | PARTIALLY VERIFIED | Tranche 6 |
+| FEAT-00121 | MOD-013 | SUB-0021 | FR-000347 | VERIFIED | Tranche 6 |
+| FEAT-00125 | MOD-013 | SUB-0020 | FR-000348 | PARTIALLY VERIFIED | Tranche 6 |
+| FEAT-00126 | MOD-011 | SUB-0018 | FR-000349 | PARTIALLY VERIFIED | Tranche 6 |
+| FEAT-00127 | MOD-012 | SUB-0019 | FR-000350 | PARTIALLY VERIFIED | Tranche 6 |
+| FEAT-00128 | MOD-015 | SUB-0023 | FR-000351 | PARTIALLY VERIFIED | Tranche 6 |
+| FEAT-00129 | MOD-016 | SUB-0024 | FR-000352 | PARTIALLY VERIFIED | Tranche 6 |
+| FEAT-00131 | MOD-015 | SUB-0023 | FR-000353 | PARTIALLY VERIFIED | Tranche 6 |
+| FEAT-00138 | MOD-008 | SUB-0015 | FR-000354 | PARTIALLY VERIFIED | Tranche 6 |
+| FEAT-00139 | MOD-012 | SUB-0019 | FR-000355 | PARTIALLY VERIFIED | Tranche 6 |
+| FEAT-00158 | MOD-015 | SUB-0023 | FR-000356 | VERIFIED | Tranche 6 |
+| FEAT-00170 | MOD-007 | SUB-0014 | FR-000357 | VERIFIED | Tranche 6 |
+| FEAT-00171 | MOD-007 | SUB-0014 | FR-000358 | VERIFIED | Tranche 6 |
+| FEAT-00172 | MOD-007 | SUB-0014 | FR-000359 | VERIFIED | Tranche 6 |
+| FEAT-00174 | MOD-009 | SUB-0016 | FR-000360 | PARTIALLY VERIFIED | Tranche 6 |
+| FEAT-00379 | MOD-007 | SUB-0014 | FR-000361 | PROPOSED | Tranche 6 |
+| FEAT-00380 | MOD-007 | SUB-0014 | FR-000362 | PROPOSED | Tranche 6 |
+| FEAT-00381 | MOD-008 | SUB-0015 | FR-000363 | PROPOSED | Tranche 6 |
+| FEAT-00382 | MOD-008 | SUB-0015 | FR-000364 | PROPOSED | Tranche 6 |
+| FEAT-00383 | MOD-009 | SUB-0016 | FR-000365 | PROPOSED | Tranche 6 |
+| FEAT-00384 | MOD-009 | SUB-0016 | FR-000366 | PROPOSED | Tranche 6 |
+| FEAT-00385 | MOD-009 | SUB-0016 | FR-000367 | PROPOSED | Tranche 6 |
+| FEAT-00386 | MOD-010 | SUB-0017 | FR-000368 | PROPOSED | Tranche 6 |
+| FEAT-00387 | MOD-010 | SUB-0017 | FR-000369 | PROPOSED | Tranche 6 |
+| FEAT-00388 | MOD-011 | SUB-0018 | FR-000370 | PROPOSED | Tranche 6 |
+| FEAT-00389 | MOD-011 | SUB-0018 | FR-000371 | PROPOSED | Tranche 6 |
+| FEAT-00390 | MOD-012 | SUB-0019 | FR-000372 | PROPOSED | Tranche 6 |
+| FEAT-00391 | MOD-012 | SUB-0019 | FR-000373 | PROPOSED | Tranche 6 |
+| FEAT-00392 | MOD-013 | SUB-0020 | FR-000374 | PROPOSED | Tranche 6 |
+| FEAT-00393 | MOD-013 | SUB-0021 | FR-000375 | PROPOSED | Tranche 6 |
+| FEAT-00394 | MOD-013 | SUB-0021 | FR-000376 | PROPOSED | Tranche 6 |
+| FEAT-00395 | MOD-014 | SUB-0022 | FR-000377 | PROPOSED | Tranche 6 |
+| FEAT-00396 | MOD-014 | SUB-0022 | FR-000378 | PROPOSED | Tranche 6 |
+| FEAT-00397 | MOD-014 | SUB-0022 | FR-000379 | PROPOSED | Tranche 6 |
+| FEAT-00398 | MOD-015 | SUB-0023 | FR-000380 | PROPOSED | Tranche 6 |
+| FEAT-00399 | MOD-015 | SUB-0023 | FR-000381 | PROPOSED | Tranche 6 |
+| FEAT-00400 | MOD-016 | SUB-0024 | FR-000382 | PROPOSED | Tranche 6 |
+| FEAT-00401 | MOD-016 | SUB-0024 | FR-000383 | PROPOSED | Tranche 6 |
+| FEAT-00402 | MOD-016 | SUB-0024 | FR-000384 | PROPOSED | Tranche 6 |
 Draft specification completion is not stakeholder approval and is not implementation readiness.

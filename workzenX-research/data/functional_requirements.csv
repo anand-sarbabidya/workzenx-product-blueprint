@@ -337,3 +337,49 @@ FR-000335,MOD-058,SUB-0082,FEAT-00375,The system shall submit a payment authoriz
 FR-000336,MOD-058,SUB-0082,FEAT-00376,The system shall record the provider result for a payment authorization request.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00376,
 FR-000337,MOD-058,SUB-0082,FEAT-00377,The system shall submit a refund request to the provider for a captured provider payment.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00377,
 FR-000338,MOD-058,SUB-0082,FEAT-00378,The system shall record a payment-provider failure without deleting the business payment request.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00378,
+FR-000339,MOD-013,SUB-0020,FEAT-00001,The system shall create and maintain a customer profile.,tranche_6,VERIFIED,competitor_evidence,FEAT-00001,SRC-000362 SRC-000363
+FR-000340,MOD-014,SUB-0022,FEAT-00016,"The system shall manage loyalty claims, tiers, and awards.",tranche_6,PARTIALLY VERIFIED,competitor_evidence,FEAT-00016,SRC-000362 SRC-000566
+FR-000341,MOD-015,SUB-0023,FEAT-00065,The system shall send a guest message or set a wake-up call.,tranche_6,VERIFIED,competitor_evidence,FEAT-00065,SRC-000362
+FR-000342,MOD-007,SUB-0014,FEAT-00088,"The system shall publish channel rates, availability, and restrictions for a business.",tranche_6,PARTIALLY VERIFIED,competitor_evidence,FEAT-00088,SRC-000428 SRC-000510
+FR-000343,MOD-009,SUB-0016,FEAT-00106,The system shall create a central reservation.,tranche_6,PARTIALLY VERIFIED,competitor_evidence,FEAT-00106,SRC-000511
+FR-000344,MOD-008,SUB-0015,FEAT-00107,The system shall allow an authorized user to publish a direct-booking widget for a business.,tranche_6,PARTIALLY VERIFIED,competitor_evidence,FEAT-00107,SRC-000513
+FR-000345,MOD-010,SUB-0017,FEAT-00108,The system shall allow an authorized user to set a base price and upload prices.,tranche_6,PARTIALLY VERIFIED,competitor_evidence,FEAT-00108,SRC-000514 SRC-000545 SRC-000546
+FR-000346,MOD-013,SUB-0020,FEAT-00109,The system shall unify guest profiles across outlets.,tranche_6,PARTIALLY VERIFIED,competitor_evidence,FEAT-00109,SRC-000516
+FR-000347,MOD-013,SUB-0021,FEAT-00121,The system shall allow an authorized user to create and customize a CRM pipeline.,tranche_6,VERIFIED,competitor_evidence,FEAT-00121,SRC-000554
+FR-000348,MOD-013,SUB-0020,FEAT-00125,The system shall apply a group guest-profile hierarchy.,tranche_6,PARTIALLY VERIFIED,competitor_evidence,FEAT-00125,SRC-000560
+FR-000349,MOD-011,SUB-0018,FEAT-00126,The system shall allow an authorized user to manage and distribute hotel content.,tranche_6,PARTIALLY VERIFIED,competitor_evidence,FEAT-00126,SRC-000561 SRC-000562
+FR-000350,MOD-012,SUB-0019,FEAT-00127,The system shall review market rates and parity differences.,tranche_6,PARTIALLY VERIFIED,competitor_evidence,FEAT-00127,SRC-000563 SRC-000564
+FR-000351,MOD-015,SUB-0023,FEAT-00128,The system shall record an ancillary offer and guide a call-center booking.,tranche_6,PARTIALLY VERIFIED,competitor_evidence,FEAT-00128,SRC-000565
+FR-000352,MOD-016,SUB-0024,FEAT-00129,The system shall collect reviews and guest feedback.,tranche_6,PARTIALLY VERIFIED,competitor_evidence,FEAT-00129,SRC-000567
+FR-000353,MOD-015,SUB-0023,FEAT-00131,The system shall build a shared guest itinerary.,tranche_6,PARTIALLY VERIFIED,competitor_evidence,FEAT-00131,SRC-000569
+FR-000354,MOD-008,SUB-0015,FEAT-00138,The system shall allow an authorized user to publish a hospitality website for a business.,tranche_6,PARTIALLY VERIFIED,competitor_evidence,FEAT-00138,SRC-000577
+FR-000355,MOD-012,SUB-0019,FEAT-00139,The system shall record a metasearch bid or price match action.,tranche_6,PARTIALLY VERIFIED,competitor_evidence,FEAT-00139,SRC-000578
+FR-000356,MOD-015,SUB-0023,FEAT-00158,The system shall schedule a wake-up call.,tranche_6,VERIFIED,competitor_evidence,FEAT-00158,SRC-000362
+FR-000357,MOD-007,SUB-0014,FEAT-00170,The system shall set a channel sell limit.,tranche_6,VERIFIED,competitor_evidence,FEAT-00170,SRC-000362
+FR-000358,MOD-007,SUB-0014,FEAT-00171,The system shall bulk-update channel inventory.,tranche_6,VERIFIED,competitor_evidence,FEAT-00171,SRC-000535
+FR-000359,MOD-007,SUB-0014,FEAT-00172,The system shall distribute a multi-property rate plan.,tranche_6,VERIFIED,competitor_evidence,FEAT-00172,SRC-000536
+FR-000360,MOD-009,SUB-0016,FEAT-00174,The system shall guide a call-center reservation.,tranche_6,PARTIALLY VERIFIED,competitor_evidence,FEAT-00174,SRC-000575
+FR-000361,MOD-007,SUB-0014,FEAT-00379,The system shall record a failed channel publication and keep the last successful published value.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00379,
+FR-000362,MOD-007,SUB-0014,FEAT-00380,The system shall map a business sellable product to a channel product.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00380,
+FR-000363,MOD-008,SUB-0015,FEAT-00381,The system shall search direct-booking availability for selected dates and products.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00381,
+FR-000364,MOD-008,SUB-0015,FEAT-00382,The system shall create a direct booking request from a completed widget submission.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00382,
+FR-000365,MOD-009,SUB-0016,FEAT-00383,The system shall allow an authorized agent to modify a central reservation.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00383,
+FR-000366,MOD-009,SUB-0016,FEAT-00384,The system shall allow an authorized user to cancel a central reservation with a reason.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00384,
+FR-000367,MOD-009,SUB-0016,FEAT-00385,The system shall hand off a confirmed central reservation to the receiving property business.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00385,
+FR-000368,MOD-010,SUB-0017,FEAT-00386,The system shall allow an authorized approver to approve a submitted price set.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00386,
+FR-000369,MOD-010,SUB-0017,FEAT-00387,The system shall release an approved price set for selling use.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00387,
+FR-000370,MOD-011,SUB-0018,FEAT-00388,The system shall save hotel content as a version.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00388,
+FR-000371,MOD-011,SUB-0018,FEAT-00389,The system shall attach a media reference to a content item.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00389,
+FR-000372,MOD-012,SUB-0019,FEAT-00390,The system shall record a market rate observation for a business product and date.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00390,
+FR-000373,MOD-012,SUB-0019,FEAT-00391,The system shall allow an authorized user to record the review outcome of a parity difference.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00391,
+FR-000374,MOD-013,SUB-0020,FEAT-00392,The system shall record a suspected duplicate customer profile.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00392,
+FR-000375,MOD-013,SUB-0021,FEAT-00393,The system shall allow an authorized user to create a sales opportunity in a pipeline.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00393,
+FR-000376,MOD-013,SUB-0021,FEAT-00394,The system shall record a sales activity against an opportunity or profile.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00394,
+FR-000377,MOD-014,SUB-0022,FEAT-00395,The system shall enroll a loyalty member in a business program.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00395,
+FR-000378,MOD-014,SUB-0022,FEAT-00396,The system shall record loyalty points earned by a member.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00396,
+FR-000379,MOD-014,SUB-0022,FEAT-00397,The system shall redeem an accepted loyalty award and reduce the point balance.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00397,
+FR-000380,MOD-015,SUB-0023,FEAT-00398,The system shall record the delivery status of a guest message.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00398,
+FR-000381,MOD-015,SUB-0023,FEAT-00399,The system shall allow an authorized user to cancel a scheduled wake-up call.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00399,
+FR-000382,MOD-016,SUB-0024,FEAT-00400,The system shall allow an authorized user to record a response to guest feedback.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00400,
+FR-000383,MOD-016,SUB-0024,FEAT-00401,The system shall escalate a guest complaint for follow-up.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00401,
+FR-000384,MOD-016,SUB-0024,FEAT-00402,The system shall allow an authorized user to close reviewed guest feedback.,tranche_6,PROPOSED,stakeholder_requirement,FEAT-00402,

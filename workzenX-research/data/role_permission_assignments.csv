@@ -63,3 +63,13 @@ RPA-0061,ROLE-038,PERM-0054,MOD-039,Payments in authorized businesses,May void a
 RPA-0062,ROLE-039,PERM-0055,MOD-039,Held payments and risk results in authorized businesses,May release or reject a held payment and approve a refund,Tranche 5 draft assignment.
 RPA-0063,ROLE-040,PERM-0056,MOD-040,Report results for authorized businesses only,May publish a business report definition,Tranche 5 draft assignment.
 RPA-0064,ROLE-041,PERM-0057,MOD-058,Provider exchange status excluding secrets,May change a provider connection,Tranche 5 draft assignment.
+RPA-0065,ROLE-042,PERM-0058,MOD-007,Channel publications in authorized businesses,May authorize a bulk channel update,Tranche 6 draft assignment.
+RPA-0066,ROLE-042,PERM-0059,MOD-008,"Widgets, websites, and booking requests in authorized businesses",May publish a booking widget,Tranche 6 draft assignment.
+RPA-0067,ROLE-043,PERM-0060,MOD-009,Central reservations for authorized offices,May cancel after handoff when acting as supervisor,Tranche 6 draft assignment.
+RPA-0068,ROLE-044,PERM-0061,MOD-010,Prices in authorized businesses,May approve a price set when not the uploader,Tranche 6 draft assignment.
+RPA-0069,ROLE-045,PERM-0062,MOD-011,Content in authorized businesses,May publish a content version,Tranche 6 draft assignment.
+RPA-0070,ROLE-044,PERM-0063,MOD-012,Market observations in authorized businesses,May close a parity review,Tranche 6 draft assignment.
+RPA-0071,ROLE-046,PERM-0064,MOD-013,Profiles and pipelines in authorized businesses,May unify profiles when acting as steward,Tranche 6 draft assignment.
+RPA-0072,ROLE-047,PERM-0065,MOD-014,Loyalty members in authorized businesses,May accept or reject a loyalty claim,Tranche 6 draft assignment.
+RPA-0073,ROLE-048,PERM-0066,MOD-015,Guest communications in authorized businesses,May authorize a bulk guest message,Tranche 6 draft assignment.
+RPA-0074,ROLE-049,PERM-0067,MOD-016,Feedback in authorized businesses,May close escalated feedback,Tranche 6 draft assignment.

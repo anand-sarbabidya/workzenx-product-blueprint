@@ -377,3 +377,27 @@ FEAT-00375,SUB-0082,Submit a payment authorization request,MOD-058,PROPOSED,,A p
 FEAT-00376,SUB-0082,Record a provider result,MOD-058,PROPOSED,,The business payment state depends on a stored provider result.
 FEAT-00377,SUB-0082,Submit a provider refund request,MOD-058,PROPOSED,,A business refund needs a provider exchange when the original payment used a provider.
 FEAT-00378,SUB-0082,Record a provider failure,MOD-058,PROPOSED,,Failures must remain visible and must not complete the business payment.
+FEAT-00379,SUB-0014,Record a failed channel publication,MOD-007,PROPOSED,,"Publication needs a durable failure record. Baseline names publishing, not failure handling."
+FEAT-00380,SUB-0014,Map a channel product,MOD-007,PROPOSED,,A channel update needs a mapping from the business product to the channel product.
+FEAT-00381,SUB-0015,Search direct-booking availability,MOD-008,PROPOSED,,A widget needs an availability search before a request.
+FEAT-00382,SUB-0015,Submit a direct booking request,MOD-008,PROPOSED,,A widget must create a booking request. Reservation confirmation remains a reservation function.
+FEAT-00383,SUB-0016,Modify a central reservation,MOD-009,PROPOSED,,Central control needs modification before or after confirmation.
+FEAT-00384,SUB-0016,Cancel a central reservation,MOD-009,PROPOSED,,Cancellation needs a reason and a retained record.
+FEAT-00385,SUB-0016,Hand off a central reservation,MOD-009,PROPOSED,,A central reservation must be deliverable to the property when property reservations are active.
+FEAT-00386,SUB-0017,Approve a price set,MOD-010,PROPOSED,,Price control needs a decision when approval is configured.
+FEAT-00387,SUB-0017,Release approved prices,MOD-010,PROPOSED,,Selling modules need a release step distinct from upload.
+FEAT-00388,SUB-0018,Save a content version,MOD-011,PROPOSED,,Distribution needs versioned content so a published text is not silently overwritten.
+FEAT-00389,SUB-0018,Attach a media reference,MOD-011,PROPOSED,,Content distribution needs a media reference. Media storage design is not selected.
+FEAT-00390,SUB-0019,Record a market rate observation,MOD-012,PROPOSED,,Parity review needs a stored observation.
+FEAT-00391,SUB-0019,Close a parity difference review,MOD-012,PROPOSED,,An open difference needs a review outcome.
+FEAT-00392,SUB-0020,Record a suspected duplicate profile,MOD-013,PROPOSED,,Unification needs a candidate pair before merge.
+FEAT-00393,SUB-0021,Create a sales opportunity,MOD-013,PROPOSED,,A pipeline needs opportunities. Baseline names pipeline creation only.
+FEAT-00394,SUB-0021,Record a sales activity,MOD-013,PROPOSED,,Opportunity follow-up needs an activity record.
+FEAT-00395,SUB-0022,Enroll a loyalty member,MOD-014,PROPOSED,,"Claims need an enrolled member. Baseline names claims, tiers, and awards."
+FEAT-00396,SUB-0022,Record loyalty points earned,MOD-014,PROPOSED,,"A balance needs earning. Point formulas are configuration, not approved values."
+FEAT-00397,SUB-0022,Redeem an accepted award,MOD-014,PROPOSED,,Redemption needs a balance check after claim acceptance.
+FEAT-00398,SUB-0023,Record message delivery status,MOD-015,PROPOSED,,Sending a message needs a delivery outcome.
+FEAT-00399,SUB-0023,Cancel a wake-up call,MOD-015,PROPOSED,,A scheduled wake-up needs cancellation.
+FEAT-00400,SUB-0024,Respond to guest feedback,MOD-016,PROPOSED,,Collection without a response path cannot complete reputation handling.
+FEAT-00401,SUB-0024,Escalate a guest complaint,MOD-016,PROPOSED,,A complaint may need escalation beyond the feedback record.
+FEAT-00402,SUB-0024,Close reviewed feedback,MOD-016,PROPOSED,,Feedback needs a close state after response or escalation follow-up.

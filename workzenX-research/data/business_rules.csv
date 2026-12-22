@@ -342,3 +342,49 @@ BR-00340,An authorization request references one business payment and one provid
 BR-00341,A successful result may mark the business payment captured. A decline or failure does not mark it captured.,SUB-0082,confirmed_constraint,PROPOSED,
 BR-00342,A provider refund request references the original successful provider result.,SUB-0082,confirmed_constraint,PROPOSED,
 BR-00343,A provider failure leaves the business payment uncaptured and keeps the failure visible for retry.,SUB-0082,confirmed_constraint,PROPOSED,
+BR-00344,A customer profile belongs to the business that created it unless a later MBD-005 decision shares profiles.,SUB-0020,confirmed_constraint,VERIFIED,SRC-000362 SRC-000363
+BR-00345,Tier and award rules are business configuration. A claim does not issue an award until it is accepted.,SUB-0022,configurable_policy,PARTIALLY VERIFIED,SRC-000362 SRC-000566
+BR-00346,A guest message and a wake-up call are business records. A failed send is stored as failed.,SUB-0023,confirmed_constraint,VERIFIED,SRC-000362
+BR-00347,A channel publication belongs to one business and one channel. A failed publication does not replace the last successful published values.,SUB-0014,confirmed_constraint,PARTIALLY VERIFIED,SRC-000428 SRC-000510
+BR-00348,"A central reservation belongs to one reservation office and records guest, dates, and product before property handoff.",SUB-0016,confirmed_constraint,PARTIALLY VERIFIED,SRC-000511
+BR-00349,A booking widget belongs to one business and offers only that business's published products.,SUB-0015,confirmed_constraint,PARTIALLY VERIFIED,SRC-000513
+BR-00350,A base price and an uploaded price set belong to one business. Upload does not release prices unless the business configuration says so.,SUB-0017,confirmed_constraint,PARTIALLY VERIFIED,SRC-000514 SRC-000545 SRC-000546
+BR-00351,Profile unification is intended functionality. Cross-business sharing remains unresolved under MBD-005. This draft unifies profiles only inside the authorized scope.,SUB-0020,unresolved_decision,PARTIALLY VERIFIED,SRC-000516
+BR-00352,Pipeline stages are business configuration. An opportunity uses only the stages of its pipeline.,SUB-0021,configurable_policy,VERIFIED,SRC-000554
+BR-00353,A group hierarchy links accounts. The nesting rule is configuration and does not decide MBD-003.,SUB-0020,configurable_policy,PARTIALLY VERIFIED,SRC-000560
+BR-00354,Hotel content belongs to one business. Distribution sends a published version and does not publish a draft.,SUB-0018,confirmed_constraint,PARTIALLY VERIFIED,SRC-000561 SRC-000562
+BR-00355,"A parity review compares an observed market rate with the business rate for the same product and date. A missing business rate is unavailable, not a match.",SUB-0019,confirmed_constraint,PARTIALLY VERIFIED,SRC-000563 SRC-000564
+BR-00356,An ancillary offer is recorded against the guest interaction. Acceptance is separate from the offer.,SUB-0023,configurable_policy,PARTIALLY VERIFIED,SRC-000565
+BR-00357,A feedback item belongs to one business and retains its source.,SUB-0024,confirmed_constraint,PARTIALLY VERIFIED,SRC-000567
+BR-00358,An itinerary collects guest items for one business stay or visit and does not replace the source reservation.,SUB-0023,confirmed_constraint,PARTIALLY VERIFIED,SRC-000569
+BR-00359,Website content is business-specific. Publication does not by itself create a reservation.,SUB-0015,configurable_policy,PARTIALLY VERIFIED,SRC-000577
+BR-00360,A bid or match action is recorded for the business. It does not change the stored rate unless a separate revenue release does so.,SUB-0019,configurable_policy,PARTIALLY VERIFIED,SRC-000578
+BR-00361,A wake-up call belongs to one guest stay or visit and remains scheduled until completed or cancelled.,SUB-0023,confirmed_constraint,VERIFIED,SRC-000362
+BR-00362,A sell limit caps how many units a channel may sell. The limit value is business configuration.,SUB-0014,configurable_policy,VERIFIED,SRC-000362
+BR-00363,A bulk update applies the same controlled change to the selected dates and products in one business.,SUB-0014,confirmed_constraint,VERIFIED,SRC-000535
+BR-00364,Multi-property distribution remains subject to MBD-002 and MBD-003. This draft records the intended distribution and does not decide whether each property is a separate business.,SUB-0014,unresolved_decision,VERIFIED,SRC-000536
+BR-00365,Guided reservation steps follow the configured script. The script is not a fixed approved sequence.,SUB-0016,configurable_policy,PARTIALLY VERIFIED,SRC-000575
+BR-00366,A failed publication is visible for retry and does not silently mark the channel as updated.,SUB-0014,confirmed_constraint,PROPOSED,
+BR-00367,A channel product map belongs to one business and one channel.,SUB-0014,confirmed_constraint,PROPOSED,
+BR-00368,Availability search returns only the business that owns the widget.,SUB-0015,confirmed_constraint,PROPOSED,
+BR-00369,A direct booking request is not a confirmed reservation until reservation handling accepts it.,SUB-0015,confirmed_constraint,PROPOSED,
+BR-00370,A modification keeps the reservation identity and records the changed dates or product.,SUB-0016,confirmed_constraint,PROPOSED,
+BR-00371,Cancellation retains the reservation history and does not delete the record.,SUB-0016,confirmed_constraint,PROPOSED,
+BR-00372,"Handoff is used when property reservation management is active. If it is inactive, the central reservation remains at the office.",SUB-0016,configurable_policy,PROPOSED,
+BR-00373,"When price approval is configured, an unapproved set cannot be released.",SUB-0017,configurable_policy,PROPOSED,
+BR-00374,Only a released price set is available to dependent selling modules.,SUB-0017,confirmed_constraint,PROPOSED,
+BR-00375,Editing published content creates a new draft version. The published version remains until a new version is published.,SUB-0018,confirmed_constraint,PROPOSED,
+BR-00376,A media reference belongs to the content item and business that own it.,SUB-0018,confirmed_constraint,PROPOSED,
+BR-00377,"An observation belongs to one business, source, product, and date.",SUB-0019,confirmed_constraint,PROPOSED,
+BR-00378,Closing a review records the outcome and does not delete the observation.,SUB-0019,confirmed_constraint,PROPOSED,
+BR-00379,A suspected duplicate remains unresolved until a steward unifies or dismisses it.,SUB-0020,confirmed_constraint,PROPOSED,
+BR-00380,An opportunity belongs to one pipeline and one business.,SUB-0021,confirmed_constraint,PROPOSED,
+BR-00381,"An activity retains the actor, time, and related opportunity or profile.",SUB-0021,confirmed_constraint,PROPOSED,
+BR-00382,A membership belongs to one program. Cross-business membership remains unresolved under MBD-005.,SUB-0022,confirmed_constraint,PROPOSED,
+BR-00383,Earned points increase the member balance. The earning formula is business configuration.,SUB-0022,configurable_policy,PROPOSED,
+BR-00384,Redemption cannot exceed the available balance and occurs only after claim acceptance.,SUB-0022,confirmed_constraint,PROPOSED,
+BR-00385,A message remains failed until a later successful send is recorded.,SUB-0023,confirmed_constraint,PROPOSED,
+BR-00386,Cancellation retains the wake-up history and stops the scheduled call.,SUB-0023,confirmed_constraint,PROPOSED,
+BR-00387,A response belongs to one feedback item and does not delete the original comment.,SUB-0024,confirmed_constraint,PROPOSED,
+BR-00388,Escalation creates a follow-up record. Escalation timing is business configuration.,SUB-0024,configurable_policy,PROPOSED,
+BR-00389,Closing feedback retains the response and escalation history.,SUB-0024,confirmed_constraint,PROPOSED,

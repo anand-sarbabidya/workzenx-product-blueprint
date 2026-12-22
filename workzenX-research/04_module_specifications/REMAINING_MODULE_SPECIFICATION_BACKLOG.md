@@ -45,16 +45,6 @@ Tranche 1 through Tranche 4 drafts do not yet specify every business module. Dra
 
 ## Modules not in this specification tranche
 
-- MOD-007 Channel management: baseline approved, specification not started.
-- MOD-008 Direct booking: baseline approved, specification not started.
-- MOD-009 Central reservations: baseline approved, specification not started.
-- MOD-010 Revenue management: baseline approved, specification not started.
-- MOD-011 Hotel content management: baseline approved, specification not started.
-- MOD-012 Market intelligence and rate parity: baseline approved, specification not started.
-- MOD-013 Customer relationship management: baseline approved, specification not started.
-- MOD-014 Loyalty and rewards: baseline approved, specification not started.
-- MOD-015 Guest communication and concierge: baseline approved, specification not started.
-- MOD-016 Reputation and guest feedback: baseline approved, specification not started.
 - MOD-017 Restaurant management: baseline approved, specification not started.
 - MOD-018 Point of sale: baseline approved, specification not started.
 - MOD-019 Dining reservations: baseline approved, specification not started.
@@ -68,7 +58,7 @@ Tranche 1 through Tranche 4 drafts do not yet specify every business module. Dra
 - MOD-046 Sustainability and energy: baseline approved, specification not started.
 - MOD-047 Casino hospitality integration: baseline approved, specification not started.
 
-Remaining unstarted modules after Tranche 5: 22. Tranche 4 and Tranche 5 draft specifications are saved. Later authorized tranches continue. Drafts are not approval.
+Remaining unstarted modules after Tranche 6: 12. Tranches 4 through 6 draft specifications are saved. Tranche 7 remains. Drafts are not approval.
 
 ## Tranche 3 development backlog
 

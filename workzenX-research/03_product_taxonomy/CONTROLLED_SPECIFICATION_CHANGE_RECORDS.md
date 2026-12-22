@@ -202,3 +202,30 @@ These additions do not create provisional R3 predecessors. They are recorded in 
 - FEAT-00376 Record a provider result: parent SUB-0082, owner MOD-058. The business payment state depends on a stored provider result.
 - FEAT-00377 Submit a provider refund request: parent SUB-0082, owner MOD-058. A business refund needs a provider exchange when the original payment used a provider.
 - FEAT-00378 Record a provider failure: parent SUB-0082, owner MOD-058. Failures must remain visible and must not complete the business payment.
+
+## tranche_6 controlled specification changes
+
+- FEAT-00379 Record a failed channel publication: parent SUB-0014, owner MOD-007. Publication needs a durable failure record. Baseline names publishing, not failure handling.
+- FEAT-00380 Map a channel product: parent SUB-0014, owner MOD-007. A channel update needs a mapping from the business product to the channel product.
+- FEAT-00381 Search direct-booking availability: parent SUB-0015, owner MOD-008. A widget needs an availability search before a request.
+- FEAT-00382 Submit a direct booking request: parent SUB-0015, owner MOD-008. A widget must create a booking request. Reservation confirmation remains a reservation function.
+- FEAT-00383 Modify a central reservation: parent SUB-0016, owner MOD-009. Central control needs modification before or after confirmation.
+- FEAT-00384 Cancel a central reservation: parent SUB-0016, owner MOD-009. Cancellation needs a reason and a retained record.
+- FEAT-00385 Hand off a central reservation: parent SUB-0016, owner MOD-009. A central reservation must be deliverable to the property when property reservations are active.
+- FEAT-00386 Approve a price set: parent SUB-0017, owner MOD-010. Price control needs a decision when approval is configured.
+- FEAT-00387 Release approved prices: parent SUB-0017, owner MOD-010. Selling modules need a release step distinct from upload.
+- FEAT-00388 Save a content version: parent SUB-0018, owner MOD-011. Distribution needs versioned content so a published text is not silently overwritten.
+- FEAT-00389 Attach a media reference: parent SUB-0018, owner MOD-011. Content distribution needs a media reference. Media storage design is not selected.
+- FEAT-00390 Record a market rate observation: parent SUB-0019, owner MOD-012. Parity review needs a stored observation.
+- FEAT-00391 Close a parity difference review: parent SUB-0019, owner MOD-012. An open difference needs a review outcome.
+- FEAT-00392 Record a suspected duplicate profile: parent SUB-0020, owner MOD-013. Unification needs a candidate pair before merge.
+- FEAT-00393 Create a sales opportunity: parent SUB-0021, owner MOD-013. A pipeline needs opportunities. Baseline names pipeline creation only.
+- FEAT-00394 Record a sales activity: parent SUB-0021, owner MOD-013. Opportunity follow-up needs an activity record.
+- FEAT-00395 Enroll a loyalty member: parent SUB-0022, owner MOD-014. Claims need an enrolled member. Baseline names claims, tiers, and awards.
+- FEAT-00396 Record loyalty points earned: parent SUB-0022, owner MOD-014. A balance needs earning. Point formulas are configuration, not approved values.
+- FEAT-00397 Redeem an accepted award: parent SUB-0022, owner MOD-014. Redemption needs a balance check after claim acceptance.
+- FEAT-00398 Record message delivery status: parent SUB-0023, owner MOD-015. Sending a message needs a delivery outcome.
+- FEAT-00399 Cancel a wake-up call: parent SUB-0023, owner MOD-015. A scheduled wake-up needs cancellation.
+- FEAT-00400 Respond to guest feedback: parent SUB-0024, owner MOD-016. Collection without a response path cannot complete reputation handling.
+- FEAT-00401 Escalate a guest complaint: parent SUB-0024, owner MOD-016. A complaint may need escalation beyond the feedback record.
+- FEAT-00402 Close reviewed feedback: parent SUB-0024, owner MOD-016. Feedback needs a close state after response or escalation follow-up.
