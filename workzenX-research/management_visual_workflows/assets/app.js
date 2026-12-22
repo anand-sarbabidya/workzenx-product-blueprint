@@ -50,10 +50,12 @@
       parts.push('<button class="navitem" data-hash="#/scenario/K">Software company example</button>');
       parts.push('<button class="navitem" data-hash="#/scenario/D">Attendance example</button>');
       parts.push('<button class="navitem" data-hash="#/analysis">Open detailed documentation</button>');
+      parts.push('<button class="navitem" data-hash="#/research">Competitor research</button>');
     } else if (audience === "developer") {
       parts.push('<button class="navitem" data-hash="#/develop">Modules</button>');
       parts.push('<button class="navitem" data-hash="#/dependencies">Dependencies</button>');
       parts.push('<button class="navitem" data-hash="#/decisions">Unresolved decisions</button>');
+      parts.push('<button class="navitem" data-hash="#/research">Competitor research</button>');
       data.modules.forEach(function (mod) {
         parts.push('<button class="navitem" data-hash="#/module/' + mod.module_id + '">' + esc(mod.module_name) + "</button>");
       });
@@ -67,6 +69,8 @@
       parts.push('<button class="navitem" data-hash="#/usecases">Use cases</button>');
       parts.push('<button class="navitem" data-hash="#/acceptance">Acceptance criteria</button>');
       parts.push('<button class="navitem" data-hash="#/trace">Requirements traceability</button>');
+      parts.push('<button class="navitem" data-hash="#/research">Competitor research</button>');
+      parts.push('<button class="navitem" data-hash="#/coverage">Reference coverage</button>');
       parts.push('<button class="navitem" data-hash="#/decisions">Outstanding decisions</button>');
       data.domains.forEach(function (domain) {
         parts.push("<details><summary>" + esc(domain.domain_name) + "</summary>");
@@ -300,7 +304,8 @@
       ["usecases", "Use cases"],
       ["acceptance", "Acceptance criteria"],
       ["decisions", "Unresolved decisions"],
-      ["readiness", "Development readiness"]
+      ["readiness", "Development readiness"],
+      ["research", "Research references"]
     ];
     let html = "<h1>" + esc(mod.module_name) + "</h1>";
     html += '<p class="meta">' + esc(mod.module_id) + "</p>";
@@ -374,6 +379,13 @@
     html += panel("acceptance", "Acceptance criteria", criteria.length ? acHtml : "<p>No acceptance criterion is linked to this module's requirements.</p>");
     html += panel("decisions", "Unresolved functional decisions", "<p>" + esc(mod.unresolved || "MBD-001 through MBD-010 remain proposed.") + "</p>");
     html += panel("readiness", "Development readiness status", "<p>" + esc(mod.readiness) + "</p><p>This page presents the approved draft specification only. It does not add a database schema, API, architecture decision, or implementation design.</p>");
+    let researchHtml = "";
+    wfs.forEach(function (wf) {
+      researchHtml += "<details class=\"research-refs\"><summary>" + esc(wf.workflow_id + " " + wf.workflow_name) + "</summary>";
+      researchHtml += researchBody(wf, true);
+      researchHtml += "</details>";
+    });
+    html += panel("research", "Research references", researchHtml || "<p>No workflow is recorded for this module.</p>");
     return html;
   }
 
@@ -508,7 +520,164 @@
     });
     html += "</ul><h2>Trace records</h2><p>" + esc(wf.traces.join(", ") || "No trace identifier") + "</p>";
     if (wf.unresolved) html += '<p><span class="pill warn">Unresolved</span> ' + esc(wf.unresolved) + "</p>";
+    html += researchSection(wf);
     html += "<h2>Editable Mermaid source</h2><pre class=\"source\">" + esc(wf.flowchart_source) + "</pre>";
+    return html;
+  }
+
+  function docLink(url, label) {
+    if (!url || url.indexOf("http") !== 0) return esc(label || "No documentation URL is recorded.");
+    return '<a class="doc-link" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(label || url) + "</a>";
+  }
+
+  function researchBody(wf, detailed) {
+    const research = wf.research || { labels: [], references: [], supported_requirements: [], step_note: "" };
+    let html = "<p>";
+    (research.labels || []).forEach(function (label) {
+      const warn = label === "Evidence pending" || label === "Partially supported functionality";
+      html += '<span class="pill' + (warn ? " warn" : "") + '">' + esc(label) + "</span>";
+    });
+    html += "</p>";
+    html += "<p>" + esc(research.step_note || "") + "</p>";
+    html += "<h3>Workflow steps</h3>" + listOrNote(wf.operational_steps, "No operational step is named in this draft.");
+    html += "<p class=\"meta\">No claim is assigned to an individual step. The traced requirements below are the items the evidence supports.</p>";
+    html += "<h3>Requirements and features supported by the traces</h3><ul class=\"clean\">";
+    (research.references || []).forEach(function (item) {
+      if (!item.requirement_id && !item.feature_id) return;
+      html += "<li>" + esc((item.requirement_id || "") + (item.feature_id ? " · " + item.feature_id + " " + item.feature_name : ""));
+      if (detailed && item.requirement_statement) html += " — " + esc(item.requirement_statement);
+      html += "</li>";
+    });
+    html += "</ul>";
+    if (!(research.references || []).length) html += "<p>No trace is recorded for this workflow.</p>";
+    (research.references || []).forEach(function (item) {
+      html += '<article class="card research-card">';
+      html += "<h3>" + esc(item.trace_id) + "</h3>";
+      if (item.rationale_type === "stakeholder_requirement") {
+        html += '<p><span class="pill">Stakeholder requirement</span></p>';
+        html += "<p>No competitor company or product is named on this trace.</p>";
+      } else {
+        html += "<p><strong>Competitor.</strong> " + esc(item.company_name || "No company is named on the trace or its source record.") + "</p>";
+        html += "<p><strong>Product.</strong> " + esc(item.product_name || "No product is named on the trace or its source record.");
+        if (item.browse_key) html += " " + link("#/research/" + encodeURIComponent(item.browse_key), "Open this system");
+        html += "</p>";
+        if (item.browse_note) html += '<p class="meta">' + esc(item.browse_note) + "</p>";
+        else if (item.identity_basis === "source record") {
+          html += '<p class="meta">Company and product names come from the source record. The trace does not record those identifiers.</p>';
+        }
+        html += "<p><strong>Documented capability.</strong> " + esc(item.capability || "No discovered capability is named on this trace.") + "</p>";
+        html += "<p><strong>Official documentation.</strong> " + docLink(item.source_url, item.source_title || item.source_url) + "</p>";
+        html += "<p><strong>Document section.</strong> " + esc(item.document_section || "No document section is recorded.") + "</p>";
+        html += "<p><strong>Evidence claim.</strong> " + esc(item.claim_id || "No evidence claim is recorded on this trace.") + "</p>";
+        html += "<p><strong>Verification.</strong> Claim " + esc(item.claim_status || "not recorded") + ". Source " + esc(item.source_status || "not recorded") + ".</p>";
+      }
+      html += "<p><strong>How this influenced workzenX.</strong> " + esc(item.influence) + "</p>";
+      if (detailed) {
+        html += "<p class=\"meta\">Requirement " + esc(item.requirement_id || "none") + " · Feature " + esc(item.feature_id || "none");
+        if (item.feature_status) html += " · Feature status " + esc(item.feature_status);
+        if (item.requirement_status) html += " · Requirement status " + esc(item.requirement_status);
+        if (item.source_id) html += " · Source " + esc(item.source_id);
+        if (item.evidence_id) html += " · Evidence " + esc(item.evidence_id);
+        if (item.source_type) html += " · " + esc(item.source_type);
+        if (item.retrieval_status) html += " · Retrieval " + esc(item.retrieval_status);
+        if (item.capability_id) html += " · Capability " + esc(item.capability_id);
+        html += "</p>";
+        if (item.claim_statement) html += "<p>" + esc(item.claim_statement) + "</p>";
+      }
+      html += "</article>";
+    });
+    return html;
+  }
+
+  function researchSection(wf) {
+    if (audience === "management") {
+      return '<details class="research-refs"><summary>Research references</summary>' + researchBody(wf, false) + "</details>";
+    }
+    return '<section class="research-refs"><h2>Research references</h2>' + researchBody(wf, true) + "</section>";
+  }
+
+  function scenarioReferences(scenario) {
+    const ids = scenario.workflow_ids || [];
+    let body = "<p>These workflows are the ones already associated with this scenario in the master flow.</p><ul class=\"clean\">";
+    ids.forEach(function (workflowId) {
+      const wf = byId(data.workflows, "workflow_id", workflowId);
+      body += "<li>" + link("#/workflow/" + workflowId, workflowId + (wf ? " " + wf.workflow_name : ""));
+      if (wf && wf.research) {
+        body += " " + wf.research.labels.map(function (label) { return '<span class="pill">' + esc(label) + "</span>"; }).join("");
+      }
+      body += "</li>";
+    });
+    body += "</ul>";
+    ids.forEach(function (workflowId) {
+      const wf = byId(data.workflows, "workflow_id", workflowId);
+      if (!wf) return;
+      body += "<details><summary>" + esc(workflowId + " references") + "</summary>" + researchBody(wf, audience !== "management") + "</details>";
+    });
+    if (audience === "management") {
+      return '<details class="research-refs"><summary>Research references</summary>' + body + "</details>";
+    }
+    return '<section class="research-refs"><h2>Research references</h2>' + body + "</section>";
+  }
+
+  function researchIndex() {
+    let html = "<h1>Competitor research</h1>";
+    html += '<p class="lede">Each system below is named on a workflow trace or on the source record for that trace. Open a system to see the workzenX modules, features, and workflows it influenced.</p>';
+    html += '<div class="grid">';
+    (data.competitors || []).forEach(function (entry) {
+      html += '<article class="card"><h3>' + link("#/research/" + encodeURIComponent(entry.key), (entry.company_name || "Unnamed company") + " · " + (entry.product_name || "Unnamed product")) + "</h3>";
+      html += '<p class="meta">' + entry.workflows.length + " workflows · " + entry.modules.length + " modules</p></article>";
+    });
+    html += "</div>";
+    return html;
+  }
+
+  function researchProduct(rawKey) {
+    const key = decodeURIComponent(rawKey || "");
+    const entry = (data.competitors || []).find(function (item) { return item.key === key; });
+    if (!entry) return missing(key);
+    let html = "<p>" + link("#/research", "Competitor research") + "</p>";
+    html += "<h1>" + esc((entry.company_name || "Unnamed company") + " · " + (entry.product_name || "Unnamed product")) + "</h1>";
+    if (entry.product_id) html += '<p class="meta">' + esc(entry.product_id) + (entry.company_id ? " · " + esc(entry.company_id) : "") + "</p>";
+    else html += '<p class="meta">This system is named on the source record. The workflow trace does not record a product identifier.</p>';
+    if (entry.source_only_traces && entry.source_only_traces.length) {
+      html += '<p class="meta">These traces name the system on the source record and do not record a product identifier: ' + esc(entry.source_only_traces.join(", ")) + ".</p>";
+    }
+    html += "<h2>Documented capabilities recorded on the traces</h2>";
+    html += listOrNote(entry.capabilities, "No discovered capability text is recorded for this system.");
+    html += "<h2>Official documentation</h2><ul class=\"clean\">";
+    (entry.sources || []).forEach(function (url) { html += "<li>" + docLink(url, url) + "</li>"; });
+    html += "</ul><h2>Modules influenced</h2><ul class=\"clean\">";
+    entry.modules.forEach(function (moduleId) {
+      const mod = byId(data.modules, "module_id", moduleId);
+      html += "<li>" + link("#/module/" + moduleId, moduleId + (mod ? " " + mod.module_name : "")) + "</li>";
+    });
+    html += "</ul><h2>Features influenced</h2><ul class=\"clean\">";
+    entry.features.forEach(function (featureId) {
+      const feat = byId(data.features, "feature_id", featureId);
+      html += "<li>" + esc(featureId + (feat ? " " + feat.feature_name : "")) + "</li>";
+    });
+    html += "</ul><h2>Workflows influenced</h2><ul class=\"clean\">";
+    entry.workflows.forEach(function (workflowId) {
+      const wf = byId(data.workflows, "workflow_id", workflowId);
+      html += "<li>" + link("#/workflow/" + workflowId, workflowId + (wf ? " " + wf.workflow_name : "")) + "</li>";
+    });
+    html += "</ul>";
+    return html;
+  }
+
+  function coveragePage() {
+    const coverage = data.reference_coverage || { workflows: [], further_research_count: 0, workflow_count: 0 };
+    let html = "<h1>Reference coverage</h1>";
+    html += "<p>" + coverage.workflow_count + " workflows were checked against the existing trace, claim, and source registers. " + coverage.further_research_count + " workflows require further research.</p>";
+    html += "<p>" + link("reports/REFERENCE_COVERAGE_REPORT.md", "Open the coverage report") + "</p>";
+    html += "<ul class=\"clean\">";
+    coverage.workflows.filter(function (row) { return row.further_research; }).forEach(function (row) {
+      html += "<li>" + link("#/workflow/" + row.workflow_id, row.workflow_id + " " + row.workflow_name);
+      html += '<details><summary>Why further research is required</summary><ul class="clean">';
+      row.reasons.forEach(function (reason) { html += "<li>" + esc(reason) + "</li>"; });
+      html += "</ul></details></li>";
+    });
+    html += "</ul>";
     return html;
   }
 
@@ -597,6 +766,7 @@
     html += "<h2>Required steps</h2><ul class=\"clean\">" + scenario.required.map(function (step) { return "<li>" + esc(step) + "</li>"; }).join("") + "</ul>";
     html += "<h2>Optional integrations</h2><ul class=\"clean\">" + scenario.optional.map(function (step) { return "<li>" + esc(step) + "</li>"; }).join("") + "</ul>";
     html += "<h2>Unresolved policy assumptions</h2><ul class=\"clean\">" + scenario.unresolved.map(function (step) { return "<li>" + esc(step) + "</li>"; }).join("") + "</ul>";
+    html += scenarioReferences(scenario);
     return html;
   }
 
@@ -625,6 +795,9 @@
     data.workflows.forEach(function (item) { consider("Workflow", item.workflow_id, item.workflow_name, "#/workflow/" + item.workflow_id); });
     data.requirements.forEach(function (item) { consider("Requirement", item.requirement_id, item.requirement_statement, "#/requirement/" + item.requirement_id); });
     data.use_cases.forEach(function (item) { consider("Use case", item.use_case_id, item.use_case_name, "#/usecase/" + item.use_case_id); });
+    (data.competitors || []).forEach(function (item) {
+      consider("Competitor system", item.product_id || item.key, (item.company_name || "") + " " + (item.product_name || ""), "#/research/" + encodeURIComponent(item.key));
+    });
     let html = "<h1>Search</h1><p class=\"meta\">" + hits.length + " results for " + esc(query) + "</p><ul class=\"clean\">";
     hits.slice(0, 200).forEach(function (hit) {
       html += "<li><span class=\"pill\">" + esc(hit.kind) + "</span> " + link(hit.hash, hit.id + " " + hit.name) + "</li>";
@@ -665,6 +838,8 @@
       ["#/usecases", "Use cases", "Actor journeys linked to workflows."],
       ["#/acceptance", "Acceptance criteria", "Draft checks. These are not executed software tests."],
       ["#/trace", "Requirements traceability", "Links from a requirement to its workflow, use case, and acceptance criterion."],
+      ["#/research", "Competitor research", "Existing systems and the workzenX workflows they influenced."],
+      ["#/coverage", "Reference coverage", "Workflows whose recorded evidence still needs further research."],
       ["#/decisions", "Outstanding stakeholder decisions", "Proposed decisions that remain open."]
     ];
     let html = "<h1>Business analysis and QA</h1><p class=\"lede\">The same specification records, organized for review and test design.</p><div class=\"grid\">";
@@ -777,6 +952,9 @@
     else if (parts[0] === "scenarios") html = scenarioIndex();
     else if (parts[0] === "scenario") html = scenarioPage(parts[1]);
     else if (parts[0] === "dependencies") html = dependencyPage();
+    else if (parts[0] === "research" && parts[1]) html = researchProduct(parts.slice(1).join("/"));
+    else if (parts[0] === "research") html = researchIndex();
+    else if (parts[0] === "coverage") html = coveragePage();
     else if (parts[0] === "search") html = searchPage(decodeURIComponent(parts.slice(1).join("/") || ""));
     else html = missing(hash);
     view.innerHTML = html;

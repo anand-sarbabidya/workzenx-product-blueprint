@@ -6,6 +6,7 @@ The first page is the Management View. It explains workzenX, the operating model
 Use the left tree to expand a domain, then a module, then a submodule.
 Search by name or canonical identifier such as `MOD-023`, `WF-00171`, or `FR-000355`.
 Open Workflows to filter by workflow type, industry grouping, or standalone candidate.
+Research references on a workflow stay collapsed in the Management View. Competitor research lists the existing systems named on the recorded traces.
 On a diagram, use zoom and fullscreen. Previous and next move between workflows.
 Print the current page from the browser. Navigation is hidden in the print layout.
 

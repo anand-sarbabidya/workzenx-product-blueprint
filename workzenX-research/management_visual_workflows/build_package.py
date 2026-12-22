@@ -517,6 +517,373 @@ SCENARIOS = [
 ]
 
 
+def official_source(source_type: str) -> bool:
+    lowered = source_type.lower()
+    return lowered.startswith("official") or lowered == "api documentation"
+
+
+def feature_origin(note: str) -> str:
+    if "Origin:" not in note:
+        return ""
+    return note.split("Origin:", 1)[1].split(".", 1)[0].strip()
+
+
+def unique_registered_product(company_name: str, product_name: str, companies: dict, products: dict) -> str:
+    if not company_name or not product_name:
+        return ""
+    matches = []
+    for product in products.values():
+        company = companies.get(product.get("company_id", ""), {})
+        if product.get("product_name") == product_name and company.get("display_name") == company_name:
+            matches.append(product["product_id"])
+    return matches[0] if len(matches) == 1 else ""
+
+
+def competitor_key(item: dict) -> str:
+    if item.get("browse_key"):
+        return item["browse_key"]
+    if item.get("product_id"):
+        return item["product_id"]
+    company = item.get("company_name") or ""
+    product = item.get("product_name") or ""
+    if company or product:
+        return "name:" + company + "|" + product
+    return ""
+
+
+def research_for_workflow(workflow, trace_rows, companies, products, sources, claims, capabilities, evidence_by_claim, features_by_id, requirements_by_id):
+    references = []
+    product_keys = set()
+    pending = []
+    for trace in trace_rows:
+        feature = features_by_id.get(trace.get("feature_id", ""), {})
+        requirement = requirements_by_id.get(trace.get("requirement_id", ""), {})
+        note = feature.get("notes", "")
+        item = {
+            "trace_id": trace["trace_id"],
+            "rationale_type": trace["rationale_type"],
+            "feature_id": trace.get("feature_id", ""),
+            "feature_name": feature.get("feature_name", ""),
+            "feature_status": feature.get("verification_status", ""),
+            "feature_origin": feature_origin(note),
+            "feature_note": note,
+            "requirement_id": trace.get("requirement_id", ""),
+            "requirement_statement": requirement.get("requirement_statement", ""),
+            "requirement_status": requirement.get("verification_status", ""),
+            "company_id": trace.get("company_id", "") if trace["rationale_type"] == "competitor_evidence" else "",
+            "company_name": "",
+            "product_id": trace.get("product_id", "") if trace["rationale_type"] == "competitor_evidence" else "",
+            "product_name": "",
+            "identity_basis": "",
+            "capability_id": trace.get("discovered_capability_id", "") if trace["rationale_type"] == "competitor_evidence" else "",
+            "capability": "",
+            "claim_id": trace.get("claim_id", "") if trace["rationale_type"] == "competitor_evidence" else "",
+            "claim_statement": "",
+            "claim_status": "",
+            "source_id": trace.get("source_id", "") if trace["rationale_type"] == "competitor_evidence" else "",
+            "source_title": "",
+            "source_url": "",
+            "source_type": "",
+            "source_status": "",
+            "document_section": "",
+            "evidence_id": "",
+            "retrieval_status": "",
+            "influence": "",
+        }
+        if trace["rationale_type"] == "stakeholder_requirement":
+            item["influence"] = (
+                "Trace " + trace["trace_id"] + " records "
+                + (trace.get("requirement_id") or "this requirement")
+                + " as a stakeholder requirement. The trace names no competitor company, product, claim, or source."
+            )
+            if note:
+                item["influence"] += " Feature note: " + note
+            references.append(item)
+            continue
+        source = sources.get(trace.get("source_id", ""))
+        claim = claims.get(trace.get("claim_id", "")) if trace.get("claim_id") else None
+        if item["company_id"] and item["company_id"] in companies:
+            item["company_name"] = companies[item["company_id"]]["display_name"]
+            item["identity_basis"] = "trace"
+        elif source and source.get("company_name"):
+            item["company_name"] = source["company_name"]
+            item["identity_basis"] = "source record"
+        if item["product_id"] and item["product_id"] in products:
+            item["product_name"] = products[item["product_id"]]["product_name"]
+            if not item["identity_basis"]:
+                item["identity_basis"] = "trace"
+        elif source and source.get("product_name"):
+            item["product_name"] = source["product_name"]
+            if item["identity_basis"] != "trace":
+                item["identity_basis"] = item["identity_basis"] or "source record"
+        if item["product_id"]:
+            item["browse_key"] = item["product_id"]
+        else:
+            matched = unique_registered_product(item["company_name"], item["product_name"], companies, products)
+            if matched:
+                item["browse_key"] = matched
+                item["browse_note"] = (
+                    "The source record names this company and product. Exactly one product register entry has those names. "
+                    "The trace itself does not record a product identifier."
+                )
+            else:
+                item["browse_key"] = competitor_key(item)
+        key = competitor_key(item)
+        if key:
+            product_keys.add(key)
+        capability = capabilities.get(item["capability_id"]) if item["capability_id"] else None
+        if capability:
+            item["capability"] = capability.get("capability_description") or capability.get("vendor_term", "")
+        if claim:
+            item["claim_statement"] = claim.get("claim_statement", "")
+            item["claim_status"] = claim.get("verification_status", "")
+        if source:
+            item["source_title"] = source.get("source_title", "")
+            item["source_url"] = source.get("source_url", "")
+            item["source_type"] = source.get("source_type", "")
+            item["source_status"] = source.get("verification_status", "")
+        evidence_rows = evidence_by_claim.get(item["claim_id"], []) if item["claim_id"] else []
+        chosen = next((row for row in evidence_rows if row.get("source_id") == item["source_id"]), None)
+        if chosen:
+            item["evidence_id"] = chosen.get("evidence_id", "")
+            item["document_section"] = chosen.get("chapter_or_section") or chosen.get("passage_locator", "")
+            item["retrieval_status"] = chosen.get("retrieval_status", "")
+            if chosen.get("exact_url"):
+                item["source_url"] = chosen["exact_url"]
+            if chosen.get("document_title"):
+                item["source_title"] = chosen["document_title"]
+        reasons = []
+        if not item["claim_id"]:
+            reasons.append("the trace names no evidence claim")
+        elif claim is None:
+            reasons.append("claim " + item["claim_id"] + " is not in the claim register")
+        elif claim.get("verification_status") != "VERIFIED":
+            reasons.append("claim status is " + claim.get("verification_status", "unrecorded"))
+        if not source:
+            reasons.append("the trace names no source record")
+        else:
+            if not official_source(source.get("source_type", "")):
+                reasons.append("source type is " + source.get("source_type", "unrecorded"))
+            if source.get("verification_status") != "VERIFIED":
+                reasons.append("source status is " + source.get("verification_status", "unrecorded"))
+            if not item["source_url"]:
+                reasons.append("no documentation URL is recorded")
+        if chosen is None:
+            reasons.append("no claim-source evidence row is recorded for this claim")
+        elif chosen.get("retrieval_status") != "retrieved":
+            reasons.append("evidence retrieval is " + chosen.get("retrieval_status", "unrecorded"))
+        if not item["product_id"]:
+            reasons.append("the trace names no product identifier")
+        if not item["company_name"] or not item["product_name"]:
+            reasons.append("company or product is not named on the trace or its source record")
+        if reasons:
+            pending.append(trace["trace_id"] + ": " + "; ".join(reasons))
+        influence = "Trace " + trace["trace_id"] + " links " + (trace.get("requirement_id") or "the requirement")
+        if item["product_name"]:
+            influence += " to " + item["product_name"]
+            if item["company_name"]:
+                influence += " (" + item["company_name"] + ")"
+        elif item["source_id"]:
+            influence += " to source " + item["source_id"]
+        if item["claim_id"]:
+            influence += " through claim " + item["claim_id"]
+        influence += "."
+        if item["identity_basis"] == "source record":
+            influence += " Company and product names are taken from the source record because the trace does not record those identifiers."
+        if item["feature_origin"]:
+            influence += " The feature note records the origin as " + item["feature_origin"] + "."
+        if claim and claim.get("claim_statement"):
+            influence += " The claim states: " + claim["claim_statement"]
+        elif note:
+            influence += " Feature note: " + note
+        item["influence"] = influence
+        references.append(item)
+
+    labels = []
+    claim_statuses = {item["claim_status"] for item in references if item["claim_status"]}
+    feature_statuses = {item["feature_status"] for item in references if item["feature_status"]}
+    requirement_statuses = {item["requirement_status"] for item in references if item["requirement_status"]}
+    notes = " ".join(item["feature_note"] for item in references)
+    origins = {item["feature_origin"] for item in references if item["feature_origin"]}
+    if "VERIFIED" in claim_statuses:
+        labels.append("Competitor-supported functionality")
+    if (
+        "PARTIALLY VERIFIED" in claim_statuses
+        or "PARTIALLY VERIFIED" in feature_statuses
+        or "PARTIALLY VERIFIED" in requirement_statuses
+    ):
+        labels.append("Partially supported functionality")
+    if len(product_keys) > 1:
+        labels.append("Workflows synthesized from multiple products")
+    if "proposed" in origins or "original mandate seed" in notes.lower() or "specified as proposed" in notes.lower():
+        labels.append("Original workzenX proposals")
+    if any(item["rationale_type"] == "stakeholder_requirement" for item in references) or "stakeholder-requested" in origins or "stakeholder-requested" in notes.lower():
+        labels.append("Stakeholder requirements")
+    competitor_refs = [item for item in references if item["rationale_type"] == "competitor_evidence"]
+    if pending or not competitor_refs or any(status != "VERIFIED" for status in claim_statuses):
+        labels.append("Evidence pending")
+    if not labels:
+        labels.append("Evidence pending")
+    further_reasons = list(pending)
+    if not competitor_refs:
+        further_reasons.append("No competitor evidence trace is recorded for this workflow.")
+    if "Partially supported functionality" in labels:
+        further_reasons.append("At least one linked claim, feature, or requirement is partially verified.")
+    return {
+        "labels": labels,
+        "references": references,
+        "product_keys": sorted(product_keys),
+        "supported_requirements": list(dict.fromkeys(item["requirement_id"] for item in references if item["requirement_id"])),
+        "supported_features": list(dict.fromkeys(item["feature_id"] for item in references if item["feature_id"])),
+        "step_note": "The research records do not assign a claim to an individual workflow step. Evidence is recorded against the traced requirements and features. Each operational step is listed so the gap is visible.",
+        "pending_reasons": pending,
+        "further_research": bool(further_reasons),
+        "further_reasons": further_reasons,
+    }
+
+
+def scenario_workflow_map() -> dict[str, list[str]]:
+    mapping = {scenario["id"]: [] for scenario in SCENARIOS}
+
+    def add(scenario_ids: list[str], workflow_ids: list[str]) -> None:
+        for scenario_id in scenario_ids:
+            for workflow_id in workflow_ids:
+                if workflow_id not in mapping[scenario_id]:
+                    mapping[scenario_id].append(workflow_id)
+
+    for stage in MASTER_FLOW["stages"]:
+        add(stage["scenarios"], stage["workflows"])
+    add(MASTER_FLOW["standalone"]["scenarios"], MASTER_FLOW["standalone"]["workflows"])
+    add(MASTER_FLOW["integrated"]["scenarios"], MASTER_FLOW["integrated"]["workflows"])
+    return mapping
+
+
+def competitor_index(workflow_rows: list[dict], companies: dict, products: dict) -> list[dict]:
+    grouped: dict[str, dict] = {}
+    for workflow in workflow_rows:
+        for item in workflow["research"]["references"]:
+            if item["rationale_type"] != "competitor_evidence":
+                continue
+            key = competitor_key(item)
+            if not key:
+                continue
+            entry = grouped.setdefault(key, {
+                "key": key,
+                "company_id": item["company_id"],
+                "company_name": item["company_name"],
+                "product_id": item["product_id"] or (key if key.startswith("PR-") else ""),
+                "product_name": item["product_name"],
+                "identity_basis": item["identity_basis"],
+                "source_only_traces": [],
+                "modules": [],
+                "features": [],
+                "workflows": [],
+                "capabilities": [],
+                "sources": [],
+            })
+            if workflow["module_id"] not in entry["modules"]:
+                entry["modules"].append(workflow["module_id"])
+            if item["feature_id"] and item["feature_id"] not in entry["features"]:
+                entry["features"].append(item["feature_id"])
+            if workflow["workflow_id"] not in entry["workflows"]:
+                entry["workflows"].append(workflow["workflow_id"])
+            if item["capability"] and item["capability"] not in entry["capabilities"]:
+                entry["capabilities"].append(item["capability"])
+            if item["source_url"] and item["source_url"] not in entry["sources"]:
+                entry["sources"].append(item["source_url"])
+            if not item["product_id"] and item["trace_id"] not in entry["source_only_traces"]:
+                entry["source_only_traces"].append(item["trace_id"])
+    rows = []
+    for entry in grouped.values():
+        if entry["product_id"] and entry["product_id"] in products:
+            product = products[entry["product_id"]]
+            entry["product_name"] = entry["product_name"] or product["product_name"]
+            entry["company_id"] = entry["company_id"] or product.get("company_id", "")
+        if entry["company_id"] and entry["company_id"] in companies:
+            entry["company_name"] = entry["company_name"] or companies[entry["company_id"]]["display_name"]
+        entry["modules"].sort()
+        entry["features"].sort()
+        entry["workflows"].sort()
+        rows.append(entry)
+    rows.sort(key=lambda row: ((row["company_name"] or "").lower(), (row["product_name"] or "").lower(), row["key"]))
+    return rows
+
+
+def recorded_urls(sources: dict, evidence_by_claim: dict) -> set[str]:
+    urls = {row["source_url"] for row in sources.values() if row.get("source_url")}
+    for rows in evidence_by_claim.values():
+        for row in rows:
+            if row.get("exact_url"):
+                urls.add(row["exact_url"])
+    return urls
+
+
+def validate_research(workflow_rows, traces, claims, sources, companies, products, urls) -> list[str]:
+    problems = []
+    if len(workflow_rows) != 197:
+        problems.append("workflow count is " + str(len(workflow_rows)))
+    trace_ids = {row["trace_id"] for row in traces}
+    for workflow in workflow_rows:
+        research = workflow.get("research") or {}
+        references = research.get("references") or []
+        if len(references) != len(workflow.get("traces") or []):
+            problems.append(workflow["workflow_id"] + " reference count does not match its traces")
+        for item in references:
+            if item["trace_id"] not in trace_ids:
+                problems.append(item["trace_id"] + " is not a recorded trace")
+            if item["rationale_type"] == "stakeholder_requirement":
+                if item["company_name"] or item["product_name"] or item["claim_id"] or item["source_url"]:
+                    problems.append(item["trace_id"] + " stakeholder reference names competitor evidence")
+                continue
+            if item["claim_id"] and item["claim_id"] not in claims:
+                problems.append(item["trace_id"] + " claim is not recorded")
+            if item["source_id"] and item["source_id"] not in sources:
+                problems.append(item["trace_id"] + " source is not recorded")
+            if item["company_id"] and item["company_id"] not in companies:
+                problems.append(item["trace_id"] + " company is not recorded")
+            if item["product_id"] and item["product_id"] not in products:
+                problems.append(item["trace_id"] + " product is not recorded")
+            if item["source_url"] and item["source_url"] not in urls:
+                problems.append(item["trace_id"] + " URL is not a recorded source or evidence URL")
+            if item["company_id"] and item["company_name"] and companies[item["company_id"]]["display_name"] != item["company_name"]:
+                problems.append(item["trace_id"] + " company name does not match the company register")
+            if item["product_id"] and item["product_name"] and products[item["product_id"]]["product_name"] != item["product_name"]:
+                problems.append(item["trace_id"] + " product name does not match the product register")
+    return problems
+
+
+def coverage_report(workflow_rows: list[dict]) -> str:
+    further = [row for row in workflow_rows if row["research"]["further_research"]]
+    label_counts: dict[str, int] = {}
+    for row in workflow_rows:
+        for label in row["research"]["labels"]:
+            label_counts[label] = label_counts.get(label, 0) + 1
+    lines = [
+        "# Reference coverage report",
+        "",
+        "This report uses the existing Phase 0–5 trace, claim, source, company, and product registers. It does not add evidence.",
+        "",
+        f"Workflows checked: {len(workflow_rows)}.",
+        f"Workflows that require further research: {len(further)}.",
+        f"Workflows with no further-research flag: {len(workflow_rows) - len(further)}.",
+        "",
+        "## Label counts",
+        "",
+    ]
+    for label, count in label_counts.items():
+        lines.append(f"- {label}: {count}")
+    lines.extend(["", "## Workflows that require further research", ""])
+    for row in further:
+        lines.append(f"### {row['workflow_id']} {row['workflow_name']}")
+        lines.append("")
+        lines.append("Labels: " + "; ".join(row["research"]["labels"]) + ".")
+        lines.append("")
+        for reason in row["research"]["further_reasons"]:
+            lines.append("- " + reason)
+        lines.append("")
+    return "\n".join(lines)
+
+
 def spec_line(text: str) -> str:
     match = re.search(r"^Status:\s*(.+)$", text, re.M)
     return match.group(1).strip() if match else ""
@@ -565,6 +932,16 @@ def main() -> None:
     roles = read_csv("roles.csv")
     permissions = read_csv("permissions.csv")
     assignments = read_csv("role_permission_assignments.csv")
+    companies = {row["company_id"]: row for row in read_csv("companies.csv")}
+    products = {row["product_id"]: row for row in read_csv("products.csv")}
+    sources = {row["source_id"]: row for row in read_csv("sources.csv")}
+    claims = {row["claim_id"]: row for row in read_csv("evidence_claims.csv")}
+    capabilities = {row["discovered_capability_id"]: row for row in read_csv("discovered_capabilities.csv")}
+    evidence_by_claim: dict[str, list[dict[str, str]]] = {}
+    for row in read_csv("claim_source_evidence.csv"):
+        evidence_by_claim.setdefault(row["claim_id"], []).append(row)
+    features_by_id = {row["feature_id"]: row for row in features}
+    requirements_by_id = {row["requirement_id"]: row for row in requirements}
 
     module_rows = []
     for module in modules:
@@ -635,6 +1012,28 @@ def main() -> None:
             "flowchart_source": blocks[0],
             "source_path": str(path.relative_to(ROOT)),
         })
+
+    for workflow in workflow_rows:
+        workflow["research"] = research_for_workflow(
+            workflow,
+            traces_by_wf.get(workflow["workflow_id"], []),
+            companies,
+            products,
+            sources,
+            claims,
+            capabilities,
+            evidence_by_claim,
+            features_by_id,
+            requirements_by_id,
+        )
+
+    scenario_workflows = scenario_workflow_map()
+    competitors = competitor_index(workflow_rows, companies, products)
+    research_problems = validate_research(
+        workflow_rows, traces, claims, sources, companies, products, recorded_urls(sources, evidence_by_claim)
+    )
+    if research_problems:
+        raise SystemExit("Research reference validation failed:\n" + "\n".join(research_problems[:40]))
 
     for module in module_rows:
         named = [row["actors"] for row in workflow_rows if row["module_id"] == module["module_id"] and row["actors"]]
@@ -878,10 +1277,38 @@ def main() -> None:
             "A business may operate more than one workflow. The baseline does not impose one workflow per tenant.",
             "Task Management remains operational on its default path when Configurable Workflow Management is not activated.",
         ],
-        "scenarios": [{k: v for k, v in scenario.items() if k != "diagram"} for scenario in SCENARIOS],
+        "scenarios": [
+            {**{k: v for k, v in scenario.items() if k != "diagram"}, "workflow_ids": scenario_workflows[scenario["id"]]}
+            for scenario in SCENARIOS
+        ],
         "master_flow": MASTER_FLOW,
+        "competitors": competitors,
+        "reference_coverage": {
+            "workflow_count": len(workflow_rows),
+            "further_research_count": sum(1 for row in workflow_rows if row["research"]["further_research"]),
+            "workflows": [
+                {
+                    "workflow_id": row["workflow_id"],
+                    "workflow_name": row["workflow_name"],
+                    "labels": row["research"]["labels"],
+                    "further_research": row["research"]["further_research"],
+                    "reasons": row["research"]["further_reasons"],
+                }
+                for row in workflow_rows
+            ],
+        },
     }
     write(OUT / "assets" / "data.js", "window.WZ = " + json.dumps(payload, ensure_ascii=False) + ";\n")
+    write(OUT / "reports" / "REFERENCE_COVERAGE_REPORT.md", coverage_report(workflow_rows))
+    write(OUT / "reports" / "REFERENCE_VALIDATION.md", "\n".join([
+        "# Reference validation",
+        "",
+        f"Checked {len(workflow_rows)} workflows against the trace, claim, source, company, and product registers.",
+        "Every displayed documentation URL is a recorded source URL or claim-source evidence URL.",
+        "Stakeholder traces name no competitor company, product, claim, or source.",
+        "No validation problem was recorded.",
+        "",
+    ]))
 
     vendor_src = Path("/tmp/wz-render/node_modules/mermaid/dist/mermaid.min.js")
     if vendor_src.exists():
@@ -994,6 +1421,7 @@ def write_docs(payload: dict) -> None:
         "Use the left tree to expand a domain, then a module, then a submodule.",
         "Search by name or canonical identifier such as `MOD-023`, `WF-00171`, or `FR-000355`.",
         "Open Workflows to filter by workflow type, industry grouping, or standalone candidate.",
+        "Research references on a workflow stay collapsed in the Management View. Competitor research lists the existing systems named on the recorded traces.",
         "On a diagram, use zoom and fullscreen. Previous and next move between workflows.",
         "Print the current page from the browser. Navigation is hidden in the print layout.",
         "",

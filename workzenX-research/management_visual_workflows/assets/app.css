@@ -133,6 +133,10 @@ ol.flow h2 { margin: 0 0 6px; font-size: 18px; }
 ol.flow a { text-decoration: none; }
 ol.flow a:hover { text-decoration: underline; }
 ul.clean { padding-left: 18px; }
+.research-refs { margin-top: 18px; }
+.research-card { margin: 10px 0; }
+.research-card h3 { margin-top: 0; }
+.doc-link { overflow-wrap: anywhere; }
 .pager { display: flex; justify-content: space-between; margin: 16px 0; }
 .source {
   white-space: pre-wrap;
