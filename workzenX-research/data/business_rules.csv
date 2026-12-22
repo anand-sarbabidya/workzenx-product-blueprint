@@ -1,1 +1,56 @@
 rule_id,rule_name,owner_id,rule_type,verification_status,source_ids
+BR-00001,The system shall onboard a tenant as the customer organizational account.,SUB-0074,functional_control,PROPOSED,SRC-000493 SRC-000538
+BR-00002,The system shall allow an authorized administrator to create more than one business inside an existing tenant.,SUB-0074,functional_control,PROPOSED,SRC-000499 SRC-000500 SRC-000501
+BR-00003,"The system shall record organization hierarchy for businesses, units, and locations without treating that hierarchy as an approved database design.",SUB-0074,functional_control,PROPOSED,SRC-000537
+BR-00004,The system shall keep the active business context explicit for later authorization.,SUB-0074,functional_control,PROPOSED,
+BR-00005,The system shall provision a user account from an invitation.,SUB-0072,functional_control,PROPOSED,SRC-000460 SRC-000461
+BR-00006,The system shall authenticate a user before business data is shown.,SUB-0072,functional_control,PROPOSED,SRC-000528 SRC-000541
+BR-00007,The system shall deny access when the account is inactive.,SUB-0072,functional_control,PROPOSED,
+BR-00008,The system shall assign a role that is scoped to one business.,SUB-0073,functional_control,PROPOSED,SRC-000362 SRC-000363 SRC-000429
+BR-00009,The system shall allow one user to hold different roles in different businesses.,SUB-0073,functional_control,PROPOSED,SRC-000376
+BR-00010,The system shall enforce tenant-level and business-level authorization on each request.,SUB-0073,functional_control,PROPOSED,
+BR-00011,The system shall deny a business-level manager access to another business unless a separate grant exists.,SUB-0073,functional_control,PROPOSED,
+BR-00012,The system shall record which modules the customer is entitled to use.,SUB-0081,functional_control,PROPOSED,SRC-000362
+BR-00013,The system shall activate a module for one business without activating it for every business.,SUB-0081,functional_control,PROPOSED,SRC-000362
+BR-00014,The system shall deactivate a module for a business and then refuse that module's operations in that business.,SUB-0081,functional_control,PROPOSED,
+BR-00015,"The system shall allow attendance to be activated without hotel PMS, payroll, or task management.",SUB-0081,functional_control,PROPOSED,
+BR-00016,The system shall maintain an employee record with the minimum identity needed for workforce operations.,SUB-0043,functional_control,PROPOSED,SRC-000508
+BR-00017,The system shall allow an employee to belong to more than one business.,SUB-0043,functional_control,PROPOSED,SRC-000508
+BR-00018,The system shall not require purchase of the HRM module before attendance can store a minimum employee record.,SUB-0043,functional_control,PROPOSED,SRC-000508
+BR-00019,The system shall support HR approval of configured employee requests.,SUB-0044,functional_control,PROPOSED,SRC-000414
+BR-00020,The system shall allow employee self-service actions that the business has enabled.,SUB-0044,functional_control,PROPOSED,SRC-000502
+BR-00021,The system shall register or import the minimum employee data required to operate attendance.,SUB-0046,functional_control,PROPOSED,SRC-000368 SRC-000504
+BR-00022,The system shall configure attendance policies for a business.,SUB-0046,functional_control,PROPOSED,SRC-000371
+BR-00023,The system shall record clock-in and clock-out on web and mobile channels.,SUB-0046,functional_control,PROPOSED,
+BR-00024,The system shall apply configured location policy to a clock event.,SUB-0046,functional_control,PROPOSED,
+BR-00025,The system shall evaluate shift-based attendance when a shift is available.,SUB-0046,functional_control,PROPOSED,
+BR-00026,The system shall identify late arrival and early departure against the applicable policy or shift.,SUB-0047,functional_control,PROPOSED,SRC-000391
+BR-00027,The system shall identify missing attendance entries.,SUB-0047,functional_control,PROPOSED,SRC-000505 SRC-000508
+BR-00028,The system shall allow an attendance correction to be submitted and approved or rejected.,SUB-0047,functional_control,PROPOSED,
+BR-00029,The system shall generate a timesheet and record approval.,SUB-0047,functional_control,PROPOSED,
+BR-00030,The system shall produce attendance reports for the permitted business context.,SUB-0047,functional_control,PROPOSED,
+BR-00031,The system shall export approved time only when payroll integration is enabled.,SUB-0047,functional_control,PROPOSED,
+BR-00032,The system shall create a workflow template and a workflow definition.,SUB-0036,functional_control,PROPOSED,SRC-000375 SRC-000498
+BR-00033,"The system shall allow custom stages, statuses, and transition rules.",SUB-0036,functional_control,PROPOSED,SRC-000490
+BR-00034,The system shall evaluate conditional routing.,SUB-0036,functional_control,PROPOSED,SRC-000492
+BR-00035,The system shall publish a workflow before new instances use it.,SUB-0036,functional_control,PROPOSED,
+BR-00036,The system shall run workflow instances.,SUB-0036,functional_control,PROPOSED,
+BR-00037,The system shall deactivate a workflow so new instances cannot start.,SUB-0036,functional_control,PROPOSED,
+BR-00038,The system shall allow different workflows in the same tenant and the same business.,SUB-0036,functional_control,PROPOSED,
+BR-00039,The system shall add approval steps to a workflow.,SUB-0037,functional_control,PROPOSED,SRC-000491
+BR-00040,The system shall version a workflow definition.,SUB-0037,functional_control,PROPOSED,SRC-000558
+BR-00041,The system shall escalate a step when its deadline passes.,SUB-0037,functional_control,PROPOSED,
+BR-00042,The system shall restrict workflow design and approval by role.,SUB-0037,functional_control,PROPOSED,
+BR-00043,"The system shall create a task with a task type, priority, and deadline.",SUB-0032,functional_control,PROPOSED,SRC-000373
+BR-00044,The system shall assign a task to one or more employees.,SUB-0032,functional_control,PROPOSED,SRC-000373
+BR-00045,"The system shall support subtasks, checklists, comments, and attachments.",SUB-0032,functional_control,PROPOSED,SRC-000376
+BR-00046,"The system shall move a task through configured statuses, including completion and reopening.",SUB-0032,functional_control,PROPOSED,SRC-000373
+BR-00047,The system shall record task dependencies.,SUB-0032,functional_control,PROPOSED,SRC-000379 SRC-000425
+BR-00048,"The system shall approve, reject, reassign, and escalate a task.",SUB-0032,functional_control,PROPOSED,SRC-000388
+BR-00049,The system shall keep task actions inside the authorized business context.,SUB-0032,functional_control,PROPOSED,SRC-000373
+BR-00050,The system shall allow a cross-business assignment only when an explicit grant exists.,SUB-0032,functional_control,PROPOSED,SRC-000387
+BR-00051,The system shall produce task reports for the permitted business context.,SUB-0032,functional_control,PROPOSED,SRC-000412
+BR-00052,The system shall save and apply a task template.,SUB-0033,functional_control,PROPOSED,SRC-000373
+BR-00053,The system shall create recurring tasks from a configured schedule.,SUB-0033,functional_control,PROPOSED,SRC-000386
+BR-00054,The system shall start a workflow instance from a published definition.,SUB-0075,functional_control,PROPOSED,
+BR-00055,The system shall keep instance execution separate from workflow product design.,SUB-0075,functional_control,PROPOSED,

@@ -1,1 +1,16 @@
 use_case_id,use_case_name,module_id,submodule_id,feature_ids,documentation_status,verification_status
+UC-00001,Tenant onboarding and second business creation,MOD-050,SUB-0074,FEAT-00100 FEAT-00103 FEAT-00119,draft,PROPOSED
+UC-00002,User invitation and employee provisioning,MOD-048,SUB-0072,FEAT-00096 FEAT-00115 FEAT-00221,draft,PROPOSED
+UC-00003,Business-specific roles and multi-business access,MOD-049,SUB-0073,FEAT-00013 FEAT-00062 FEAT-00222,draft,PROPOSED
+UC-00004,Module activation and deactivation per business,MOD-057,SUB-0081,FEAT-00012 FEAT-00077 FEAT-00219,draft,PROPOSED
+UC-00005,Standalone attendance clock event,MOD-031,SUB-0046,FEAT-00023 FEAT-00024 FEAT-00196,draft,PROPOSED
+UC-00006,Attendance correction and timesheet approval,MOD-031,SUB-0047,FEAT-00056 FEAT-00105 FEAT-00199,draft,PROPOSED
+UC-00007,Publish different workflows in one business,MOD-025,SUB-0036,FEAT-00033 FEAT-00097 FEAT-00099,draft,PROPOSED
+UC-00008,Create and assign a task with approval,MOD-023,SUB-0032,FEAT-00030 FEAT-00031 FEAT-00034,draft,PROPOSED
+UC-00009,Apply a task template and recurring task,MOD-023,SUB-0033,FEAT-00035 FEAT-00060,draft,PROPOSED
+UC-00010,Maintain employee membership in two businesses,MOD-029,SUB-0043,FEAT-00148,draft,PROPOSED
+UC-00011,Scenario A hotel and software company task differences,MOD-023,SUB-0032,FEAT-00030 FEAT-00031 FEAT-00034,draft,PROPOSED
+UC-00012,Scenario B employee across two businesses,MOD-049,SUB-0073,FEAT-00013 FEAT-00062 FEAT-00222,draft,PROPOSED
+UC-00013,Scenario C attendance without PMS payroll or tasks,MOD-031,SUB-0046,FEAT-00023 FEAT-00024 FEAT-00196,draft,PROPOSED
+UC-00014,Scenario D task management with different workflow templates,MOD-025,SUB-0036,FEAT-00033 FEAT-00097 FEAT-00099,draft,PROPOSED
+UC-00015,Scenario E consolidated and business-level reporting,MOD-057,SUB-0081,FEAT-00012 FEAT-00077 FEAT-00219,draft,PROPOSED

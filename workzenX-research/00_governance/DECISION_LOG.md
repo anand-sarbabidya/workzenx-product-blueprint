@@ -40,6 +40,7 @@ Historical wording is preserved. Current approved text is labeled **Approved**.
 | DEC-028 | Approved | Separate source documents from evidence claims |
 | DEC-029 | Approved | Extend identifier scheme for discovered capabilities and related entities |
 | DEC-030 | Approved | Multi-business workflow addendum and tiered Phase 2 coverage |
+| DEC-031 | Approved | Phase 3 functional baseline and first Phase 4 and Phase 5 tranche |
 
 ## Historical and approved wording
 
@@ -176,3 +177,7 @@ Extend the identifier scheme and schemas to cover discovered capabilities and th
 ### DEC-030 — Approved
 
 Record the stakeholder requirement that one tenant must support multiple distinct business-specific workflows, preserving the immutable original mandate. Adopt a tiered Phase 2 investigation model for representative domain coverage. Unresolved tenant, business-unit, and isolation questions remain open. This decision does not authorize final taxonomy, architecture, or implementation.
+
+### DEC-031 — Approved
+
+Approve the revised Phase 3 taxonomy as the initial functional scope baseline, with its documented evidence and stakeholder limitations. Promote that baseline to canonical identifiers while preserving historical R3 identifiers. Authorize the first Phase 4 specification tranche and the corresponding draft Phase 5 workflows and use cases for tenant and multi-business management, identity, roles and permissions, module entitlement and activation, human resource and employee management, attendance, configurable workflow, and task management. This approval does not approve commercial packaging, technical architecture, data architecture, pricing, or implementation readiness. MBD-001 through MBD-010 remain proposed directions. All 26 research gaps remain open.

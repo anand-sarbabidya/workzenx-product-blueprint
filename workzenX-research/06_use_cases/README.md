@@ -1,5 +1,6 @@
 # 06_use_cases
 
-Formal use cases. Not started.
+Draft Phase 5 use cases for the priority tranche.
 
-See [MASTER_INDEX.md](../MASTER_INDEX.md).
+- [USE_CASE_CATALOG.md](USE_CASE_CATALOG.md)
+- [MULTI_BUSINESS_DEMONSTRATION_USE_CASES.md](MULTI_BUSINESS_DEMONSTRATION_USE_CASES.md)

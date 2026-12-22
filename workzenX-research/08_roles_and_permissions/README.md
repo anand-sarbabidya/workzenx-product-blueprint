@@ -1,5 +1,5 @@
 # 08_roles_and_permissions
 
-Roles, permissions, and segregation of duties. Not started.
+Draft role and permission requirements for the priority specification tranche.
 
-See [MASTER_INDEX.md](../MASTER_INDEX.md).
+See [ROLE_AND_PERMISSION_REQUIREMENTS.md](ROLE_AND_PERMISSION_REQUIREMENTS.md).

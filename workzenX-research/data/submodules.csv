@@ -1,1 +1,84 @@
 submodule_id,module_id,submodule_name,canonical_owner_module_id,specification_status,notes
+SUB-0001,MOD-001,Property operating controls,MOD-001,baseline_approved_not_fully_specified,Promoted from R3S-001.
+SUB-0002,MOD-002,Room inventory and status,MOD-002,baseline_approved_not_fully_specified,Promoted from R3S-002.
+SUB-0003,MOD-002,Room allocation,MOD-002,baseline_approved_not_fully_specified,Promoted from R3S-003.
+SUB-0004,MOD-002,Room availability and restrictions,MOD-002,baseline_approved_not_fully_specified,Promoted from R3S-004.
+SUB-0005,MOD-003,Individual reservations,MOD-003,baseline_approved_not_fully_specified,Promoted from R3S-005.
+SUB-0006,MOD-003,Group and block reservations,MOD-003,baseline_approved_not_fully_specified,Promoted from R3S-006.
+SUB-0007,MOD-003,Rates and packages,MOD-003,baseline_approved_not_fully_specified,Promoted from R3S-007.
+SUB-0008,MOD-004,Check-in and check-out,MOD-004,baseline_approved_not_fully_specified,Promoted from R3S-008.
+SUB-0009,MOD-004,Night audit and cashier close,MOD-004,baseline_approved_not_fully_specified,Promoted from R3S-009.
+SUB-0010,MOD-005,Folio charges and adjustments,MOD-005,baseline_approved_not_fully_specified,Promoted from R3S-010.
+SUB-0011,MOD-005,Folio settlement and invoicing,MOD-005,baseline_approved_not_fully_specified,Promoted from R3S-011.
+SUB-0012,MOD-006,Cleaning assignment and status,MOD-006,baseline_approved_not_fully_specified,Promoted from R3S-012.
+SUB-0013,MOD-006,Housekeeping inspection and exceptions,MOD-006,baseline_approved_not_fully_specified,Promoted from R3S-013.
+SUB-0014,MOD-007,Channel inventory publication,MOD-007,baseline_approved_not_fully_specified,Promoted from R3S-014.
+SUB-0015,MOD-008,Booking engine,MOD-008,baseline_approved_not_fully_specified,Promoted from R3S-015.
+SUB-0016,MOD-009,Central reservation intake,MOD-009,baseline_approved_not_fully_specified,Promoted from R3S-016.
+SUB-0017,MOD-010,Price controls and upload,MOD-010,baseline_approved_not_fully_specified,Promoted from R3S-017.
+SUB-0018,MOD-011,Content and media,MOD-011,baseline_approved_not_fully_specified,Promoted from R3S-018.
+SUB-0019,MOD-012,Market comparison and parity,MOD-012,baseline_approved_not_fully_specified,Promoted from R3S-019.
+SUB-0020,MOD-013,Customer and account profiles,MOD-013,baseline_approved_not_fully_specified,Promoted from R3S-020.
+SUB-0021,MOD-013,"Pipelines, campaigns, and sales activity",MOD-013,baseline_approved_not_fully_specified,Promoted from R3S-021.
+SUB-0022,MOD-014,"Tiers, awards, and claims",MOD-014,baseline_approved_not_fully_specified,Promoted from R3S-022.
+SUB-0023,MOD-015,Guest messages and concierge,MOD-015,baseline_approved_not_fully_specified,Promoted from R3S-023.
+SUB-0024,MOD-016,Reviews and feedback,MOD-016,baseline_approved_not_fully_specified,Promoted from R3S-024.
+SUB-0025,MOD-017,Restaurant operations,MOD-017,baseline_approved_not_fully_specified,Promoted from R3S-025.
+SUB-0026,MOD-018,Outlet checks and menu,MOD-018,baseline_approved_not_fully_specified,Promoted from R3S-026.
+SUB-0027,MOD-019,Dining booking,MOD-019,baseline_approved_not_fully_specified,Promoted from R3S-027.
+SUB-0028,MOD-020,Spa schedule,MOD-020,baseline_approved_not_fully_specified,Promoted from R3S-028.
+SUB-0029,MOD-021,Tee sheet and multi-course operations,MOD-021,baseline_approved_not_fully_specified,Promoted from R3S-029.
+SUB-0030,MOD-022,Event booking,MOD-022,baseline_approved_not_fully_specified,Promoted from R3S-030.
+SUB-0031,MOD-022,Group opportunity intelligence,MOD-022,baseline_approved_not_fully_specified,Promoted from R3S-031.
+SUB-0032,MOD-023,Work items and assignment,MOD-023,priority_tranche_draft,Promoted from R3S-032.
+SUB-0033,MOD-023,Task templates and recurring work,MOD-023,priority_tranche_draft,Promoted from R3S-033.
+SUB-0034,MOD-024,Projects and workspaces,MOD-024,baseline_approved_not_fully_specified,Promoted from R3S-034.
+SUB-0035,MOD-024,"Dependencies, statuses, and delivery",MOD-024,baseline_approved_not_fully_specified,Promoted from R3S-035.
+SUB-0036,MOD-025,Workflow design and execution,MOD-025,priority_tranche_draft,Promoted from R3S-036.
+SUB-0037,MOD-025,Workflow versioning and approvals,MOD-025,priority_tranche_draft,Promoted from R3S-037.
+SUB-0038,MOD-026,Guest and internal requests,MOD-026,baseline_approved_not_fully_specified,Promoted from R3S-038.
+SUB-0039,MOD-026,Shift handover and item tracking,MOD-026,baseline_approved_not_fully_specified,Promoted from R3S-039.
+SUB-0040,MOD-027,Work orders,MOD-027,baseline_approved_not_fully_specified,Promoted from R3S-040.
+SUB-0041,MOD-027,Preventive maintenance,MOD-027,baseline_approved_not_fully_specified,Promoted from R3S-041.
+SUB-0042,MOD-028,Asset register,MOD-028,baseline_approved_not_fully_specified,Promoted from R3S-042.
+SUB-0043,MOD-029,Employee records and organization membership,MOD-029,priority_tranche_draft,Promoted from R3S-043.
+SUB-0044,MOD-029,HR approvals and self-service,MOD-029,priority_tranche_draft,Promoted from R3S-044.
+SUB-0045,MOD-030,Job posting and hiring intake,MOD-030,baseline_approved_not_fully_specified,Promoted from R3S-045.
+SUB-0046,MOD-031,Clock events,MOD-031,priority_tranche_draft,Promoted from R3S-046.
+SUB-0047,MOD-031,Time-card and timesheet approval,MOD-031,priority_tranche_draft,Promoted from R3S-047.
+SUB-0048,MOD-032,Leave requests and balances,MOD-032,baseline_approved_not_fully_specified,Promoted from R3S-048.
+SUB-0049,MOD-032,Leave approval,MOD-032,baseline_approved_not_fully_specified,Promoted from R3S-049.
+SUB-0050,MOD-033,Shift planning and publication,MOD-033,baseline_approved_not_fully_specified,Promoted from R3S-050.
+SUB-0051,MOD-033,Labor forecast,MOD-033,baseline_approved_not_fully_specified,Promoted from R3S-051.
+SUB-0052,MOD-034,Regular and multi-location payroll,MOD-034,baseline_approved_not_fully_specified,Promoted from R3S-052.
+SUB-0053,MOD-034,Off-cycle payroll,MOD-034,baseline_approved_not_fully_specified,Promoted from R3S-053.
+SUB-0054,MOD-035,Training assignment,MOD-035,baseline_approved_not_fully_specified,Promoted from R3S-054.
+SUB-0055,MOD-036,Invoices and receivables,MOD-036,baseline_approved_not_fully_specified,Promoted from R3S-055.
+SUB-0056,MOD-036,Accounting actuals,MOD-036,baseline_approved_not_fully_specified,Promoted from R3S-056.
+SUB-0057,MOD-037,Expense reports,MOD-037,baseline_approved_not_fully_specified,Promoted from R3S-057.
+SUB-0058,MOD-038,Budgets and forecasts,MOD-038,baseline_approved_not_fully_specified,Promoted from R3S-058.
+SUB-0059,MOD-039,Payment capture and refund,MOD-039,baseline_approved_not_fully_specified,Promoted from R3S-059.
+SUB-0060,MOD-039,Payment fraud review,MOD-039,baseline_approved_not_fully_specified,Promoted from R3S-060.
+SUB-0061,MOD-040,Operational performance reporting,MOD-040,baseline_approved_not_fully_specified,Promoted from R3S-061.
+SUB-0062,MOD-041,Requisitions and purchase orders,MOD-041,baseline_approved_not_fully_specified,Promoted from R3S-062.
+SUB-0063,MOD-041,Procurement approval,MOD-041,baseline_approved_not_fully_specified,Promoted from R3S-063.
+SUB-0064,MOD-042,Storerooms and sites,MOD-042,baseline_approved_not_fully_specified,Promoted from R3S-064.
+SUB-0065,MOD-043,Membership operations,MOD-043,baseline_approved_not_fully_specified,Promoted from R3S-065.
+SUB-0066,MOD-044,Parking access,MOD-044,baseline_approved_not_fully_specified,Promoted from R3S-066.
+SUB-0067,MOD-045,Digital keys and access,MOD-045,baseline_approved_not_fully_specified,Promoted from R3S-067.
+SUB-0068,MOD-045,Guest Wi-Fi and in-room media,MOD-045,baseline_approved_not_fully_specified,Promoted from R3S-068.
+SUB-0069,MOD-046,Energy control,MOD-046,baseline_approved_not_fully_specified,Promoted from R3S-069.
+SUB-0070,MOD-046,Sustainability records,MOD-046,baseline_approved_not_fully_specified,Promoted from R3S-070.
+SUB-0071,MOD-047,Casino and hotel data exchange,MOD-047,baseline_approved_not_fully_specified,Promoted from R3S-071.
+SUB-0072,MOD-048,Identity and access operations,MOD-048,priority_tranche_draft,Canonical placement submodule for shared service R3V-001. Not one of the 71 approved business submodules.
+SUB-0073,MOD-049,Roles and permissions operations,MOD-049,priority_tranche_draft,Canonical placement submodule for shared service R3V-002. Not one of the 71 approved business submodules.
+SUB-0074,MOD-050,Tenant and organization structure operations,MOD-050,priority_tranche_draft,Canonical placement submodule for shared service R3V-003. Not one of the 71 approved business submodules.
+SUB-0075,MOD-051,Shared workflow execution service operations,MOD-051,priority_tranche_draft,Canonical placement submodule for shared service R3V-004. Not one of the 71 approved business submodules.
+SUB-0076,MOD-052,Notifications operations,MOD-052,baseline_approved_not_fully_specified,Canonical placement submodule for shared service R3V-005. Not one of the 71 approved business submodules.
+SUB-0077,MOD-053,Audit and change history operations,MOD-053,baseline_approved_not_fully_specified,Canonical placement submodule for shared service R3V-006. Not one of the 71 approved business submodules.
+SUB-0078,MOD-054,Integration and API gateway operations,MOD-054,baseline_approved_not_fully_specified,Canonical placement submodule for shared service R3V-007. Not one of the 71 approved business submodules.
+SUB-0079,MOD-055,Data import and export operations,MOD-055,baseline_approved_not_fully_specified,Canonical placement submodule for shared service R3V-008. Not one of the 71 approved business submodules.
+SUB-0080,MOD-056,Reporting services operations,MOD-056,baseline_approved_not_fully_specified,Canonical placement submodule for shared service R3V-009. Not one of the 71 approved business submodules.
+SUB-0081,MOD-057,Master data and configuration operations,MOD-057,priority_tranche_draft,Canonical placement submodule for shared service R3V-010. Not one of the 71 approved business submodules.
+SUB-0082,MOD-058,Payment integration service operations,MOD-058,baseline_approved_not_fully_specified,Canonical placement submodule for shared service R3V-011. Not one of the 71 approved business submodules.
+SUB-0083,MOD-059,Localization and mobile access operations,MOD-059,baseline_approved_not_fully_specified,Canonical placement submodule for shared service R3V-012. Not one of the 71 approved business submodules.

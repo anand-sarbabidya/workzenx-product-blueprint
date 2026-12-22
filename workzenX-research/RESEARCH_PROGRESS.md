@@ -1,8 +1,8 @@
 # Research progress
 
 Last updated: 2026-12-22
-Current phase: Revised provisional Phase 3 taxonomy review package prepared
-Phase gate: Phase 0 closed. Phase 1 discovery is Complete with sponsor-accepted limitations. B-2.B1.2, B-2.XD, and B-2.XG remain accepted or completed with reported limitations. The sponsor accepted the overall direction of the first provisional taxonomy and required a revised taxonomy. Phase 2 competitor research is not complete.
+Current phase: Phase 3 functional baseline approved; Phase 4 priority specifications and draft Phase 5 workflows ready for sponsor review
+Phase gate: Phase 0 closed. Phase 1 discovery is Complete with sponsor-accepted limitations. The revised Phase 3 taxonomy is approved as the initial functional scope baseline. Phase 2 competitor research is not complete. The first Phase 4 and Phase 5 tranche is drafted and not approved for implementation.
 Clarification status: Amendments approved and applied; Phase 0 not reopened. The original mandate remains unchanged. The multi-business requirement is recorded as an addendum.
 
 ## Completed
@@ -30,6 +30,8 @@ Clarification status: Amendments approved and applied; Phase 0 not reopened. The
 | Phase 2 Batch B-2.XG targeted domain and workflow gap research | Complete, partial product coverage |
 | Provisional Phase 3 taxonomy draft | First draft reviewed; revised draft ready for sponsor approval; not approved |
 | Phase 3 revised review package | Prepared from the revised datasets; taxonomy unchanged |
+| Phase 3 functional baseline | Approved and promoted to canonical identifiers |
+| Phase 4 and Phase 5 priority tranche | Draft specifications, workflows, and use cases prepared; not implementation approval |
 
 ## Ongoing
 
@@ -39,11 +41,12 @@ B-2.XG recorded partial investigations for the priority domains. Remaining compe
 
 | Task | Blocked by |
 | --- | --- |
-| Sponsor approval of the revised provisional taxonomy | Sponsor decision |
+| Sponsor review of the priority specification tranche | Sponsor decision |
+| Remaining module specification tranches | Not authorized |
 | Remaining competitor investigations | Not represented as completed; may continue later |
 | Remaining consecutive B-2.B1 through B-2.B4 products | Not authorized as consecutive batches |
 | Documentation retry | Access limits recorded in GAP-0025 and GAP-0026 |
-| Final taxonomy, specifications, and implementation | Not authorized |
+| Implementation, architecture, and pricing | Not authorized |
 
 ## Blocked / limited
 
@@ -79,25 +82,25 @@ B-2.XG recorded partial investigations for the priority domains. Remaining compe
 | Regional applicability rows | 46 |
 | Localization requirement rows | 14 |
 | Regional discovery leads | 12 |
-| Identified domains | 0 |
-| Identified modules | 0 |
-| Identified submodules | 0 |
-| Identified features | 0 |
-| Provisional taxonomy draft | Revised draft ready for sponsor approval; canonical tables remain empty |
+| Identified domains | 10 |
+| Identified modules | 59 |
+| Identified submodules | 83 |
+| Identified features | 223 |
+| Functional baseline | Approved; 47 business modules and 12 shared services; 28 later specification changes |
 | Discovered capabilities | 291 |
 | Evidence claims | 517 |
-| Documented functional requirements | 0 |
-| Documented workflows | 0 |
-| Documented use cases | 0 |
-| Acceptance criteria | 0 |
-| Documented business rules | 0 |
+| Documented functional requirements | 55 |
+| Documented workflows | 26 |
+| Documented use cases | 15 |
+| Acceptance criteria | 55 |
+| Documented business rules | 55 |
 | Research sources | 574 |
 | Tool-assessment sources | 8 |
 | Total sources | 582 |
 | Standards requirements rows | 6 |
 | Saturation passes recorded | 16 |
 | Open research gaps | 26 |
-| Approved decisions | 30 |
+| Approved decisions | 31 |
 | Mandate coverage rows | 59 |
 | Final deliverables tracked | 33 |
 
@@ -106,25 +109,29 @@ B-2.XG recorded partial investigations for the priority domains. Remaining compe
 ```bash
 python3 16_validation_and_audits/validate_workspace.py --phase immediate
 python3 16_validation_and_audits/validate_workspace.py --phase pre_phase2
+python3 16_validation_and_audits/validate_workspace.py --phase taxonomy
+python3 16_validation_and_audits/validate_workspace.py --phase specs
 python3 16_validation_and_audits/tests/run_fixture_tests.py
 ```
 
 ```text
 VALIDATION PASSED (immediate)
 VALIDATION PASSED (pre_phase2)
+VALIDATION PASSED (taxonomy)
+VALIDATION PASSED (specs)
 FIXTURE TESTS PASSED
 ```
 
-All three commands exited 0 on 2026-12-22 after the revised Phase 3 taxonomy revision. Canonical dashboard counts are unchanged. Details of the preceding B-2.XG batch remain in [reports/B2_XG_END_OF_BATCH_REPORT.md](reports/B2_XG_END_OF_BATCH_REPORT.md).
+The validation commands exited 0 on 2026-12-22 after baseline promotion and the priority specification tranche. Details of the preceding B-2.XG batch remain in [reports/B2_XG_END_OF_BATCH_REPORT.md](reports/B2_XG_END_OF_BATCH_REPORT.md).
 
 The dashboard researched-company count remains 4 under the existing definition used for the pilot companies. Partial investigations are not completed-investigation counts.
 
 ## Next task required to resume
 
-Stop. The revised Phase 3 review package is prepared. The taxonomy remains unapproved.
-Do not finalize the workzenX taxonomy.
-Do not assign canonical workzenX feature IDs.
-Do not write full functional specifications, final workflows, or use cases.
-Do not select a database architecture.
+Stop. The priority Phase 4 specifications and draft Phase 5 workflows and use cases are ready for sponsor review.
+Do not claim that all 47 modules are fully specified.
+Do not begin remaining module specification tranches.
+Do not select a database architecture or technical stack.
 Do not implement software.
+Do not set commercial pricing.
 Do not represent remaining Phase 2 competitor investigations as completed.

@@ -1,1 +1,56 @@
 requirement_id,module_id,submodule_id,feature_id,requirement_statement,priority_class,verification_status,rationale_type,rationale_refs,source_ids
+FR-000001,MOD-050,SUB-0074,FEAT-00100,The system shall onboard a tenant as the customer organizational account.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00100,SRC-000493 SRC-000538
+FR-000002,MOD-050,SUB-0074,FEAT-00103,The system shall allow an authorized administrator to create more than one business inside an existing tenant.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00103,SRC-000499 SRC-000500 SRC-000501
+FR-000003,MOD-050,SUB-0074,FEAT-00119,"The system shall record organization hierarchy for businesses, units, and locations without treating that hierarchy as an approved database design.",priority_tranche,VERIFIED,competitor_evidence,FEAT-00119,SRC-000537
+FR-000004,MOD-050,SUB-0074,FEAT-00152,The system shall keep the active business context explicit for later authorization.,priority_tranche,PROPOSED,stakeholder_requirement,FEAT-00152,
+FR-000005,MOD-048,SUB-0072,FEAT-00096,The system shall provision a user account from an invitation.,priority_tranche,PARTIALLY VERIFIED,competitor_evidence,FEAT-00096,SRC-000460 SRC-000461
+FR-000006,MOD-048,SUB-0072,FEAT-00115,The system shall authenticate a user before business data is shown.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00115,SRC-000528 SRC-000541
+FR-000007,MOD-048,SUB-0072,FEAT-00221,The system shall deny access when the account is inactive.,priority_tranche,PROPOSED,stakeholder_requirement,FEAT-00221,
+FR-000008,MOD-049,SUB-0073,FEAT-00013,The system shall assign a role that is scoped to one business.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00013,SRC-000362 SRC-000363 SRC-000429
+FR-000009,MOD-049,SUB-0073,FEAT-00062,The system shall allow one user to hold different roles in different businesses.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00062,SRC-000376
+FR-000010,MOD-049,SUB-0073,FEAT-00222,The system shall enforce tenant-level and business-level authorization on each request.,priority_tranche,PROPOSED,stakeholder_requirement,FEAT-00222,
+FR-000011,MOD-049,SUB-0073,FEAT-00223,The system shall deny a business-level manager access to another business unless a separate grant exists.,priority_tranche,PROPOSED,stakeholder_requirement,FEAT-00223,
+FR-000012,MOD-057,SUB-0081,FEAT-00012,The system shall record which modules the customer is entitled to use.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00012,SRC-000362
+FR-000013,MOD-057,SUB-0081,FEAT-00077,The system shall activate a module for one business without activating it for every business.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00077,SRC-000362
+FR-000014,MOD-057,SUB-0081,FEAT-00219,The system shall deactivate a module for a business and then refuse that module's operations in that business.,priority_tranche,PROPOSED,stakeholder_requirement,FEAT-00219,
+FR-000015,MOD-057,SUB-0081,FEAT-00220,"The system shall allow attendance to be activated without hotel PMS, payroll, or task management.",priority_tranche,PROPOSED,stakeholder_requirement,FEAT-00220,
+FR-000016,MOD-029,SUB-0043,FEAT-00148,The system shall maintain an employee record with the minimum identity needed for workforce operations.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00148,SRC-000508
+FR-000017,MOD-029,SUB-0043,FEAT-00148,The system shall allow an employee to belong to more than one business.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00148,SRC-000508
+FR-000018,MOD-029,SUB-0043,FEAT-00148,The system shall not require purchase of the HRM module before attendance can store a minimum employee record.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00148,SRC-000508
+FR-000019,MOD-029,SUB-0044,FEAT-00082,The system shall support HR approval of configured employee requests.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00082,SRC-000414
+FR-000020,MOD-029,SUB-0044,FEAT-00104,The system shall allow employee self-service actions that the business has enabled.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00104,SRC-000502
+FR-000021,MOD-031,SUB-0046,FEAT-00023,The system shall register or import the minimum employee data required to operate attendance.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00023,SRC-000368 SRC-000504
+FR-000022,MOD-031,SUB-0046,FEAT-00024,The system shall configure attendance policies for a business.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00024,SRC-000371
+FR-000023,MOD-031,SUB-0046,FEAT-00196,The system shall record clock-in and clock-out on web and mobile channels.,priority_tranche,PROPOSED,stakeholder_requirement,FEAT-00196,
+FR-000024,MOD-031,SUB-0046,FEAT-00197,The system shall apply configured location policy to a clock event.,priority_tranche,PROPOSED,stakeholder_requirement,FEAT-00197,
+FR-000025,MOD-031,SUB-0046,FEAT-00198,The system shall evaluate shift-based attendance when a shift is available.,priority_tranche,PROPOSED,stakeholder_requirement,FEAT-00198,
+FR-000026,MOD-031,SUB-0047,FEAT-00056,The system shall identify late arrival and early departure against the applicable policy or shift.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00056,SRC-000391
+FR-000027,MOD-031,SUB-0047,FEAT-00105,The system shall identify missing attendance entries.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00105,SRC-000505 SRC-000508
+FR-000028,MOD-031,SUB-0047,FEAT-00199,The system shall allow an attendance correction to be submitted and approved or rejected.,priority_tranche,PROPOSED,stakeholder_requirement,FEAT-00199,
+FR-000029,MOD-031,SUB-0047,FEAT-00200,The system shall generate a timesheet and record approval.,priority_tranche,PROPOSED,stakeholder_requirement,FEAT-00200,
+FR-000030,MOD-031,SUB-0047,FEAT-00201,The system shall produce attendance reports for the permitted business context.,priority_tranche,PROPOSED,stakeholder_requirement,FEAT-00201,
+FR-000031,MOD-031,SUB-0047,FEAT-00202,The system shall export approved time only when payroll integration is enabled.,priority_tranche,PROPOSED,stakeholder_requirement,FEAT-00202,
+FR-000032,MOD-025,SUB-0036,FEAT-00033,The system shall create a workflow template and a workflow definition.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00033,SRC-000375 SRC-000498
+FR-000033,MOD-025,SUB-0036,FEAT-00097,"The system shall allow custom stages, statuses, and transition rules.",priority_tranche,VERIFIED,competitor_evidence,FEAT-00097,SRC-000490
+FR-000034,MOD-025,SUB-0036,FEAT-00099,The system shall evaluate conditional routing.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00099,SRC-000492
+FR-000035,MOD-025,SUB-0036,FEAT-00210,The system shall publish a workflow before new instances use it.,priority_tranche,PROPOSED,stakeholder_requirement,FEAT-00210,
+FR-000036,MOD-025,SUB-0036,FEAT-00211,The system shall run workflow instances.,priority_tranche,PROPOSED,stakeholder_requirement,FEAT-00211,
+FR-000037,MOD-025,SUB-0036,FEAT-00212,The system shall deactivate a workflow so new instances cannot start.,priority_tranche,PROPOSED,stakeholder_requirement,FEAT-00212,
+FR-000038,MOD-025,SUB-0036,FEAT-00213,The system shall allow different workflows in the same tenant and the same business.,priority_tranche,PROPOSED,stakeholder_requirement,FEAT-00213,
+FR-000039,MOD-025,SUB-0037,FEAT-00098,The system shall add approval steps to a workflow.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00098,SRC-000491
+FR-000040,MOD-025,SUB-0037,FEAT-00123,The system shall version a workflow definition.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00123,SRC-000558
+FR-000041,MOD-025,SUB-0037,FEAT-00214,The system shall escalate a step when its deadline passes.,priority_tranche,PROPOSED,stakeholder_requirement,FEAT-00214,
+FR-000042,MOD-025,SUB-0037,FEAT-00215,The system shall restrict workflow design and approval by role.,priority_tranche,PROPOSED,stakeholder_requirement,FEAT-00215,
+FR-000043,MOD-023,SUB-0032,FEAT-00030,"The system shall create a task with a task type, priority, and deadline.",priority_tranche,VERIFIED,competitor_evidence,FEAT-00030,SRC-000373
+FR-000044,MOD-023,SUB-0032,FEAT-00031,The system shall assign a task to one or more employees.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00031,SRC-000373
+FR-000045,MOD-023,SUB-0032,FEAT-00034,"The system shall support subtasks, checklists, comments, and attachments.",priority_tranche,VERIFIED,competitor_evidence,FEAT-00034,SRC-000376
+FR-000046,MOD-023,SUB-0032,FEAT-00036,"The system shall move a task through configured statuses, including completion and reopening.",priority_tranche,VERIFIED,competitor_evidence,FEAT-00036,SRC-000373
+FR-000047,MOD-023,SUB-0032,FEAT-00049,The system shall record task dependencies.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00049,SRC-000379 SRC-000425
+FR-000048,MOD-023,SUB-0032,FEAT-00058,"The system shall approve, reject, reassign, and escalate a task.",priority_tranche,VERIFIED,competitor_evidence,FEAT-00058,SRC-000388
+FR-000049,MOD-023,SUB-0032,FEAT-00059,The system shall keep task actions inside the authorized business context.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00059,SRC-000373
+FR-000050,MOD-023,SUB-0032,FEAT-00061,The system shall allow a cross-business assignment only when an explicit grant exists.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00061,SRC-000387
+FR-000051,MOD-023,SUB-0032,FEAT-00079,The system shall produce task reports for the permitted business context.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00079,SRC-000412
+FR-000052,MOD-023,SUB-0033,FEAT-00035,The system shall save and apply a task template.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00035,SRC-000373
+FR-000053,MOD-023,SUB-0033,FEAT-00060,The system shall create recurring tasks from a configured schedule.,priority_tranche,VERIFIED,competitor_evidence,FEAT-00060,SRC-000386
+FR-000054,MOD-051,SUB-0075,FEAT-00153,The system shall start a workflow instance from a published definition.,priority_tranche,PROPOSED,stakeholder_requirement,FEAT-00153,
+FR-000055,MOD-051,SUB-0075,FEAT-00153,The system shall keep instance execution separate from workflow product design.,priority_tranche,PROPOSED,stakeholder_requirement,FEAT-00153,

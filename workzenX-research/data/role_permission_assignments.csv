@@ -1,1 +1,12 @@
 assignment_id,role_id,permission_id,module_id,data_visibility,approval_authority,notes
+RPA-0001,ROLE-001,PERM-0001,MOD-050,,,Draft assignment for the priority tranche.
+RPA-0002,ROLE-001,PERM-0002,MOD-048,,,Draft assignment for the priority tranche.
+RPA-0003,ROLE-001,PERM-0009,MOD-057,,,Draft assignment for the priority tranche.
+RPA-0004,ROLE-002,PERM-0003,MOD-049,,,Draft assignment for the priority tranche.
+RPA-0005,ROLE-002,PERM-0004,MOD-057,,,Draft assignment for the priority tranche.
+RPA-0006,ROLE-003,PERM-0006,MOD-031,,,Draft assignment for the priority tranche.
+RPA-0007,ROLE-004,PERM-0005,MOD-031,,,Draft assignment for the priority tranche.
+RPA-0008,ROLE-005,PERM-0007,MOD-023,,,Draft assignment for the priority tranche.
+RPA-0009,ROLE-006,PERM-0008,MOD-025,,,Draft assignment for the priority tranche.
+RPA-0010,ROLE-008,PERM-0009,MOD-057,,,Draft assignment for the priority tranche.
+RPA-0011,ROLE-001,PERM-0010,MOD-023,,,Draft assignment for the priority tranche.

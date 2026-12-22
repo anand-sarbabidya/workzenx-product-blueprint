@@ -1,1 +1,292 @@
 matrix_row_id,product_id,discovered_capability_id,feature_id,classification,source_ids,verification_status,mapping_status,notes
+MX-000001,PR-0001,DCAP-000001,FEAT-00001,Native,SRC-000362 SRC-000363,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000002,PR-0001,DCAP-000002,FEAT-00002,Native,SRC-000362 SRC-000363,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000003,PR-0001,DCAP-000003,FEAT-00003,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000004,PR-0001,DCAP-000004,FEAT-00004,Native,SRC-000362 SRC-000363,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000005,PR-0001,DCAP-000005,FEAT-00005,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000006,PR-0001,DCAP-000006,FEAT-00006,Native,SRC-000362 SRC-000363,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000007,PR-0001,DCAP-000007,FEAT-00007,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000008,PR-0001,DCAP-000008,FEAT-00008,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000009,PR-0001,DCAP-000009,FEAT-00009,Native,SRC-000362 SRC-000361,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000010,PR-0001,DCAP-000010,FEAT-00010,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000011,PR-0001,DCAP-000011,FEAT-00011,Native,SRC-000362 SRC-000363,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000012,PR-0001,DCAP-000012,FEAT-00012,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition supporting_configuration.
+MX-000013,PR-0001,DCAP-000013,FEAT-00013,Native,SRC-000362 SRC-000363,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition shared_service.
+MX-000014,PR-0001,DCAP-000014,FEAT-00014,Available through integration,SRC-000362 SRC-000363,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition supporting_dependency.
+MX-000015,PR-0001,DCAP-000015,FEAT-00015,Native,SRC-000362 SRC-000361,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000016,PR-0001,DCAP-000016,FEAT-00016,Limited or partial support,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000017,PR-0226,DCAP-000017,FEAT-00017,Native,SRC-000364,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000018,PR-0226,DCAP-000018,FEAT-00017,Native,SRC-000364,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000019,PR-0226,DCAP-000019,FEAT-00017,Native,SRC-000364,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000020,PR-0226,DCAP-000020,FEAT-00018,Native,SRC-000364,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000021,PR-0226,DCAP-000021,FEAT-00019,Native,SRC-000364,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000022,PR-0226,DCAP-000022,FEAT-00020,Available through integration,SRC-000364 SRC-000365,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition supporting_dependency.
+MX-000023,PR-0226,DCAP-000023,FEAT-00020,Available through integration,SRC-000367,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition supporting_dependency.
+MX-000024,PR-0226,DCAP-000024,FEAT-00021,Native,SRC-000366,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000025,PR-0226,DCAP-000025,FEAT-00015,Native,SRC-000364,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000026,PR-0226,DCAP-000026,FEAT-00022,Native,SRC-000364,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition shared_service.
+MX-000027,PR-0227,DCAP-000027,FEAT-00023,Native,SRC-000368,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000028,PR-0227,DCAP-000028,FEAT-00023,Available through integration,SRC-000368,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition supporting_dependency.
+MX-000029,PR-0227,DCAP-000029,FEAT-00024,Native,SRC-000371,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000030,PR-0227,DCAP-000030,FEAT-00025,Native,SRC-000369,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000031,PR-0227,DCAP-000031,FEAT-00026,Native,SRC-000369,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000032,PR-0227,DCAP-000032,FEAT-00027,Native,SRC-000369,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000033,PR-0227,DCAP-000033,FEAT-00028,Native,SRC-000370,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000034,PR-0227,DCAP-000034,FEAT-00029,Native,SRC-000372,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000035,PR-0228,DCAP-000035,FEAT-00030,Native,SRC-000373,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000036,PR-0228,DCAP-000036,FEAT-00031,Native,SRC-000373,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000037,PR-0228,DCAP-000037,FEAT-00032,Native,SRC-000374,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000038,PR-0228,DCAP-000038,FEAT-00033,Native,SRC-000375,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000039,PR-0228,DCAP-000039,FEAT-00034,Native,SRC-000376,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000040,PR-0228,DCAP-000040,FEAT-00035,Native,SRC-000373,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000041,PR-0228,DCAP-000041,FEAT-00036,Native,SRC-000373,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000042,PR-0228,DCAP-000042,FEAT-00033,Available through integration,SRC-000375,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition supporting_dependency.
+MX-000043,PR-0001,DCAP-000043,FEAT-00002,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000044,PR-0001,DCAP-000044,FEAT-00037,Limited or partial support,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000045,PR-0001,DCAP-000045,FEAT-00176,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000046,PR-0001,DCAP-000046,FEAT-00010,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000047,PR-0001,DCAP-000047,FEAT-00038,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000048,PR-0001,DCAP-000048,FEAT-00039,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000049,PR-0001,DCAP-000049,FEAT-00040,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000050,PR-0001,DCAP-000050,FEAT-00041,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000051,PR-0001,DCAP-000051,FEAT-00042,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000052,PR-0001,DCAP-000052,FEAT-00043,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000053,PR-0001,DCAP-000053,FEAT-00044,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000054,PR-0001,DCAP-000054,FEAT-00045,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000055,PR-0226,DCAP-000055,FEAT-00046,Native,SRC-000364,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000056,PR-0226,DCAP-000056,FEAT-00047,Native,SRC-000364,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000057,PR-0226,DCAP-000057,FEAT-00047,Native,SRC-000377,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000058,PR-0226,DCAP-000058,FEAT-00017,Native,SRC-000378,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000059,PR-0226,DCAP-000059,FEAT-00048,Native,SRC-000379,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000060,PR-0226,DCAP-000060,FEAT-00049,Native,SRC-000379,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000061,PR-0226,DCAP-000061,FEAT-00048,Native,SRC-000379,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition supporting_configuration.
+MX-000062,PR-0226,DCAP-000062,FEAT-00050,Native,SRC-000381,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000063,PR-0226,DCAP-000063,FEAT-00051,Native,SRC-000377,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000064,PR-0226,DCAP-000064,FEAT-00052,Native,SRC-000366,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000065,PR-0227,DCAP-000065,FEAT-00053,Native,SRC-000390,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000066,PR-0227,DCAP-000066,FEAT-00054,Native,SRC-000389,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000067,PR-0227,DCAP-000067,FEAT-00055,Native,SRC-000389,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000068,PR-0227,DCAP-000068,FEAT-00056,Native,SRC-000391,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000069,PR-0227,DCAP-000069,FEAT-00189,Native,SRC-000393,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000070,PR-0228,DCAP-000070,FEAT-00155,Native,SRC-000373 SRC-000385,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000071,PR-0228,DCAP-000071,FEAT-00185,Native,SRC-000373 SRC-000385,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000072,PR-0228,DCAP-000072,FEAT-00057,Native,SRC-000383,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000073,PR-0228,DCAP-000073,FEAT-00156,Native,SRC-000384,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000074,PR-0228,DCAP-000074,FEAT-00058,Native,SRC-000388,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000075,PR-0228,DCAP-000075,FEAT-00157,Native,SRC-000388,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000076,PR-0228,DCAP-000076,FEAT-00059,Native,SRC-000373,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000077,PR-0228,DCAP-000077,FEAT-00060,Native,SRC-000386,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000078,PR-0228,DCAP-000078,FEAT-00061,Native,SRC-000387,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000079,PR-0228,DCAP-000079,FEAT-00034,Native,SRC-000376,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000080,PR-0228,DCAP-000080,FEAT-00034,Native,SRC-000376,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000081,PR-0228,DCAP-000081,FEAT-00034,Native,SRC-000376,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000082,PR-0228,DCAP-000082,FEAT-00062,Native,SRC-000376,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition supporting_configuration.
+MX-000083,PR-0228,DCAP-000083,FEAT-00062,Limited or partial support,SRC-000376,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition supporting_business_rule.
+MX-000084,PR-0011,DCAP-000084,FEAT-00002,Native,SRC-000395,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000085,PR-0011,DCAP-000085,FEAT-00006,Native,SRC-000396,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000086,PR-0011,DCAP-000086,FEAT-00010,Native,SRC-000397,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000087,PR-0011,DCAP-000087,FEAT-00089,Native,SRC-000397,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000088,PR-0011,DCAP-000088,FEAT-00043,Native,SRC-000397,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000089,PR-0013,DCAP-000089,FEAT-00002,Native,SRC-000400,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000090,PR-0013,DCAP-000090,FEAT-00091,Native,SRC-000400,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000091,PR-0013,DCAP-000091,FEAT-00006,Native,SRC-000401,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000092,PR-0013,DCAP-000092,FEAT-00043,Native,SRC-000401,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000093,PR-0013,DCAP-000093,FEAT-00010,Native,SRC-000402,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000094,PR-0013,DCAP-000094,FEAT-00009,Native,SRC-000403,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000095,PR-0014,DCAP-000095,FEAT-00002,Native,SRC-000406,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000096,PR-0014,DCAP-000096,FEAT-00008,Native,SRC-000406,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000097,PR-0014,DCAP-000097,FEAT-00010,Native,SRC-000406,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000098,PR-0014,DCAP-000098,FEAT-00015,Native,SRC-000406,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000099,PR-0001,DCAP-000099,FEAT-00063,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000100,PR-0001,DCAP-000100,FEAT-00164,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000101,PR-0001,DCAP-000101,FEAT-00165,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000102,PR-0001,DCAP-000102,FEAT-00160,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000103,PR-0001,DCAP-000103,FEAT-00161,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000104,PR-0001,DCAP-000104,FEAT-00162,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000105,PR-0001,DCAP-000105,FEAT-00166,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000106,PR-0001,DCAP-000106,FEAT-00043,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000107,PR-0001,DCAP-000107,FEAT-00064,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000108,PR-0001,DCAP-000108,FEAT-00043,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000109,PR-0001,DCAP-000109,FEAT-00163,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000110,PR-0001,DCAP-000110,FEAT-00065,Available through integration,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000111,PR-0001,DCAP-000111,FEAT-00158,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000112,PR-0001,DCAP-000112,FEAT-00167,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000113,PR-0001,DCAP-000113,FEAT-00066,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000114,PR-0001,DCAP-000114,FEAT-00177,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000115,PR-0001,DCAP-000115,FEAT-00190,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition supporting_business_rule.
+MX-000116,PR-0001,DCAP-000116,FEAT-00180,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000117,PR-0001,DCAP-000117,FEAT-00067,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000118,PR-0001,DCAP-000118,FEAT-00019,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000119,PR-0001,DCAP-000119,FEAT-00159,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000120,PR-0001,DCAP-000120,FEAT-00191,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition supporting_configuration.
+MX-000121,PR-0001,DCAP-000121,FEAT-00181,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000122,PR-0001,DCAP-000122,FEAT-00170,Available through integration,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000123,PR-0001,DCAP-000123,FEAT-00068,Available through integration,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000124,PR-0001,DCAP-000124,FEAT-00069,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000125,PR-0001,DCAP-000125,FEAT-00070,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition shared_service.
+MX-000126,PR-0001,DCAP-000126,FEAT-00071,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000127,PR-0001,DCAP-000127,FEAT-00072,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000128,PR-0001,DCAP-000128,FEAT-00073,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000129,PR-0001,DCAP-000129,FEAT-00178,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000130,PR-0001,DCAP-000130,FEAT-00074,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000131,PR-0001,DCAP-000131,FEAT-00179,Available through integration,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000132,PR-0001,DCAP-000132,FEAT-00075,Available through integration,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000133,PR-0001,DCAP-000133,FEAT-00188,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000134,PR-0001,DCAP-000134,FEAT-00076,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000135,PR-0001,DCAP-000135,FEAT-00009,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000136,PR-0001,DCAP-000136,FEAT-00008,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000137,PR-0001,DCAP-000137,FEAT-00012,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition supporting_configuration.
+MX-000138,PR-0001,DCAP-000138,FEAT-00077,Native,SRC-000362,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000139,PR-0226,DCAP-000139,FEAT-00009,Native,SRC-000419,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000140,PR-0226,DCAP-000140,FEAT-00078,Native,SRC-000419,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000141,PR-0226,DCAP-000141,FEAT-00015,Native,SRC-000420,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000142,PR-0227,DCAP-000142,FEAT-00079,Native,SRC-000412,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000143,PR-0227,DCAP-000143,FEAT-00080,Native,SRC-000372 SRC-000416,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000144,PR-0227,DCAP-000144,FEAT-00081,Native,SRC-000413 SRC-000416,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000145,PR-0227,DCAP-000145,FEAT-00082,Native,SRC-000414,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000146,PR-0227,DCAP-000146,FEAT-00083,Available through integration,SRC-000415,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000147,PR-0228,DCAP-000147,FEAT-00084,Native,SRC-000422,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000148,PR-0228,DCAP-000148,FEAT-00175,Native,SRC-000423,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000149,PR-0228,DCAP-000149,FEAT-00085,Native,SRC-000424,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000150,PR-0228,DCAP-000150,FEAT-00049,Native,SRC-000425,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000151,PR-0228,DCAP-000151,FEAT-00086,Native,SRC-000426,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition shared_service.
+MX-000152,PR-0011,DCAP-000152,FEAT-00087,Native,SRC-000410,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000153,PR-0011,DCAP-000153,FEAT-00008,Native,SRC-000411,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000154,PR-0013,DCAP-000154,FEAT-00088,Available through integration,SRC-000428,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000155,PR-0013,DCAP-000155,FEAT-00013,Native,SRC-000429,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition shared_service.
+MX-000156,PR-0013,DCAP-000156,FEAT-00038,Native,SRC-000402,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000157,PR-0013,DCAP-000157,FEAT-00041,Native,SRC-000402,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000158,PR-0013,DCAP-000158,FEAT-00039,Native,SRC-000402,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000159,PR-0013,DCAP-000159,FEAT-00090,Native,SRC-000402,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000160,PR-0013,DCAP-000160,FEAT-00042,Native,SRC-000402,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000161,PR-0019,DCAP-000161,FEAT-00002,Native,SRC-000433,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000162,PR-0019,DCAP-000162,FEAT-00063,Limited or partial support,SRC-000434,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000163,PR-0019,DCAP-000163,FEAT-00006,Native,SRC-000432,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000164,PR-0019,DCAP-000164,FEAT-00043,Native,SRC-000435,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000165,PR-0019,DCAP-000165,FEAT-00011,Native,SRC-000436,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000166,PR-0019,DCAP-000166,FEAT-00008,Native,SRC-000437,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000167,PR-0020,DCAP-000167,FEAT-00002,Native,SRC-000440 SRC-000441,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000168,PR-0020,DCAP-000168,FEAT-00006,Native,SRC-000442,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000169,PR-0020,DCAP-000169,FEAT-00005,Native,SRC-000444,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000170,PR-0020,DCAP-000170,FEAT-00043,Native,SRC-000443,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000171,PR-0022,DCAP-000171,FEAT-00002,Native,SRC-000447,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000172,PR-0027,DCAP-000172,FEAT-00002,Native,SRC-000449,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000173,PR-0027,DCAP-000173,FEAT-00006,Native,SRC-000449,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000174,PR-0027,DCAP-000174,FEAT-00041,Limited or partial support,SRC-000449,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000175,PR-0027,DCAP-000175,FEAT-00043,Limited or partial support,SRC-000449,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000176,PR-0028,DCAP-000176,FEAT-00192,Native,SRC-000451,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000177,PR-0028,DCAP-000177,FEAT-00005,Native,SRC-000451,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000178,PR-0051,DCAP-000178,FEAT-00002,Native,SRC-000454,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000179,PR-0051,DCAP-000179,FEAT-00006,Native,SRC-000455,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000180,PR-0051,DCAP-000180,FEAT-00043,Native,SRC-000456,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000181,PR-0051,DCAP-000181,FEAT-00041,Limited or partial support,SRC-000457,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000182,PR-0051,DCAP-000182,FEAT-00095,Native,SRC-000458,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition supporting_configuration.
+MX-000183,PR-0051,DCAP-000183,FEAT-00095,Native,SRC-000459,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition supporting_configuration.
+MX-000184,PR-0051,DCAP-000184,FEAT-00096,Native,SRC-000460 SRC-000461,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition shared_service.
+MX-000185,PR-0054,DCAP-000185,FEAT-00002,Limited or partial support,SRC-000463,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000186,PR-0054,DCAP-000186,FEAT-00006,Limited or partial support,SRC-000464,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000187,PR-0054,DCAP-000187,FEAT-00043,Native,SRC-000465,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000188,PR-0054,DCAP-000188,FEAT-00043,Native,SRC-000466,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000189,PR-0061,DCAP-000189,FEAT-00093,Native,SRC-000468,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000190,PR-0062,DCAP-000190,FEAT-00002,Limited or partial support,SRC-000471,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000191,PR-0062,DCAP-000191,FEAT-00006,Native,SRC-000472,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000192,PR-0062,DCAP-000192,FEAT-00043,Native,SRC-000473,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000193,PR-0062,DCAP-000193,FEAT-00003,Native,SRC-000474,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000194,PR-0062,DCAP-000194,FEAT-00005,Native,SRC-000475,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000195,PR-0062,DCAP-000195,FEAT-00008,Native,SRC-000476,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000196,PR-0062,DCAP-000196,FEAT-00042,Native,SRC-000477,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000197,PR-0062,DCAP-000197,FEAT-00092,Native,SRC-000478,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition supporting_configuration.
+MX-000198,PR-0065,DCAP-000198,FEAT-00006,Limited or partial support,SRC-000481,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000199,PR-0065,DCAP-000199,FEAT-00094,Native,SRC-000482,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000200,PR-0065,DCAP-000200,FEAT-00068,Available through integration,SRC-000483,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000201,PR-0149,DCAP-000201,FEAT-00097,Native,SRC-000490,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000202,PR-0149,DCAP-000202,FEAT-00098,Native,SRC-000491,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000203,PR-0149,DCAP-000203,FEAT-00099,Native,SRC-000492,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000204,PR-0149,DCAP-000204,FEAT-00100,Native,SRC-000493,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition shared_service.
+MX-000205,PR-0143,DCAP-000205,FEAT-00101,Native,SRC-000495,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000206,PR-0143,DCAP-000206,FEAT-00101,Native,SRC-000496,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000207,PR-0126,DCAP-000207,FEAT-00102,Native,SRC-000497,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000208,PR-0126,DCAP-000208,FEAT-00033,Native,SRC-000498,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000209,PR-0152,DCAP-000209,FEAT-00103,Native,SRC-000500,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition shared_service.
+MX-000210,PR-0152,DCAP-000210,FEAT-00103,Native,SRC-000499,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition shared_service.
+MX-000211,PR-0139,DCAP-000211,FEAT-00103,Native,SRC-000501,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition shared_service.
+MX-000212,PR-0139,DCAP-000212,FEAT-00186,Native,SRC-000501,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition shared_service.
+MX-000213,PR-0139,DCAP-000213,FEAT-00187,Native,SRC-000501,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition shared_service.
+MX-000214,PR-0136,DCAP-000214,FEAT-00104,Native,SRC-000502,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000215,PR-0136,DCAP-000215,FEAT-00183,Native,SRC-000503,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000216,PR-0138,DCAP-000216,FEAT-00023,Native,SRC-000504,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000217,PR-0138,DCAP-000217,FEAT-00105,Native,SRC-000505,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000218,PR-0128,DCAP-000218,FEAT-00080,Native,SRC-000506,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000219,PR-0090,DCAP-000219,FEAT-00025,Native,SRC-000508,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000220,PR-0090,DCAP-000220,FEAT-00105,Native,SRC-000508,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000221,PR-0090,DCAP-000221,FEAT-00148,Native,SRC-000508,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition supporting_configuration.
+MX-000222,PR-0052,DCAP-000222,FEAT-00088,Native,SRC-000510,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000223,PR-0208,DCAP-000223,FEAT-00106,Available through integration,SRC-000511,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000224,PR-0113,DCAP-000224,FEAT-00107,Native,SRC-000513,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000225,PR-0092,DCAP-000225,FEAT-00108,Limited or partial support,SRC-000514,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000226,PR-0115,DCAP-000226,FEAT-00109,Available through integration,SRC-000516,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000227,PR-0117,DCAP-000227,FEAT-00110,Available through integration,SRC-000517,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000228,PR-0094,DCAP-000228,FEAT-00009,Available through integration,SRC-000518,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000229,PR-0089,DCAP-000229,FEAT-00021,Limited or partial support,SRC-000521,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000230,PR-0118,DCAP-000230,FEAT-00111,Native,SRC-000522,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000231,PR-0118,DCAP-000231,FEAT-00168,Native,SRC-000523,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000232,PR-0129,DCAP-000232,FEAT-00112,Native,SRC-000524,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000233,PR-0229,DCAP-000233,FEAT-00113,Native,SRC-000526,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000234,PR-0229,DCAP-000234,FEAT-00114,Native,SRC-000526,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000235,PR-0016,DCAP-000235,FEAT-00114,Limited or partial support,SRC-000527,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000236,PR-0220,DCAP-000236,FEAT-00115,Native,SRC-000528,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition shared_service.
+MX-000237,PR-0018,DCAP-000237,FEAT-00116,Available through integration,SRC-000529,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000238,PR-0242,DCAP-000238,FEAT-00117,Available through integration,SRC-000530,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000239,PR-0016,DCAP-000239,FEAT-00114,Native,SRC-000531,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000240,PR-0016,DCAP-000240,FEAT-00173,Native,SRC-000532,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000241,PR-0016,DCAP-000241,FEAT-00113,Native,SRC-000533,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000242,PR-0016,DCAP-000242,FEAT-00118,Native,SRC-000534,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000243,PR-0052,DCAP-000243,FEAT-00171,Available through integration,SRC-000535,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000244,PR-0052,DCAP-000244,FEAT-00172,Native,SRC-000536,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000245,PR-0136,DCAP-000245,FEAT-00119,Native,SRC-000537,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition shared_service.
+MX-000246,PR-0136,DCAP-000246,FEAT-00100,Native,SRC-000538,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition shared_service.
+MX-000247,PR-0089,DCAP-000247,FEAT-00021,Native,SRC-000539,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000248,PR-0090,DCAP-000248,FEAT-00184,Native,SRC-000540,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition shared_service.
+MX-000249,PR-0220,DCAP-000249,FEAT-00115,Native,SRC-000541,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition shared_service.
+MX-000250,PR-0094,DCAP-000250,FEAT-00009,Limited or partial support,SRC-000542,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000251,PR-0109,DCAP-000251,FEAT-00108,Native,SRC-000545,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition supporting_configuration.
+MX-000252,PR-0109,DCAP-000252,FEAT-00108,Available through integration,SRC-000546,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000253,PR-0088,DCAP-000253,FEAT-00182,Native,SRC-000547,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000254,PR-0095,DCAP-000254,FEAT-00120,Native,SRC-000548,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000255,PR-0063,DCAP-000255,FEAT-00116,Available through integration,SRC-000549,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000256,PR-0157,DCAP-000256,FEAT-00146,Available through integration,SRC-000550,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000257,PR-0240,DCAP-000257,FEAT-00146,Limited or partial support,SRC-000551,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000258,PR-0086,DCAP-000258,FEAT-00147,Available through integration,SRC-000552,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000259,PR-0008,DCAP-000259,FEAT-00117,Available through integration,SRC-000553,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000260,PR-0159,DCAP-000260,FEAT-00121,Native,SRC-000554,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition supporting_configuration.
+MX-000261,PR-0158,DCAP-000261,FEAT-00122,Native,SRC-000555,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000262,PR-0097,DCAP-000262,FEAT-00120,Native,SRC-000557,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000263,PR-0149,DCAP-000263,FEAT-00123,Native,SRC-000558,VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition supporting_configuration.
+MX-000264,PR-0121,DCAP-000264,FEAT-00124,Limited or partial support,SRC-000559,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000265,PR-0115,DCAP-000265,FEAT-00125,Limited or partial support,SRC-000560,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition supporting_configuration.
+MX-000266,PR-0068,DCAP-000266,FEAT-00126,Limited or partial support,SRC-000561,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000267,PR-0230,DCAP-000267,FEAT-00126,Limited or partial support,SRC-000562,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000268,PR-0050,DCAP-000268,FEAT-00127,Limited or partial support,SRC-000563,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000269,PR-0234,DCAP-000269,FEAT-00127,Limited or partial support,SRC-000564,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000270,PR-0210,DCAP-000270,FEAT-00128,Limited or partial support,SRC-000565,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000271,PR-0006,DCAP-000271,FEAT-00016,Available through an additional product,SRC-000566,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition supporting_configuration.
+MX-000272,PR-0132,DCAP-000272,FEAT-00129,Limited or partial support,SRC-000567,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000273,PR-0215,DCAP-000273,FEAT-00130,Limited or partial support,SRC-000568,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000274,PR-0233,DCAP-000274,FEAT-00131,Limited or partial support,SRC-000569,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000275,PR-0017,DCAP-000275,FEAT-00132,Limited or partial support,SRC-000570,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000276,PR-0123,DCAP-000276,FEAT-00133,Native,SRC-000571,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000277,PR-0216,DCAP-000277,FEAT-00134,Limited or partial support,SRC-000572,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000278,PR-0224,DCAP-000278,FEAT-00135,Limited or partial support,SRC-000573,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000279,PR-0239,DCAP-000279,FEAT-00136,Limited or partial support,SRC-000574,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000280,PR-0214,DCAP-000280,FEAT-00174,Available through integration,SRC-000575,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000281,PR-0243,DCAP-000281,FEAT-00137,Limited or partial support,SRC-000576,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000282,PR-0244,DCAP-000282,FEAT-00138,Limited or partial support,SRC-000577,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000283,PR-0245,DCAP-000283,FEAT-00139,Limited or partial support,SRC-000578,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000284,PR-0247,DCAP-000284,FEAT-00140,Limited or partial support,SRC-000579,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000285,PR-0250,DCAP-000285,FEAT-00141,Limited or partial support,SRC-000543,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000286,PR-0251,DCAP-000286,FEAT-00141,Limited or partial support,SRC-000544,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition supporting_configuration.
+MX-000287,PR-0217,DCAP-000287,FEAT-00142,Limited or partial support,SRC-000580,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000288,PR-0223,DCAP-000288,FEAT-00143,Limited or partial support,SRC-000581,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000289,PR-0238,DCAP-000289,FEAT-00144,Limited or partial support,SRC-000582,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000290,PR-0219,DCAP-000290,FEAT-00145,Limited or partial support,SRC-000583,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.
+MX-000291,PR-0218,DCAP-000291,FEAT-00169,Limited or partial support,SRC-000584,PARTIALLY VERIFIED,approved_baseline_mapping,Mapped from approved capability disposition mapped_to_feature.

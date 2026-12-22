@@ -36,9 +36,9 @@ Phase 0: Approved and closed
 | B-2.XD | 2 | Controlled cross-domain tranche for 24 representative products | Complete, partial coverage | Authorized by the sponsor Phase 2 strategy revision. Canonical batch assignments unchanged. |
 | B-2.XG | 2 | Targeted Domain and Workflow Gap Research | Complete, partial coverage | Authorized after B-2.XD acceptance. Remaining competitor research is not complete. |
 | Remaining products in B-2.B1 through B-2.B4 | 2 | Planned category research batches | Not started | Not authorized as consecutive category batches |
-| B-3.1 to B-3.4 | 3 | Taxonomy and capability mapping | Revised provisional draft only | Sponsor accepted the first draft as direction and required this revision. Final taxonomy is not approved. |
-| B-4.x | 4 | Module specification batches | Not started | Not authorized |
-| B-5.x | 5 | Workflow and use-case batches | Not started | Not authorized |
+| B-3.1 to B-3.4 | 3 | Taxonomy and capability mapping | Functional baseline approved | Revised taxonomy approved as the initial functional scope baseline. Packaging and architecture are not approved. |
+| B-4.x | 4 | Module specification batches | Priority tranche drafted | First tranche authorized for tenant, identity, roles, entitlement, HR, attendance, workflow, and tasks. Remaining modules are not authorized. |
+| B-5.x | 5 | Workflow and use-case batches | Priority tranche drafted | Draft workflows and use cases prepared for the same authorized scope. |
 | B-6.1 | 6 | Standalone and integration analysis | Not started | Not authorized |
 | B-7.1 | 7 | Gaps, packaging, prioritization, roadmap | Not started | Not authorized |
 | B-8.1 | 8 | Completeness audit and blueprint | Not started | Not authorized |

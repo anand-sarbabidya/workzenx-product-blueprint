@@ -1,6 +1,6 @@
 # 03_product_taxonomy
 
-Revised provisional Phase 3 taxonomy for sponsor approval. Canonical taxonomy tables remain empty. Revised identifiers use the R3 prefix and are not approved DOM, MOD, SUB, or FEAT identifiers.
+Approved functional baseline. Canonical identifiers are recorded in the canonical datasets. Historical R3 identifiers are preserved in [CANONICAL_PROVISIONAL_CROSSWALK.md](CANONICAL_PROVISIONAL_CROSSWALK.md). The approval does not approve packaging, architecture, pricing, or implementation.
 
 The first draft is preserved in [first_draft/](first_draft/). Earlier first-draft filenames also remain in this folder as the prior review set.
 
@@ -22,4 +22,4 @@ The first draft is preserved in [first_draft/](first_draft/). Earlier first-draf
 | [PHASE3_SPONSOR_REVIEW_REQUEST.md](PHASE3_SPONSOR_REVIEW_REQUEST.md) | Sponsor review request |
 | [datasets/](datasets/) | Structured provisional relationships |
 
-The taxonomy is not approved. Functional specifications have not started.
+The functional baseline is approved. Priority-tranche specifications are drafts. Remaining modules are not specified.

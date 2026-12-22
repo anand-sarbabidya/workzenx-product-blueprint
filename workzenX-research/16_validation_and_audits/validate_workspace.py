@@ -1056,7 +1056,7 @@ class Validator:
                         self.fail(
                             f"discovered_capabilities.csv:{index} supporting claim {claim.get('claim_id')} product mismatch"
                         )
-                    if claim.get("feature_id"):
+                    if claim.get("feature_id") and not feature_ids:
                         self.fail(
                             f"discovered_capabilities.csv:{index} supporting claim {claim.get('claim_id')} assigns a canonical feature ID before taxonomy"
                         )
@@ -1108,7 +1108,7 @@ class Validator:
             capability_id = row.get("discovered_capability_id", "")
             if capability_id and capability_id not in capability_ids:
                 self.fail(f"evidence_claims.csv:{index} unknown discovered_capability_id {capability_id}")
-            if capability_id and row.get("feature_id"):
+            if capability_id and row.get("feature_id") and not feature_ids:
                 self.fail(
                     f"evidence_claims.csv:{index} capability claim must not assign canonical feature_id before taxonomy"
                 )
@@ -1316,7 +1316,7 @@ class Validator:
                 self.fail(f"capability_details.csv {capability_id} missing record_status")
             if row.get("verification_status") == "VERIFIED" and detail.get("evidence_verification_level") != "VERIFIED":
                 self.fail(f"capability_details.csv {capability_id} verification level does not match capability")
-            if row.get("mapped_feature_ids"):
+            if row.get("mapped_feature_ids") and not self.tables.get("features.csv"):
                 self.fail(f"discovered_capabilities.csv:{index} premature canonical feature mapping")
         related = set()
         seen_relationships: set[tuple[str, str, str]] = set()

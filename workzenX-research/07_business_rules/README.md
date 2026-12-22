@@ -1,5 +1,5 @@
 # 07_business_rules
 
-Business rules. Not started.
+Draft business rules for the priority specification tranche.
 
-See [MASTER_INDEX.md](../MASTER_INDEX.md).
+See [BUSINESS_RULES_REGISTER.md](BUSINESS_RULES_REGISTER.md).

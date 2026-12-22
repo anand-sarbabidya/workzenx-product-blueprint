@@ -1,1 +1,9 @@
 role_id,role_name,role_scope,description,notes
+ROLE-001,Tenant administrator,tenant,"Creates businesses, invitations, and tenant-level grants.",Draft role for the priority tranche.
+ROLE-002,Business administrator,business,"Administers one business, including module activation where entitled.",Draft role for the priority tranche.
+ROLE-003,Attendance manager,business,Reviews attendance and approves corrections and timesheets for permitted businesses.,Draft role for the priority tranche.
+ROLE-004,Employee,business,Clocks attendance and completes assigned tasks in permitted businesses.,Draft role for the priority tranche.
+ROLE-005,Task manager,business,"Assigns, reassigns, and reviews tasks in permitted businesses.",Draft role for the priority tranche.
+ROLE-006,Workflow designer,business,"Creates, versions, publishes, and deactivates workflows.",Draft role for the priority tranche.
+ROLE-007,Approver,business,"Approves or rejects assigned workflow, attendance, or task decisions.",Draft role for the priority tranche.
+ROLE-008,Parent-level manager,tenant,Views authorized consolidated reports across businesses.,Draft role for the priority tranche.

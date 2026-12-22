@@ -1,1 +1,11 @@
 permission_id,permission_name,permission_scope,description,notes
+PERM-0001,Manage tenant businesses,tenant,Create a business inside a tenant.,Draft permission. Unresolved MBD assumptions are recorded in the specifications.
+PERM-0002,Invite users,tenant,Invite a user and start provisioning.,Draft permission. Unresolved MBD assumptions are recorded in the specifications.
+PERM-0003,Assign business roles,business,Assign a role scoped to one business.,Draft permission. Unresolved MBD assumptions are recorded in the specifications.
+PERM-0004,Activate business modules,business,Activate or deactivate an entitled module for one business.,Draft permission. Unresolved MBD assumptions are recorded in the specifications.
+PERM-0005,Record own attendance,business,Clock in and clock out for the employee.,Draft permission. Unresolved MBD assumptions are recorded in the specifications.
+PERM-0006,Review business attendance,business,Review and approve attendance for one business.,Draft permission. Unresolved MBD assumptions are recorded in the specifications.
+PERM-0007,Manage business tasks,business,"Create, assign, and report tasks in one business.",Draft permission. Unresolved MBD assumptions are recorded in the specifications.
+PERM-0008,Design business workflows,business,Create and publish workflows for one business.,Draft permission. Unresolved MBD assumptions are recorded in the specifications.
+PERM-0009,View consolidated reports,tenant,View authorized reports across businesses.,Draft permission. Unresolved MBD assumptions are recorded in the specifications.
+PERM-0010,Assign cross-business task,tenant,Assign a task across businesses only with an explicit grant.,Draft permission. Unresolved MBD assumptions are recorded in the specifications.

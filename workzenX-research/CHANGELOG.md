@@ -2,6 +2,15 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-22 — Phase 3 baseline approval and priority specification tranche
+
+- Approved the revised taxonomy as the initial functional scope baseline and promoted it to canonical identifiers.
+- Preserved historical R3 identifiers in the canonical-to-provisional crosswalk. Historical taxonomy versions, capabilities, sources, and claims were not deleted.
+- Mapped all 291 discovered capabilities to canonical features and populated the competitor feature matrix.
+- Recorded 28 controlled specification changes for priority scenarios that the approved feature baseline did not yet name.
+- Drafted Phase 4 specifications and draft Phase 5 workflows and use cases for the authorized priority tranche only.
+- Did not specify all 47 modules. Did not start implementation, architecture, or pricing. All 26 gaps remain open.
+
 ## 2026-12-22 — Phase 3 revised review package
 
 - The sponsor acknowledged completion of the revised Phase 3 taxonomy and requested a focused review package.
