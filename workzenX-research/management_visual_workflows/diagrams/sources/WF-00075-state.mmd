@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> PriceDraft
+  PriceDraft --> PriceCompleted: required inputs present and operation accepted
+  PriceDraft --> PriceRefused: required inputs missing or unauthorized
+  PriceCompleted --> [*]
+  PriceRefused --> [*]

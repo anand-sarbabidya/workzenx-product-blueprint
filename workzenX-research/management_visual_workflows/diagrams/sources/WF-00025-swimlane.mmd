@@ -1,0 +1,22 @@
+flowchart LR
+  subgraph Lane0[Project manager]
+    S1[Create project without Hotel PMS]
+    S3[Track work and dependencies]
+    S4[Close project]
+  end
+  subgraph Lane1[project member]
+    S2[Assign eligible members]
+  end
+  subgraph Lane2[Decision and outcome]
+    Start[Start]
+    D{Is the member eligible in the project business?}
+    X[Refuse ineligible member and audit]
+    End[Record result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| S3
+  S3 --> S4
+  S4 --> End
+  D -->|No| X

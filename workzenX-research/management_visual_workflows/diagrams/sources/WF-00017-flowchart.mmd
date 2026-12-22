@@ -1,0 +1,13 @@
+flowchart TD
+  Start[Start]
+  S1[Save new version]
+  S2[Keep running instance on old version]
+  S3[Request approval]
+  D{Did the approver decide before the deadline?}
+  S4[Approve, reject, or escalate]
+  S5[Restrict by role]
+  X[Escalate and audit]
+  End[Record result]
+  Start --> S1 --> S2 --> S3 --> D
+  D -->|Yes| S4 --> S5 --> End
+  D -->|No| X

@@ -1,0 +1,17 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Set or upload the price set]
+  Start --> S1
+  S2[Submit the price set when approval is configured]
+  S1 --> S2
+  S3[Record the approval or rejection when approval is configured]
+  S2 --> S3
+  D{May the price set be released?}
+  YesPath[Release the approved set to selling modules]
+  NoPath[Leave the unreleased or rejected set unavailable to selling prices]
+  X[Refuse an invalid or unauthorized request and audit]
+  End[Record the branch result and audit]
+  S3 --> D
+  D -->|Yes| YesPath --> End
+  D -->|No| NoPath --> End
+  S3 -->|Missing authority or wrong business| X

@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> ReportingOpened
+  ReportingOpened --> ReportingInProgress: work started
+  ReportingInProgress --> ReportingCompleted: permitted completion
+  ReportingOpened --> ReportingRefused: refused or exception
+  ReportingCompleted --> [*]

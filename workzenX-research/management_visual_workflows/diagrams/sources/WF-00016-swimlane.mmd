@@ -1,0 +1,24 @@
+flowchart LR
+  subgraph Lane0[Workflow designer]
+    S1[Customize template]
+    S2[Define transitions and conditions]
+    S3[Publish]
+    S4[Start instance]
+    S5[Follow the matched path]
+    S6[Start a different workflow in the same business]
+  end
+  subgraph Lane2[Decision and outcome]
+    Start[Start]
+    D{Does the condition match a configured path?}
+    X[Reject unknown transition and audit]
+    End[Record result]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> S4
+  S4 --> D
+  D -->|Yes| S5
+  S5 --> S6
+  S6 --> End
+  D -->|No| X

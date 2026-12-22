@@ -1,0 +1,4 @@
+stateDiagram-v2
+  [*] --> CashierClosed
+  CashierClosed --> CashierOpen: normal completion
+  CashierClosed --> CashierException: refused or exception

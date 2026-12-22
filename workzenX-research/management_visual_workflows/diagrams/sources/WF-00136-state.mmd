@@ -1,0 +1,7 @@
+stateDiagram-v2
+  [*] --> ExpenseDraft
+  ExpenseDraft --> ExpenseSubmitted: report submitted
+  ExpenseSubmitted --> ExpenseApproved: approver approves
+  ExpenseSubmitted --> ExpenseRejected: approver rejects with a reason
+  ExpenseRejected --> ExpenseDraft: returned to the claimant
+  ExpenseApproved --> ReadyToReimburse: finance marks readiness

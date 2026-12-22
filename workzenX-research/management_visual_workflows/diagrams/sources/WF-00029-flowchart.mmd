@@ -1,0 +1,12 @@
+flowchart TD
+  Start[Start]
+  S1[Post job]
+  D{Does the application belong to the posted job?}
+  S2[Collect intake]
+  S3[Move application status]
+  S4[Record decision]
+  X[Refuse application and audit]
+  End[Record result and audit]
+  Start --> S1 --> D
+  D -->|Yes| S2 --> S3 --> S4 --> End
+  D -->|No| X

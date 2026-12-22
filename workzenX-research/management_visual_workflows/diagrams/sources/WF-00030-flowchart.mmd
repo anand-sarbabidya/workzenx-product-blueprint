@@ -1,0 +1,17 @@
+flowchart TD
+  Start[Start]
+  S1[Check balance]
+  S2[Request leave]
+  D1{Does the request pass balance and policy checks?}
+  D2{Approve or decline?}
+  S3[Approve and update the balance]
+  S4[Decline with a reason and leave the balance unchanged]
+  S5[Show the decided leave]
+  X[Refuse request and audit]
+  End[Record result and audit]
+  Start --> S1 --> S2 --> D1
+  D1 -->|Yes| D2
+  D1 -->|No| X
+  D2 -->|Approve| S3 --> S5 --> End
+  D2 -->|Decline with reason| S4 --> S5 --> End
+  D2 -->|Decline without reason| X

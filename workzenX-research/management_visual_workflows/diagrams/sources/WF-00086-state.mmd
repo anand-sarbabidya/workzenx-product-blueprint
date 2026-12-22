@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> SpaDraft
+  SpaDraft --> SpaCompleted: required inputs present and operation accepted
+  SpaDraft --> SpaRefused: required inputs missing or unauthorized
+  SpaCompleted --> [*]
+  SpaRefused --> [*]

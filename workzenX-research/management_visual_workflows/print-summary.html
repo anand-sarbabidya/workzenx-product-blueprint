@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>workzenX management overview</title>
+  <style>
+    body { font: 12px/1.4 "Segoe UI", sans-serif; color: #1c2430; margin: 24px; }
+    h1, h2 { color: #1b3a4b; }
+    img { max-width: 100%; height: auto; }
+    .note { background: #f3e6d4; padding: 8px; }
+    section { break-inside: avoid; margin-bottom: 18px; }
+  </style>
+</head>
+<body>
+  <p class="note">Draft management presentation. Not the workzenX application. MBD-001 through MBD-010 remain proposed. Hotel PMS is not required for every customer.</p>
+  <h1>workzenX master overview</h1>
+  <p>One tenant may operate several businesses. Each business may run several workflow definitions and instances. Shared platform services are distinct from independent business modules.</p>
+  <img src="diagrams/svg/ECO-OVERVIEW.svg" alt="Ecosystem overview">
+  <h2>Multi-business operating model</h2>
+  <img src="diagrams/svg/MODEL-TENANT.svg" alt="One tenant and several businesses">
+  <h2>Shared workflow engine</h2>
+  <img src="diagrams/svg/ENGINE-DEFINITION.svg" alt="Definition lifecycle">
+  <img src="diagrams/svg/ENGINE-INSTANCE.svg" alt="Instance lifecycle">
+  <h2>Priority scenarios</h2>
+  <section><h3>A. Tenant onboarding and multi-business creation</h3><img src="diagrams/svg/SCENARIO-A.svg" alt="Scenario A"></section>
+  <section><h3>B. Hotel and software company task workflows</h3><img src="diagrams/svg/SCENARIO-B.svg" alt="Scenario B"></section>
+  <section><h3>C. Employee in multiple businesses</h3><img src="diagrams/svg/SCENARIO-C.svg" alt="Scenario C"></section>
+  <section><h3>D. Standalone attendance</h3><img src="diagrams/svg/SCENARIO-D.svg" alt="Scenario D"></section>
+  <section><h3>E. Standalone task management</h3><img src="diagrams/svg/SCENARIO-E.svg" alt="Scenario E"></section>
+  <section><h3>F. Custom workflow execution and versions</h3><img src="diagrams/svg/SCENARIO-F.svg" alt="Scenario F"></section>
+  <section><h3>G. Reservation through checkout</h3><img src="diagrams/svg/SCENARIO-G.svg" alt="Scenario G"></section>
+  <section><h3>H. Checkout through room release</h3><img src="diagrams/svg/SCENARIO-H.svg" alt="Scenario H"></section>
+  <section><h3>I. Guest service request</h3><img src="diagrams/svg/SCENARIO-I.svg" alt="Scenario I"></section>
+  <section><h3>J. Recruitment through payroll</h3><img src="diagrams/svg/SCENARIO-J.svg" alt="Scenario J"></section>
+  <section><h3>K. Software project through delivery</h3><img src="diagrams/svg/SCENARIO-K.svg" alt="Scenario K"></section>
+  <section><h3>L. Procurement through payable</h3><img src="diagrams/svg/SCENARIO-L.svg" alt="Scenario L"></section>
+  <section><h3>M. Restaurant service through billing</h3><img src="diagrams/svg/SCENARIO-M.svg" alt="Scenario M"></section>
+  <section><h3>N. Authorized consolidated reporting</h3><img src="diagrams/svg/SCENARIO-N.svg" alt="Scenario N"></section>
+</body>
+</html>

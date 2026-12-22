@@ -1,0 +1,19 @@
+flowchart LR
+  subgraph Lane0[Cash clerk]
+    S1[Select the cash or bank record]
+    S2[Enter the amount, direction, and date]
+    YesPath[Record the movement without reconciling the statement]
+  end
+  subgraph Lane1[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Are the account, amount, direction, and business present and is the period open?}
+    NoPath[Refuse the movement and audit the refusal]
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> End
+  NoPath --> End

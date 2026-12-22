@@ -1,0 +1,12 @@
+flowchart TD
+  Start[Start]
+  S1[Confirm membership]
+  S2[Assign business role]
+  S3[Check active business]
+  D{Is the role assigned in the active business?}
+  S4[Allow the business action]
+  X[Refuse other business and audit]
+  End[Record result]
+  Start --> S1 --> S2 --> S3 --> D
+  D -->|Yes| S4 --> End
+  D -->|No| X

@@ -1,0 +1,12 @@
+flowchart TD
+  Start[Start]
+  S1[Validate invitation]
+  S2[Create account]
+  S3[Authenticate]
+  D{Is the selected business in the user's membership?}
+  S4[Select business]
+  X[Refuse failed authentication or foreign business]
+  End[Record result and audit]
+  Start --> S1 --> S2 --> S3 --> D
+  D -->|Yes| S4 --> End
+  D -->|No| X

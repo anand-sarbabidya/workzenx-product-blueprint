@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> ShiftOpened
+  ShiftOpened --> ShiftInProgress: work started
+  ShiftInProgress --> ShiftCompleted: permitted completion
+  ShiftOpened --> ShiftRefused: refused or exception
+  ShiftCompleted --> [*]

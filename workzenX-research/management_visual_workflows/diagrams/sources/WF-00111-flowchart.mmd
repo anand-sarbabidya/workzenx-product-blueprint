@@ -1,0 +1,16 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Endpoint and required mapped fields are required?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Validate the endpoint and required map, send or reRecord the request and store success or failure]
+  D1 -->|Yes| S1
+  D2{Did the operation succeed?}
+  YesPath[Keep the successful result]
+  NoPath[A failed exchange does not complete the calling business transaction by itself]
+  End[Record the branch result and audit]
+  S1 --> D2
+  D2 -->|Yes| YesPath --> End
+  D2 -->|No| NoPath --> End

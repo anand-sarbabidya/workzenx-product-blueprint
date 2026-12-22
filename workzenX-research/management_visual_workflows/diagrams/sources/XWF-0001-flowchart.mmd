@@ -1,0 +1,13 @@
+flowchart TD
+  Start[Start]
+  S1[Invite employee]
+  S2[Provision account]
+  S3[Create minimum employee record]
+  S4[Activate attendance]
+  D{Is attendance active and the employee record present?}
+  S5[Record first clock]
+  X[Refuse and audit]
+  End[Record result and audit]
+  Start --> S1 --> S2 --> S3 --> S4 --> D
+  D -->|Yes| S5 --> End
+  D -->|No| X

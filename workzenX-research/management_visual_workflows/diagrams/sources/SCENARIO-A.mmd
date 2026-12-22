@@ -1,0 +1,11 @@
+flowchart TD
+  Start[Authorized operator starts onboarding]
+  S1[Record the tenant and initial administrator]
+  S2[Create the first business]
+  D{Is the tenant active and the administrator authorized?}
+  S3[Create a second business of another type]
+  X[Refuse the request and audit]
+  End[Both businesses exist inside one tenant]
+  Start --> S1 --> D
+  D -->|Yes| S2 --> S3 --> End
+  D -->|No| X

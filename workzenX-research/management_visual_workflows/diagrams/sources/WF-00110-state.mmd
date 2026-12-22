@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> CasinoDraft
+  CasinoDraft --> CasinoCompleted: required inputs present and operation accepted
+  CasinoDraft --> CasinoRefused: required inputs missing or unauthorized
+  CasinoCompleted --> [*]
+  CasinoRefused --> [*]

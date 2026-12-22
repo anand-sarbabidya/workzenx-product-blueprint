@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> BudgetsDraft
+  BudgetsDraft --> BudgetsCompleted: required inputs present and operation accepted
+  BudgetsDraft --> BudgetsRefused: required inputs missing or unauthorized
+  BudgetsCompleted --> [*]
+  BudgetsRefused --> [*]

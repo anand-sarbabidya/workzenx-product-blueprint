@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> AuditOpened
+  AuditOpened --> AuditInProgress: work started
+  AuditInProgress --> AuditCompleted: permitted completion
+  AuditOpened --> AuditRefused: refused or exception
+  AuditCompleted --> [*]

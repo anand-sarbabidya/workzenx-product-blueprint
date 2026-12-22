@@ -2,6 +2,22 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-22 — Stage A corrections before management visual design
+
+- Corrected WF-00171 through WF-00177 so each workflow matches its title, actors, decisions, exceptions, and state transitions.
+- Retargeted the split-workflow traces, including WF-00167 through WF-00170 and the wake-up, itinerary, payable, cash, menu, metasearch, and stock-count requirements.
+- Reviewed TR-000444 through TR-000553 and retargeted traces that named a different operation from the workflow.
+- Corrected DEP-0009 so Task Management remains operational on its default path when Configurable Workflow Management is absent.
+- Corrected misplaced decisions and truncated actor labels found while preparing diagrams. Historical identifiers were retained.
+- Validation suite and fixture tests passed. Management visual design follows this corrected baseline. Phases 6 through 8 were not started.
+
+## 2026-12-22 — Management visual workflow package
+
+- Added the offline management visual workflow knowledge base under `management_visual_workflows/`.
+- Rendered 787 Mermaid sources to SVG with no rendering failures.
+- Included the master ecosystem, multi-business model, workflow engine, module and submodule navigation, 197 workflows, and priority scenarios A through N.
+- Did not start Phases 6 through 8, pricing, architecture, database design, or application implementation.
+
 ## 2026-12-22 — Phase 4 and Phase 5 corrected audit package
 
 - Completed semantic correction of the reviewed workflows, including decision order, alternative approval and rejection outcomes, actor swimlanes, and separate entity lifecycles.

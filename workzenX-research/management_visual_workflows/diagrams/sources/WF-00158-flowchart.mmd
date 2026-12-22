@@ -1,0 +1,19 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Create draft requisition RQ-10]
+  S2[Submit RQ-10]
+  S3[Approver decides the submitted requisition]
+  D{Did the approver approve RQ-10?}
+  YesPath[Post the purchase order and receive goods within the ordered quantity]
+  NoPath[Return the rejected document with its reason]
+  X[Refuse an unauthorized or invalid request and audit]
+  End[Record the branch result and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> End
+  NoPath --> End
+  S1 -->|Wrong business or missing permission| X

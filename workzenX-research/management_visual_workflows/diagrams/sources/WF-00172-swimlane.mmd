@@ -1,0 +1,22 @@
+flowchart LR
+  subgraph Lane0[Menu manager]
+    S1[Select add or archive]
+    S2[Enter the item and any required price]
+    AddPath[Store the item as active for sale]
+    ArchivePath[Archive the item and keep sale history]
+  end
+  subgraph Lane1[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Is the requested menu change complete and authorized?}
+    NoPath[Refuse the incomplete or unauthorized change]
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Add| AddPath
+  D -->|Archive| ArchivePath
+  D -->|Neither| NoPath
+  AddPath --> End
+  ArchivePath --> End
+  NoPath --> End

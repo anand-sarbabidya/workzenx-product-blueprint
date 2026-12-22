@@ -1,0 +1,7 @@
+stateDiagram-v2
+  [*] --> DocumentDraft
+  DocumentDraft --> DocumentSubmitted: document submitted
+  DocumentSubmitted --> DocumentApproved: approver approves
+  DocumentSubmitted --> DocumentRejected: approver rejects with a reason
+  DocumentApproved --> OrderPosted: approved order posted
+  OrderPosted --> GoodsReceived: receipt within ordered quantity

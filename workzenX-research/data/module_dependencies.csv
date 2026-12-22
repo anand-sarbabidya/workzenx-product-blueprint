@@ -7,7 +7,7 @@ DEP-0005,MOD-031,MOD-029,optional,no,Use the minimum local employee record.,"If 
 DEP-0006,MOD-023,MOD-048,required,yes,Block the operation and record the missing dependency.,Task actions require an authenticated user.
 DEP-0007,MOD-023,MOD-049,required,yes,Block the operation and record the missing dependency.,Task access is business-scoped.
 DEP-0008,MOD-023,MOD-050,required,yes,Block the operation and record the missing dependency.,Tasks belong to a business.
-DEP-0009,MOD-023,MOD-025,optional,no,Block the operation and record the missing dependency.,Task approval may use a configured workflow.
+DEP-0009,MOD-023,MOD-025,optional,no,"Use the default Task Management path with business task types, statuses, assignment, and the task-type approval flag.",Configurable Workflow Management is optional. Basic Task Management remains operational when it is absent.
 DEP-0010,MOD-025,MOD-051,required,yes,Block the operation and record the missing dependency.,Published workflows use the shared execution service.
 DEP-0011,MOD-029,MOD-050,required,yes,Block the operation and record the missing dependency.,Employee membership is recorded against businesses.
 DEP-0012,MOD-049,MOD-050,required,yes,Block the operation and record the missing dependency.,Roles are scoped by tenant and business.

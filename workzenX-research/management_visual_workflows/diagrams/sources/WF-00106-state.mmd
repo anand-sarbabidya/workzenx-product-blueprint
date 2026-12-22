@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> DigitalDraft
+  DigitalDraft --> DigitalCompleted: required inputs present and operation accepted
+  DigitalDraft --> DigitalRefused: required inputs missing or unauthorized
+  DigitalCompleted --> [*]
+  DigitalRefused --> [*]

@@ -1,0 +1,13 @@
+flowchart TD
+  Start[Receive the report request]
+  S1[Identify the requested business scope]
+  S2[Check the requester grant for that scope]
+  D{Is the requested scope permitted?}
+  Biz[Return the permitted business results]
+  Cons[Return the permitted consolidated results]
+  X[Refuse the request and audit]
+  End[Record the report outcome]
+  Start --> S1 --> S2 --> D
+  D -->|Business scope permitted| Biz --> End
+  D -->|Consolidated grant present| Cons --> End
+  D -->|Scope not permitted| X

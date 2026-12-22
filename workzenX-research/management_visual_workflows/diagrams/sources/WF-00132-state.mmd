@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> WorkOrderOpen
+  WorkOrderOpen --> WorkOrderAssigned: technician assigned
+  WorkOrderAssigned --> WorkOrderStarted: work started
+  WorkOrderStarted --> WorkOrderCompleted: completion recorded

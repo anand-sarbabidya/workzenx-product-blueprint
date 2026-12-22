@@ -1,0 +1,14 @@
+flowchart LR
+  Tenant[One tenant]
+  Business[One business]
+  D1[Published definition A]
+  D2[Published definition B]
+  I1[Instance A1]
+  I2[Instance A2]
+  I3[Instance B1]
+  Tenant --> Business
+  Business --> D1
+  Business --> D2
+  D1 --> I1
+  D1 --> I2
+  D2 --> I3

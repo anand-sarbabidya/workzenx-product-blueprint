@@ -1,0 +1,17 @@
+flowchart TD
+  Start[Start]
+  S1[Activate attendance without PMS, payroll, or tasks]
+  S2[Import minimum employees]
+  S3[Configure policy]
+  S4[Record clock]
+  D{Does the clock pass policy and location checks?}
+  D2{Approve or reject the reviewed time?}
+  S5[Approve the reviewed time]
+  S6[Reject the reviewed time and return it for correction]
+  X[Refuse clock and audit]
+  End[Record result and audit]
+  Start --> S1 --> S2 --> S3 --> S4 --> D
+  D -->|Yes| D2
+  D2 -->|Approve| S5 --> End
+  D2 -->|Reject| S6 --> End
+  D -->|No| X

@@ -1,0 +1,19 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Technician records parts on work order WO-10]
+  S2[Storekeeper issues the parts]
+  S3[Inventory balance falls or the parts remain a maintenance record]
+  D{Is inventory active for Harbor?}
+  YesPath[Reduce the Harbor storeroom balance]
+  NoPath[Keep the parts only on the work order]
+  X[Refuse an unauthorized or invalid request and audit]
+  End[Record the branch result and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> End
+  NoPath --> End
+  S1 -->|Wrong business or missing permission| X

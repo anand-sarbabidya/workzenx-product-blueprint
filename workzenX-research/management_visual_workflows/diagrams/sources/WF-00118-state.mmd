@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> ReservationDraft
+  ReservationDraft --> ReservationConfirmed: required guest, dates, and product present
+  ReservationConfirmed --> ReservationHandedOff: property handoff configured
+  ReservationConfirmed --> HeldAtCenter: handoff not configured

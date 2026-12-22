@@ -1,0 +1,13 @@
+flowchart TD
+  Start[Start]
+  S1[Receive start request]
+  D{Is the definition published and the calling module active?}
+  S2[Load published version]
+  S3[Create instance]
+  S4[Advance authorized step]
+  S5[Return outcome]
+  X[Refuse start and audit]
+  End[Record result and audit]
+  Start --> S1 --> S2 --> D
+  D -->|Yes| S3 --> S4 --> S5 --> End
+  D -->|No| X

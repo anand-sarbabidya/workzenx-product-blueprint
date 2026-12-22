@@ -1,0 +1,24 @@
+flowchart LR
+  subgraph Lane0[Training coordinator]
+    S0[Collect the required inputs]
+    S1[Create the course for one business]
+    S3[Completion records the result]
+  end
+  subgraph Lane1[Learner]
+    S2[Assign it to a learner]
+  end
+  subgraph Lane3[Decision and outcome]
+    Start[Start in the authorized business]
+    D1{Are these inputs present: Course and learner are required?}
+    X[Refuse missing inputs, wrong business, or missing authority and audit]
+    Done[An incomplete assignment past the due date is overdue]
+    End[Record the branch result and audit]
+  end
+  Start --> S0
+  S0 --> D1
+  D1 -->|No| X
+  D1 -->|Yes| S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> Done
+  Done --> End

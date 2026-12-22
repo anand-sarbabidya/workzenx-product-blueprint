@@ -1,0 +1,14 @@
+flowchart TD
+  Start[Start]
+  S1[Customize template]
+  S2[Define transitions and conditions]
+  S3[Publish]
+  S4[Start instance]
+  D{Does the condition match a configured path?}
+  S5[Follow the matched path]
+  S6[Start a different workflow in the same business]
+  X[Reject unknown transition and audit]
+  End[Record result]
+  Start --> S1 --> S2 --> S3 --> S4 --> D
+  D -->|Yes| S5 --> S6 --> End
+  D -->|No| X

@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> PublicationDrafted
+  PublicationDrafted --> PublicationSent: connection active and values sent
+  PublicationSent --> PublicationSucceeded: channel accepted the publication
+  PublicationSent --> PublicationFailed: channel rejected or timed out
+  PublicationFailed --> PublicationSent: authorized retry

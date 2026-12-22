@@ -1,0 +1,4 @@
+stateDiagram-v2
+  [*] --> InstanceStarted
+  InstanceStarted --> InstanceWaiting: step assigned
+  InstanceWaiting --> InstanceCompleted: final step accepted

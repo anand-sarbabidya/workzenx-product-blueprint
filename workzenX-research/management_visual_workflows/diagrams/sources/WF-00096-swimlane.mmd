@@ -1,0 +1,27 @@
+flowchart LR
+  subgraph Lane0[Claimant]
+    S1[Create the draft expense report]
+    S2[Add expense lines and receipt references]
+    S3[Submit the report]
+  end
+  subgraph Lane1[Approver]
+    S4[Approver opens the submitted report]
+    Approve[Approve the report and allow later reimbursement readiness]
+    Reject[Reject: a reason is required and the report returns to the claimant.]
+  end
+  subgraph Lane3[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Approve or reject}
+    X[Refuse an invalid or unauthorized decision and audit]
+    End[Record the decision and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> S4
+  S4 --> D
+  D -->|Approve| Approve
+  D -->|Reject with reason| Reject
+  D -->|Invalid decision| X
+  Approve --> End
+  Reject --> End

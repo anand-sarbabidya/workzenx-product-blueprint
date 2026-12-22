@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> MembershipActive
+  MembershipActive --> MembershipSuspended: manager suspends
+  MembershipSuspended --> MembershipActive: manager reinstates
+  MembershipActive --> MembershipExpired: term ends

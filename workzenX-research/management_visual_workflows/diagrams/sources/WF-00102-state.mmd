@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> Submitted
+  Submitted --> Approved: approved
+  Submitted --> Rejected: rejected with reason
+  Rejected --> [*]

@@ -1,0 +1,20 @@
+flowchart LR
+  subgraph Lane0[Feedback clerk]
+    S0[Collect the required inputs]
+    S1[Store the feedback for one business]
+    S2[A response is recorded against that item]
+  end
+  subgraph Lane2[Decision and outcome]
+    Start[Start in the authorized business]
+    D1{Are these inputs present: Source and comment or rating are required?}
+    X[Refuse missing inputs, wrong business, or missing authority and audit]
+    Done[Escalation creates a follow-up and does not close the feedback by itself]
+    End[Record the branch result and audit]
+  end
+  Start --> S0
+  S0 --> D1
+  D1 -->|No| X
+  D1 -->|Yes| S1
+  S1 --> S2
+  S2 --> Done
+  Done --> End

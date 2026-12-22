@@ -1,0 +1,4 @@
+stateDiagram-v2
+  [*] --> CredentialIssued
+  CredentialIssued --> CredentialActive: access granted
+  CredentialActive --> CredentialRevoked: supervisor revokes access

@@ -1,0 +1,19 @@
+flowchart LR
+  subgraph Lane0[Outlet manager]
+    S1[Identify the room or outlet reference]
+    S2[Enter the minibar items]
+    YesPath[Record the minibar posting]
+  end
+  subgraph Lane1[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Are the item and business identity present?}
+    NoPath[Refuse the posting and audit it]
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> End
+  NoPath --> End

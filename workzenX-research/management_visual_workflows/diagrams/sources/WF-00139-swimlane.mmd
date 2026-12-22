@@ -1,0 +1,25 @@
+flowchart LR
+  subgraph Lane0[Analyst]
+    S2[Identify the requested business scope]
+    S3[Check the requester grant for that scope]
+  end
+  subgraph Lane1[Report owner]
+    S1[Select the business report]
+  end
+  subgraph Lane3[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Does the request stay inside the permitted business scope?}
+    YesPath[Return the permitted business results]
+    NoPath[Refuse a cross-business request that lacks consolidated access]
+    X[Refuse an invalid or unauthorized request and audit]
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> D
+  D -->|Yes| YesPath
+  YesPath --> End
+  D -->|No| NoPath
+  NoPath --> End
+  S3 -->|Missing authority or wrong business| X

@@ -1,0 +1,11 @@
+flowchart TD
+  S1[Open restaurant service]
+  S2[Seat the table]
+  S3[Send the kitchen ticket]
+  S4[Mark the ticket prepared]
+  D{Is optional folio posting requested and available?}
+  S5[Post to the folio]
+  S6[Settle on the restaurant record]
+  S1 --> S2 --> S3 --> S4 --> D
+  D -->|Yes| S5
+  D -->|No| S6

@@ -1,0 +1,14 @@
+flowchart TD
+  Start[Start in the authorized property]
+  S1[Define the room type]
+  S2[Add the physical room]
+  S3[Update room status from the operational event]
+  S4[Record inspection when required]
+  D{Did the inspection pass?}
+  S5[Apply the passed room status]
+  S6[Mark rework required]
+  End[Record the result and audit]
+  Start --> S1 --> S2 --> S3 --> S4 --> D
+  D -->|Passed| S5 --> End
+  D -->|Failed| S6 --> End
+  S4 -->|Inspection not required| S5

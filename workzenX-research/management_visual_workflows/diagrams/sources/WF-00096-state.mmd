@@ -1,0 +1,7 @@
+stateDiagram-v2
+  [*] --> Draft
+  Draft --> Submitted: submitted
+  Submitted --> Approved: approved
+  Submitted --> Rejected: rejected
+  Approved --> ReadyForReimbursement: marked ready
+  ReadyForReimbursement --> [*]

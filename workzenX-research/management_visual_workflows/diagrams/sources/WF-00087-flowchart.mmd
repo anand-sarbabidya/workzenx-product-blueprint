@@ -1,0 +1,16 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Course, time, and at least one player are required?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Book an open tee time on one course]
+  D1 -->|Yes| S1
+  S2[Check-in records arrival]
+  S1 --> S2
+  S3[Multi-course operation keeps each tee sheet separate]
+  S2 --> S3
+  Done[A player may be moved only by an authorized change]
+  End[Record the branch result and audit]
+  S3 --> Done --> End

@@ -1,0 +1,7 @@
+stateDiagram-v2
+  [*] --> PaymentRequested
+  PaymentRequested --> PaymentPending: provider request sent
+  PaymentPending --> PaymentCaptured: provider captured
+  PaymentPending --> PaymentDeclined: provider declined or failed
+  PaymentRequested --> PaymentVoided: void before capture
+  PaymentCaptured --> PaymentRefunded: authorized refund

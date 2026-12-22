@@ -1,0 +1,13 @@
+flowchart TD
+  Start[Start]
+  S1[Reject unpublished start]
+  S2[Start instance]
+  S3[Wait for participant]
+  D{Is the participant authorized for the current step?}
+  S4[Record decision]
+  S5[Complete or escalate]
+  X[Refuse step and audit]
+  End[Record result]
+  Start --> S1 --> S2 --> S3 --> D
+  D -->|Yes| S4 --> S5 --> End
+  D -->|No| X

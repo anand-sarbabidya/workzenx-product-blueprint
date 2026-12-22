@@ -1,0 +1,22 @@
+flowchart LR
+  subgraph Lane0[Task manager]
+    S1[Create task in one business]
+    S2[Set priority and deadline]
+    S3[Assign employees]
+    S4[Update checklist and comments]
+    S5[Complete or reopen]
+  end
+  subgraph Lane2[Decision and outcome]
+    Start[Start]
+    D{Is a blocking dependency still open?}
+    X[Refuse completion and audit]
+    End[Record result]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> S4
+  S4 --> D
+  D -->|Yes| X
+  D -->|No| S5
+  S5 --> End

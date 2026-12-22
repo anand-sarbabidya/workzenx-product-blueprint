@@ -1,0 +1,16 @@
+flowchart LR
+  subgraph Analyst[Business report analyst]
+    A1[Request the Harbor report]
+  end
+  subgraph Manager[Parent-level manager]
+    M1[Request Harbor and Quay together]
+  end
+  subgraph Admin[Tenant administrator]
+    T1[Issue or withhold the consolidated grant]
+  end
+  subgraph Reporting[Reporting service]
+    R1[Return permitted results or refuse]
+  end
+  T1 --> R1
+  A1 --> R1
+  M1 --> R1

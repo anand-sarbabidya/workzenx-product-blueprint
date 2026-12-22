@@ -1,0 +1,12 @@
+flowchart TD
+  Start[Start]
+  S1[Sign in]
+  S2[Select business]
+  S3[Check business role]
+  D{Does the active business role allow assignment?}
+  S4[Assign task]
+  X[Refuse unauthorized business and audit]
+  End[Record result and audit]
+  Start --> S1 --> S2 --> S3 --> D
+  D -->|Yes| S4 --> End
+  D -->|No| X

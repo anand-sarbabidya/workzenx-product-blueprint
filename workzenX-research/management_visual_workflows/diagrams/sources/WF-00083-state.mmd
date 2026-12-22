@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> RestaurantDraft
+  RestaurantDraft --> RestaurantCompleted: required inputs present and operation accepted
+  RestaurantDraft --> RestaurantRefused: required inputs missing or unauthorized
+  RestaurantCompleted --> [*]
+  RestaurantRefused --> [*]

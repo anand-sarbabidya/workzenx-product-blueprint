@@ -1,0 +1,19 @@
+flowchart LR
+  subgraph Lane0[Guest-service agent]
+    S1[Select the guest stay or visit]
+    S2[Add or update the itinerary items]
+    YesPath[Store the itinerary and leave the reservation unchanged]
+  end
+  subgraph Lane1[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Are the stay and at least one itinerary item present?}
+    NoPath[Refuse the update and audit the refusal]
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> End
+  NoPath --> End

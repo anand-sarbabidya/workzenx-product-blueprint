@@ -1,0 +1,21 @@
+flowchart LR
+  subgraph Lane0[Employee]
+    S1[Review balance]
+    S2[Submit request]
+    S3[Cancel request]
+    S4[Update balance after approval]
+  end
+  subgraph Lane2[Decision and outcome]
+    Start[Start]
+    D{Does business policy allow this cancellation?}
+    X[Refuse cancellation and audit]
+    End[Record result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| S3
+  S3 --> End
+  D -->|No| X
+  S2 -->|No cancellation| S4
+  S4 --> End

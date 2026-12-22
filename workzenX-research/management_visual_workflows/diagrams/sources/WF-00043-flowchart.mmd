@@ -1,0 +1,12 @@
+flowchart TD
+  Start[Start]
+  S1[Select language]
+  S2[Fall back if translation missing]
+  D{Is the requested mobile function enabled?}
+  S3[Open enabled mobile function]
+  S4[Keep web function available]
+  X[Refuse disabled mobile function]
+  End[Record result]
+  Start --> S1 --> S2 --> D
+  D -->|Yes| S3 --> End
+  D -->|No| X --> S4 --> End

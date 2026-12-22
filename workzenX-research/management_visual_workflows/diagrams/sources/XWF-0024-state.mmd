@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> ConfirmedAtCenter
+  ConfirmedAtCenter --> HandoffAttempted: permitted transition
+  HandoffAttempted --> ReceivedByProperty: permitted transition
+  ReceivedByProperty --> [*]

@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> TiersDraft
+  TiersDraft --> TiersCompleted: required inputs present and operation accepted
+  TiersDraft --> TiersRefused: required inputs missing or unauthorized
+  TiersCompleted --> [*]
+  TiersRefused --> [*]

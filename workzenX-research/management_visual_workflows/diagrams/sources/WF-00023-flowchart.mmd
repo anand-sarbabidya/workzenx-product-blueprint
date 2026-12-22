@@ -1,0 +1,13 @@
+flowchart TD
+  Start[Start]
+  S1[Record clocks]
+  S2[Identify exceptions]
+  S3[Submit correction]
+  D{Are exceptions resolved?}
+  S4[Approve timesheet]
+  S5[Produce report]
+  X[Keep timesheet open and audit]
+  End[Record result]
+  Start --> S1 --> S2 --> S3 --> D
+  D -->|Yes| S4 --> S5 --> End
+  D -->|No| X

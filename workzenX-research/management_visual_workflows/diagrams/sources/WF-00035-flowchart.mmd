@@ -1,0 +1,12 @@
+flowchart TD
+  Start[Start]
+  S1[Enter forecast inputs]
+  D{Are the configured forecast inputs present?}
+  S2[Generate forecast]
+  S3[Review]
+  S4[Use forecast in draft schedule]
+  X[Refuse forecast and audit]
+  End[Record result and audit]
+  Start --> S1 --> D
+  D -->|Yes| S2 --> S3 --> S4 --> End
+  D -->|No| X

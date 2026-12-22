@@ -1,0 +1,19 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Open CK-10]
+  D{Is the menu item active?}
+  YesPath[Add the line at the stored price]
+  NoPath[Refuse the archived item]
+  S3[Take payment]
+  S4[Close or void the check]
+  X[Refuse an unauthorized or invalid request and audit]
+  End[Record the branch result and audit]
+  Start --> S1
+  S1 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> S3
+  S3 --> S4
+  S4 --> End
+  NoPath --> End
+  S1 -->|Wrong business or missing permission| X

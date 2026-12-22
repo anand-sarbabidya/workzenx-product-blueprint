@@ -1,0 +1,4 @@
+stateDiagram-v2
+  [*] --> PaymentPosted
+  PaymentPosted --> FolioSettled: normal completion
+  PaymentPosted --> RefundPending: refused or exception

@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> InvoiceDraft
+  InvoiceDraft --> InvoiceIssued: invoice issued
+  InvoiceIssued --> InvoicePartlyPaid: receipt allocated below the balance
+  InvoicePartlyPaid --> InvoicePaid: remaining balance allocated

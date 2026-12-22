@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> RegularOpened
+  RegularOpened --> RegularInProgress: work started
+  RegularInProgress --> RegularCompleted: permitted completion
+  RegularOpened --> RegularRefused: refused or exception
+  RegularCompleted --> [*]

@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> ServiceOpen
+  ServiceOpen --> Seated: permitted transition
+  Seated --> TicketPrepared: permitted transition
+  TicketPrepared --> [*]

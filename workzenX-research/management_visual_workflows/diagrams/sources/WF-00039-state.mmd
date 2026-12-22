@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> NotificationsOpened
+  NotificationsOpened --> NoticeInProgress: work started
+  NoticeInProgress --> NotificationsCompleted: permitted completion
+  NotificationsOpened --> NotificationsRefused: refused or exception
+  NotificationsCompleted --> [*]

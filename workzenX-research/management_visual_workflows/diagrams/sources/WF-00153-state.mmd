@@ -1,0 +1,7 @@
+stateDiagram-v2
+  [*] --> RequestSubmitted
+  RequestSubmitted --> RequestAuthorized: grant permits the scope
+  RequestAuthorized --> ResultsReturned: permitted results returned
+  RequestSubmitted --> RequestRefused: grant does not permit the scope
+  ResultsReturned --> [*]
+  RequestRefused --> [*]

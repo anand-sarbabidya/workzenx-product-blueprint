@@ -1,0 +1,12 @@
+flowchart TD
+  Start[Start after cleaning]
+  S1[Inspect the cleaned room]
+  S2[Record pass or fail]
+  D{Did inspection pass?}
+  S3[Release the room if unrestricted]
+  S4[Create rework]
+  S5[Escalate a maintenance finding when recorded]
+  End[Record the result and audit]
+  Start --> S1 --> S2 --> D
+  D -->|Passed| S3 --> S5 --> End
+  D -->|Failed| S4 --> End

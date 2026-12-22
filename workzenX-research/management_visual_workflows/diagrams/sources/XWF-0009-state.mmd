@@ -1,0 +1,4 @@
+stateDiagram-v2
+  [*] --> RoomAvailable
+  RoomAvailable --> RoomRestricted: normal completion
+  RoomAvailable --> RestrictionOpen: refused or exception

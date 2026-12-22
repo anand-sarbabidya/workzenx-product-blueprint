@@ -1,0 +1,18 @@
+flowchart LR
+  subgraph Admin[Attendance administrator]
+    A1[Activate attendance and import minimum employees]
+    A2[Configure policy]
+  end
+  subgraph Employee[Employee]
+    E1[Record clock]
+  end
+  subgraph Approver[Approver]
+    P1[Approve or reject reviewed time]
+  end
+  subgraph Control[Attendance control]
+    D1{Does the clock pass policy and location checks?}
+    X1[Refuse the clock and audit]
+  end
+  A1 --> A2 --> E1 --> D1
+  D1 -->|Yes| P1
+  D1 -->|No| X1

@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> RequisitionsDraft
+  RequisitionsDraft --> RequisitionsCompleted: required inputs present and operation accepted
+  RequisitionsDraft --> RequisitionsRefused: required inputs missing or unauthorized
+  RequisitionsCompleted --> [*]
+  RequisitionsRefused --> [*]

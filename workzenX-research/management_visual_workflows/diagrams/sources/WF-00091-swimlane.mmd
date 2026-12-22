@@ -1,0 +1,20 @@
+flowchart LR
+  subgraph Lane0[Planner]
+    S0[Collect the required inputs]
+    S1[Generate due work from the active schedule]
+    S2[Completion closes the cycle and sets the next due point]
+  end
+  subgraph Lane4[Decision and outcome]
+    Start[Start in the authorized business]
+    D1{Are these inputs present: An inactive schedule generates no work?}
+    X[Refuse missing inputs, wrong business, or missing authority and audit]
+    Done[Deferral keeps the cycle open]
+    End[Record the branch result and audit]
+  end
+  Start --> S0
+  S0 --> D1
+  D1 -->|No| X
+  D1 -->|Yes| S1
+  S1 --> S2
+  S2 --> Done
+  Done --> End

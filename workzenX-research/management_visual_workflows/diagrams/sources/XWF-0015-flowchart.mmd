@@ -1,0 +1,19 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Buyer posts purchase order PO-10]
+  S2[Storekeeper records goods received]
+  S3[Inventory balance is updated or left unchanged]
+  D{Is inventory active for Harbor?}
+  YesPath[Increase Harbor stock for the received quantity]
+  NoPath[Record the receipt and leave stock unchanged]
+  X[Refuse an unauthorized or invalid request and audit]
+  End[Record the branch result and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> End
+  NoPath --> End
+  S1 -->|Wrong business or missing permission| X

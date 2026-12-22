@@ -1,0 +1,24 @@
+flowchart LR
+  subgraph Lane0[Workflow designer]
+    S1[Save new version]
+    S2[Keep running instance on old version]
+    S3[Request approval]
+    S5[Restrict by role]
+  end
+  subgraph Lane1[approver]
+    S4[Approve, reject, or escalate]
+  end
+  subgraph Lane3[Decision and outcome]
+    Start[Start]
+    D{Did the approver decide before the deadline?}
+    X[Escalate and audit]
+    End[Record result]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> D
+  D -->|Yes| S4
+  S4 --> S5
+  S5 --> End
+  D -->|No| X

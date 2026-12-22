@@ -1,0 +1,16 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Connection and payment reference are required?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Submit the provider request for the owning business]
+  D1 -->|Yes| S1
+  S2[Store success, decline, or failure]
+  S1 --> S2
+  S3[A failure does not mark the business payment captured]
+  S2 --> S3
+  Done[A refund request references the original provider result]
+  End[Record the branch result and audit]
+  S3 --> Done --> End

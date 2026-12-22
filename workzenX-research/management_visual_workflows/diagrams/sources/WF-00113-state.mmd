@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> StockDraft
+  StockDraft --> StockCompleted: required inputs present and operation accepted
+  StockDraft --> StockRefused: required inputs missing or unauthorized
+  StockCompleted --> [*]
+  StockRefused --> [*]

@@ -1,0 +1,14 @@
+flowchart TD
+  Start[Start]
+  S1[Open submitted request]
+  S2[Check balance and policy]
+  D{Is the decision an approval or a decline with a reason?}
+  S3[Approve and update balance]
+  S4[Decline and leave balance unchanged]
+  S5[Notify employee]
+  X[Refuse incomplete decision and audit]
+  End[Record result and audit]
+  Start --> S1 --> S2 --> D
+  D -->|Approve| S3 --> S5 --> End
+  D -->|Decline with reason| S4 --> S5 --> End
+  D -->|Decline without reason| X

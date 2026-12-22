@@ -1,0 +1,17 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Open the submitted procurement document]
+  S2[Confirm the approver is authorized and is not the creator]
+  D{Approve or reject}
+  Approve[Approve: the record proceeds on the approved path.]
+  Reject[Reject: a reason is required and the record returns to the requester.]
+  X[Refuse an invalid or unauthorized decision and audit]
+  End[Record the decision and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Approve| Approve
+  D -->|Reject with reason| Reject
+  D -->|Invalid decision| X
+  Approve --> End
+  Reject --> End

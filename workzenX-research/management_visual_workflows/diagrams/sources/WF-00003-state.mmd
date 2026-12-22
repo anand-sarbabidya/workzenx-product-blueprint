@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> Invited
+  Invited --> Active: invitation accepted
+  Active --> Inactive: deactivated
+  Inactive --> Active: reactivated

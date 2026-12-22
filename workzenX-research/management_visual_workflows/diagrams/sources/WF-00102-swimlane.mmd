@@ -1,0 +1,21 @@
+flowchart LR
+  subgraph Lane0[Approver]
+    S1[Open the submitted procurement document]
+    S2[Confirm the approver is authorized and is not the creator]
+    Approve[Approve: the record proceeds on the approved path.]
+    Reject[Reject: a reason is required and the record returns to the requester.]
+  end
+  subgraph Lane1[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Approve or reject}
+    X[Refuse an invalid or unauthorized decision and audit]
+    End[Record the decision and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Approve| Approve
+  D -->|Reject with reason| Reject
+  D -->|Invalid decision| X
+  Approve --> End
+  Reject --> End

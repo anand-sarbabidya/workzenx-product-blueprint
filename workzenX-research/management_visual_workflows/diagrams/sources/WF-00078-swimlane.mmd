@@ -1,0 +1,20 @@
+flowchart LR
+  subgraph Lane0[Profile clerk]
+    S0[Collect the required inputs]
+    S1[Create the profile in the owning business]
+    S2[Unification keeps one surviving profile and retains the merged identifiers]
+  end
+  subgraph Lane3[Decision and outcome]
+    Start[Start in the authorized business]
+    D1{Are these inputs present: Profile name or organization name is required?}
+    X[Refuse missing inputs, wrong business, or missing authority and audit]
+    Done[Hierarchy links an account to a parent in the same permitted scope]
+    End[Record the branch result and audit]
+  end
+  Start --> S0
+  S0 --> D1
+  D1 -->|No| X
+  D1 -->|Yes| S1
+  S1 --> S2
+  S2 --> Done
+  Done --> End

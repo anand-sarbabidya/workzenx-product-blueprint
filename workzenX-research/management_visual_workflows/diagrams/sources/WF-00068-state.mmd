@@ -1,0 +1,7 @@
+stateDiagram-v2
+  [*] --> InspectionOpen
+  InspectionOpen --> InspectionPassed: passed
+  InspectionOpen --> InspectionFailed: failed
+  InspectionFailed --> ReworkOpen: rework created
+  InspectionPassed --> [*]
+  ReworkOpen --> [*]

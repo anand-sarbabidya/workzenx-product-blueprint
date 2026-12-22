@@ -1,0 +1,14 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Amount must be positive?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Create the payment in one business]
+  D1 -->|Yes| S1
+  S2[A successful provider result marks the payment captured when integration is active]
+  S1 --> S2
+  Done[A void applies only before capture]
+  End[Record the branch result and audit]
+  S2 --> Done --> End

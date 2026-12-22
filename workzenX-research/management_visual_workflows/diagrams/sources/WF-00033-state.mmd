@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> WorkforceOpened
+  WorkforceOpened --> WorkforceInProgress: work started
+  WorkforceInProgress --> WorkforceCompleted: permitted completion
+  WorkforceOpened --> WorkforceRefused: refused or exception
+  WorkforceCompleted --> [*]

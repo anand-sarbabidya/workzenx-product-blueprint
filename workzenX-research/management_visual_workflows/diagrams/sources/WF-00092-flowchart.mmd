@@ -1,0 +1,14 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Asset identifier must be unique in the business?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Register the asset in one business]
+  D1 -->|Yes| S1
+  S2[Location and condition updates stay on that asset]
+  S1 --> S2
+  Done[Retirement blocks new work-order links]
+  End[Record the branch result and audit]
+  S2 --> Done --> End

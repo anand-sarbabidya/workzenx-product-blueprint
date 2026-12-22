@@ -1,0 +1,13 @@
+flowchart LR
+  subgraph HR[HR administrator]
+    H1[Create, assign membership, and onboard]
+    H2[Offboard later and retain history]
+  end
+  subgraph Employee[Employee]
+    E1[Submit the HR request]
+  end
+  subgraph Approver[Approver]
+    A1[Approve or reject when required]
+  end
+  H1 --> E1 --> A1
+  H1 --> H2

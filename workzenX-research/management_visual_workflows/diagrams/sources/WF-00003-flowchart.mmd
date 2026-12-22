@@ -1,0 +1,13 @@
+flowchart TD
+  Start[Start]
+  S1[Issue invitation]
+  S2[Provision account]
+  S3[Sign in]
+  D{Did sign-in succeed and is the account active?}
+  S4[Select authorized business]
+  S5[Open permitted data]
+  X[Refuse access and audit]
+  End[Record result and audit]
+  Start --> S1 --> S2 --> S3 --> D
+  D -->|Yes| S4 --> S5 --> End
+  D -->|No| X

@@ -1,0 +1,21 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Housekeeping finds the lamp fault in room 210]
+  D{Is room 210 occupied?}
+  YesPath[Apply the occupied-room priority configured for Harbor]
+  NoPath[Use the vacant-room priority]
+  S2[Create the work order]
+  S3[Restrict room 210 when the work requires it]
+  S4[Complete the repair and release the room]
+  X[Refuse an unauthorized or invalid request and audit]
+  End[Record the branch result and audit]
+  Start --> S1
+  S1 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> S2
+  NoPath --> S2
+  S2 --> S3
+  S3 --> S4
+  S4 --> End
+  S1 -->|Wrong business or missing permission| X

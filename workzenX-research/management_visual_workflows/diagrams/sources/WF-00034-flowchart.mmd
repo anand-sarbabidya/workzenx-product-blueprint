@@ -1,0 +1,12 @@
+flowchart TD
+  Start[Start]
+  S1[Apply business shift policy]
+  S2[Create shifts]
+  D{Is the schedule still a draft?}
+  S3[Publish]
+  S4[Assign eligible employees]
+  X[Keep draft unpublished and audit]
+  End[Record result and audit]
+  Start --> S1 --> S2 --> D
+  D -->|Yes| S3 --> S4 --> End
+  D -->|No| X

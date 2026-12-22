@@ -1,0 +1,19 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Create the storeroom]
+  Start --> S1
+  S2[Record stock on hand]
+  S1 --> S2
+  S3[Request an issue or transfer]
+  S2 --> S3
+  S4[Check the source quantity]
+  S3 --> S4
+  D{Is the source quantity available?}
+  YesPath[Post the issue or transfer]
+  NoPath[Refuse an issue or transfer that exceeds stock on hand]
+  X[Refuse an invalid or unauthorized request and audit]
+  End[Record the branch result and audit]
+  S4 --> D
+  D -->|Yes| YesPath --> End
+  D -->|No| NoPath --> End
+  S4 -->|Missing authority or wrong business| X

@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> AssetDraft
+  AssetDraft --> AssetCompleted: required inputs present and operation accepted
+  AssetDraft --> AssetRefused: required inputs missing or unauthorized
+  AssetCompleted --> [*]
+  AssetRefused --> [*]

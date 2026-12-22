@@ -1,0 +1,18 @@
+flowchart LR
+  subgraph Lane0[Storekeeper]
+    S0[Collect the required inputs]
+    S1[Create the storeroom in one business]
+  end
+  subgraph Lane1[Decision and outcome]
+    Start[Start in the authorized business]
+    D1{Are these inputs present: Storeroom identifier must be unique in the business?}
+    X[Refuse missing inputs, wrong business, or missing authority and audit]
+    Done[Stock operations use the storeroom but are specified in the stock submodule]
+    End[Record the branch result and audit]
+  end
+  Start --> S0
+  S0 --> D1
+  D1 -->|No| X
+  D1 -->|Yes| S1
+  S1 --> Done
+  Done --> End

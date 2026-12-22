@@ -1,0 +1,15 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Select the supplier and accounting period]
+  S2[Enter the invoice amount and reference]
+  D{Are supplier, amount, and business present and is the period open?}
+  YesPath[Record the unpaid supplier payable]
+  NoPath[Refuse the payable and leave no payment]
+  End[Record the branch result and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> End
+  NoPath --> End

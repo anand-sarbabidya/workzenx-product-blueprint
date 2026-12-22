@@ -1,0 +1,24 @@
+flowchart LR
+  subgraph Lane0[Budget owner]
+    S0[Collect the required inputs]
+    S1[A budget version stays draft until submitted]
+    S2[Approval freezes that version]
+  end
+  subgraph Lane1[Approver]
+    S3[A rolling forecast may be revised without rewriting an approved budget]
+  end
+  subgraph Lane3[Decision and outcome]
+    Start[Start in the authorized business]
+    D1{Are these inputs present: Period and at least one line are required?}
+    X[Refuse missing inputs, wrong business, or missing authority and audit]
+    Done[Variance is calculated only when an actual for the same business and period exists]
+    End[Record the branch result and audit]
+  end
+  Start --> S0
+  S0 --> D1
+  D1 -->|No| X
+  D1 -->|Yes| S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> Done
+  Done --> End

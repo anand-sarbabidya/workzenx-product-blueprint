@@ -1,0 +1,16 @@
+flowchart TD
+  Start[Start in authorized property]
+  S1[Register guest]
+  S2[Record identity status]
+  S3[Assign room]
+  S4[Check in]
+  D{Is the room ready for occupancy?}
+  X[Refuse and audit]
+  End[Record result and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| S3
+  S3 --> S4
+  S4 --> End
+  D -->|No| X

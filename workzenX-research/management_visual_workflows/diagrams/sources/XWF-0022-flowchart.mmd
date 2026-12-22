@@ -1,0 +1,19 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Approver approves expense report ER-10]
+  S2[Finance marks ER-10 ready for reimbursement]
+  S3[Accountant records the accounting reference if accounting is active]
+  D{Is accounting active?}
+  YesPath[Record the Harbor accounting reference]
+  NoPath[Keep ER-10 ready for reimbursement only]
+  X[Refuse an unauthorized or invalid request and audit]
+  End[Record the branch result and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> End
+  NoPath --> End
+  S1 -->|Wrong business or missing permission| X

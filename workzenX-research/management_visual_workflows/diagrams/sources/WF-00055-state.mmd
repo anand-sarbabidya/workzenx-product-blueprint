@@ -1,0 +1,4 @@
+stateDiagram-v2
+  [*] --> ReservationDraft
+  ReservationDraft --> ReservationActive: normal completion
+  ReservationDraft --> ReservationCancelled: refused or exception

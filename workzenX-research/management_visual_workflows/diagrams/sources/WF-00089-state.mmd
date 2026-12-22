@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> GroupDraft
+  GroupDraft --> GroupCompleted: required inputs present and operation accepted
+  GroupDraft --> GroupRefused: required inputs missing or unauthorized
+  GroupCompleted --> [*]
+  GroupRefused --> [*]

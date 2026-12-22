@@ -1,0 +1,12 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Open the outlet service period]
+  D{Is the service period open and is the table available?}
+  S2[Seat the table]
+  S3[Send ordered items as a kitchen ticket]
+  S4[Mark the ticket prepared]
+  X[Refuse seating or ticket send and audit]
+  End[Record the result and audit]
+  Start --> S1 --> D
+  D -->|Yes| S2 --> S3 --> S4 --> End
+  D -->|No| X

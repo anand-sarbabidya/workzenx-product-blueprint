@@ -1,0 +1,14 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Business and definition are required?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Run the report only for businesses the analyst may see]
+  D1 -->|Yes| S1
+  S2[A saved definition does not grant access by itself]
+  S1 --> S2
+  Done[Scheduled delivery sends only to permitted recipients]
+  End[Record the branch result and audit]
+  S2 --> Done --> End

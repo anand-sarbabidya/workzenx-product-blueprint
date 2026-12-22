@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> CustomerDraft
+  CustomerDraft --> CustomerCompleted: required inputs present and operation accepted
+  CustomerDraft --> CustomerRefused: required inputs missing or unauthorized
+  CustomerCompleted --> [*]
+  CustomerRefused --> [*]

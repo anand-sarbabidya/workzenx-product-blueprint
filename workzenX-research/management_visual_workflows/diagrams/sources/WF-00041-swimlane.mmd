@@ -1,0 +1,21 @@
+flowchart LR
+  subgraph Lane0[Administrator]
+    S1[Select business]
+    S2[Validate import rows]
+    S3[Accept row]
+    S4[Export permitted records]
+  end
+  subgraph Lane2[Decision and outcome]
+    Start[Start]
+    D{Does the row belong to the selected business?}
+    X[Reject invalid row and report it]
+    End[Record result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| S3
+  S3 --> S4
+  S4 --> End
+  D -->|No| X
+  X --> S4

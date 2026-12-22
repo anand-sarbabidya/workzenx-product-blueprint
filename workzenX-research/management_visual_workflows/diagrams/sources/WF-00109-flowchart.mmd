@@ -1,0 +1,12 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Category, period, and value are required?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Store the reading for one business and period]
+  D1 -->|Yes| S1
+  Done[A correction creates a new record and keeps the previous value]
+  End[Record the branch result and audit]
+  S1 --> Done --> End

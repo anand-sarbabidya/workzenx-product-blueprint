@@ -1,0 +1,4 @@
+stateDiagram-v2
+  [*] --> TypeAllocated
+  TypeAllocated --> RoomAssigned: normal completion
+  TypeAllocated --> AssignmentRefused: refused or exception

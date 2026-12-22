@@ -1,0 +1,15 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Create the event inquiry]
+  Start --> S1
+  S2[Check function space for the requested time]
+  S1 --> S2
+  D{Is the function space free for the requested time?}
+  YesPath[Hold the space and confirm the event when authorized]
+  NoPath[Refuse the conflicting hold]
+  X[Refuse an invalid or unauthorized request and audit]
+  End[Record the branch result and audit]
+  S2 --> D
+  D -->|Yes| YesPath --> End
+  D -->|No| NoPath --> End
+  S2 -->|Missing authority or wrong business| X

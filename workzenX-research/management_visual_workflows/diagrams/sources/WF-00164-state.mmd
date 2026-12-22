@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> StoreroomCreated
+  StoreroomCreated --> StockRecorded: permitted transition
+  StockRecorded --> Transferred: permitted transition
+  Transferred --> [*]

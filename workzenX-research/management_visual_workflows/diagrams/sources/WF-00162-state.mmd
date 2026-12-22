@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> Open
+  Open --> ItemsAdded: permitted transition
+  ItemsAdded --> Paid: permitted transition
+  Paid --> [*]

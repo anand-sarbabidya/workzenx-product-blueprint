@@ -1,0 +1,16 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Member and type are required?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Enroll the member for a term]
+  D1 -->|Yes| S1
+  S2[Renewal extends the term]
+  S1 --> S2
+  S3[Suspension blocks access]
+  S2 --> S3
+  Done[Access check allows entry only for an active membership]
+  End[Record the branch result and audit]
+  S3 --> Done --> End

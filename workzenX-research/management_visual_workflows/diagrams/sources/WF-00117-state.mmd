@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> WidgetPublished
+  WidgetPublished --> RequestSubmitted: guest submits valid dates
+  RequestSubmitted --> RequestHandedOff: reservation management active
+  RequestSubmitted --> RequestPending: reservation management inactive

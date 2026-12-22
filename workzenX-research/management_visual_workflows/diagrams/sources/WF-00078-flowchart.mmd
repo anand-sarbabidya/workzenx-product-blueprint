@@ -1,0 +1,14 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Profile name or organization name is required?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Create the profile in the owning business]
+  D1 -->|Yes| S1
+  S2[Unification keeps one surviving profile and retains the merged identifiers]
+  S1 --> S2
+  Done[Hierarchy links an account to a parent in the same permitted scope]
+  End[Record the branch result and audit]
+  S2 --> Done --> End

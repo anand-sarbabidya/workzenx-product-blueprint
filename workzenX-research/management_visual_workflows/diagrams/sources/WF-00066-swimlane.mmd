@@ -1,0 +1,14 @@
+flowchart LR
+  subgraph Supervisor[Housekeeping supervisor]
+    A1[Generate and assign the cleaning task]
+  end
+  subgraph Attendant[Attendant]
+    A2[Clean the room]
+  end
+  subgraph Inspector[Inspector]
+    A3[Inspect the cleaned room]
+  end
+  subgraph Control[Room release]
+    A4[Release only after inspection passes]
+  end
+  A1 --> A2 --> A3 --> A4

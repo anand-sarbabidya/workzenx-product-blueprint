@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> MessageDraft
+  MessageDraft --> MessageSent: send requested
+  MessageSent --> MessageDelivered: delivery succeeded
+  MessageSent --> MessageFailed: delivery failed

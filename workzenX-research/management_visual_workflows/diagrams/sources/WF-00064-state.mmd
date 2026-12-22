@@ -1,0 +1,4 @@
+stateDiagram-v2
+  [*] --> ChargePosted
+  ChargePosted --> ChargeAdjusted: normal completion
+  ChargePosted --> AdjustmentRefused: refused or exception

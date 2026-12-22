@@ -1,0 +1,17 @@
+flowchart LR
+  subgraph TenantAdmin[Tenant administrator]
+    T1[Create the hotel and restaurant businesses]
+    T2[Record tenant entitlement]
+  end
+  subgraph BusinessAdmin[Business administrator]
+    B1[Configure the selected business]
+    B2[Activate modules for that business only]
+  end
+  subgraph BusinessUser[Business user]
+    U1[Select business context]
+    U2[Perform the authorized action]
+  end
+  subgraph Control[Authorization]
+    C1[Check role in the selected business]
+  end
+  T1 --> B1 --> T2 --> B2 --> U1 --> C1 --> U2

@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> ContentDraft
+  ContentDraft --> ContentCompleted: required inputs present and operation accepted
+  ContentDraft --> ContentRefused: required inputs missing or unauthorized
+  ContentCompleted --> [*]
+  ContentRefused --> [*]

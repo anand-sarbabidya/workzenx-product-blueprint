@@ -1,0 +1,18 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Outlet, table, and at least one item are required?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Open the service period for one outlet]
+  D1 -->|Yes| S1
+  S2[Seat the table]
+  S1 --> S2
+  S3[Send ordered items as a kitchen ticket]
+  S2 --> S3
+  S4[Mark the ticket prepared when kitchen work is done]
+  S3 --> S4
+  Done[Settlement remains in point of sale when that module is active]
+  End[Record the branch result and audit]
+  S4 --> Done --> End

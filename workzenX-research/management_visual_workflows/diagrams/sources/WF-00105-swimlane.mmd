@@ -1,0 +1,22 @@
+flowchart LR
+  subgraph Lane0[Valet]
+    S0[Collect the required inputs]
+    S1[Create a ticket on entry]
+  end
+  subgraph Lane1[Cashier]
+    S2[Payment marks the ticket paid when required]
+  end
+  subgraph Lane2[Decision and outcome]
+    Start[Start in the authorized business]
+    D1{Are these inputs present: Location and ticket reference are required?}
+    X[Refuse missing inputs, wrong business, or missing authority and audit]
+    Done[Exit closes a paid or free ticket according to configuration]
+    End[Record the branch result and audit]
+  end
+  Start --> S0
+  S0 --> D1
+  D1 -->|No| X
+  D1 -->|Yes| S1
+  S1 --> S2
+  S2 --> Done
+  Done --> End

@@ -1,0 +1,14 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Both references are required for a match?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Match the references inside the authorized business]
+  D1 -->|Yes| S1
+  S2[Exchange only configured fields]
+  S1 --> S2
+  Done[A failed match is stored and does not create a hospitality stay]
+  End[Record the branch result and audit]
+  S2 --> Done --> End

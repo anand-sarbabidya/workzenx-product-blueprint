@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> Draft
+  Draft --> Issued: permitted transition
+  Issued --> PartiallyPaid: permitted transition
+  PartiallyPaid --> [*]

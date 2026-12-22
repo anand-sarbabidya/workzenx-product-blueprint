@@ -1,0 +1,14 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Supplier, lines, and quantities are required?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Create the document in one business]
+  D1 -->|Yes| S1
+  S2[Posting freezes the order]
+  S1 --> S2
+  Done[Receipt increases received quantity and does not exceed ordered quantity]
+  End[Record the branch result and audit]
+  S2 --> Done --> End

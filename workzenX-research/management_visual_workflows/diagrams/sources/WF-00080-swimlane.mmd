@@ -1,0 +1,26 @@
+flowchart LR
+  subgraph Lane0[Loyalty clerk]
+    S0[Collect the required inputs]
+    S2[Earning increases the balance]
+    S3[A claim requests an award]
+    S4[Redemption decreases the balance only after the claim is accepted]
+  end
+  subgraph Lane1[Program manager]
+    S1[Enroll the member in one program]
+  end
+  subgraph Lane2[Decision and outcome]
+    Start[Start in the authorized business]
+    D1{Are these inputs present: Member and program are required?}
+    X[Refuse missing inputs, wrong business, or missing authority and audit]
+    Done[Tier change follows configured thresholds]
+    End[Record the branch result and audit]
+  end
+  Start --> S0
+  S0 --> D1
+  D1 -->|No| X
+  D1 -->|Yes| S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> S4
+  S4 --> Done
+  Done --> End

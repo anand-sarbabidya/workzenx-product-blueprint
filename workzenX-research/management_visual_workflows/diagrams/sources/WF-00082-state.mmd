@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> ReviewsDraft
+  ReviewsDraft --> ReviewsCompleted: required inputs present and operation accepted
+  ReviewsDraft --> ReviewsRefused: required inputs missing or unauthorized
+  ReviewsCompleted --> [*]
+  ReviewsRefused --> [*]

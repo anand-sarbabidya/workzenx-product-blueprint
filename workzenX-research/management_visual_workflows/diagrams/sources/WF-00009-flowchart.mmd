@@ -1,0 +1,21 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Create the employee record]
+  S2[Assign business membership]
+  S3[Onboard the employee]
+  S4[Submit an HR request when required]
+  D{Does the request type require approval?}
+  S5[Record the result without approval]
+  D2{Approve or reject?}
+  S6[Approve the request]
+  S7[Reject with a reason and return the request]
+  S8[Offboard later and retain history]
+  X[Refuse and audit]
+  End[Record the result and audit]
+  Start --> S1 --> S2 --> S3 --> S4 --> D
+  D -->|No| S5 --> End
+  D -->|Yes| D2
+  D2 -->|Approve| S6 --> End
+  D2 -->|Reject| S7 --> End
+  S3 -->|Missing membership| X
+  S3 -->|Later offboarding requested| S8 --> End

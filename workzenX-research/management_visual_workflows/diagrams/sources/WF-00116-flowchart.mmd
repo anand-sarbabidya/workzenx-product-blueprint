@@ -1,0 +1,19 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Map the channel product]
+  Start --> S1
+  S2[Prepare rates, availability, and restrictions]
+  S1 --> S2
+  S3[Confirm the channel connection is active]
+  S2 --> S3
+  S4[Send the publication]
+  S3 --> S4
+  D{Did the channel publication succeed?}
+  YesPath[Keep the successful published values]
+  NoPath[Record the failure and keep the last successful values]
+  X[Refuse an invalid or unauthorized request and audit]
+  End[Record the branch result and audit]
+  S4 --> D
+  D -->|Yes| YesPath --> End
+  D -->|No| NoPath --> End
+  S4 -->|Missing authority or wrong business| X

@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> BalanceRecorded
+  BalanceRecorded --> Issued: permitted transition
+  Issued --> Counted: permitted transition
+  Counted --> [*]

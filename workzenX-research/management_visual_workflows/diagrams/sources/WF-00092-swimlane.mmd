@@ -1,0 +1,20 @@
+flowchart LR
+  subgraph Lane0[Asset clerk]
+    S0[Collect the required inputs]
+    S1[Register the asset in one business]
+    S2[Location and condition updates stay on that asset]
+  end
+  subgraph Lane4[Decision and outcome]
+    Start[Start in the authorized business]
+    D1{Are these inputs present: Asset identifier must be unique in the business?}
+    X[Refuse missing inputs, wrong business, or missing authority and audit]
+    Done[Retirement blocks new work-order links]
+    End[Record the branch result and audit]
+  end
+  Start --> S0
+  S0 --> D1
+  D1 -->|No| X
+  D1 -->|Yes| S1
+  S1 --> S2
+  S2 --> Done
+  Done --> End

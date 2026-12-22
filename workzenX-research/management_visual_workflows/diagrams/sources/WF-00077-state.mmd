@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> MarketDraft
+  MarketDraft --> MarketCompleted: required inputs present and operation accepted
+  MarketDraft --> MarketRefused: required inputs missing or unauthorized
+  MarketCompleted --> [*]
+  MarketRefused --> [*]

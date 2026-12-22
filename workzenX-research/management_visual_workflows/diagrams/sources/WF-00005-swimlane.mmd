@@ -1,0 +1,23 @@
+flowchart LR
+  subgraph Lane0[Tenant administrator]
+    S1[Configure role]
+    S3[Evaluate tenant and business permission]
+    S4[Allow the action]
+    S5[Refuse the action]
+  end
+  subgraph Lane1[business administrator]
+    S2[Assign role to one business]
+  end
+  subgraph Lane3[Decision and outcome]
+    Start[Start]
+    D{Do tenant scope and business scope both allow the action?}
+    End[Audit decision]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> D
+  D -->|Yes| S4
+  S4 --> End
+  D -->|No| S5
+  S5 --> End

@@ -1,0 +1,14 @@
+flowchart LR
+  Tenant[One tenant]
+  Hotel[Hotel business]
+  Software[Software business]
+  H1[Hotel housekeeping task workflow]
+  H2[Hotel guest-request task workflow]
+  S1[Software defect workflow]
+  S2[Software delivery workflow]
+  Tenant --> Hotel
+  Tenant --> Software
+  Hotel --> H1
+  Hotel --> H2
+  Software --> S1
+  Software --> S2

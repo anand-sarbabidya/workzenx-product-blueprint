@@ -1,0 +1,18 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Select add or archive]
+  S2[Enter the item and any required price]
+  D{Is the requested menu change complete and authorized?}
+  AddPath[Store the item as active for sale]
+  ArchivePath[Archive the item and keep sale history]
+  NoPath[Refuse the incomplete or unauthorized change]
+  End[Record the branch result and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Add| AddPath
+  D -->|Archive| ArchivePath
+  D -->|Neither| NoPath
+  AddPath --> End
+  ArchivePath --> End
+  NoPath --> End

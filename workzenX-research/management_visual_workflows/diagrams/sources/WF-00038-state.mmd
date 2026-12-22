@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> OffOpened
+  OffOpened --> OffInProgress: work started
+  OffInProgress --> OffCompleted: permitted completion
+  OffOpened --> OffRefused: refused or exception
+  OffCompleted --> [*]

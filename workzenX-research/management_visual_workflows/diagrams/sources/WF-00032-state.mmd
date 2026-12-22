@@ -1,0 +1,7 @@
+stateDiagram-v2
+  [*] --> LeaveSubmitted
+  LeaveSubmitted --> LeaveApproved: approved
+  LeaveSubmitted --> LeaveDeclined: declined with reason
+  LeaveSubmitted --> LeaveRefused: refused or exception
+  LeaveApproved --> [*]
+  LeaveDeclined --> [*]

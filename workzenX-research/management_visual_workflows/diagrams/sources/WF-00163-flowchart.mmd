@@ -1,0 +1,19 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Issue INV-10]
+  S2[Prepare the related journal]
+  S3[Check whether the accounting period is open]
+  D{Is accounting period P-12 open?}
+  YesPath[Post the journal]
+  NoPath[Refuse the post and keep the period closed]
+  X[Refuse an unauthorized or invalid request and audit]
+  End[Record the branch result and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> End
+  NoPath --> End
+  S1 -->|Wrong business or missing permission| X

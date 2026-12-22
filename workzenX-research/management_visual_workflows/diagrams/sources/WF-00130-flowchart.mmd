@@ -1,0 +1,15 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Select the course and tee time]
+  Start --> S1
+  S2[Check that the tee time is open and the player count is allowed]
+  S1 --> S2
+  D{Is the tee time open for that course?}
+  YesPath[Confirm the booking and check the players in on arrival]
+  NoPath[Refuse a closed time or excess players]
+  X[Refuse an invalid or unauthorized request and audit]
+  End[Record the branch result and audit]
+  S2 --> D
+  D -->|Yes| YesPath --> End
+  D -->|No| NoPath --> End
+  S2 -->|Missing authority or wrong business| X

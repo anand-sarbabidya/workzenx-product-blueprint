@@ -1,0 +1,17 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Create the payment request]
+  Start --> S1
+  S2[Send the provider request when integration is active]
+  S1 --> S2
+  S3[Receive the provider result]
+  S2 --> S3
+  D{Did the provider capture the payment?}
+  YesPath[Mark the payment captured]
+  NoPath[Record decline or failure without marking the payment captured]
+  X[Refuse an invalid or unauthorized request and audit]
+  End[Record the branch result and audit]
+  S3 --> D
+  D -->|Yes| YesPath --> End
+  D -->|No| NoPath --> End
+  S3 -->|Missing authority or wrong business| X

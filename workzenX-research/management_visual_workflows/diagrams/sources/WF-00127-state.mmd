@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> CheckOpen
+  CheckOpen --> CheckPaid: valid payment recorded
+  CheckOpen --> CheckOpen: payment not requested
+  CheckPaid --> CheckVoided: manager voids the paid check

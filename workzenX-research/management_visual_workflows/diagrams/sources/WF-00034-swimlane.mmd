@@ -1,0 +1,22 @@
+flowchart LR
+  subgraph Lane0[Scheduler]
+    S1[Apply business shift policy]
+    S2[Create shifts]
+    S3[Publish]
+  end
+  subgraph Lane1[employee]
+    S4[Assign eligible employees]
+  end
+  subgraph Lane2[Decision and outcome]
+    Start[Start]
+    D{Is the schedule still a draft?}
+    X[Keep draft unpublished and audit]
+    End[Record result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| S3
+  S3 --> S4
+  S4 --> End
+  D -->|No| X

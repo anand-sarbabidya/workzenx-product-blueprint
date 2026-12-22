@@ -1,0 +1,20 @@
+flowchart TD
+  Start[Start in the authorized property]
+  S1[Check the guest out]
+  S2[Mark the room vacant dirty]
+  S3[Clean the room]
+  S4[Inspect the cleaned room]
+  D1{Did inspection pass?}
+  S5[Open rework and clean again]
+  S6[Reinspect the room]
+  D2{Is a maintenance restriction still active?}
+  S7[Release the room]
+  Hold[Keep the room restricted]
+  X[Refuse and audit]
+  End[Record the result and audit]
+  Start --> S1 --> S2 --> S3 --> S4 --> D1
+  D1 -->|Passed| D2
+  D1 -->|Failed| S5 --> S6 --> D1
+  D2 -->|No| S7 --> End
+  D2 -->|Yes| Hold --> End
+  S1 -->|Stay not ready or wrong property| X

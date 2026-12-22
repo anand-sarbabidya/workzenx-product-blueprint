@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> PayrollOpened
+  PayrollOpened --> PayrollInProgress: work started
+  PayrollInProgress --> PayrollCompleted: permitted completion
+  PayrollOpened --> PayrollRefused: refused or exception
+  PayrollCompleted --> [*]

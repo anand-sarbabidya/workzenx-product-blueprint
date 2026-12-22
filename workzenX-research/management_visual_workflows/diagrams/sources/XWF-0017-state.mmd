@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> FindingOpen
+  FindingOpen --> WorkOrderCreated: permitted transition
+  WorkOrderCreated --> TaskStillOpen: permitted transition
+  TaskStillOpen --> [*]

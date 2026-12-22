@@ -1,0 +1,16 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Service, time, and guest are required?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Schedule the appointment if the therapist is free]
+  D1 -->|Yes| S1
+  S2[Assignment can occur at booking or later]
+  S1 --> S2
+  S3[Completion records the service as delivered]
+  S2 --> S3
+  Done[Cancellation frees the time]
+  End[Record the branch result and audit]
+  S3 --> Done --> End

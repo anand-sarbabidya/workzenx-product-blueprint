@@ -12,7 +12,7 @@ Status: Phase 4 draft dependencies. Commercial modularity is not an implementati
 | DEP-0006 | MOD-023 | MOD-048 | required | yes | Block the operation and record the missing dependency. |
 | DEP-0007 | MOD-023 | MOD-049 | required | yes | Block the operation and record the missing dependency. |
 | DEP-0008 | MOD-023 | MOD-050 | required | yes | Block the operation and record the missing dependency. |
-| DEP-0009 | MOD-023 | MOD-025 | optional | no | Block the operation and record the missing dependency. |
+| DEP-0009 | MOD-023 | MOD-025 | optional | no | Use the default Task Management path with business task types, statuses, assignment, and the task-type approval flag. |
 | DEP-0010 | MOD-025 | MOD-051 | required | yes | Block the operation and record the missing dependency. |
 | DEP-0011 | MOD-029 | MOD-050 | required | yes | Block the operation and record the missing dependency. |
 | DEP-0012 | MOD-049 | MOD-050 | required | yes | Block the operation and record the missing dependency. |

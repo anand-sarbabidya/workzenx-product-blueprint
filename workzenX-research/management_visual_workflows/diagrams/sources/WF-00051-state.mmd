@@ -1,0 +1,7 @@
+stateDiagram-v2
+  [*] --> RoomDefined
+  RoomDefined --> RoomDirty: marked dirty
+  RoomDirty --> InspectionPending: inspection required
+  InspectionPending --> RoomClean: inspection passed
+  InspectionPending --> ReworkRequired: inspection failed
+  RoomClean --> [*]

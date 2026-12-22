@@ -1,0 +1,19 @@
+flowchart LR
+  subgraph Lane0[Server]
+    S1[Capture the room reference and items]
+    YesPath[Open the room-service order]
+    S3[Mark the order delivered when service is complete]
+  end
+  subgraph Lane1[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Are the room reference and items present for this business?}
+    NoPath[Refuse the order and audit it]
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> S3
+  S3 --> End
+  NoPath --> End

@@ -1,0 +1,14 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Source and comment or rating are required?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Store the feedback for one business]
+  D1 -->|Yes| S1
+  S2[A response is recorded against that item]
+  S1 --> S2
+  Done[Escalation creates a follow-up and does not close the feedback by itself]
+  End[Record the branch result and audit]
+  S2 --> Done --> End

@@ -1,0 +1,24 @@
+flowchart LR
+  subgraph Lane0[Guest]
+    S0[Collect the required inputs]
+    S1[Search the business availability held for direct booking]
+    S2[Create a request when the guest submits]
+  end
+  subgraph Lane2[Reservation staff]
+    S3[Hand the request to reservation management when that module is active]
+  end
+  subgraph Lane3[Decision and outcome]
+    Start[Start in the authorized business]
+    D1{Are these inputs present: Dates, product, and guest contact are required?}
+    X[Refuse missing inputs, wrong business, or missing authority and audit]
+    Done[Otherwise keep the request pending in direct booking]
+    End[Record the branch result and audit]
+  end
+  Start --> S0
+  S0 --> D1
+  D1 -->|No| X
+  D1 -->|Yes| S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> Done
+  Done --> End

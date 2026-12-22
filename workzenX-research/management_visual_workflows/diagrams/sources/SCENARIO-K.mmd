@@ -1,0 +1,10 @@
+flowchart TD
+  S1[Plan the project]
+  S2[Create and assign tasks]
+  S3[Execute the work]
+  D{Does the review accept the work?}
+  S4[Record delivery]
+  R[Return the work for rework]
+  S1 --> S2 --> S3 --> D
+  D -->|Yes| S4
+  D -->|No| R --> S3

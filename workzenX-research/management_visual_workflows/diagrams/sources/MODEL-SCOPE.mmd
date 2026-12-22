@@ -1,0 +1,14 @@
+flowchart TD
+  Ent[Tenant entitlement]
+  Act[Business module activation]
+  Role[Business-specific roles and permissions]
+  Conf[Business configuration, task types, and approval policy]
+  Shared[Shared platform services]
+  Iso[Business data isolation]
+  Cross[Authorized cross-business activity]
+  Report[Consolidated reporting only with a grant]
+  Ent --> Act --> Role --> Conf
+  Shared --> Act
+  Conf --> Iso
+  Role --> Cross
+  Iso --> Report

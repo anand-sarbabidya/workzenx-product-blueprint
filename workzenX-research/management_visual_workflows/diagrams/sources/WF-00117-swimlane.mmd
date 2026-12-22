@@ -1,0 +1,25 @@
+flowchart LR
+  subgraph Lane0[Guest]
+    S2[Guest searches direct-booking availability]
+    S3[Guest submits a booking request with valid dates]
+  end
+  subgraph Lane1[Distribution manager]
+    S1[Publish the booking widget for the business]
+  end
+  subgraph Lane3[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Is reservation management active for this business?}
+    YesPath[Hand the request to reservation management]
+    NoPath[Keep the request pending in direct booking]
+    X[Refuse an invalid or unauthorized request and audit]
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> D
+  D -->|Yes| YesPath
+  YesPath --> End
+  D -->|No| NoPath
+  NoPath --> End
+  S3 -->|Missing authority or wrong business| X

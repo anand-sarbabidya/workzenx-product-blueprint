@@ -1,0 +1,25 @@
+flowchart LR
+  subgraph Lane0[Server]
+    S1[Open dinner service]
+    S2[Seat table T-4]
+    YesPath[Accept the kitchen ticket]
+  end
+  subgraph Lane1[Kitchen staff]
+    S4[Mark KT-10 prepared]
+  end
+  subgraph Lane2[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Is the service period open?}
+    NoPath[Refuse the ticket]
+    X[Refuse an unauthorized or invalid request and audit]
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> S4
+  S4 --> End
+  NoPath --> End
+  S1 -->|Wrong business or missing permission| X

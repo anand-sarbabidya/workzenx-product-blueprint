@@ -1,0 +1,12 @@
+flowchart TD
+  Start[Start]
+  S1[Select employees]
+  S2[Enter off-cycle inputs]
+  S3[Review separate run]
+  D{Would this change rewrite a completed regular run?}
+  S4[Complete separate run]
+  X[Refuse rewrite and audit]
+  End[Record result and audit]
+  Start --> S1 --> S2 --> S3 --> D
+  D -->|No| S4 --> End
+  D -->|Yes| X

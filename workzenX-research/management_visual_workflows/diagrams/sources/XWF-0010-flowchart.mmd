@@ -1,0 +1,16 @@
+flowchart TD
+  Start[Start in authorized property]
+  S1[Record guest request]
+  S2[Assign department]
+  S3[Complete work]
+  D{Was the request completed?}
+  S4[Record feedback]
+  X[Keep the request open and audit]
+  End[Record result and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> D
+  D -->|Yes| S4
+  S4 --> End
+  D -->|No| X

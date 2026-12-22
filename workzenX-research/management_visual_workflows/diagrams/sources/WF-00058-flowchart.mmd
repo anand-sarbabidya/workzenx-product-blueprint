@@ -1,0 +1,16 @@
+flowchart TD
+  Start[Start in authorized property]
+  S1[Register arrival]
+  S2[Check in]
+  S3[Check out]
+  S4[Close business date]
+  D{Are night-audit checks complete?}
+  X[Refuse and audit]
+  End[Record result and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| S3
+  S3 --> S4
+  S4 --> End
+  D -->|No| X

@@ -1,0 +1,11 @@
+flowchart TD
+  T[Create or copy a template]
+  C[Customize stages for the business]
+  P[Publish a version]
+  I[Start an instance]
+  R[Reject, escalate, or rework the instance]
+  N[Publish a later version]
+  D[Deactivate the definition for new instances]
+  T --> C --> P --> I --> R
+  P --> N
+  N --> D

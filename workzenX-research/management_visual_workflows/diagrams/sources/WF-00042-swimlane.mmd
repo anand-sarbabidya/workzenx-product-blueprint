@@ -1,0 +1,21 @@
+flowchart LR
+  subgraph Lane0[Business manager]
+    S1[Select report]
+    S2[Check business scope]
+    S3[Return business rows]
+    S4[Return consolidated rows]
+  end
+  subgraph Lane2[Decision and outcome]
+    Start[Start]
+    D{Does the requester hold the consolidated reporting grant?}
+    X[Refuse consolidated report and audit]
+    End[Record result]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> D
+  D -->|Business report only| End
+  D -->|Yes| S4
+  S4 --> End
+  D -->|No| X

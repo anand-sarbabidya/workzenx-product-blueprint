@@ -1,0 +1,20 @@
+flowchart LR
+  subgraph Lane0[Cashier]
+    S0[Collect the required inputs]
+    S1[Create the payment in one business]
+    S2[A successful provider result marks the payment captured when integration is active]
+  end
+  subgraph Lane3[Decision and outcome]
+    Start[Start in the authorized business]
+    D1{Are these inputs present: Amount must be positive?}
+    X[Refuse missing inputs, wrong business, or missing authority and audit]
+    Done[A void applies only before capture]
+    End[Record the branch result and audit]
+  end
+  Start --> S0
+  S0 --> D1
+  D1 -->|No| X
+  D1 -->|Yes| S1
+  S1 --> S2
+  S2 --> Done
+  Done --> End

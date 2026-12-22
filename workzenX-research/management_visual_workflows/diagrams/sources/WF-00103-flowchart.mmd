@@ -1,0 +1,12 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Storeroom identifier must be unique in the business?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Create the storeroom in one business]
+  D1 -->|Yes| S1
+  Done[Stock operations use the storeroom but are specified in the stock submodule]
+  End[Record the branch result and audit]
+  S1 --> Done --> End

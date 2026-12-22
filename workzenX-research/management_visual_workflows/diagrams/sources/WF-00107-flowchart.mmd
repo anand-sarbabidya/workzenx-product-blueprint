@@ -1,0 +1,14 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Business and device or guest reference are required?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Present the configured media for the business]
+  D1 -->|Yes| S1
+  S2[Grant Wi-Fi for the configured period]
+  S1 --> S2
+  Done[End the grant when the period or stay reference ends]
+  End[Record the branch result and audit]
+  S2 --> Done --> End

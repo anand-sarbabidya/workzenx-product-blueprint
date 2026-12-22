@@ -1,0 +1,24 @@
+flowchart LR
+  subgraph Lane0[Tenant administrator]
+    S1[Record entitlement]
+    S3[Classify master data]
+    S4[Deactivate module]
+    S5[Refuse later operations]
+  end
+  subgraph Lane1[business administrator]
+    S2[Activate module for one business]
+  end
+  subgraph Lane2[Decision and outcome]
+    Start[Start]
+    D{Is the module entitled before activation?}
+    X[Refuse activation and audit]
+    End[Record result and audit]
+  end
+  Start --> S1
+  S1 --> D
+  D -->|Yes| S2
+  S2 --> S3
+  S3 --> S4
+  S4 --> S5
+  S5 --> End
+  D -->|No| X

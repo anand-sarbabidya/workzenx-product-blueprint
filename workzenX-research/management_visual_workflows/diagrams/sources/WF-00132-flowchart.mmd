@@ -1,0 +1,19 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Create the work order]
+  Start --> S1
+  S2[Prioritize and assign an eligible technician]
+  S1 --> S2
+  S3[Start the work order]
+  S2 --> S3
+  S4[Record labor and parts]
+  S3 --> S4
+  D{Was the work order started before completion is requested?}
+  YesPath[Complete the work order and clear a room restriction only when authorized]
+  NoPath[Refuse completion and keep the work order open]
+  X[Refuse an invalid or unauthorized request and audit]
+  End[Record the branch result and audit]
+  S4 --> D
+  D -->|Yes| YesPath --> End
+  D -->|No| NoPath --> End
+  S4 -->|Missing authority or wrong business| X

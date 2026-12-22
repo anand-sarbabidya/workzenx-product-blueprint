@@ -1,0 +1,16 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Period and at least one line are required?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[A budget version stays draft until submitted]
+  D1 -->|Yes| S1
+  S2[Approval freezes that version]
+  S1 --> S2
+  S3[A rolling forecast may be revised without rewriting an approved budget]
+  S2 --> S3
+  Done[Variance is calculated only when an actual for the same business and period exists]
+  End[Record the branch result and audit]
+  S3 --> Done --> End

@@ -1,0 +1,12 @@
+flowchart TD
+  Start[Requester asks for a report]
+  D{Is this a consolidated request?}
+  B[Return only the permitted business results]
+  G{Does the requester hold the consolidated grant?}
+  C[Return the authorized consolidated results]
+  X[Refuse the unauthorized consolidated request]
+  Start --> D
+  D -->|No| B
+  D -->|Yes| G
+  G -->|Yes| C
+  G -->|No| X

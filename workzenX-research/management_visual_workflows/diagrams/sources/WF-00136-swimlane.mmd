@@ -1,0 +1,27 @@
+flowchart LR
+  subgraph Lane0[Claimant]
+    S1[Create the expense report]
+    S2[Add expense lines and required receipt references]
+    S3[Submit the report]
+  end
+  subgraph Lane1[Approver]
+    S4[Approver opens the submitted report]
+  end
+  subgraph Lane3[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Does the approver approve or reject the submitted report?}
+    YesPath[Approve the report and allow reimbursement readiness]
+    NoPath[Reject the report with a reason and return it to the claimant]
+    X[Refuse an invalid or unauthorized request and audit]
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> S4
+  S4 --> D
+  D -->|Yes| YesPath
+  YesPath --> End
+  D -->|No| NoPath
+  NoPath --> End
+  S4 -->|Missing authority or wrong business| X

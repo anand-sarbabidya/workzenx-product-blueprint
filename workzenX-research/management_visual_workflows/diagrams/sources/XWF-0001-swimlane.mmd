@@ -1,0 +1,26 @@
+flowchart LR
+  subgraph Lane0[Administrator]
+    S2[Provision account]
+  end
+  subgraph Lane1[invited employee]
+    S1[Invite employee]
+    S3[Create minimum employee record]
+    S5[Record first clock]
+  end
+  subgraph Lane2[attendance service]
+    S4[Activate attendance]
+  end
+  subgraph Lane3[Decision and outcome]
+    Start[Start]
+    D{Is attendance active and the employee record present?}
+    X[Refuse and audit]
+    End[Record result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> S4
+  S4 --> D
+  D -->|Yes| S5
+  S5 --> End
+  D -->|No| X

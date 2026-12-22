@@ -1,0 +1,20 @@
+flowchart LR
+  subgraph Lane0[Payroll administrator]
+    S1[Select authorized locations]
+    S2[Import or load time]
+    S3[Calculate from configured inputs]
+    S4[Complete regular run]
+  end
+  subgraph Lane2[Decision and outcome]
+    Start[Start]
+    D{Is each location inside the authorized payroll scope?}
+    X[Exclude unauthorized location and audit]
+    End[Record result and audit]
+  end
+  Start --> S1
+  S1 --> D
+  D -->|Yes| S2
+  S2 --> S3
+  S3 --> S4
+  S4 --> End
+  D -->|No| X

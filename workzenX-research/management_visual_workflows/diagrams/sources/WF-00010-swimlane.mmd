@@ -1,0 +1,22 @@
+flowchart LR
+  subgraph Lane0[HR administrator]
+    S1[Capture identity]
+    S2[Assign businesses]
+    S3[Configure workforce settings]
+    S4[Onboard]
+    S5[Offboard]
+  end
+  subgraph Lane1[Decision and outcome]
+    Start[Start]
+    D{Are required employee fields present?}
+    X[Refuse incomplete record and audit]
+    End[Record result and audit]
+  end
+  Start --> S1
+  S1 --> D
+  D -->|Yes| S2
+  S2 --> S3
+  S3 --> S4
+  S4 --> S5
+  S5 --> End
+  D -->|No| X

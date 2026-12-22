@@ -1,0 +1,13 @@
+flowchart LR
+  subgraph Inspector[Inspector]
+    A1[Inspect and record the result]
+  end
+  subgraph Attendant[Attendant]
+    A2[Receive rework when inspection fails]
+  end
+  subgraph Maintenance[Maintenance supervisor]
+    A3[Receive an escalated finding]
+  end
+  A1 -->|passed| Done[Release if unrestricted]
+  A1 -->|failed| A2
+  A1 -->|finding| A3

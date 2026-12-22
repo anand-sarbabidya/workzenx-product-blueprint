@@ -1,0 +1,13 @@
+flowchart TD
+  Start[Start]
+  S1[Record entitlement]
+  D{Is the module entitled before activation?}
+  S2[Activate module for one business]
+  S3[Classify master data]
+  S4[Deactivate module]
+  S5[Refuse later operations]
+  X[Refuse activation and audit]
+  End[Record result and audit]
+  Start --> S1 --> D
+  D -->|Yes| S2 --> S3 --> S4 --> S5 --> End
+  D -->|No| X

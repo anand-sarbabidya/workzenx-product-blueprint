@@ -1,0 +1,20 @@
+flowchart LR
+  subgraph Lane0[System]
+    S1[Capture change]
+    S2[Store before and after state]
+    S3[Authorize reviewer]
+    S4[Show permitted history]
+  end
+  subgraph Lane2[Decision and outcome]
+    Start[Start]
+    D{Is the requested business in the reviewer scope?}
+    X[Hide other-business history and audit]
+    End[Record review]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> D
+  D -->|Yes| S4
+  S4 --> End
+  D -->|No| X

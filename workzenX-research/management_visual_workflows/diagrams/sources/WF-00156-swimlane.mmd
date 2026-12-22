@@ -1,0 +1,25 @@
+flowchart LR
+  subgraph Lane0[Membership clerk]
+    S1[Enroll member Asha]
+    S2[Check membership access]
+    S3[Suspend the membership when suspension is requested]
+    S4[Check access again after suspension]
+  end
+  subgraph Lane1[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Is the membership active at the time of the access check?}
+    YesPath[Allow access]
+    NoPath[Refuse access and retain membership history]
+    X[Refuse an unauthorized or invalid request and audit]
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> S4
+  S4 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> End
+  NoPath --> End
+  S1 -->|Wrong business or missing permission| X

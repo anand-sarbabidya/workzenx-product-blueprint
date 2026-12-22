@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> ProfileActive
+  ProfileActive --> DuplicateSuspected: suspected duplicate recorded
+  DuplicateSuspected --> ProfilesUnified: steward authorizes unification
+  DuplicateSuspected --> ProfilesKeptSeparate: unification declined

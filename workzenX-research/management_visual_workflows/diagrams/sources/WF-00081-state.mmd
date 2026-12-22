@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> GuestDraft
+  GuestDraft --> GuestCompleted: required inputs present and operation accepted
+  GuestDraft --> GuestRefused: required inputs missing or unauthorized
+  GuestCompleted --> [*]
+  GuestRefused --> [*]

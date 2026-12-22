@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> EventInquiry
+  EventInquiry --> SpaceHeld: space free and hold accepted
+  SpaceHeld --> EventConfirmed: event confirmed
+  SpaceHeld --> EventCancelled: hold released

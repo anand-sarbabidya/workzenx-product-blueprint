@@ -1,0 +1,11 @@
+flowchart LR
+  subgraph Manager[Room manager]
+    A1[Define the room and update status]
+  end
+  subgraph Inspector[Inspector]
+    A2[Record inspection when required]
+  end
+  subgraph Control[Room status]
+    A3[Apply pass or rework status]
+  end
+  A1 --> A2 --> A3

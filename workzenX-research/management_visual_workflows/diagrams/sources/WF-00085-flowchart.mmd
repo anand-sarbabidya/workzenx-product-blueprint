@@ -1,0 +1,14 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Outlet, time, party size, and contact are required?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Book the reservation if the configured capacity allows]
+  D1 -->|Yes| S1
+  S2[Modification changes time or party size]
+  S1 --> S2
+  Done[Seating marks arrival and may notify restaurant service]
+  End[Record the branch result and audit]
+  S2 --> Done --> End

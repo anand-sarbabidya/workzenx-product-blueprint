@@ -1,0 +1,17 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Select the business report]
+  Start --> S1
+  S2[Identify the requested business scope]
+  S1 --> S2
+  S3[Check the requester grant for that scope]
+  S2 --> S3
+  D{Does the request stay inside the permitted business scope?}
+  YesPath[Return the permitted business results]
+  NoPath[Refuse a cross-business request that lacks consolidated access]
+  X[Refuse an invalid or unauthorized request and audit]
+  End[Record the branch result and audit]
+  S3 --> D
+  D -->|Yes| YesPath --> End
+  D -->|No| NoPath --> End
+  S3 -->|Missing authority or wrong business| X

@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> BookingDraft
+  BookingDraft --> BookingCompleted: required inputs present and operation accepted
+  BookingDraft --> BookingRefused: required inputs missing or unauthorized
+  BookingCompleted --> [*]
+  BookingRefused --> [*]

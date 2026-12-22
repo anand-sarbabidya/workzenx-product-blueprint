@@ -1,0 +1,16 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Product, date, and a non-negative price are required?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Store the base price for the business]
+  D1 -->|Yes| S1
+  S2[An upload creates a price set]
+  S1 --> S2
+  S3[Release makes the set available to dependent selling modules]
+  S2 --> S3
+  Done[An unreleased set does not change selling prices]
+  End[Record the branch result and audit]
+  S3 --> Done --> End

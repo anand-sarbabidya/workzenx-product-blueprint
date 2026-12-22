@@ -1,0 +1,14 @@
+flowchart TD
+  Start[Start]
+  S1[Post job for the business]
+  S2[Record application]
+  S3[Record interview outcome]
+  D{Hire or no-hire?}
+  S4[Record hire]
+  S5[Record no-hire]
+  X[Keep application open and audit]
+  End[Record result and audit]
+  Start --> S1 --> S2 --> S3 --> D
+  D -->|Hire| S4 --> End
+  D -->|No-hire| S5 --> End
+  D -->|No decision yet| X

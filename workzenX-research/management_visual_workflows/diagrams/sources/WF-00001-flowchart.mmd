@@ -1,0 +1,13 @@
+flowchart TD
+  Start[Start]
+  D{Is the tenant active?}
+  S1[Onboard active tenant]
+  S2[Create first business]
+  S3[Add unit and location]
+  S4[Create second business of another type]
+  S5[Invite user to selected businesses]
+  X[Refuse business creation and audit]
+  End[Record result and audit]
+  Start --> S1 --> D
+  D -->|Yes| S2 --> S3 --> S4 --> S5 --> End
+  D -->|No| X

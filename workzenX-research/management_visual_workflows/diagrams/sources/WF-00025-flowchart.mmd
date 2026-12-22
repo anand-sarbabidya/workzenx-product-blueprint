@@ -1,0 +1,12 @@
+flowchart TD
+  Start[Start]
+  S1[Create project without Hotel PMS]
+  S2[Assign eligible members]
+  D{Is the member eligible in the project business?}
+  S3[Track work and dependencies]
+  S4[Close project]
+  X[Refuse ineligible member and audit]
+  End[Record result and audit]
+  Start --> S1 --> S2 --> D
+  D -->|Yes| S3 --> S4 --> End
+  D -->|No| X

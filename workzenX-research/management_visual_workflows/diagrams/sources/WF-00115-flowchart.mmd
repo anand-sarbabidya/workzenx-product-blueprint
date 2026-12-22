@@ -1,0 +1,17 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Select the outlet and menu item]
+  S2[Enter the recipe ingredients]
+  S3[Save the recipe reference as draft or active]
+  D{Are business and menu-item identity present?}
+  YesPath[Store the recipe reference for this business]
+  NoPath[Refuse the save and audit it]
+  End[Record the branch result and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> S3
+  S3 --> End
+  NoPath --> End

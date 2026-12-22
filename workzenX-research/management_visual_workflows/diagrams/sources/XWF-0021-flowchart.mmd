@@ -1,0 +1,19 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Guest submits direct request DR-10]
+  S2[Reservation staff review DR-10]
+  S3[Reservation is created or the request stays pending]
+  D{Is reservation management active?}
+  YesPath[Create the Harbor reservation]
+  NoPath[Keep DR-10 pending in direct booking]
+  X[Refuse an unauthorized or invalid request and audit]
+  End[Record the branch result and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> End
+  NoPath --> End
+  S1 -->|Wrong business or missing permission| X

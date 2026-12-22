@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> EnergyModeConfigured
+  EnergyModeConfigured --> EnergyModeApplied: occupancy mode applied
+  EnergyModeApplied --> EnergyOverrideActive: authorized override recorded
+  EnergyOverrideActive --> EnergyModeApplied: override ended

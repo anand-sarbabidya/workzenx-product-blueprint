@@ -1,0 +1,24 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Configure whether this business requires approval for the document]
+  S2[Requester submits the document]
+  S3[Determine the approval path for this business]
+  D1{Is approval configured for this business?}
+  D2{Approve or reject?}
+  Approve[Approved document proceeds]
+  Reject[Rejected document returns with a reason]
+  NoApproval[Use the configured path that does not require approval]
+  X[Refuse an unauthorized or invalid request and audit]
+  End[Record the branch result and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> D1
+  D1 -->|Yes| D2
+  D1 -->|No| NoApproval
+  D2 -->|Approve| Approve
+  D2 -->|Reject with reason| Reject
+  Approve --> End
+  Reject --> End
+  NoApproval --> End
+  S1 -->|Wrong business or missing permission| X

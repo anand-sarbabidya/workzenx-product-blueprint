@@ -1,0 +1,25 @@
+flowchart LR
+  subgraph Lane0[Billing clerk]
+    S1[Save draft invoice]
+    S2[Issue INV-10]
+    S3[Allocate a partial receipt]
+    S4[Settle or credit the receivable]
+  end
+  subgraph Lane1[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Does the receipt exceed the outstanding balance?}
+    YesPath[Refuse the allocation]
+    NoPath[Reduce the outstanding balance]
+    X[Refuse an unauthorized or invalid request and audit]
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> S4
+  S4 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> End
+  NoPath --> End
+  S1 -->|Wrong business or missing permission| X

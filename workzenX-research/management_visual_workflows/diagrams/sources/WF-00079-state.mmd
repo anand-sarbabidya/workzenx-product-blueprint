@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> PipelinesDraft
+  PipelinesDraft --> PipelinesCompleted: required inputs present and operation accepted
+  PipelinesDraft --> PipelinesRefused: required inputs missing or unauthorized
+  PipelinesCompleted --> [*]
+  PipelinesRefused --> [*]

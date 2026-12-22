@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> StoreroomsDraft
+  StoreroomsDraft --> StoreroomsCompleted: required inputs present and operation accepted
+  StoreroomsDraft --> StoreroomsRefused: required inputs missing or unauthorized
+  StoreroomsCompleted --> [*]
+  StoreroomsRefused --> [*]

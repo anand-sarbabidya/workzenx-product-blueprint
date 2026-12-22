@@ -1,0 +1,16 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Quantity must be positive?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[An issue reduces one storeroom]
+  D1 -->|Yes| S1
+  S2[A transfer reduces the source and increases the destination in the same business]
+  S1 --> S2
+  S3[A variance does not change the balance until adjustment]
+  S2 --> S3
+  Done[A variance does not change the balance until adjustment]
+  End[Record the branch result and audit]
+  S3 --> Done --> End

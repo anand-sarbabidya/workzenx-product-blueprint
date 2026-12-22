@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> TicketOpen
+  TicketOpen --> TicketPaid: payment recorded
+  TicketPaid --> TicketClosed: exit recorded
+  TicketOpen --> TicketClosed: free exit configured

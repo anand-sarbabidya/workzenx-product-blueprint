@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> ExchangeConfigured
+  ExchangeConfigured --> ExchangeSubmitted: request submitted
+  ExchangeSubmitted --> ExchangeSucceeded: exchange succeeded
+  ExchangeSubmitted --> ExchangeFailed: exchange failed
+  ExchangeFailed --> ExchangeSubmitted: authorized retry

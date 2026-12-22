@@ -1,0 +1,18 @@
+flowchart LR
+  subgraph Lane0[Sustainability clerk]
+    S0[Collect the required inputs]
+    S1[Store the reading for one business and period]
+  end
+  subgraph Lane1[Decision and outcome]
+    Start[Start in the authorized business]
+    D1{Are these inputs present: Category, period, and value are required?}
+    X[Refuse missing inputs, wrong business, or missing authority and audit]
+    Done[A correction creates a new record and keeps the previous value]
+    End[Record the branch result and audit]
+  end
+  Start --> S0
+  S0 --> D1
+  D1 -->|No| X
+  D1 -->|Yes| S1
+  S1 --> Done
+  Done --> End

@@ -1,0 +1,24 @@
+flowchart LR
+  subgraph Lane0[Tenant administrator]
+    S1[Authorize administrator]
+    S3[Add units and locations]
+    S4[Grant membership]
+    S5[Audit change]
+  end
+  subgraph Lane1[business administrator]
+    S2[Record business type]
+  end
+  subgraph Lane2[Decision and outcome]
+    Start[Start]
+    D{Does the membership name a business in this tenant?}
+    X[Refuse membership and audit]
+    End[Record result]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> D
+  D -->|Yes| S4
+  S4 --> S5
+  S5 --> End
+  D -->|No| X

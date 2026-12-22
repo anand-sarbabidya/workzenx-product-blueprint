@@ -1,0 +1,13 @@
+flowchart TD
+  Start[Start]
+  S1[Create task in one business]
+  S2[Set priority and deadline]
+  S3[Assign employees]
+  S4[Update checklist and comments]
+  D{Is a blocking dependency still open?}
+  S5[Complete or reopen]
+  X[Refuse completion and audit]
+  End[Record result]
+  Start --> S1 --> S2 --> S3 --> S4 --> D
+  D -->|Yes| X
+  D -->|No| S5 --> End

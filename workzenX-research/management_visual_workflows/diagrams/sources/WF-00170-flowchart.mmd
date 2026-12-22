@@ -1,0 +1,15 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Identify the room or outlet reference]
+  S2[Enter the minibar items]
+  D{Are the item and business identity present?}
+  YesPath[Record the minibar posting]
+  NoPath[Refuse the posting and audit it]
+  End[Record the branch result and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> End
+  NoPath --> End

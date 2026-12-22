@@ -1,0 +1,21 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Issue key KY-10 for room 210]
+  S2[Use KY-10 while active]
+  S3[Revoke KY-10]
+  S4[Refuse later use]
+  D{Is KY-10 still active?}
+  YesPath[Allow the access check]
+  NoPath[Refuse the revoked credential]
+  X[Refuse an unauthorized or invalid request and audit]
+  End[Record the branch result and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> S4
+  S4 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> End
+  NoPath --> End
+  S1 -->|Wrong business or missing permission| X

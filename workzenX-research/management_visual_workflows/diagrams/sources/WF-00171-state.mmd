@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> ActionUnrecorded
+  ActionUnrecorded --> ActionRecorded: inputs present and authorized
+  ActionUnrecorded --> ActionRefused: inputs missing or unauthorized
+  ActionRecorded --> [*]
+  ActionRefused --> [*]

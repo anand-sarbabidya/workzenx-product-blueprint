@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> MemberEnrolled
+  MemberEnrolled --> ClaimSubmitted: award claim submitted
+  ClaimSubmitted --> ClaimAccepted: program manager accepts
+  ClaimSubmitted --> ClaimRejected: program manager rejects

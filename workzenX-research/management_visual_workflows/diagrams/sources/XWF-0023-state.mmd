@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> BalanceOpen
+  BalanceOpen --> PaymentRequested: permitted transition
+  PaymentRequested --> FolioUpdated: permitted transition
+  FolioUpdated --> [*]

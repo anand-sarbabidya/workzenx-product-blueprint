@@ -1,0 +1,19 @@
+flowchart LR
+  subgraph Lane0[Cost clerk]
+    S1[Select the menu item]
+    S2[Enter the intended food-cost amount]
+    YesPath[Store the intended food-cost amount]
+  end
+  subgraph Lane1[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Is the food-cost amount present and non-negative?}
+    NoPath[Refuse a missing or negative amount]
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> End
+  NoPath --> End

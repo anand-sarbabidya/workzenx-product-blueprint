@@ -1,0 +1,4 @@
+stateDiagram-v2
+  [*] --> ServiceClosed
+  ServiceClosed --> ServiceOpen: period opened
+  ServiceOpen --> ServiceClosed: period closed

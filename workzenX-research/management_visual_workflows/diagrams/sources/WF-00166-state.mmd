@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> Issued
+  Issued --> Active: permitted transition
+  Active --> Revoked: permitted transition
+  Revoked --> [*]

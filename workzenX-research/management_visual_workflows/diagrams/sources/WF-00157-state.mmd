@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> Draft
+  Draft --> Submitted: permitted transition
+  Submitted --> Approved: permitted transition
+  Submitted --> Rejected: rejected with reason
+  Approved --> [*]

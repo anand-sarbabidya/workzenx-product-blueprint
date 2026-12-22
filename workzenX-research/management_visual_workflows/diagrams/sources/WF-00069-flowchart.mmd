@@ -1,0 +1,16 @@
+flowchart TD
+  Start[Start in authorized property]
+  S1[Record request]
+  S2[Classify and assign]
+  S3[Complete request]
+  S4[Record feedback]
+  D{Is the request a maintenance referral?}
+  X[Refuse and audit]
+  End[Record result and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| S3
+  S3 --> S4
+  S4 --> End
+  D -->|No| X

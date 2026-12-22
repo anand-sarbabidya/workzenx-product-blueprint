@@ -1,0 +1,14 @@
+flowchart TD
+  Start[Start]
+  S1[Select business]
+  S2[Apply location and shift policy]
+  D{Does the clock satisfy the business policy?}
+  S3[Accept or refuse clock]
+  S4[Flag exception]
+  S5[Notify]
+  X[Refuse clock and audit]
+  End[Record result]
+  Start --> S1 --> S2 --> D
+  D -->|Yes| S3 --> S5 --> End
+  D -->|No| S3 --> S4 --> S5 --> End
+  S1 -->|Wrong business| X

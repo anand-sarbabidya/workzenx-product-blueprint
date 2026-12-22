@@ -1,0 +1,25 @@
+flowchart LR
+  subgraph Lane0[Billing clerk]
+    S1[Create Harbor billing account Northwind]
+    S2[Issue invoice INV-10]
+    S3[Allocate the receipt]
+    S4[Report the open receivable]
+  end
+  subgraph Lane1[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Is a hotel folio required to store this accounting invoice?}
+    YesPath[Refuse only if a later approved policy requires a folio. No such policy is approved]
+    NoPath[Store INV-10 without a folio reference]
+    X[Refuse an unauthorized or invalid request and audit]
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> D
+  D -->|Yes| YesPath
+  D -->|No| S2
+  S2 --> S3
+  S3 --> S4
+  S4 --> NoPath
+  YesPath --> End
+  NoPath --> End
+  S1 -->|Wrong business or missing permission| X

@@ -1,0 +1,11 @@
+flowchart TD
+  Start[Employee opens attendance in the business]
+  S1[Clock in or clock out]
+  D{Is the clock event valid for this business?}
+  S2[Store the attendance event]
+  S3[Correct or approve time when required]
+  X[Refuse the event and audit]
+  End[Attendance report is available without PMS, payroll, or tasks]
+  Start --> S1 --> D
+  D -->|Yes| S2 --> S3 --> End
+  D -->|No| X

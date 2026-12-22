@@ -1,0 +1,21 @@
+flowchart LR
+  subgraph Lane0[Host]
+    S1[Book the dining reservation if capacity allows]
+    S2[Modify time or party size when requested]
+    YesPath[Seat the reservation]
+    NoPath[Record cancellation or no-show and release the held capacity]
+  end
+  subgraph Lane3[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Did the guest arrive?}
+    X[Refuse an invalid or unauthorized request and audit]
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> End
+  NoPath --> End
+  S1 -->|Missing authority or wrong business| X

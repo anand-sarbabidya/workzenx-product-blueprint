@@ -1,0 +1,19 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Open dinner service]
+  S2[Seat table T-4]
+  D{Is the service period open?}
+  YesPath[Accept the kitchen ticket]
+  NoPath[Refuse the ticket]
+  S4[Mark KT-10 prepared]
+  X[Refuse an unauthorized or invalid request and audit]
+  End[Record the branch result and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> S4
+  S4 --> End
+  NoPath --> End
+  S1 -->|Wrong business or missing permission| X

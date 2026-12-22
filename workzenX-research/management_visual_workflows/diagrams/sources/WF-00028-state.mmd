@@ -1,0 +1,8 @@
+stateDiagram-v2
+  [*] --> ApplicationOpen
+  ApplicationOpen --> InterviewRecorded: interview outcome recorded
+  InterviewRecorded --> Hired: hire
+  InterviewRecorded --> NotHired: no-hire
+  ApplicationOpen --> Refused: refused or exception
+  Hired --> [*]
+  NotHired --> [*]

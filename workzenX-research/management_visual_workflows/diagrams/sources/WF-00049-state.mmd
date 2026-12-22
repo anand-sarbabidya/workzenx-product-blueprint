@@ -1,0 +1,4 @@
+stateDiagram-v2
+  [*] --> ConfigurationOpen
+  ConfigurationOpen --> ConfigurationApplied: normal completion
+  ConfigurationOpen --> ExceptionOpen: refused or exception

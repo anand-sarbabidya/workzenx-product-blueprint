@@ -1,0 +1,8 @@
+stateDiagram-v2
+  [*] --> ItineraryAbsent
+  ItineraryAbsent --> ItineraryStored: items accepted
+  ItineraryStored --> ItineraryUpdated: later item change
+  ItineraryAbsent --> ItineraryRefused: update refused
+  ItineraryStored --> [*]
+  ItineraryUpdated --> [*]
+  ItineraryRefused --> [*]

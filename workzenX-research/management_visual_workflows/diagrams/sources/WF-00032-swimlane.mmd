@@ -1,0 +1,26 @@
+flowchart LR
+  subgraph Lane0[Leave approver]
+    S1[Open submitted request]
+    S2[Check balance and policy]
+    S3[Approve and update balance]
+    S4[Decline and leave balance unchanged]
+  end
+  subgraph Lane1[employee]
+    S5[Notify employee]
+  end
+  subgraph Lane2[Decision and outcome]
+    Start[Start]
+    D{Is the decision an approval or a decline with a reason?}
+    X[Refuse incomplete decision and audit]
+    End[Record result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Approve| S3
+  S3 --> S5
+  S5 --> End
+  D -->|Decline with reason| S4
+  S4 --> S5
+  S5 --> End
+  D -->|Decline without reason| X

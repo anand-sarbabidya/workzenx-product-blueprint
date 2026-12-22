@@ -1,0 +1,18 @@
+flowchart LR
+  subgraph Manager[Outlet manager]
+    M1[Open the outlet service period]
+  end
+  subgraph Server[Server]
+    V1[Seat the table]
+    V2[Send ordered items as a kitchen ticket]
+  end
+  subgraph Kitchen[Kitchen staff]
+    K1[Mark the ticket prepared]
+  end
+  subgraph Control[Service control]
+    D1{Is the service period open and is the table available?}
+    X1[Refuse seating or ticket send]
+  end
+  M1 --> D1
+  D1 -->|Yes| V1 --> V2 --> K1
+  D1 -->|No| X1

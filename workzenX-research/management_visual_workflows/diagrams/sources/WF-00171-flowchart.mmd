@@ -1,0 +1,15 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Select the product and metasearch source]
+  S2[Enter the bid or match amount or target]
+  D{Are product, source, action type, and amount present?}
+  YesPath[Record the action and leave the stored rate unchanged]
+  NoPath[Refuse the incomplete or unauthorized action]
+  End[Record the branch result and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> End
+  NoPath --> End

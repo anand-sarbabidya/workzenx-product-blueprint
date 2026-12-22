@@ -1,0 +1,20 @@
+flowchart LR
+  subgraph Lane0[Accountant imports actuals]
+    S0[Collect the required inputs]
+    S1[Validate each row against the business chart when a chart exists]
+    S2[Store accepted rows]
+  end
+  subgraph Lane2[Decision and outcome]
+    Start[Start in the authorized business]
+    D1{Are these inputs present: Period, account code, and amount are required?}
+    X[Refuse missing inputs, wrong business, or missing authority and audit]
+    Done[Rejected rows remain listed and do not change stored actuals]
+    End[Record the branch result and audit]
+  end
+  Start --> S0
+  S0 --> D1
+  D1 -->|No| X
+  D1 -->|Yes| S1
+  S1 --> S2
+  S2 --> Done
+  Done --> End

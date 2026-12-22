@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> DataOpened
+  DataOpened --> DataInProgress: work started
+  DataInProgress --> DataCompleted: permitted completion
+  DataOpened --> DataRefused: refused or exception
+  DataCompleted --> [*]

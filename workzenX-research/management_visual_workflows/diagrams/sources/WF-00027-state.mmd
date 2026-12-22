@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> DependenciesOpened
+  DependenciesOpened --> DependenciesInProgress: work started
+  DependenciesInProgress --> DependenciesCompleted: permitted completion
+  DependenciesOpened --> DependenciesRefused: refused or exception
+  DependenciesCompleted --> [*]

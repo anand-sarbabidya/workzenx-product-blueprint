@@ -1,0 +1,13 @@
+flowchart TD
+  Start[Start]
+  S1[Collect time inputs]
+  S2[Apply configured calculation]
+  S3[Review unresolved jurisdiction items]
+  D{Has the administrator reviewed the unresolved jurisdiction items?}
+  S4[Complete payroll run and keep unresolved items open]
+  X[Stop and audit missing review, time, or inputs]
+  End[Record result and audit]
+  Start --> S1 --> S2 --> S3 --> D
+  D -->|Yes| S4 --> End
+  D -->|No| X
+  S1 -->|Missing time| X

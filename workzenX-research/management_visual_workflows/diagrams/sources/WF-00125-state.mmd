@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> FeedbackCaptured
+  FeedbackCaptured --> FeedbackResponded: response recorded
+  FeedbackResponded --> FeedbackEscalated: complaint requires escalation
+  FeedbackResponded --> FeedbackClosed: no escalation required

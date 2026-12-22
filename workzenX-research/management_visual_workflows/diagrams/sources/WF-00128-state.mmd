@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> ReservationBooked
+  ReservationBooked --> ReservationSeated: guest arrived
+  ReservationBooked --> ReservationCancelled: cancelled
+  ReservationBooked --> ReservationNoShow: guest did not arrive

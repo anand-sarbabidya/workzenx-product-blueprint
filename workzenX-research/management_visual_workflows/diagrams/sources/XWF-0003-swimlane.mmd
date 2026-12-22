@@ -1,0 +1,11 @@
+flowchart LR
+  subgraph Designer[Workflow designer]
+    D1[Customize and publish the version]
+  end
+  subgraph Runtime[Runtime]
+    R1[Start the instance from the published version]
+  end
+  subgraph Approver[Approver]
+    A1[Approve or reject when the step requires it]
+  end
+  D1 --> R1 --> A1

@@ -1,0 +1,12 @@
+flowchart TD
+  Start[Start]
+  S1[Capture change]
+  S2[Store before and after state]
+  S3[Authorize reviewer]
+  D{Is the requested business in the reviewer scope?}
+  S4[Show permitted history]
+  X[Hide other-business history and audit]
+  End[Record review]
+  Start --> S1 --> S2 --> S3 --> D
+  D -->|Yes| S4 --> End
+  D -->|No| X

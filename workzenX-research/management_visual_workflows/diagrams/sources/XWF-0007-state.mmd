@@ -1,0 +1,10 @@
+stateDiagram-v2
+  [*] --> Occupied
+  Occupied --> VacantDirty: checkout
+  VacantDirty --> InspectionPending: cleaning finished
+  InspectionPending --> VacantClean: inspection passed
+  InspectionPending --> ReworkOpen: inspection failed
+  ReworkOpen --> InspectionPending: rework cleaned
+  VacantClean --> Released: no maintenance restriction
+  VacantClean --> Restricted: maintenance restriction remains
+  Released --> [*]

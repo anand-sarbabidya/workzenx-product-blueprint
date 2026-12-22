@@ -1,0 +1,16 @@
+flowchart TD
+  Start[Start in authorized property]
+  S1[Create rate plan]
+  S2[Attach package]
+  S3[Offer plan on reservation]
+  S4[Report reservations]
+  D{Is the rate plan active for this property?}
+  X[Refuse and audit]
+  End[Record result and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| S3
+  S3 --> S4
+  S4 --> End
+  D -->|No| X

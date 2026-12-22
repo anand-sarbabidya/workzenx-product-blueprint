@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> PartsRecorded
+  PartsRecorded --> Issued: permitted transition
+  Issued --> BalanceUpdated: permitted transition
+  BalanceUpdated --> [*]

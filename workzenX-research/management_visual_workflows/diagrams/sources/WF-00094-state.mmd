@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> InvoicesDraft
+  InvoicesDraft --> InvoicesCompleted: required inputs present and operation accepted
+  InvoicesDraft --> InvoicesRefused: required inputs missing or unauthorized
+  InvoicesCompleted --> [*]
+  InvoicesRefused --> [*]

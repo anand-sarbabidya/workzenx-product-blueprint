@@ -1,0 +1,23 @@
+flowchart LR
+  subgraph Lane0[Starter]
+    S2[Check that the tee time is open and the player count is allowed]
+  end
+  subgraph Lane1[Course manager]
+    S1[Select the course and tee time]
+  end
+  subgraph Lane2[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Is the tee time open for that course?}
+    YesPath[Confirm the booking and check the players in on arrival]
+    NoPath[Refuse a closed time or excess players]
+    X[Refuse an invalid or unauthorized request and audit]
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| YesPath
+  YesPath --> End
+  D -->|No| NoPath
+  NoPath --> End
+  S2 -->|Missing authority or wrong business| X

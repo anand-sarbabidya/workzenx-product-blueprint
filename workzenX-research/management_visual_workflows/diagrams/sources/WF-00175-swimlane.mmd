@@ -1,0 +1,22 @@
+flowchart LR
+  subgraph Lane0[Guest-service agent]
+    S1[Select the guest stay or visit]
+    S2[Enter the wake-up time or choose cancellation]
+    SchedulePath[Store the wake-up call as scheduled]
+    CancelPath[Cancel the scheduled call and keep the history]
+  end
+  subgraph Lane1[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Is this a valid schedule or an authorized cancellation?}
+    NoPath[Refuse the request and audit the refusal]
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Schedule| SchedulePath
+  D -->|Cancel| CancelPath
+  D -->|Invalid| NoPath
+  SchedulePath --> End
+  CancelPath --> End
+  NoPath --> End

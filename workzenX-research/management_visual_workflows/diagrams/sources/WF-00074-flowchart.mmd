@@ -1,0 +1,18 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Guest, arrival, departure, and product are required?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Create the reservation in the owning office]
+  D1 -->|Yes| S1
+  S2[Guided steps collect missing booking data]
+  S1 --> S2
+  S3[Modification updates dates or product before handoff]
+  S2 --> S3
+  S4[Handoff sends the reservation to the property business when configured]
+  S3 --> S4
+  Done[Handoff sends the reservation to the property business when configured]
+  End[Record the branch result and audit]
+  S4 --> Done --> End

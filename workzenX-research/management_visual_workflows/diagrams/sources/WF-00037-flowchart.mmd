@@ -1,0 +1,12 @@
+flowchart TD
+  Start[Start]
+  S1[Select authorized locations]
+  D{Is each location inside the authorized payroll scope?}
+  S2[Import or load time]
+  S3[Calculate from configured inputs]
+  S4[Complete regular run]
+  X[Exclude unauthorized location and audit]
+  End[Record result and audit]
+  Start --> S1 --> D
+  D -->|Yes| S2 --> S3 --> S4 --> End
+  D -->|No| X

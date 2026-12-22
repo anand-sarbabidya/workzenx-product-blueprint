@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> InstanceRunning
+  InstanceRunning --> InstanceWaiting: approval required
+  InstanceWaiting --> InstanceRejected: rejected
+  InstanceWaiting --> InstanceCompleted: approved

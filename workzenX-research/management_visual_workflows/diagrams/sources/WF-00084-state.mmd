@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> OutletDraft
+  OutletDraft --> OutletCompleted: required inputs present and operation accepted
+  OutletDraft --> OutletRefused: required inputs missing or unauthorized
+  OutletCompleted --> [*]
+  OutletRefused --> [*]

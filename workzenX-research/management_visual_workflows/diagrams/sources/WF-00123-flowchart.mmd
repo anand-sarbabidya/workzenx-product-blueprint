@@ -1,0 +1,17 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Enroll the member]
+  Start --> S1
+  S2[Record points earned]
+  S1 --> S2
+  S3[Submit an award claim]
+  S2 --> S3
+  D{Is the claim accepted?}
+  YesPath[Issue or redeem the award and reduce the balance]
+  NoPath[Reject the claim and leave the balance unchanged]
+  X[Refuse an invalid or unauthorized request and audit]
+  End[Record the branch result and audit]
+  S3 --> D
+  D -->|Yes| YesPath --> End
+  D -->|No| NoPath --> End
+  S3 -->|Missing authority or wrong business| X

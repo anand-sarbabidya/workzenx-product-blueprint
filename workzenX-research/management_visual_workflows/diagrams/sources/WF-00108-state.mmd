@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> EnergyDraft
+  EnergyDraft --> EnergyCompleted: required inputs present and operation accepted
+  EnergyDraft --> EnergyRefused: required inputs missing or unauthorized
+  EnergyCompleted --> [*]
+  EnergyRefused --> [*]

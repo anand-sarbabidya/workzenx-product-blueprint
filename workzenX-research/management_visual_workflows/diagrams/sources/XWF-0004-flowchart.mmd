@@ -1,0 +1,13 @@
+flowchart TD
+  Start[Start]
+  D{Is the tenant active?}
+  S1[Open active tenant]
+  S2[Create different business type]
+  S3[Activate different modules]
+  S4[Assign business roles]
+  S5[Keep contexts separate]
+  X[Refuse and audit]
+  End[Record result and audit]
+  Start --> S1 --> D
+  D -->|Yes| S2 --> S3 --> S4 --> S5 --> End
+  D -->|No| X

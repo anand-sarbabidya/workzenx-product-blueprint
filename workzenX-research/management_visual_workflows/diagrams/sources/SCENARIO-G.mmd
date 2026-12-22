@@ -1,0 +1,11 @@
+flowchart TD
+  Start[Reservation agent starts]
+  S1[Create reservation]
+  S2[Assign room]
+  S3[Check in]
+  D{Is the stay ready for checkout?}
+  S4[Check out]
+  X[Refuse checkout and audit]
+  Start --> S1 --> S2 --> S3 --> D
+  D -->|Yes| S4
+  D -->|No| X

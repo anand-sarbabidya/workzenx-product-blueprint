@@ -1,0 +1,7 @@
+stateDiagram-v2
+  [*] --> LeaveRequested
+  LeaveRequested --> LeaveApproved: approved
+  LeaveRequested --> LeaveDeclined: declined with reason
+  LeaveRequested --> LeaveRefused: policy check failed
+  LeaveApproved --> [*]
+  LeaveDeclined --> [*]

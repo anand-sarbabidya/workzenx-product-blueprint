@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> ProjectOpened
+  ProjectOpened --> ProjectInProgress: work started
+  ProjectInProgress --> ProjectCompleted: permitted completion
+  ProjectOpened --> ProjectRefused: refused or exception
+  ProjectCompleted --> [*]

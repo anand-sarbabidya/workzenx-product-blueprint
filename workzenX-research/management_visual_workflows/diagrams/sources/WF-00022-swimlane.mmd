@@ -1,0 +1,26 @@
+flowchart LR
+  subgraph Lane0[Runtime]
+    S2[Start instance]
+    S4[Record decision]
+    S5[Complete or escalate]
+  end
+  subgraph Lane1[participant]
+    S3[Wait for participant]
+  end
+  subgraph Lane2[approver]
+    S1[Reject unpublished start]
+  end
+  subgraph Lane3[Decision and outcome]
+    Start[Start]
+    D{Is the participant authorized for the current step?}
+    X[Refuse step and audit]
+    End[Record result]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> D
+  D -->|Yes| S4
+  S4 --> S5
+  S5 --> End
+  D -->|No| X

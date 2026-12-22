@@ -1,0 +1,16 @@
+flowchart TD
+  Start[Start in authorized property]
+  S1[Record restriction]
+  S2[Remove room from assignment]
+  S3[Clear restriction]
+  S4[Restore availability]
+  D{Is the restriction still active?}
+  X[Refuse and audit]
+  End[Record result and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| S3
+  S3 --> S4
+  S4 --> End
+  D -->|No| X

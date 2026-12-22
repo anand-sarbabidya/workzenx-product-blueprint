@@ -1,0 +1,20 @@
+flowchart LR
+  subgraph Lane0[System]
+    S1[Receive business event]
+    S3[Deliver notice]
+  end
+  subgraph Lane1[recipient]
+    S2[Identify recipient]
+  end
+  subgraph Lane2[Decision and outcome]
+    Start[Start]
+    D{Was delivery successful?}
+    End[Keep originating transaction and record delivery]
+    X[Record delivery failure without reversing the transaction]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> D
+  D -->|Yes| End
+  D -->|No| X

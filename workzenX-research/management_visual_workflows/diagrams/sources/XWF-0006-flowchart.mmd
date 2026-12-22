@@ -1,0 +1,16 @@
+flowchart TD
+  Start[Start in authorized property]
+  S1[Create walk-in reservation]
+  S2[Search sellable rooms]
+  S3[Assign room]
+  S4[Check in walk-in]
+  D{Is a sellable room available?}
+  X[Refuse and audit]
+  End[Record result and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| S3
+  S3 --> S4
+  S4 --> End
+  D -->|No| X

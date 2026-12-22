@@ -1,0 +1,19 @@
+flowchart LR
+  subgraph Lane0[Payables clerk]
+    S1[Select the supplier and accounting period]
+    S2[Enter the invoice amount and reference]
+    YesPath[Record the unpaid supplier payable]
+  end
+  subgraph Lane1[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Are supplier, amount, and business present and is the period open?}
+    NoPath[Refuse the payable and leave no payment]
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> End
+  NoPath --> End

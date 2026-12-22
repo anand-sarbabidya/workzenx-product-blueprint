@@ -1,0 +1,4 @@
+stateDiagram-v2
+  [*] --> StayInHouse
+  StayInHouse --> StayCheckedOut: normal completion
+  StayInHouse --> CheckoutException: refused or exception

@@ -1,0 +1,9 @@
+flowchart LR
+  subgraph Inspector[Inspector]
+    A1[Record failure]
+    A2[Reinspect after rework]
+  end
+  subgraph Attendant[Attendant]
+    A3[Complete rework cleaning]
+  end
+  A1 --> A3 --> A2

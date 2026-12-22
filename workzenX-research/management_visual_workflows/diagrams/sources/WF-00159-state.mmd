@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> Created
+  Created --> Assigned: permitted transition
+  Assigned --> Started: permitted transition
+  Started --> Completed: permitted transition
+  Completed --> [*]

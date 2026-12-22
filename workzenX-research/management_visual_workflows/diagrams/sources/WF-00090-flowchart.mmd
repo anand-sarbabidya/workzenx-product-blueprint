@@ -1,0 +1,20 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Record location and description]
+  D1{Are description and business present?}
+  S2[Prioritize when occupancy priority is configured]
+  S3[Assign an eligible technician]
+  S4[Start the work order]
+  S5[Record labor and parts]
+  D2{Has the work order been started?}
+  S6[Complete the work order]
+  S7[Release the room restriction when authorized]
+  Cancel[Cancel and keep history]
+  X[Refuse and audit]
+  End[Record the result and audit]
+  Start --> S1 --> D1
+  D1 -->|Yes| S2 --> S3 --> S4 --> S5 --> D2
+  D1 -->|No| X
+  D2 -->|Yes| S6 --> S7 --> End
+  D2 -->|No| X
+  S4 -->|Cancel instead of complete| Cancel --> End

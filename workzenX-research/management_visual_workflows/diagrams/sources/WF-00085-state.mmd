@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> DiningDraft
+  DiningDraft --> DiningCompleted: required inputs present and operation accepted
+  DiningDraft --> DiningRefused: required inputs missing or unauthorized
+  DiningCompleted --> [*]
+  DiningRefused --> [*]

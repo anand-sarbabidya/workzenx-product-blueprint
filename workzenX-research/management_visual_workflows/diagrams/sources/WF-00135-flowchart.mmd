@@ -1,0 +1,19 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Maintain the billing account]
+  Start --> S1
+  S2[Create the draft invoice]
+  S1 --> S2
+  S3[Issue the invoice]
+  S2 --> S3
+  S4[Receive a receipt allocation request]
+  S3 --> S4
+  D{Does the receipt exceed the outstanding balance?}
+  YesPath[Refuse the over-allocation]
+  NoPath[Reduce the outstanding balance by the allocated amount]
+  X[Refuse an invalid or unauthorized request and audit]
+  End[Record the branch result and audit]
+  S4 --> D
+  D -->|Yes| YesPath --> End
+  D -->|No| NoPath --> End
+  S4 -->|Missing authority or wrong business| X

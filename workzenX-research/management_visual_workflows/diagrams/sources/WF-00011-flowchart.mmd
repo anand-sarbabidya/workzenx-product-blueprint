@@ -1,0 +1,14 @@
+flowchart TD
+  Start[Start]
+  S1[Enable self-service action]
+  S2[Submit request]
+  D{Is approval configured for this request type?}
+  S3[Route approval]
+  S4[Approve or reject]
+  S5[Notify employee]
+  X[Refuse and audit]
+  End[Record result]
+  Start --> S1 --> S2 --> D
+  D -->|Yes| S3 --> S4 --> S5 --> End
+  D -->|No| S5 --> End
+  S2 -->|Inactive employee| X

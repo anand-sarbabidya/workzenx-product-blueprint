@@ -1,0 +1,4 @@
+stateDiagram-v2
+  [*] --> ReservationConfirmed
+  ReservationConfirmed --> StayCheckedOut: normal completion
+  ReservationConfirmed --> CheckoutBlocked: refused or exception

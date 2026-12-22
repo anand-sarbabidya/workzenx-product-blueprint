@@ -1,0 +1,13 @@
+flowchart TD
+  Start[Start]
+  S1[Authorize administrator]
+  S2[Record business type]
+  S3[Add units and locations]
+  D{Does the membership name a business in this tenant?}
+  S4[Grant membership]
+  S5[Audit change]
+  X[Refuse membership and audit]
+  End[Record result]
+  Start --> S1 --> S2 --> S3 --> D
+  D -->|Yes| S4 --> S5 --> End
+  D -->|No| X

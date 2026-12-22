@@ -1,0 +1,16 @@
+flowchart TD
+  Start[Start in authorized property]
+  S1[Open folio]
+  S2[Post charges]
+  S3[Post payment]
+  D{Is the folio balance clear for settlement?}
+  S4[Settle folio]
+  X[Refuse settlement and audit]
+  End[Record result and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> D
+  D -->|Yes| S4
+  S4 --> End
+  D -->|No| X

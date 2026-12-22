@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> JobOpened
+  JobOpened --> JobInProgress: work started
+  JobInProgress --> JobCompleted: permitted completion
+  JobOpened --> JobRefused: refused or exception
+  JobCompleted --> [*]

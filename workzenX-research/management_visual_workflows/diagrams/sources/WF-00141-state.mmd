@@ -1,0 +1,4 @@
+stateDiagram-v2
+  [*] --> StockRecorded
+  StockRecorded --> StockIssued: issue within stock on hand
+  StockRecorded --> StockTransferred: transfer within stock on hand

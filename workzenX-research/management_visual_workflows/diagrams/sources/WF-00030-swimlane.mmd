@@ -1,0 +1,15 @@
+flowchart LR
+  subgraph Employee[Employee]
+    E1[Check balance]
+    E2[Request leave]
+  end
+  subgraph Approver[Leave approver]
+    A1[Approve or decline the submitted request]
+  end
+  subgraph Control[Leave control]
+    D1{Does the request pass balance and policy checks?}
+    X1[Refuse the request and audit]
+  end
+  E1 --> E2 --> D1
+  D1 -->|Yes| A1
+  D1 -->|No| X1

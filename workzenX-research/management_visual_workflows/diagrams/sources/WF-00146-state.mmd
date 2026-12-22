@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> MatchProposed
+  MatchProposed --> MatchConfirmed: match confirmed
+  MatchProposed --> MatchFailed: match disputed or failed
+  MatchConfirmed --> ExchangeRecorded: configured fields exchanged

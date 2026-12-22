@@ -1,0 +1,24 @@
+flowchart LR
+  subgraph Lane0[Starter]
+    S0[Collect the required inputs]
+    S2[Check-in records arrival]
+  end
+  subgraph Lane1[Course manager]
+    S1[Book an open tee time on one course]
+    S3[Multi-course operation keeps each tee sheet separate]
+  end
+  subgraph Lane2[Decision and outcome]
+    Start[Start in the authorized business]
+    D1{Are these inputs present: Course, time, and at least one player are required?}
+    X[Refuse missing inputs, wrong business, or missing authority and audit]
+    Done[A player may be moved only by an authorized change]
+    End[Record the branch result and audit]
+  end
+  Start --> S0
+  S0 --> D1
+  D1 -->|No| X
+  D1 -->|Yes| S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> Done
+  Done --> End

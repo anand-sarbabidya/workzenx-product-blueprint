@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> JournalsDraft
+  JournalsDraft --> JournalsCompleted: required inputs present and operation accepted
+  JournalsDraft --> JournalsRefused: required inputs missing or unauthorized
+  JournalsCompleted --> [*]
+  JournalsRefused --> [*]

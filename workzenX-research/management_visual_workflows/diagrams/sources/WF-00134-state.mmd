@@ -1,0 +1,4 @@
+stateDiagram-v2
+  [*] --> AssignmentOpen
+  AssignmentOpen --> AssignmentCompleted: completed by the due date
+  AssignmentOpen --> AssignmentOverdue: due date passed without completion

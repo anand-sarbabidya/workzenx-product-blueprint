@@ -1,0 +1,23 @@
+flowchart LR
+  subgraph Lane0[Golf starter]
+    S1[Open the course 1 tee sheet]
+    YesPath[Store the booking on course 1]
+    S3[Check in the players]
+    S4[Complete the booking]
+  end
+  subgraph Lane1[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Is the tee time still open?}
+    NoPath[Refuse the second booking of the same time]
+    X[Refuse an unauthorized or invalid request and audit]
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> S3
+  S3 --> S4
+  S4 --> End
+  NoPath --> End
+  S1 -->|Wrong business or missing permission| X

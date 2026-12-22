@@ -1,0 +1,29 @@
+flowchart LR
+  subgraph Lane0[Attendance manager]
+    S1[Open time card]
+    S2[Review exceptions]
+    S3[Submit correction]
+    S7[Export only if payroll integration enabled]
+  end
+  subgraph Lane2[approver]
+    S4[Approver reviews the submitted correction]
+    S5[Approve the correction]
+    S6[Reject the correction and leave the time card unchanged]
+  end
+  subgraph Lane3[Decision and outcome]
+    Start[Start]
+    D{Approve or reject the correction?}
+    X[Keep correction open and audit]
+    End[Record result]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> S4
+  S4 --> D
+  D -->|Approve| S5
+  S5 --> S7
+  S7 --> End
+  D -->|Reject| S6
+  S6 --> End
+  D -->|No decision| X

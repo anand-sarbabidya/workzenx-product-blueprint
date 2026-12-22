@@ -1,0 +1,26 @@
+flowchart LR
+  subgraph Lane0[Central agent]
+    S0[Collect the required inputs]
+    S1[Create the reservation in the owning office]
+    S2[Guided steps collect missing booking data]
+    S3[Modification updates dates or product before handoff]
+  end
+  subgraph Lane2[Property staff]
+    S4[Handoff sends the reservation to the property business when configured]
+  end
+  subgraph Lane3[Decision and outcome]
+    Start[Start in the authorized business]
+    D1{Are these inputs present: Guest, arrival, departure, and product are required?}
+    X[Refuse missing inputs, wrong business, or missing authority and audit]
+    Done[Handoff sends the reservation to the property business when configured]
+    End[Record the branch result and audit]
+  end
+  Start --> S0
+  S0 --> D1
+  D1 -->|No| X
+  D1 -->|Yes| S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> S4
+  S4 --> Done
+  Done --> End

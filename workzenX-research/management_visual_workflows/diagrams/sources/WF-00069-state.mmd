@@ -1,0 +1,4 @@
+stateDiagram-v2
+  [*] --> RequestOpen
+  RequestOpen --> RequestCompleted: normal completion
+  RequestOpen --> RequestReferred: refused or exception

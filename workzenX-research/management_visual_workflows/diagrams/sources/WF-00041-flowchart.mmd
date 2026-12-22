@@ -1,0 +1,12 @@
+flowchart TD
+  Start[Start]
+  S1[Select business]
+  S2[Validate import rows]
+  D{Does the row belong to the selected business?}
+  S3[Accept row]
+  X[Reject invalid row and report it]
+  S4[Export permitted records]
+  End[Record result and audit]
+  Start --> S1 --> S2 --> D
+  D -->|Yes| S3 --> S4 --> End
+  D -->|No| X --> S4

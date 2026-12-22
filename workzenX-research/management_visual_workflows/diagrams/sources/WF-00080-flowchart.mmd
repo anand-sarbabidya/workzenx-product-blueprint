@@ -1,0 +1,18 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Member and program are required?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Enroll the member in one program]
+  D1 -->|Yes| S1
+  S2[Earning increases the balance]
+  S1 --> S2
+  S3[A claim requests an award]
+  S2 --> S3
+  S4[Redemption decreases the balance only after the claim is accepted]
+  S3 --> S4
+  Done[Tier change follows configured thresholds]
+  End[Record the branch result and audit]
+  S4 --> Done --> End

@@ -1,0 +1,21 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Configure the task type]
+  S2[Create the task]
+  S3[Assign eligible employees]
+  S4[Perform checklist and status updates]
+  D1{Does the task type require approval?}
+  S5[Complete the task]
+  D2{Approve or reject?}
+  S6[Approve and complete]
+  S7[Reject with a reason and return the task]
+  S8[Reopen a completed task when permitted]
+  X[Refuse and audit]
+  End[Record the result and audit]
+  Start --> S1 --> S2 --> S3 --> S4 --> D1
+  D1 -->|No| S5 --> End
+  D1 -->|Yes| D2
+  D2 -->|Approve| S6 --> End
+  D2 -->|Reject| S7 --> End
+  D2 -->|Invalid| X
+  S5 -->|Reopen permitted| S8

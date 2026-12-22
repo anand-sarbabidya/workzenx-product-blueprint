@@ -1,0 +1,14 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Holder, access point, and validity are required?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Issue the credential for the authorized access points]
+  D1 -->|Yes| S1
+  S2[Revocation stops later use]
+  S1 --> S2
+  Done[Staff and guest credentials remain distinct]
+  End[Record the branch result and audit]
+  S2 --> Done --> End

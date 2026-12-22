@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> LeaveOpened
+  LeaveOpened --> LeaveInProgress: work started
+  LeaveInProgress --> LeaveCompleted: permitted completion
+  LeaveOpened --> LeaveRefused: refused or exception
+  LeaveCompleted --> [*]

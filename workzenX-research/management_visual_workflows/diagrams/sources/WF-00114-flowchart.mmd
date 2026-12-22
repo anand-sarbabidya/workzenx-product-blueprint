@@ -1,0 +1,18 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Journal lines must balance?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[A posted journal must balance]
+  D1 -->|Yes| S1
+  S2[A supplier invoice creates a payable record without paying it]
+  S1 --> S2
+  S3[A cash movement records an amount and does not by itself reconcile a bank statement]
+  S2 --> S3
+  S4[Period close blocks new posts to that period]
+  S3 --> S4
+  Done[Period close blocks new posts to that period]
+  End[Record the branch result and audit]
+  S4 --> Done --> End

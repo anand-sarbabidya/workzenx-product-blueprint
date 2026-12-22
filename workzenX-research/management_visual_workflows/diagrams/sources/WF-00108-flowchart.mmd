@@ -1,0 +1,12 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Room and mode are required?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Apply the configured mode for occupied, vacant, or unsold rooms]
+  D1 -->|Yes| S1
+  Done[A manual override is recorded]
+  End[Record the branch result and audit]
+  S1 --> Done --> End

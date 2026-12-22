@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> NotStarted
+  NotStarted --> ClockedIn: clock in accepted
+  ClockedIn --> ClockedOut: clock out accepted
+  ClockedIn --> Exception: policy failure

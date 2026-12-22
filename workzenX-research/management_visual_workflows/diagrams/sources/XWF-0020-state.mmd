@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> Drafted
+  Drafted --> Sent: permitted transition
+  Sent --> Succeeded: permitted transition
+  Succeeded --> [*]

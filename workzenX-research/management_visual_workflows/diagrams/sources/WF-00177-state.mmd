@@ -1,0 +1,10 @@
+stateDiagram-v2
+  [*] --> CountOpen
+  CountOpen --> VarianceRecorded: count accepted
+  CountOpen --> CountRefused: count refused
+  VarianceRecorded --> BalanceAdjusted: supervisor adjustment
+  VarianceRecorded --> VarianceHeld: adjustment not authorized
+  VarianceRecorded --> [*]
+  BalanceAdjusted --> [*]
+  VarianceHeld --> [*]
+  CountRefused --> [*]

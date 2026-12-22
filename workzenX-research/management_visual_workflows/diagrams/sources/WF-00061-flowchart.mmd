@@ -1,0 +1,16 @@
+flowchart TD
+  Start[Start in authorized property]
+  S1[Open cashier shift]
+  S2[Post during shift]
+  S3[Close cashier shift]
+  S4[Hand over shift]
+  D{Do counted amounts match the shift record?}
+  X[Refuse and audit]
+  End[Record result and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| S3
+  S3 --> S4
+  S4 --> End
+  D -->|No| X

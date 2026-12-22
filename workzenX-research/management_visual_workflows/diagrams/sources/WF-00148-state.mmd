@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> ProviderConnected
+  ProviderConnected --> AuthorizationSubmitted: authorization requested
+  AuthorizationSubmitted --> ProviderSucceeded: provider succeeded
+  AuthorizationSubmitted --> ProviderFailed: provider declined or failed

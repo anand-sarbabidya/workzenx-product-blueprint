@@ -1,0 +1,24 @@
+flowchart LR
+  subgraph Lane0[Task manager]
+    S1[Save template]
+    S2[Apply template]
+    S3[Create task]
+    S4[Run recurrence]
+  end
+  subgraph Lane2[assignee]
+    S5[Notify assignees]
+  end
+  subgraph Lane3[Decision and outcome]
+    Start[Start]
+    D{Is the template active and the recurrence due?}
+    X[Do not create the recurring task]
+    End[Record result and audit]
+  end
+  Start --> S1
+  S1 --> D
+  D -->|Yes| S2
+  S2 --> S3
+  S3 --> S4
+  S4 --> S5
+  S5 --> End
+  D -->|No| X

@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> RecipeDraft
+  RecipeDraft --> RecipeActive: activated
+  RecipeActive --> RecipeDraft: returned to draft
+  RecipeDraft --> [*]

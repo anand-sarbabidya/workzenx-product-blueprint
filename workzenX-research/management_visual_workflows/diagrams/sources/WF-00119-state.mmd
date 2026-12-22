@@ -1,0 +1,7 @@
+stateDiagram-v2
+  [*] --> PriceSetDraft
+  PriceSetDraft --> PriceSetSubmitted: approval configured
+  PriceSetSubmitted --> PriceSetApproved: approver approves
+  PriceSetSubmitted --> PriceSetRejected: approver rejects
+  PriceSetApproved --> PriceSetReleased: released to selling modules
+  PriceSetDraft --> PriceSetReleased: approval not configured and release requested

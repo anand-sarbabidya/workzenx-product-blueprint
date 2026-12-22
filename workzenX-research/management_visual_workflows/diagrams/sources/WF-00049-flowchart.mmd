@@ -1,0 +1,16 @@
+flowchart TD
+  Start[Start in authorized property]
+  S1[Configure property]
+  S2[Maintain policies]
+  S3[Synchronize stay status]
+  S4[Record configuration exception]
+  D{Did cross-module synchronization succeed?}
+  X[Refuse and audit]
+  End[Record result and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| S3
+  S3 --> S4
+  S4 --> End
+  D -->|No| X

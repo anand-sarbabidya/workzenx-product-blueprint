@@ -1,0 +1,10 @@
+flowchart TD
+  S1[Create and approve the purchase order]
+  S2[Record goods received]
+  D{Is inventory active?}
+  S3[Increase stock]
+  S4[Leave stock unchanged]
+  S5[Record the unpaid supplier payable]
+  S1 --> S2 --> D
+  D -->|Yes| S3 --> S5
+  D -->|No| S4 --> S5

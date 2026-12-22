@@ -1,0 +1,16 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Source, product, date, and observed rate are required?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Store the observation for one business]
+  D1 -->|Yes| S1
+  S2[Compare it with the business rate when that rate exists]
+  S1 --> S2
+  S3[Record a parity difference when the rates differ]
+  S2 --> S3
+  Done[A bid or match action is recorded and does not itself change the stored rate]
+  End[Record the branch result and audit]
+  S3 --> Done --> End

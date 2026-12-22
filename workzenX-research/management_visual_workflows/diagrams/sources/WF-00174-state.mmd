@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> MovementUnrecorded
+  MovementUnrecorded --> MovementRecorded: movement accepted
+  MovementUnrecorded --> MovementRefused: movement refused
+  MovementRecorded --> [*]
+  MovementRefused --> [*]

@@ -1,0 +1,13 @@
+flowchart TD
+  Start[Start]
+  S1[Confirm entitlement]
+  S2[Activate module for Hotel-A]
+  S3[Leave Software-B unchanged]
+  D{Is the requested operation in the activated business?}
+  S4[Deactivate Hotel-A module]
+  S5[Retain history]
+  X[Refuse operation and audit]
+  End[Record result]
+  Start --> S1 --> S2 --> S3 --> D
+  D -->|Yes| S4 --> S5 --> End
+  D -->|No| X

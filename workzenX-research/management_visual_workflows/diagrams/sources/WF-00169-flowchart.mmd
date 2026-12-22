@@ -1,0 +1,15 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Capture the room reference and items]
+  D{Are the room reference and items present for this business?}
+  YesPath[Open the room-service order]
+  NoPath[Refuse the order and audit it]
+  S3[Mark the order delivered when service is complete]
+  End[Record the branch result and audit]
+  Start --> S1
+  S1 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> S3
+  S3 --> End
+  NoPath --> End

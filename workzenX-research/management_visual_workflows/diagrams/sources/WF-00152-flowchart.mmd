@@ -1,0 +1,21 @@
+flowchart TD
+  Start[Open the tenant]
+  S1[Confirm the tenant is active]
+  D1{Is the tenant active?}
+  S2[Create hotel and restaurant businesses]
+  S3[Configure each business separately]
+  S4[Record tenant entitlement]
+  D2{Is the module entitled?}
+  S5[Activate the module only for the chosen business]
+  S6[User selects one business context]
+  D3{Does the role in that business allow the action?}
+  S7[Perform the action in the selected business]
+  X[Refuse and audit]
+  End[Keep business records separate]
+  Start --> S1 --> D1
+  D1 -->|Yes| S2 --> S3 --> S4 --> D2
+  D1 -->|No| X
+  D2 -->|Yes| S5 --> S6 --> D3
+  D2 -->|No| X
+  D3 -->|Yes| S7 --> End
+  D3 -->|No| X

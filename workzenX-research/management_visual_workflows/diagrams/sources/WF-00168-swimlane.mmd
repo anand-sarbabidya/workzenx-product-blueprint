@@ -1,0 +1,19 @@
+flowchart LR
+  subgraph Lane0[Outlet manager]
+    S1[Select the outlet and item]
+    S2[Enter the waste quantity]
+    YesPath[Hold the waste record for manager authority]
+    NoPath[Record the waste for the outlet]
+  end
+  subgraph Lane1[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Does the waste quantity exceed the configured manager threshold?}
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> End
+  NoPath --> End

@@ -1,0 +1,9 @@
+stateDiagram-v2
+  [*] --> TaskOpen
+  TaskOpen --> TaskInProgress: started
+  TaskInProgress --> TaskCompleted: completed without approval
+  TaskInProgress --> TaskAwaitingApproval: submitted for approval
+  TaskAwaitingApproval --> TaskCompleted: approved
+  TaskAwaitingApproval --> TaskInProgress: rejected
+  TaskCompleted --> TaskOpen: reopened
+  TaskCompleted --> [*]

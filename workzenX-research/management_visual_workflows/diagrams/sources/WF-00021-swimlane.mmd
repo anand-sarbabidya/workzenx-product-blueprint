@@ -1,0 +1,22 @@
+flowchart LR
+  subgraph Lane0[Calling module]
+    S1[Receive start request]
+    S2[Load published version]
+    S3[Create instance]
+    S4[Advance authorized step]
+    S5[Return outcome]
+  end
+  subgraph Lane3[Decision and outcome]
+    Start[Start]
+    D{Is the definition published and the calling module active?}
+    X[Refuse start and audit]
+    End[Record result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| S3
+  S3 --> S4
+  S4 --> S5
+  S5 --> End
+  D -->|No| X

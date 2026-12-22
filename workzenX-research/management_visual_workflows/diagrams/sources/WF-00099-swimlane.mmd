@@ -1,0 +1,23 @@
+flowchart LR
+  subgraph Lane0[Reviewer]
+    S2[Release allows capture to continue.]
+    Approve[Approve: record the approval and continue the permitted path.]
+    Reject[Reject: require a reason and Return the record. Rejection is not a later step]
+  end
+  subgraph Lane1[Cashier]
+    S1[A held payment is not captured by the hold itself.]
+  end
+  subgraph Lane2[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Approve or reject}
+    X[Refuse an invalid or unauthorized decision and audit]
+    End[Record the decision and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Approve| Approve
+  D -->|Reject with reason| Reject
+  D -->|Invalid decision| X
+  Approve --> End
+  Reject --> End

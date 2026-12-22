@@ -1,0 +1,13 @@
+flowchart TD
+  Start[Start]
+  S1[Capture identity]
+  D{Are required employee fields present?}
+  S2[Assign businesses]
+  S3[Configure workforce settings]
+  S4[Onboard]
+  S5[Offboard]
+  X[Refuse incomplete record and audit]
+  End[Record result and audit]
+  Start --> S1 --> D
+  D -->|Yes| S2 --> S3 --> S4 --> S5 --> End
+  D -->|No| X

@@ -1,0 +1,13 @@
+flowchart TD
+  Start[Start]
+  S1[Save template]
+  D{Is the template active and the recurrence due?}
+  S2[Apply template]
+  S3[Create task]
+  S4[Run recurrence]
+  S5[Notify assignees]
+  X[Do not create the recurring task]
+  End[Record result and audit]
+  Start --> S1 --> D
+  D -->|Yes| S2 --> S3 --> S4 --> S5 --> End
+  D -->|No| X

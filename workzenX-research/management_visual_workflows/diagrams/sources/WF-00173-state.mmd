@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> PayableAbsent
+  PayableAbsent --> PayableUnpaid: invoice accepted
+  PayableAbsent --> PayableRefused: invoice refused
+  PayableUnpaid --> [*]
+  PayableRefused --> [*]

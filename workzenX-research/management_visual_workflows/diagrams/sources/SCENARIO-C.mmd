@@ -1,0 +1,11 @@
+flowchart TD
+  Start[Employee signs in]
+  S1[Show authorized businesses]
+  D{Is the selected business authorized?}
+  Hotel[Use the hotel role and hotel permissions]
+  Office[Use the corporate-office role and office permissions]
+  X[Refuse the business context]
+  Start --> S1 --> D
+  D -->|Hotel| Hotel
+  D -->|Office| Office
+  D -->|No| X

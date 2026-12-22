@@ -1,0 +1,17 @@
+flowchart TD
+  Tenant[One tenant]
+  Hotel[Hotel business]
+  Software[Software company]
+  Restaurant[Restaurant business]
+  Retail[Retail business]
+  Office[Corporate office]
+  Tenant --> Hotel
+  Tenant --> Software
+  Tenant --> Restaurant
+  Tenant --> Retail
+  Tenant --> Office
+  Hotel --> HD1[Hotel workflow definition]
+  Hotel --> HD2[Second hotel workflow definition]
+  Software --> SD1[Software workflow definition]
+  HD1 --> HI1[Hotel workflow instance]
+  HD1 --> HI2[Another hotel instance]

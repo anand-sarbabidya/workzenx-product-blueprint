@@ -1,0 +1,12 @@
+flowchart TD
+  Start[Start]
+  S1[Configure role]
+  S2[Assign role to one business]
+  S3[Evaluate tenant and business permission]
+  D{Do tenant scope and business scope both allow the action?}
+  S4[Allow the action]
+  S5[Refuse the action]
+  End[Audit decision]
+  Start --> S1 --> S2 --> S3 --> D
+  D -->|Yes| S4 --> End
+  D -->|No| S5 --> End

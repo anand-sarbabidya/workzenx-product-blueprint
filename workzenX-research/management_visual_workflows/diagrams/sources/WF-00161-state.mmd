@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> Requested
+  Requested --> PendingProvider: permitted transition
+  PendingProvider --> Captured: permitted transition
+  Captured --> Refunded: refund authorized
+  Captured --> [*]

@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> TrainingDraft
+  TrainingDraft --> TrainingCompleted: required inputs present and operation accepted
+  TrainingDraft --> TrainingRefused: required inputs missing or unauthorized
+  TrainingCompleted --> [*]
+  TrainingRefused --> [*]

@@ -1,0 +1,13 @@
+flowchart TD
+  Start[Start]
+  S1[Create template]
+  S2[Define stages and transitions]
+  S3[Publish version]
+  D{Is the definition published?}
+  S4[Start instance]
+  S5[Deactivate when required]
+  X[Refuse instance start and audit]
+  End[Record result and audit]
+  Start --> S1 --> S2 --> S3 --> D
+  D -->|Yes| S4 --> S5 --> End
+  D -->|No| X

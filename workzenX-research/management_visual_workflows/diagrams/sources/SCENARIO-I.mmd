@@ -1,0 +1,10 @@
+flowchart TD
+  Start[Record the guest request]
+  S1[Assign the department]
+  D{Is the request overdue?}
+  S2[Escalate the request]
+  S3[Complete the work]
+  End[Record resolution]
+  Start --> S1 --> D
+  D -->|Yes| S2 --> S3 --> End
+  D -->|No| S3 --> End

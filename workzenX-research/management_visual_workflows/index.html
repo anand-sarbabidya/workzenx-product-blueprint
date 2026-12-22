@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>workzenX management visual workflows</title>
+  <link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+  <div class="draft">Draft requirements and workflow presentation. This is not the workzenX business application. Unresolved decisions and proposed MBD items remain open. Hotel PMS is not required for every customer.</div>
+  <header class="appbar">
+    <strong>workzenX</strong>
+    <input id="search" type="search" placeholder="Search by name or identifier" aria-label="Search by name or canonical identifier">
+    <button id="search-go" type="button">Search</button>
+  </header>
+  <div class="layout">
+    <nav class="tree" id="tree" aria-label="Domain and module navigation"></nav>
+    <main id="view"></main>
+  </div>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

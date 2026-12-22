@@ -1,0 +1,20 @@
+flowchart LR
+  subgraph Lane0[Business administrator]
+    S1[Confirm membership]
+    S2[Assign business role]
+    S3[Check active business]
+    S4[Allow the business action]
+  end
+  subgraph Lane2[Decision and outcome]
+    Start[Start]
+    D{Is the role assigned in the active business?}
+    X[Refuse other business and audit]
+    End[Record result]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> D
+  D -->|Yes| S4
+  S4 --> End
+  D -->|No| X

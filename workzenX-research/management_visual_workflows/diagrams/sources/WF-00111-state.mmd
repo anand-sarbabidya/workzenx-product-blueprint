@@ -1,0 +1,9 @@
+stateDiagram-v2
+  [*] --> IntegrationDraft
+  IntegrationDraft --> IntegrationSubmitted: operation sent
+  IntegrationSubmitted --> IntegrationSucceeded: successful result
+  IntegrationSubmitted --> IntegrationFailed: failed result
+  IntegrationDraft --> IntegrationRefused: required inputs missing
+  IntegrationSucceeded --> [*]
+  IntegrationFailed --> [*]
+  IntegrationRefused --> [*]

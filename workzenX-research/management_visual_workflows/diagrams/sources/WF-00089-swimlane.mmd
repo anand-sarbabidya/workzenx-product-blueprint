@@ -1,0 +1,20 @@
+flowchart LR
+  subgraph Lane0[Sales user]
+    S0[Collect the required inputs]
+    S1[Record the opportunity for one business]
+    S2[Follow-up may create or link an event]
+  end
+  subgraph Lane1[Decision and outcome]
+    Start[Start in the authorized business]
+    D1{Are these inputs present: Source and business are required?}
+    X[Refuse missing inputs, wrong business, or missing authority and audit]
+    Done[Identification does not itself confirm an event]
+    End[Record the branch result and audit]
+  end
+  Start --> S0
+  S0 --> D1
+  D1 -->|No| X
+  D1 -->|Yes| S1
+  S1 --> S2
+  S2 --> Done
+  Done --> End

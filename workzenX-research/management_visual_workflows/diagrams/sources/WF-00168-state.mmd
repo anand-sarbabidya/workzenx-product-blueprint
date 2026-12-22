@@ -1,0 +1,8 @@
+stateDiagram-v2
+  [*] --> WasteDraft
+  WasteDraft --> WasteRecorded: within threshold
+  WasteDraft --> WasteAwaitingAuthority: threshold exceeded
+  WasteAwaitingAuthority --> WasteRecorded: manager accepts
+  WasteAwaitingAuthority --> WasteRefused: manager rejects
+  WasteRecorded --> [*]
+  WasteRefused --> [*]

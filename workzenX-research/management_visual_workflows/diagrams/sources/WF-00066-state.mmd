@@ -1,0 +1,8 @@
+stateDiagram-v2
+  [*] --> VacantDirty
+  VacantDirty --> InspectionPending: cleaned
+  InspectionPending --> VacantClean: inspection passed
+  InspectionPending --> ReworkOpen: inspection failed
+  ReworkOpen --> VacantDirty: rework assigned
+  VacantClean --> Released: released
+  Released --> [*]

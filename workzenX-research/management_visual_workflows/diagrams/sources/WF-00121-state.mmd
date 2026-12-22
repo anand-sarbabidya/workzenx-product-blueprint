@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> ObservationRecorded
+  ObservationRecorded --> ParityDifferenceOpen: own rate exists and differs
+  ObservationRecorded --> ComparisonUnavailable: own rate is missing
+  ParityDifferenceOpen --> ParityDifferenceClosed: analyst closes the review

@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> LaborOpened
+  LaborOpened --> LaborInProgress: work started
+  LaborInProgress --> LaborCompleted: permitted completion
+  LaborOpened --> LaborRefused: refused or exception
+  LaborCompleted --> [*]

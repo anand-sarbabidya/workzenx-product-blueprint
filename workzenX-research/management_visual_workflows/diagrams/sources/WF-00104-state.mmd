@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> MembershipDraft
+  MembershipDraft --> MembershipCompleted: required inputs present and operation accepted
+  MembershipDraft --> MembershipRefused: required inputs missing or unauthorized
+  MembershipCompleted --> [*]
+  MembershipRefused --> [*]

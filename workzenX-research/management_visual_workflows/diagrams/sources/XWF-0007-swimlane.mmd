@@ -1,0 +1,20 @@
+flowchart LR
+  subgraph FrontDesk[Front-desk agent]
+    F1[Check the guest out]
+  end
+  subgraph Attendant[Housekeeping attendant]
+    H1[Clean the room]
+    H2[Complete rework when inspection fails]
+  end
+  subgraph Inspector[Inspector]
+    I1[Inspect the cleaned room]
+    I2[Reinspect after rework]
+  end
+  subgraph Maintenance[Maintenance supervisor]
+    M1[Confirm whether a room restriction remains]
+  end
+  subgraph Release[Room control]
+    R1[Release the room only after pass and no restriction]
+  end
+  F1 --> H1 --> I1 --> M1 --> R1
+  I1 -->|failed| H2 --> I2

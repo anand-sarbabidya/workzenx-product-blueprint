@@ -1,0 +1,17 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Create the requisition or purchase order]
+  Start --> S1
+  S2[Submit the document]
+  S1 --> S2
+  S3[Approver opens the submitted document]
+  S2 --> S3
+  D{Does the approver approve or reject the submitted document?}
+  YesPath[Approve, then post the order and receive goods within the ordered quantity]
+  NoPath[Reject with a reason and return the document to the buyer]
+  X[Refuse an invalid or unauthorized request and audit]
+  End[Record the branch result and audit]
+  S3 --> D
+  D -->|Yes| YesPath --> End
+  D -->|No| NoPath --> End
+  S3 -->|Missing authority or wrong business| X

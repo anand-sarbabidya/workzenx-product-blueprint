@@ -1,0 +1,10 @@
+stateDiagram-v2
+  [*] --> WakeUnscheduled
+  WakeUnscheduled --> WakeScheduled: schedule accepted
+  WakeUnscheduled --> WakeRefused: schedule refused
+  WakeScheduled --> WakeCancelled: authorized cancellation
+  WakeScheduled --> WakeCompleted: call delivered
+  WakeScheduled --> [*]
+  WakeCancelled --> [*]
+  WakeCompleted --> [*]
+  WakeRefused --> [*]

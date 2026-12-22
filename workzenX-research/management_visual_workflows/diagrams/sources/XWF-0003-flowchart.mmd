@@ -1,0 +1,18 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Customize the template]
+  S2[Publish the version]
+  S3[Start the runtime instance]
+  D{Does the current step require approval?}
+  S4[Continue and return the step outcome]
+  D2{Approve or reject?}
+  S5[Approve the step]
+  S6[Reject the step]
+  X[Refuse unpublished start and audit]
+  End[Record the result and audit]
+  Start --> S1 --> S2 --> S3 --> D
+  D -->|No| S4 --> End
+  D -->|Yes| D2
+  D2 -->|Approve| S5 --> End
+  D2 -->|Reject| S6 --> End
+  S3 -->|Unpublished definition| X

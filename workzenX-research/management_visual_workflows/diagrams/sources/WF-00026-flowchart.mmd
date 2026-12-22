@@ -1,0 +1,12 @@
+flowchart TD
+  Start[Start]
+  S1[Create workspace]
+  S2[Add members]
+  D{Does the viewer belong to the project business?}
+  S3[Open list or board]
+  S4[Add document]
+  X[Refuse other-business viewer and audit]
+  End[Record result and audit]
+  Start --> S1 --> S2 --> D
+  D -->|Yes| S3 --> S4 --> End
+  D -->|No| X

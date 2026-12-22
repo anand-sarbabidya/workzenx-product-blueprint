@@ -1,0 +1,25 @@
+flowchart LR
+  subgraph Lane0[Maintenance supervisor]
+    S1[Create WO-10]
+    S2[Assign WO-10]
+  end
+  subgraph Lane1[Technician]
+    S3[Start WO-10]
+    YesPath[Complete the work order]
+  end
+  subgraph Lane2[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Was WO-10 started before completion?}
+    NoPath[Refuse completion]
+    X[Refuse an unauthorized or invalid request and audit]
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> End
+  NoPath --> End
+  S1 -->|Wrong business or missing permission| X

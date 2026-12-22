@@ -1,0 +1,20 @@
+flowchart LR
+  subgraph Lane0[Host]
+    S0[Collect the required inputs]
+    S1[Book the reservation if the configured capacity allows]
+    S2[Modification changes time or party size]
+  end
+  subgraph Lane3[Decision and outcome]
+    Start[Start in the authorized business]
+    D1{Are these inputs present: Outlet, time, party size, and contact are required?}
+    X[Refuse missing inputs, wrong business, or missing authority and audit]
+    Done[Seating marks arrival and may notify restaurant service]
+    End[Record the branch result and audit]
+  end
+  Start --> S0
+  S0 --> D1
+  D1 -->|No| X
+  D1 -->|Yes| S1
+  S1 --> S2
+  S2 --> Done
+  Done --> End

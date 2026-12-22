@@ -1,0 +1,4 @@
+stateDiagram-v2
+  [*] --> TimeCardOpen
+  TimeCardOpen --> TimeCardUnderReview: period closed
+  TimeCardUnderReview --> TimesheetApproved: approved

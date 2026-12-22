@@ -1,0 +1,27 @@
+flowchart LR
+  subgraph Lane0[Distribution manager]
+    S0[Collect the required inputs]
+    S2[Send it when a connection exists]
+  end
+  subgraph Lane2[Channel operator]
+    S1[Prepare the update for one business and channel]
+  end
+  subgraph Lane3[Decision and outcome]
+    Start[Start in the authorized business]
+    D1{Are these inputs present: Channel, product, and date range are required?}
+    X[Refuse missing inputs, wrong business, or missing authority and audit]
+    D2{Did the operation succeed?}
+    YesPath[Keep the successful result]
+    NoPath[A failed publication does not change the last successful published value]
+    End[Record the branch result and audit]
+  end
+  Start --> S0
+  S0 --> D1
+  D1 -->|No| X
+  D1 -->|Yes| S1
+  S1 --> S2
+  S2 --> D2
+  D2 -->|Yes| YesPath
+  YesPath --> End
+  D2 -->|No| NoPath
+  NoPath --> End

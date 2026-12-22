@@ -1,0 +1,10 @@
+stateDiagram-v2
+  [*] --> Created
+  Created --> Assigned: technician assigned
+  Assigned --> Started: work started
+  Started --> Completed: completion accepted
+  Created --> Cancelled: cancelled
+  Assigned --> Cancelled: cancelled
+  Started --> Cancelled: cancelled
+  Completed --> [*]
+  Cancelled --> [*]

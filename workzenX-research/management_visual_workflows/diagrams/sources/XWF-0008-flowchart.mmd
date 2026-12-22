@@ -1,0 +1,12 @@
+flowchart TD
+  Start[Failed inspection recorded]
+  S1[Create rework]
+  S2[Attendant completes rework cleaning]
+  S3[Reinspect the room]
+  D{Did reinspection pass?}
+  S4[Release the room]
+  S5[Keep rework open]
+  End[Record the result and audit]
+  Start --> S1 --> S2 --> S3 --> D
+  D -->|Passed| S4 --> End
+  D -->|Failed| S5 --> End

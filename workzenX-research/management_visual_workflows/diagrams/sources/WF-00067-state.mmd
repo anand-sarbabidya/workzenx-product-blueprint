@@ -1,0 +1,7 @@
+stateDiagram-v2
+  [*] --> TaskGenerated
+  TaskGenerated --> TaskAssigned: assigned
+  TaskAssigned --> TaskCleaned: cleaned
+  TaskCleaned --> TaskReleased: released
+  TaskCleaned --> ReworkOpen: inspection failed
+  TaskReleased --> [*]

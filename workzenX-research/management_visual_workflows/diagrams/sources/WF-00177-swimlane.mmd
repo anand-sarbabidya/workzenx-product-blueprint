@@ -1,0 +1,28 @@
+flowchart LR
+  subgraph Lane0[Storekeeper]
+    S1[Select the storeroom and item]
+    S2[Enter the counted quantity]
+    YesPath[Record the variance and leave the balance unchanged]
+    HoldPath[Keep the variance recorded and the balance unchanged]
+  end
+  subgraph Lane1[Storekeeper supervisor]
+    AdjustPath[Adjust the balance by the recorded variance]
+  end
+  subgraph Lane2[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Is the counted quantity present and not negative?}
+    NoPath[Refuse the count and audit the refusal]
+    Adjust{Does a supervisor authorize a balance adjustment?}
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> Adjust
+  Adjust -->|Yes| AdjustPath
+  Adjust -->|No| HoldPath
+  AdjustPath --> End
+  HoldPath --> End
+  NoPath --> End

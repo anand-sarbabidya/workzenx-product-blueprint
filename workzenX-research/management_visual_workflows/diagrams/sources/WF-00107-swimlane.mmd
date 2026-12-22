@@ -1,0 +1,20 @@
+flowchart LR
+  subgraph Lane0[Guest]
+    S0[Collect the required inputs]
+    S1[Present the configured media for the business]
+    S2[Grant Wi-Fi for the configured period]
+  end
+  subgraph Lane2[Decision and outcome]
+    Start[Start in the authorized business]
+    D1{Are these inputs present: Business and device or guest reference are required?}
+    X[Refuse missing inputs, wrong business, or missing authority and audit]
+    Done[End the grant when the period or stay reference ends]
+    End[Record the branch result and audit]
+  end
+  Start --> S0
+  S0 --> D1
+  D1 -->|No| X
+  D1 -->|Yes| S1
+  S1 --> S2
+  S2 --> Done
+  Done --> End

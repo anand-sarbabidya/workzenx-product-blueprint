@@ -1,0 +1,11 @@
+flowchart TD
+  Start[Guest checked out]
+  S1[Create the cleaning task]
+  S2[Clean the room]
+  S3[Inspect the room]
+  D{Did inspection pass?}
+  S4[Release the room]
+  R[Return the room to cleaning rework]
+  Start --> S1 --> S2 --> S3 --> D
+  D -->|Yes| S4
+  D -->|No| R --> S2

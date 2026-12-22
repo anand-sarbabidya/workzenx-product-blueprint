@@ -1,0 +1,15 @@
+flowchart TD
+  I[Create an instance from a published version]
+  E[Execute the current stage]
+  Q{What is the stage outcome?}
+  N[Advance to the next stage]
+  R[Reject and return for rework]
+  X[Escalate]
+  C[Complete the instance]
+  Z[Cancel the instance]
+  I --> E --> Q
+  Q -->|Advance| N --> E
+  Q -->|Reject| R --> E
+  Q -->|Escalate| X --> E
+  Q -->|Complete| C
+  Q -->|Cancel| Z

@@ -1,0 +1,26 @@
+flowchart LR
+  subgraph Lane0[Accountant]
+    S0[Collect the required inputs]
+    S1[A posted journal must balance]
+    S2[A supplier invoice creates a payable record without paying it]
+    S4[Period close blocks new posts to that period]
+  end
+  subgraph Lane2[Cash clerk]
+    S3[A cash movement records an amount and does not by itself reconcile a bank statement]
+  end
+  subgraph Lane4[Decision and outcome]
+    Start[Start in the authorized business]
+    D1{Are these inputs present: Journal lines must balance?}
+    X[Refuse missing inputs, wrong business, or missing authority and audit]
+    Done[Period close blocks new posts to that period]
+    End[Record the branch result and audit]
+  end
+  Start --> S0
+  S0 --> D1
+  D1 -->|No| X
+  D1 -->|Yes| S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> S4
+  S4 --> Done
+  Done --> End

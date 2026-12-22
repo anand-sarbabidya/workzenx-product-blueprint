@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> PreventiveDraft
+  PreventiveDraft --> PreventiveCompleted: required inputs present and operation accepted
+  PreventiveDraft --> PreventiveRefused: required inputs missing or unauthorized
+  PreventiveCompleted --> [*]
+  PreventiveRefused --> [*]

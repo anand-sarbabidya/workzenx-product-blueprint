@@ -1,0 +1,25 @@
+flowchart LR
+  subgraph Lane0[Storekeeper]
+    S1[Record lamp stock in MAIN]
+    YesPath[A receipt may also increase stock]
+    NoPath[Stock moves from the recorded balance alone]
+    S2[Issue stock to maintenance]
+    S3[Count MAIN]
+    S4[Adjust an authorized variance]
+  end
+  subgraph Lane1[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Is procurement active?}
+    X[Refuse an unauthorized or invalid request and audit]
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> S2
+  NoPath --> S2
+  S2 --> S3
+  S3 --> S4
+  S4 --> End
+  S1 -->|Wrong business or missing permission| X

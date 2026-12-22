@@ -1,0 +1,11 @@
+flowchart LR
+  subgraph Manager[Task manager]
+    A1[Configure, create, and assign]
+  end
+  subgraph Assignee[Assignee]
+    A2[Perform the work]
+  end
+  subgraph Approver[Approver]
+    A3[Approve or reject when required]
+  end
+  A1 --> A2 --> A3

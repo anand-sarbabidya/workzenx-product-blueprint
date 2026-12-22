@@ -1,0 +1,4 @@
+stateDiagram-v2
+  [*] --> RefundRequested
+  RefundRequested --> RefundPosted: normal completion
+  RefundRequested --> RefundRefused: refused or exception

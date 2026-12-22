@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> TeeDraft
+  TeeDraft --> TeeCompleted: required inputs present and operation accepted
+  TeeDraft --> TeeRefused: required inputs missing or unauthorized
+  TeeCompleted --> [*]
+  TeeRefused --> [*]

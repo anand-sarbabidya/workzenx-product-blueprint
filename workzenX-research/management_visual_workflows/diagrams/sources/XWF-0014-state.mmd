@@ -1,0 +1,4 @@
+stateDiagram-v2
+  [*] --> ReservationActive
+  ReservationActive --> AvailabilityRestored: normal completion
+  ReservationActive --> CancellationRefused: refused or exception

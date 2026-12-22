@@ -1,0 +1,13 @@
+flowchart TD
+  Start[Start]
+  S1[Review balance]
+  S2[Submit request]
+  D{Does business policy allow this cancellation?}
+  S3[Cancel request]
+  S4[Update balance after approval]
+  X[Refuse cancellation and audit]
+  End[Record result and audit]
+  Start --> S1 --> S2 --> D
+  D -->|Yes| S3 --> End
+  D -->|No| X
+  S2 -->|No cancellation| S4 --> End

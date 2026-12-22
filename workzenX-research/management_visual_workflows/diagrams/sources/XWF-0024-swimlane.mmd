@@ -1,0 +1,23 @@
+flowchart LR
+  subgraph Lane0[Central agent]
+    S1[Central agent confirms CR-10]
+    S2[Handoff is attempted to Harbor reservations]
+    S3[Property reservation is stored or CR-10 stays at the office]
+  end
+  subgraph Lane1[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Is property reservation management active?}
+    YesPath[Store the Harbor property reservation]
+    NoPath[Keep CR-10 at the central office]
+    X[Refuse an unauthorized or invalid request and audit]
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> End
+  NoPath --> End
+  S1 -->|Wrong business or missing permission| X

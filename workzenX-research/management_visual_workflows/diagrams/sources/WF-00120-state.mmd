@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> ContentDraft
+  ContentDraft --> ContentPublished: publisher authorizes the version
+  ContentPublished --> ContentSuperseded: a later version is published
+  ContentDraft --> ContentDraft: publication withheld

@@ -1,0 +1,16 @@
+flowchart TD
+  Start[Start]
+  S1[Open time card]
+  S2[Review exceptions]
+  S3[Submit correction]
+  S4[Approver reviews the submitted correction]
+  D{Approve or reject the correction?}
+  S5[Approve the correction]
+  S6[Reject the correction and leave the time card unchanged]
+  S7[Export only if payroll integration enabled]
+  X[Keep correction open and audit]
+  End[Record result]
+  Start --> S1 --> S2 --> S3 --> S4 --> D
+  D -->|Approve| S5 --> S7 --> End
+  D -->|Reject| S6 --> End
+  D -->|No decision| X

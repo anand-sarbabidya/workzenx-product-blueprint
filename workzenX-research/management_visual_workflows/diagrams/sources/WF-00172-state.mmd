@@ -1,0 +1,9 @@
+stateDiagram-v2
+  [*] --> ItemAbsent
+  ItemAbsent --> ItemActive: add accepted
+  ItemActive --> ItemArchived: archive accepted
+  ItemAbsent --> ItemRefused: add refused
+  ItemActive --> ItemRefused: archive refused
+  ItemActive --> [*]
+  ItemArchived --> [*]
+  ItemRefused --> [*]

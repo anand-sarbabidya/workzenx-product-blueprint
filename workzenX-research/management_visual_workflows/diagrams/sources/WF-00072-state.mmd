@@ -1,0 +1,9 @@
+stateDiagram-v2
+  [*] --> ChannelDraft
+  ChannelDraft --> ChannelSubmitted: operation sent
+  ChannelSubmitted --> ChannelSucceeded: successful result
+  ChannelSubmitted --> ChannelFailed: failed result
+  ChannelDraft --> ChannelRefused: required inputs missing
+  ChannelSucceeded --> [*]
+  ChannelFailed --> [*]
+  ChannelRefused --> [*]

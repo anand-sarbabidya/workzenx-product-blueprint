@@ -1,0 +1,16 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Name, date, and space are required?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Create the event in one business]
+  D1 -->|Yes| S1
+  S2[A space hold prevents a conflicting hold]
+  S1 --> S2
+  S3[Confirmation records the event as definite]
+  S2 --> S3
+  Done[Cancellation releases the space]
+  End[Record the branch result and audit]
+  S3 --> Done --> End

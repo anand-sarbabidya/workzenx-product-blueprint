@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> Approved
+  Approved --> ReadyForReimbursement: permitted transition
+  ReadyForReimbursement --> AccountingReferenced: permitted transition
+  AccountingReferenced --> [*]

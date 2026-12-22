@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> SustainabilityDraft
+  SustainabilityDraft --> SustainabilityCompleted: required inputs present and operation accepted
+  SustainabilityDraft --> SustainabilityRefused: required inputs missing or unauthorized
+  SustainabilityCompleted --> [*]
+  SustainabilityRefused --> [*]

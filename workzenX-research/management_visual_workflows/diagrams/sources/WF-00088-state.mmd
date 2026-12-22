@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> EventDraft
+  EventDraft --> EventCompleted: required inputs present and operation accepted
+  EventDraft --> EventRefused: required inputs missing or unauthorized
+  EventCompleted --> [*]
+  EventRefused --> [*]

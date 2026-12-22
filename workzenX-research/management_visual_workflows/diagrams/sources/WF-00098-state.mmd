@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> PaymentDraft
+  PaymentDraft --> PaymentCompleted: required inputs present and operation accepted
+  PaymentDraft --> PaymentRefused: required inputs missing or unauthorized
+  PaymentCompleted --> [*]
+  PaymentRefused --> [*]

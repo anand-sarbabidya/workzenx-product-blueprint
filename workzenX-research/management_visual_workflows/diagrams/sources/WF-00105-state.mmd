@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> ParkingDraft
+  ParkingDraft --> ParkingCompleted: required inputs present and operation accepted
+  ParkingDraft --> ParkingRefused: required inputs missing or unauthorized
+  ParkingCompleted --> [*]
+  ParkingRefused --> [*]

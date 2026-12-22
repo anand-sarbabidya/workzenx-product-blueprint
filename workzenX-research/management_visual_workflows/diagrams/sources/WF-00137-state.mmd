@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> BudgetDraft
+  BudgetDraft --> BudgetSubmitted: version submitted
+  BudgetSubmitted --> BudgetApproved: approver approves
+  BudgetSubmitted --> BudgetRejected: approver rejects

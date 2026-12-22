@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> Posted
+  Posted --> Received: permitted transition
+  Received --> StockUpdated: permitted transition
+  StockUpdated --> [*]

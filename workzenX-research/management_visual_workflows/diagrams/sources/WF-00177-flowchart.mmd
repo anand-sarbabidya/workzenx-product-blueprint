@@ -1,0 +1,22 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S1[Select the storeroom and item]
+  S2[Enter the counted quantity]
+  D{Is the counted quantity present and not negative?}
+  YesPath[Record the variance and leave the balance unchanged]
+  NoPath[Refuse the count and audit the refusal]
+  Adjust{Does a supervisor authorize a balance adjustment?}
+  AdjustPath[Adjust the balance by the recorded variance]
+  HoldPath[Keep the variance recorded and the balance unchanged]
+  End[Record the branch result and audit]
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| YesPath
+  D -->|No| NoPath
+  YesPath --> Adjust
+  Adjust -->|Yes| AdjustPath
+  Adjust -->|No| HoldPath
+  AdjustPath --> End
+  HoldPath --> End
+  NoPath --> End

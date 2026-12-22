@@ -1,0 +1,23 @@
+flowchart LR
+  subgraph Lane0[Integration administrator]
+    S1[Confirm the provider connection]
+    S2[Submit the authorization request]
+    S3[Receive the provider result]
+  end
+  subgraph Lane3[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Did the provider succeed?}
+    YesPath[Store the successful provider result]
+    NoPath[Store decline or failure without marking the business payment captured]
+    X[Refuse an invalid or unauthorized request and audit]
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> D
+  D -->|Yes| YesPath
+  YesPath --> End
+  D -->|No| NoPath
+  NoPath --> End
+  S3 -->|Missing authority or wrong business| X

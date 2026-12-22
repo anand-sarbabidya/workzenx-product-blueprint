@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> LocalizationOpened
+  LocalizationOpened --> LocalizationInProgress: work started
+  LocalizationInProgress --> LocalizationCompleted: permitted completion
+  LocalizationOpened --> LocalizationRefused: refused or exception
+  LocalizationCompleted --> [*]

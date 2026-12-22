@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> OperationalDraft
+  OperationalDraft --> OperationalCompleted: required inputs present and operation accepted
+  OperationalDraft --> OperationalRefused: required inputs missing or unauthorized
+  OperationalCompleted --> [*]
+  OperationalRefused --> [*]

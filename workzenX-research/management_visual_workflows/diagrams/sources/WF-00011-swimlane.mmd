@@ -1,0 +1,26 @@
+flowchart LR
+  subgraph Lane0[Employee]
+    S1[Enable self-service action]
+    S2[Submit request]
+    S3[Route approval]
+    S5[Notify employee]
+  end
+  subgraph Lane2[approver]
+    S4[Approve or reject]
+  end
+  subgraph Lane3[Decision and outcome]
+    Start[Start]
+    D{Is approval configured for this request type?}
+    X[Refuse and audit]
+    End[Record result]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> D
+  D -->|Yes| S3
+  S3 --> S4
+  S4 --> S5
+  S5 --> End
+  D -->|No| S5
+  S5 --> End
+  S2 -->|Inactive employee| X

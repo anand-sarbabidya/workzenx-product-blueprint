@@ -1,0 +1,24 @@
+flowchart LR
+  subgraph Lane0[Integration administrator]
+    S0[Collect the required inputs]
+    S1[Submit the provider request for the owning business]
+    S2[Store success, decline, or failure]
+  end
+  subgraph Lane1[Payment flow submits]
+    S3[A failure does not mark the business payment captured]
+  end
+  subgraph Lane3[Decision and outcome]
+    Start[Start in the authorized business]
+    D1{Are these inputs present: Connection and payment reference are required?}
+    X[Refuse missing inputs, wrong business, or missing authority and audit]
+    Done[A refund request references the original provider result]
+    End[Record the branch result and audit]
+  end
+  Start --> S0
+  S0 --> D1
+  D1 -->|No| X
+  D1 -->|Yes| S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> Done
+  Done --> End

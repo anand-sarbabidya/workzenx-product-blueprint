@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> CentralDraft
+  CentralDraft --> CentralCompleted: required inputs present and operation accepted
+  CentralDraft --> CentralRefused: required inputs missing or unauthorized
+  CentralCompleted --> [*]
+  CentralRefused --> [*]

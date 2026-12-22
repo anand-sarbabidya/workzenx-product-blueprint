@@ -1,0 +1,15 @@
+flowchart TD
+  Start[Start in the authorized property]
+  S1[Generate the cleaning task]
+  S2[Assign an attendant]
+  S3[Clean the room]
+  S4[Inspect the cleaned room]
+  D{Did inspection pass?}
+  S5[Release the room]
+  R1[Create rework]
+  X[Refuse and audit]
+  End[Record the result and audit]
+  Start --> S1 --> S2 --> S3 --> S4 --> D
+  D -->|Passed| S5 --> End
+  D -->|Failed| R1 --> S3
+  S1 -->|Wrong property| X

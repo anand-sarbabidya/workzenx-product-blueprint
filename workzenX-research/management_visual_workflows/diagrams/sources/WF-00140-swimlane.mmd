@@ -1,0 +1,25 @@
+flowchart LR
+  subgraph Lane0[Buyer]
+    S1[Create the requisition or purchase order]
+    S2[Submit the document]
+  end
+  subgraph Lane4[Approver]
+    S3[Approver opens the submitted document]
+  end
+  subgraph Lane5[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Does the approver approve or reject the submitted document?}
+    YesPath[Approve, then post the order and receive goods within the ordered quantity]
+    NoPath[Reject with a reason and return the document to the buyer]
+    X[Refuse an invalid or unauthorized request and audit]
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> D
+  D -->|Yes| YesPath
+  YesPath --> End
+  D -->|No| NoPath
+  NoPath --> End
+  S3 -->|Missing authority or wrong business| X

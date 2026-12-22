@@ -1,0 +1,5 @@
+stateDiagram-v2
+  [*] --> ModuleInactive
+  ModuleInactive --> ModuleActive: activated
+  ModuleActive --> ModuleDeactivated: deactivated
+  ModuleDeactivated --> ModuleActive: reactivated

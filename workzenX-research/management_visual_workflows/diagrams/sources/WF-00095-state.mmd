@@ -1,0 +1,6 @@
+stateDiagram-v2
+  [*] --> AccountingDraft
+  AccountingDraft --> AccountingCompleted: required inputs present and operation accepted
+  AccountingDraft --> AccountingRefused: required inputs missing or unauthorized
+  AccountingCompleted --> [*]
+  AccountingRefused --> [*]

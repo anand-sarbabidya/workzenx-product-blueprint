@@ -1,0 +1,11 @@
+flowchart TD
+  Start[Authorized user creates a task]
+  S1[Assign the task in the business]
+  D{Does the task type require approval?}
+  S2[Complete the task]
+  S3[Approver approves or rejects]
+  X[Refuse an unauthorized task action]
+  Start --> S1 --> D
+  D -->|No| S2
+  D -->|Yes| S3
+  S1 -->|Wrong business| X

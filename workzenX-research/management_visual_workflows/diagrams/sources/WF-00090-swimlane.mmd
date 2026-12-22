@@ -1,0 +1,18 @@
+flowchart LR
+  subgraph Requester[Requester]
+    R1[Record location and description]
+  end
+  subgraph Supervisor[Maintenance supervisor]
+    P1[Prioritize the work order]
+    P2[Assign an eligible technician]
+  end
+  subgraph Technician[Technician]
+    T1[Start the work order]
+    T2[Record labor and parts]
+    T3[Complete the started work order]
+  end
+  subgraph Control[Business control]
+    C1[Refuse completion before start]
+  end
+  R1 --> P1 --> P2 --> T1 --> T2 --> T3
+  T3 --> C1

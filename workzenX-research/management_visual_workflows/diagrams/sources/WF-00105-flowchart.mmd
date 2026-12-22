@@ -1,0 +1,14 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Location and ticket reference are required?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Create a ticket on entry]
+  D1 -->|Yes| S1
+  S2[Payment marks the ticket paid when required]
+  S1 --> S2
+  Done[Exit closes a paid or free ticket according to configuration]
+  End[Record the branch result and audit]
+  S2 --> Done --> End

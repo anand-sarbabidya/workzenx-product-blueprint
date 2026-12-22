@@ -1,0 +1,14 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Guest contact and content or wake-up time are required?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Record the communication for one business]
+  D1 -->|Yes| S1
+  S2[A wake-up call remains scheduled until completed or cancelled]
+  S1 --> S2
+  Done[An itinerary collects items for the guest without owning the source reservation]
+  End[Record the branch result and audit]
+  S2 --> Done --> End

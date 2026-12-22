@@ -1,0 +1,25 @@
+flowchart LR
+  subgraph Lane0[Billing clerk]
+    S1[Maintain the billing account]
+    S2[Create the draft invoice]
+    S3[Issue the invoice]
+    S4[Receive a receipt allocation request]
+  end
+  subgraph Lane5[Decision and outcome]
+    Start[Start in the authorized business]
+    D{Does the receipt exceed the outstanding balance?}
+    YesPath[Refuse the over-allocation]
+    NoPath[Reduce the outstanding balance by the allocated amount]
+    X[Refuse an invalid or unauthorized request and audit]
+    End[Record the branch result and audit]
+  end
+  Start --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> S4
+  S4 --> D
+  D -->|Yes| YesPath
+  YesPath --> End
+  D -->|No| NoPath
+  NoPath --> End
+  S4 -->|Missing authority or wrong business| X

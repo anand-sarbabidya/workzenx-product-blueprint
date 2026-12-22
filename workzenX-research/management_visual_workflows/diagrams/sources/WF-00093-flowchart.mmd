@@ -1,0 +1,16 @@
+flowchart TD
+  Start[Start in the authorized business]
+  S0[Collect the required inputs]
+  D1{Are these inputs present: Course and learner are required?}
+  X[Refuse missing inputs, wrong business, or missing authority and audit]
+  Start --> S0 --> D1
+  D1 -->|No| X
+  S1[Create the course for one business]
+  D1 -->|Yes| S1
+  S2[Assign it to a learner]
+  S1 --> S2
+  S3[Completion records the result]
+  S2 --> S3
+  Done[An incomplete assignment past the due date is overdue]
+  End[Record the branch result and audit]
+  S3 --> Done --> End

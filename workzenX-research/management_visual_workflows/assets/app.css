@@ -1,0 +1,134 @@
+:root {
+  --ink: #1c2430;
+  --muted: #5c6b7a;
+  --line: #d5dde6;
+  --paper: #f4f1ea;
+  --card: #fffdf8;
+  --navy: #1b3a4b;
+  --teal: #0f6e6b;
+  --gold: #8a6232;
+  --alert: #8d3b2f;
+  --ok: #1f6b45;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--paper); color: var(--ink); font: 15px/1.45 "Segoe UI", "Helvetica Neue", sans-serif; }
+button, input, select { font: inherit; }
+a { color: var(--teal); }
+.draft {
+  background: #f3e6d4;
+  color: #5c4318;
+  padding: 8px 18px;
+  border-bottom: 1px solid #e2d0b4;
+  font-size: 13px;
+}
+header.appbar {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  background: var(--navy);
+  color: white;
+  padding: 12px 18px;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+header.appbar strong { font-size: 16px; letter-spacing: 0.02em; }
+header.appbar input[type="search"] {
+  flex: 1;
+  min-width: 180px;
+  border: 0;
+  border-radius: 4px;
+  padding: 8px 10px;
+}
+.layout { display: grid; grid-template-columns: 280px 1fr; min-height: calc(100vh - 92px); }
+nav.tree {
+  background: #e7eef1;
+  border-right: 1px solid var(--line);
+  padding: 12px;
+  overflow: auto;
+  max-height: calc(100vh - 92px);
+}
+nav.tree button.navitem, nav.tree summary {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  color: var(--ink);
+  padding: 4px 6px;
+  cursor: pointer;
+}
+nav.tree details { margin-left: 8px; }
+nav.tree .navitem:hover, nav.tree summary:hover { background: #d5e3e6; }
+main { padding: 22px 28px 48px; }
+h1, h2, h3 { color: var(--navy); line-height: 1.2; }
+h1 { margin-top: 0; font-size: 28px; }
+.lede { color: var(--muted); max-width: 78ch; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+.card h3 { margin: 0 0 6px; font-size: 16px; }
+.meta { color: var(--muted); font-size: 13px; }
+.pill {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 1px 8px;
+  font-size: 12px;
+  background: #e4eef0;
+  color: var(--navy);
+  margin-right: 4px;
+}
+.pill.warn { background: #f6e4df; color: var(--alert); }
+.pill.ok { background: #deefe6; color: var(--ok); }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 16px; }
+.filters select, .filters input { padding: 6px 8px; border: 1px solid var(--line); background: white; }
+.diagram-toolbar { display: flex; gap: 8px; margin: 8px 0; }
+.diagram-toolbar button, .pager button, .tabs button {
+  border: 1px solid var(--line);
+  background: white;
+  padding: 6px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.diagram-frame {
+  border: 1px solid var(--line);
+  background: white;
+  overflow: auto;
+  min-height: 280px;
+  padding: 12px;
+}
+.diagram-frame svg { transform-origin: 0 0; max-width: none; }
+.diagram-frame:fullscreen { background: white; padding: 24px; }
+.tabs { display: flex; gap: 6px; margin-top: 16px; }
+.tabs button[aria-selected="true"] { background: var(--navy); color: white; border-color: var(--navy); }
+table { border-collapse: collapse; width: 100%; background: white; }
+th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+th { background: #eef3f5; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+ul.clean { padding-left: 18px; }
+.pager { display: flex; justify-content: space-between; margin: 16px 0; }
+.source {
+  white-space: pre-wrap;
+  background: #1c2430;
+  color: #f4f1ea;
+  padding: 12px;
+  overflow: auto;
+  font: 12px/1.4 ui-monospace, monospace;
+}
+@media (max-width: 860px) {
+  .layout { grid-template-columns: 1fr; }
+  nav.tree { max-height: 240px; }
+  .two { grid-template-columns: 1fr; }
+  main { padding: 16px; }
+}
+@media print {
+  .draft, header.appbar, nav.tree, .diagram-toolbar, .filters, .pager, .tabs { display: none !important; }
+  .layout { display: block; }
+  main { padding: 0; }
+  .diagram-frame { break-inside: avoid; border: 0; }
+  a { color: inherit; text-decoration: none; }
+}

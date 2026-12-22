@@ -1,0 +1,19 @@
+flowchart LR
+  subgraph Supervisor[Supervisor]
+    S1[Generate the cleaning task]
+    S2[Assign the attendant]
+    S6[Release the room when the required checks have passed]
+  end
+  subgraph Attendant[Attendant]
+    A1[Clean the room]
+    A2[Complete rework when inspection fails]
+  end
+  subgraph Inspector[Inspector]
+    I1[Decide whether inspection is required after cleaning]
+    I2[Inspect the cleaned room]
+  end
+  S1 --> S2 --> A1 --> I1
+  I1 -->|Inspection required| I2
+  I2 -->|Passed| S6
+  I2 -->|Failed| A2 --> I2
+  I1 -->|Inspection not required| S6
