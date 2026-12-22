@@ -1,6 +1,6 @@
 # Batch register and phase gates
 
-Status: Updated 2026-12-22 after B-2.XG partial investigations and the provisional Phase 3 draft
+Status: Updated 2026-12-22 after the revised provisional Phase 3 taxonomy draft
 Phase 0: Approved and closed
 
 ## Authorization rules
@@ -36,7 +36,7 @@ Phase 0: Approved and closed
 | B-2.XD | 2 | Controlled cross-domain tranche for 24 representative products | Complete, partial coverage | Authorized by the sponsor Phase 2 strategy revision. Canonical batch assignments unchanged. |
 | B-2.XG | 2 | Targeted Domain and Workflow Gap Research | Complete, partial coverage | Authorized after B-2.XD acceptance. Remaining competitor research is not complete. |
 | Remaining products in B-2.B1 through B-2.B4 | 2 | Planned category research batches | Not started | Not authorized as consecutive category batches |
-| B-3.1 to B-3.4 | 3 | Taxonomy and capability mapping | Provisional draft only | Sponsor authorized a provisional draft after the B-2.XG readiness gate. Final taxonomy is not approved. |
+| B-3.1 to B-3.4 | 3 | Taxonomy and capability mapping | Revised provisional draft only | Sponsor accepted the first draft as direction and required this revision. Final taxonomy is not approved. |
 | B-4.x | 4 | Module specification batches | Not started | Not authorized |
 | B-5.x | 5 | Workflow and use-case batches | Not started | Not authorized |
 | B-6.1 | 6 | Standalone and integration analysis | Not started | Not authorized |

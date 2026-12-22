@@ -46,7 +46,8 @@ Canonical map of the workzenX research workspace. Update this file when a new ca
 | --- | --- |
 | [01_industry_research/](01_industry_research/README.md) | B-1.1 through B-1.7 artifacts present |
 | [02_competitor_research/](02_competitor_research/README.md) | Partial pilot, B-2.B1.1, B-2.B1.2, B-2.XD, and B-2.XG profiles; remaining competitor research is not complete |
-| [03_product_taxonomy/](03_product_taxonomy/README.md) | Provisional Phase 3 draft for sponsor review; canonical tables empty |
+| [03_product_taxonomy/](03_product_taxonomy/README.md) | Revised provisional Phase 3 taxonomy for sponsor approval; first draft preserved; canonical tables empty |
+| [WORKZENX_MASTER_MODULE_OVERVIEW.md](../WORKZENX_MASTER_MODULE_OVERVIEW.md) | Revised master module overview for sponsor approval |
 | [04_module_specifications/](04_module_specifications/README.md) | Not started |
 | [05_workflows/](05_workflows/README.md) | Not started |
 | [06_use_cases/](06_use_cases/README.md) | Not started |

@@ -1,19 +1,25 @@
 # 03_product_taxonomy
 
-Provisional Phase 3 draft for sponsor review. Canonical taxonomy tables remain empty. Provisional identifiers use the P3 prefix and are not approved DOM, MOD, SUB, or FEAT identifiers.
+Revised provisional Phase 3 taxonomy for sponsor approval. Canonical taxonomy tables remain empty. Revised identifiers use the R3 prefix and are not approved DOM, MOD, SUB, or FEAT identifiers.
 
-| Document | View |
+The first draft is preserved in [first_draft/](first_draft/). Earlier first-draft filenames also remain in this folder as the prior review set.
+
+| Document | Purpose |
 | --- | --- |
-| [PROVISIONAL_MASTER_MODULE_CATALOG.md](PROVISIONAL_MASTER_MODULE_CATALOG.md) | Master functional module hierarchy, with hospitality and horizontal views |
-| [PROVISIONAL_SUBMODULE_AND_FEATURE_CATALOG.md](PROVISIONAL_SUBMODULE_AND_FEATURE_CATALOG.md) | Submodules and proposed features |
-| [PROVISIONAL_SUBMODULE_DETAIL_RECORDS.md](PROVISIONAL_SUBMODULE_DETAIL_RECORDS.md) | Required review fields for remaining submodules |
-| [PROVISIONAL_STANDALONE_PRODUCT_CATALOG.md](PROVISIONAL_STANDALONE_PRODUCT_CATALOG.md) | Candidate standalone commercial products |
-| [SHARED_PLATFORM_SERVICES_CATALOG.md](SHARED_PLATFORM_SERVICES_CATALOG.md) | Shared platform services |
-| [INDUSTRY_SOLUTION_BUNDLES.md](INDUSTRY_SOLUTION_BUNDLES.md) | Industry-specific solution bundles |
-| [PRELIMINARY_DEPENDENCY_MAP.md](PRELIMINARY_DEPENDENCY_MAP.md) | Preliminary module dependencies |
-| [MULTI_BUSINESS_WORKFLOW_APPLICABILITY_MATRIX.md](MULTI_BUSINESS_WORKFLOW_APPLICABILITY_MATRIX.md) | Multi-business and workflow applicability |
-| [CAPABILITY_TRACEABILITY_MATRIX.md](CAPABILITY_TRACEABILITY_MATRIX.md) | Capability to provisional taxonomy |
-| [UNRESOLVED_TAXONOMY_AND_COMMERCIAL_DECISIONS.md](UNRESOLVED_TAXONOMY_AND_COMMERCIAL_DECISIONS.md) | Open boundary decisions |
+| [REVISED_MASTER_DOMAIN_AND_MODULE_CATALOG.md](REVISED_MASTER_DOMAIN_AND_MODULE_CATALOG.md) | Domains and modules |
+| [REVISED_MODULE_AND_SUBMODULE_HIERARCHY.md](REVISED_MODULE_AND_SUBMODULE_HIERARCHY.md) | Module and submodule hierarchy |
+| [REVISED_FEATURE_INVENTORY.md](REVISED_FEATURE_INVENTORY.md) | Proposed features |
+| [CAPABILITY_TO_FEATURE_TRACEABILITY.md](CAPABILITY_TO_FEATURE_TRACEABILITY.md) | Capability dispositions and feature owners |
+| [MANDATE_SEED_RECONCILIATION.md](MANDATE_SEED_RECONCILIATION.md) | Original mandate seed reconciliation |
+| [EXPANDED_STANDALONE_PRODUCT_CATALOG.md](EXPANDED_STANDALONE_PRODUCT_CATALOG.md) | Standalone candidate assessment |
+| [REVISED_SHARED_PLATFORM_SERVICES_CATALOG.md](REVISED_SHARED_PLATFORM_SERVICES_CATALOG.md) | Shared services |
+| [REVISED_INDUSTRY_SOLUTION_BUNDLES.md](REVISED_INDUSTRY_SOLUTION_BUNDLES.md) | Solution bundles |
+| [MODULE_DEPENDENCY_AND_OWNERSHIP_MATRIX.md](MODULE_DEPENDENCY_AND_OWNERSHIP_MATRIX.md) | Dependencies and ownership |
+| [REVISED_MULTI_BUSINESS_REQUIREMENT_MATRIX.md](REVISED_MULTI_BUSINESS_REQUIREMENT_MATRIX.md) | Proposed MBD directions |
+| [TAXONOMY_CHANGE_LOG.md](TAXONOMY_CHANGE_LOG.md) | First draft compared with revised draft |
+| [UNMAPPED_AND_UNRESOLVED_EVIDENCE_REPORT.md](UNMAPPED_AND_UNRESOLVED_EVIDENCE_REPORT.md) | Dispositions and evidence limits |
+| [WORKZENX_MASTER_MODULE_OVERVIEW.md](WORKZENX_MASTER_MODULE_OVERVIEW.md) | Full hierarchy overview |
 | [PHASE3_SPONSOR_REVIEW_REQUEST.md](PHASE3_SPONSOR_REVIEW_REQUEST.md) | Sponsor review request |
+| [datasets/](datasets/) | Structured provisional relationships |
 
-The taxonomy is not finalized. Functional specifications have not started.
+The taxonomy is not approved. Functional specifications have not started.

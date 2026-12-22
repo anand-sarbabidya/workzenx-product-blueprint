@@ -2,6 +2,16 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-22 — Revised Phase 3 taxonomy draft
+
+- The sponsor accepted the overall direction of the first provisional taxonomy and required a revised taxonomy. Phase 1 was not reopened. Phase 2 was not restarted.
+- Preserved the first draft under `03_product_taxonomy/first_draft/`.
+- Revised the provisional taxonomy with R3 identifiers. Canonical taxonomy tables remain empty. `mapped_feature_ids` remain empty.
+- Mapped all 291 discovered capabilities to a proposed feature with an explicit disposition, and reconciled all 153 original mandate seed items.
+- Separated attendance, leave, scheduling, payroll, task management, project management, configurable workflow, hotel service requests, and maintenance where the evidence supported distinct ownership.
+- Recorded MBD-001 through MBD-010 as proposed directions requiring stakeholder confirmation. They are not an approved architecture.
+- Open gaps remain 26. No new competitor research tranche was started. Phase 4 was not started.
+
 ## 2026-12-22 — Batch B-2.XG and provisional Phase 3 draft
 
 - Accepted B-2.XD limitations were preserved. Historical identifiers were not changed.

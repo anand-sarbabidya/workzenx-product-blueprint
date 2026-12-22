@@ -1,1046 +1,981 @@
 # workzenX master module overview
 
 Date: 2026-12-22
-Status: Provisional review overview. Not an approved taxonomy.
+Status: Revised provisional hierarchy for sponsor approval. Not an approved taxonomy.
 
-This document presents the existing provisional draft for sponsor review. It does not finalize canonical identifiers, change module boundaries, or start Phase 4.
+This overview reflects the revised draft. The first draft is preserved under `workzenX-research/03_product_taxonomy/first_draft/`.
 
-Identifier rule: P3D, P3M, P3S, P3F, P3P, P3B, and P3V identifiers are provisional. They are not approved DOM, MOD, SUB, or FEAT identifiers. Canonical taxonomy tables remain empty.
+Canonical identifiers are not finalized. Phase 4 has not started.
 
-## How to read this hierarchy
-
-The source catalogs define domains, modules, submodules, and proposed features. The source traceability matrix places each discovered capability on a module or a shared service. It does not assign a submodule.
-
-Where this overview places a capability under a submodule, that placement is a review aid derived from the capability name, category, and the submodule scope already described in the catalogs. It is not a taxonomy change.
-
-A capability left at module level remains mapped only to the module recorded in the source traceability matrix.
-
-The source module catalog lists domains and modules separately and does not record a parent-domain field. The domain grouping below is a review arrangement based on those domain purposes and module purposes. It is not an approved parent link.
+Parent relationships are recorded in the structured datasets. This overview presents those relationships; it does not infer them.
 
 ## Summary counts
 
-| Item | Count | Identifier status |
-| --- | --- | --- |
-| Business domains | 8 | Provisional P3D |
-| Business modules | 16 | Provisional P3M |
-| Business submodules | 44 | Provisional P3S-001 through P3S-044 |
-| Shared platform services | 10 | P3S-045 through P3S-052, plus P3S-012 used as a shared dependency and P3V-001 payment service |
-| Proposed features on submodules | 70 | Provisional P3F-001 through P3F-070 |
-| Proposed innovations | 3 | Provisional P3F-071 through P3F-073; not approved behavior |
-| Discovered capabilities in the traceability matrix | 291 | Historical DCAP identifiers; mapped_feature_ids remain empty |
-| Capabilities given a review submodule placement | 250 | Review aid only |
-| Capabilities retained at module level | 41 | Source placement unchanged |
-| Standalone product candidates | 18 | Provisional P3P; packaging not approved |
-| Industry-specific solution bundles | 8 | Provisional P3B; packaging not approved |
-| Unresolved multi-business decisions | 10 | MBD-001 through MBD-010 remain open |
+| Item | Count |
+| --- | --- |
+| Business domains | 10 |
+| Business modules | 47 |
+| Business submodules | 71 |
+| Proposed features | 195 |
+| Shared platform services | 12 |
+| Discovered capabilities with dispositions | 291 |
+| Mandate seed items reconciled | 153 |
+| Standalone and commercial candidates assessed | 36 |
+| Solution bundles | 9 |
+| Structured relationships | 720 |
 
 ## Distinction of review objects
 
-| Object | What it is | What it is not |
-| --- | --- | --- |
-| Business domain | A provisional functional grouping of modules | A commercial package or a deployment unit |
-| Business module | A provisional functional area such as property operations or workforce | An approved workzenX product |
-| Submodule | A narrower function inside a module or the shared platform | A finalized submodule identifier |
-| Discovered capability | A competitor function recorded from examined evidence | A workzenX feature |
-| Proposed feature | A draft workzenX action named for review | An approved FEAT identifier |
-| Standalone product candidate | A commercial review option | An approved packaging decision |
-| Shared platform service | A function used by more than one module | A standalone commercial product |
-| Industry-specific solution bundle | A provisional grouping of modules for an operator type | A change to the functional hierarchy |
-
-## Business hierarchy
-
-### P3D-01 Stay and property operations
-
-#### P3M-001 Property operations
-
-Business module. Standalone commercial potential is assessed separately in the standalone candidate catalog.
-
-##### P3S-001 Stay reservations
-
-Proposed features:
-
-- P3F-001 Create reservation
-- P3F-002 Modify reservation
-- P3F-003 Cancel reservation
-
-Discovered capabilities with a review placement on this submodule:
-
-- DCAP-000002 Look to Book (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-001)
-- DCAP-000003 Cancel and reinstate reservations (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-001)
-- DCAP-000004 Blocks (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-001)
-- DCAP-000043 Look to Book availability and pricing search (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-001)
-- DCAP-000044 Guaranteed member rate booking (PR-0001, CAT-001, VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-001)
-- DCAP-000045 Trip Composer multi-leg booking (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-001)
-- DCAP-000084 Create reservation (PR-0011, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-001)
-- DCAP-000089 Create reservation (PR-0013, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-001)
-- DCAP-000090 Split-stay reservation (PR-0013, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-001)
-- DCAP-000095 Reservation management (PR-0014, CAT-001, PARTIALLY VERIFIED, overview_only; source placement P3M-001; review placement P3S-001)
-- DCAP-000099 Walk-in reservation (PR-0001, CAT-001, VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-001)
-- DCAP-000109 Reinstate checked-out reservation (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-001)
-- DCAP-000114 Property availability (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-001)
-- DCAP-000115 Sell limits (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-001)
-- DCAP-000122 Channel sell limits (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-001)
-- DCAP-000154 Channel rate and availability distribution (PR-0013, CAT-001, VERIFIED, overview_only; source placement P3M-001; review placement P3S-001)
-- DCAP-000161 Create a reservation or walk-in (PR-0019, CAT-001, PARTIALLY VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-001)
-- DCAP-000162 Quick Reservation walk-in (PR-0019, CAT-001, PARTIALLY VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-001)
-- DCAP-000167 Create a reservation (PR-0020, CAT-001, PARTIALLY VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-001)
-- DCAP-000171 Create or edit a reservation (PR-0022, CAT-001, PARTIALLY VERIFIED, overview_only; source placement P3M-001; review placement P3S-001)
-- DCAP-000172 Create a single reservation (PR-0027, CAT-001, VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-001)
-- DCAP-000178 Create a bedroom reservation (PR-0051, CAT-001, PARTIALLY VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-001)
-- DCAP-000185 Create a reservation (PR-0054, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-001)
-- DCAP-000189 Create a booking confirmation (PR-0061, CAT-001, PARTIALLY VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-001)
-- DCAP-000190 Create a reservation (PR-0062, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-001)
-- DCAP-000193 Cancel a reservation (PR-0062, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-001)
-- DCAP-000197 Create a rate plan (PR-0062, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-001)
-- DCAP-000199 Add an accompanying guest (PR-0065, CAT-001, PARTIALLY VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-001)
-
-##### P3S-002 Room inventory and status
-
-Proposed features:
-
-- P3F-004 Update room status
-- P3F-005 Assign room
-
-Discovered capabilities with a review placement on this submodule:
-
-- DCAP-000005 Room Diary (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-002)
-- DCAP-000008 Room Status (PR-0001, CAT-001, VERIFIED, overview_only; source placement P3M-001; review placement P3S-002)
-- DCAP-000053 Out of order rooms (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-002)
-- DCAP-000096 Room status management (PR-0014, CAT-001, PARTIALLY VERIFIED, overview_only; source placement P3M-001; review placement P3S-002)
-- DCAP-000100 Rooms on hold (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-002)
-- DCAP-000101 Swap or shift assigned rooms (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-002)
-- DCAP-000105 In-house room move (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-002)
-- DCAP-000112 Batch room assignment (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-002)
-- DCAP-000117 Room discrepancies (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-002)
-- DCAP-000119 Out of service rooms (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-002)
-- DCAP-000120 Room conditions (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-002)
-- DCAP-000123 Room key encoding (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-002)
-- DCAP-000136 Mobile room status update (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-002)
-- DCAP-000153 Change space status (PR-0011, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-002)
-- DCAP-000166 Update housekeeping room status (PR-0019, CAT-001, PARTIALLY VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-002)
-- DCAP-000169 Use the room plan (PR-0020, CAT-001, PARTIALLY VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-002)
-- DCAP-000177 FortuneNext room rack (PR-0028, CAT-001, PARTIALLY VERIFIED, overview_only; source placement P3M-001; review placement P3S-002)
-- DCAP-000194 Assign a room on the Room Rack (PR-0062, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-002)
-- DCAP-000195 Review housekeeping unit conditions (PR-0062, CAT-001, VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-002)
-- DCAP-000200 Make a room key (PR-0065, CAT-001, PARTIALLY VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-002)
-
-##### P3S-003 Arrival and departure
-
-Proposed features:
-
-- P3F-006 Check in
-- P3F-007 Check out
-
-Discovered capabilities with a review placement on this submodule:
-
-- DCAP-000006 Arrivals and Check In (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-003)
-- DCAP-000007 Queue Reservations (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-003)
-- DCAP-000052 Check out reservation (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-003)
-- DCAP-000085 Check in reservation (PR-0011, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-003)
-- DCAP-000091 Check in guest (PR-0013, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-003)
-- DCAP-000092 Check out guest (PR-0013, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-003)
-- DCAP-000102 Advance check-in (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-003)
-- DCAP-000103 Mass check-in (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-003)
-- DCAP-000104 Reverse check-in (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-003)
-- DCAP-000106 Quick check-out (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-003)
-- DCAP-000108 Scheduled check-out (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-003)
-- DCAP-000152 Check-out report (PR-0011, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-003)
-- DCAP-000163 Check in an existing reservation (PR-0019, CAT-001, PARTIALLY VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-003)
-- DCAP-000164 Check out a room (PR-0019, CAT-001, PARTIALLY VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-003)
-- DCAP-000168 Check in from the arrivals report (PR-0020, CAT-001, PARTIALLY VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-003)
-- DCAP-000170 Check out from the departure report (PR-0020, CAT-001, PARTIALLY VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-003)
-- DCAP-000173 Check in a reservation (PR-0027, CAT-001, VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-003)
-- DCAP-000175 Check out a reservation (PR-0027, CAT-001, VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-003)
-- DCAP-000179 Check in a reservation (PR-0051, CAT-001, PARTIALLY VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-003)
-- DCAP-000180 Check out a reservation (PR-0051, CAT-001, PARTIALLY VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-003)
-- DCAP-000186 Check in a guest (PR-0054, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-003)
-- DCAP-000187 Check out a guest (PR-0054, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-003)
-- DCAP-000188 Check out with an open balance (PR-0054, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-003)
-- DCAP-000191 Check in a guest (PR-0062, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-003)
-- DCAP-000192 Check out a guest (PR-0062, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-003)
-- DCAP-000198 Check in a reservation (PR-0065, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-003)
-
-##### P3S-004 Guest folio
-
-Proposed features:
-
-- P3F-008 Post charge
-- P3F-009 Settle folio
-
-Discovered capabilities with a review placement on this submodule:
-
-- DCAP-000010 Billing and folios (PR-0001, CAT-001, VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-004)
-- DCAP-000046 Billing windows (PR-0001, CAT-001, VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-004)
-- DCAP-000047 Post reservation charges (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-004)
-- DCAP-000048 Adjust reservation charges (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-004)
-- DCAP-000049 Transfer reservation charges (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-004)
-- DCAP-000050 Post reservation payments (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-004)
-- DCAP-000051 Generate billing-window folio (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-004)
-- DCAP-000054 Cashier closure (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-004)
-- DCAP-000086 Manage customer bills (PR-0011, CAT-001, VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-004)
-- DCAP-000087 Split an open bill (PR-0011, CAT-001, VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-004)
-- DCAP-000088 Check out when closing a bill (PR-0011, CAT-001, VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-004)
-- DCAP-000093 Reservation folio (PR-0013, CAT-001, VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-004)
-- DCAP-000097 Billing and folio management (PR-0014, CAT-001, PARTIALLY VERIFIED, overview_only; source placement P3M-001; review placement P3S-004)
-- DCAP-000107 Post-stay charging and open folio (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-004)
-- DCAP-000130 eFolio export (PR-0001, CAT-001, VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-004)
-- DCAP-000131 Fiscal supporting documents (PR-0001, CAT-001, VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-004)
-- DCAP-000134 Accounts receivable (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement P3S-004)
-- DCAP-000156 Add folio charges (PR-0013, CAT-001, VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-004)
-- DCAP-000157 Post folio payment (PR-0013, CAT-001, VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-004)
-- DCAP-000158 Adjust folio charges (PR-0013, CAT-001, VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-004)
-- DCAP-000159 Refund folio payment (PR-0013, CAT-001, VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-004)
-- DCAP-000160 Create folio invoice (PR-0013, CAT-001, VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-004)
-- DCAP-000174 Take a reservation payment (PR-0027, CAT-001, VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-004)
-- DCAP-000181 Post a room-billing payment (PR-0051, CAT-001, PARTIALLY VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-004)
-- DCAP-000196 Review a folio and create an invoice (PR-0062, CAT-001, VERIFIED, partial_sequence_documented; source placement P3M-001; review placement P3S-004)
-
-Capabilities retained at P3M-001 because the source taxonomy does not assign a submodule:
-
-- DCAP-000001 Profiles (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000009 Housekeeping task sheets (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000011 End of Day (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000012 Page Composer and flex fields (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000013 Roles and tasks (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000094 Housekeeping room management (PR-0013, CAT-001, VERIFIED, partial_sequence_documented; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000098 Operational performance reporting (PR-0014, CAT-001, PARTIALLY VERIFIED, overview_only; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000110 Guest messages (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000111 Wake-up calls (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000113 Inventory restrictions (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000116 Housekeeping board (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000118 Room maintenance requests (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000121 Attendant console (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000124 Service requests (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000125 Changes log (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000126 Log It shift handover (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000127 Track It item requests (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000133 Service order management (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000135 Mobile task companion (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000137 Enterprise administration configuration (PR-0001, CAT-001, VERIFIED, overview_only; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000138 Data synchronization utilities (PR-0001, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000155 Role and permission configuration (PR-0013, CAT-001, VERIFIED, operational_sequence_documented; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000165 Night audit or day close (PR-0019, CAT-001, PARTIALLY VERIFIED, partial_sequence_documented; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000176 FortuneNext front office guest journey (PR-0028, CAT-001, PARTIALLY VERIFIED, overview_only; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000182 Configure housekeeping status codes (PR-0051, CAT-001, PARTIALLY VERIFIED, operational_sequence_documented; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000183 Create a cleaning schedule (PR-0051, CAT-001, PARTIALLY VERIFIED, operational_sequence_documented; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000184 Use Access Evo alongside Rezlynx (PR-0051, CAT-001, PARTIALLY VERIFIED, partial_sequence_documented; source placement P3M-001; review placement module level; submodule not assigned in the source taxonomy)
-
-#### P3M-005 Service operations and tasks
-
-Business module. Standalone commercial potential is assessed separately in the standalone candidate catalog.
-
-##### P3S-016 Service tickets
-
-Proposed features:
-
-- P3F-027 Create ticket
-- P3F-028 Assign ticket
-
-Discovered capabilities with a review placement on this submodule:
-
-- DCAP-000253 Create and manage tickets (PR-0088, CAT-017, VERIFIED, operational_sequence_documented; source placement P3M-005; review placement P3S-016)
-
-##### P3S-017 Work orders
-
-Proposed features:
+- Business modules are functional owners. Their commercial classification is recorded separately.
+- Standalone product candidates are commercial assessments. Not every candidate is approved as a separate product.
+- Shared platform services support modules and are not sold as the business solution.
+- Industry solution bundles group modules for an operator type and do not change ownership.
+
+## Hierarchy
+
+### R3D-01 Property stay operations
+
+#### R3M-001 Hotel property management
+
+Parent domain: R3D-01. Commercial classification: industry_solution_bundle.
+
+##### R3S-001 Property operating controls
+
+- R3F-0195 Coordinate property stay operations (competitor-supported; parent R3S-001)
+  - DCAP-000176
+
+#### R3M-002 Room management
+
+Parent domain: R3D-01. Commercial classification: candidate_requiring_additional_evidence.
+
+##### R3S-002 Room inventory and status
+
+- R3F-0008 Review and update room status (competitor-supported; parent R3S-002)
+  - DCAP-000008
+  - DCAP-000096
+  - DCAP-000136
+  - DCAP-000153
+  - DCAP-000166
+  - DCAP-000195
+- R3F-0044 Take a room out of order or out of service (competitor-supported; parent R3S-002)
+  - DCAP-000053
+- R3F-0162 Take a room out of service (competitor-supported; parent R3S-002)
+  - DCAP-000119
+
+##### R3S-003 Room allocation
+
+- R3F-0005 View the room diary and assign rooms (competitor-supported; parent R3S-003)
+  - DCAP-000005
+  - DCAP-000169
+  - DCAP-000177
+  - DCAP-000194
+- R3F-0167 Place a room on hold (competitor-supported; parent R3S-003)
+  - DCAP-000100
+- R3F-0168 Swap or shift assigned rooms (competitor-supported; parent R3S-003)
+  - DCAP-000101
+- R3F-0169 Move an in-house guest to another room (competitor-supported; parent R3S-003)
+  - DCAP-000105
+- R3F-0170 Batch-assign rooms to arrivals (competitor-supported; parent R3S-003)
+  - DCAP-000112
+
+##### R3S-004 Room availability and restrictions
+
+- R3F-0068 Set availability, restrictions, and sell limits (competitor-supported; parent R3S-004)
+  - DCAP-000113
+- R3F-0180 Review property availability (competitor-supported; parent R3S-004)
+  - DCAP-000114
+- R3F-0193 Maintain sell limits (competitor-supported; parent R3S-004)
+  - DCAP-000115
+- R3F-0194 Apply a temporary room condition (competitor-supported; parent R3S-004)
+  - DCAP-000120
+
+#### R3M-003 Reservation management
+
+Parent domain: R3D-01. Commercial classification: viable_standalone_candidate.
+
+##### R3S-005 Individual reservations
+
+- R3F-0002 Search availability and create a reservation (competitor-supported; parent R3S-005)
+  - DCAP-000002
+  - DCAP-000043
+  - DCAP-000084
+  - DCAP-000089
+  - DCAP-000095
+  - DCAP-000161
+  - DCAP-000167
+  - DCAP-000171
+  - DCAP-000172
+  - DCAP-000178
+  - DCAP-000185
+  - DCAP-000190
+- R3F-0003 Cancel or reinstate a reservation (competitor-supported; parent R3S-005)
+  - DCAP-000003
+  - DCAP-000193
+- R3F-0037 Book a member rate or multi-leg stay (competitor-supported; parent R3S-005)
+  - DCAP-000044
+- R3F-0063 Create a walk-in reservation (competitor-supported; parent R3S-005)
+  - DCAP-000099
+  - DCAP-000162
+- R3F-0093 Create a split-stay reservation (competitor-supported; parent R3S-005)
+  - DCAP-000090
+- R3F-0095 Issue a booking confirmation (competitor-supported; parent R3S-005)
+  - DCAP-000189
+- R3F-0179 Book a multi-leg stay (competitor-supported; parent R3S-005)
+  - DCAP-000045
+
+##### R3S-006 Group and block reservations
+
+- R3F-0004 Create and manage group blocks (competitor-supported; parent R3S-006)
+  - DCAP-000004
+
+##### R3S-007 Rates and packages
+
+- R3F-0094 Create a rate plan (competitor-supported; parent R3S-007)
+  - DCAP-000197
+
+#### R3M-004 Front desk and night audit
+
+Parent domain: R3D-01. Commercial classification: dependent_component.
+
+##### R3S-008 Check-in and check-out
+
+- R3F-0006 Check a guest in (competitor-supported; parent R3S-008)
+  - DCAP-000006
+  - DCAP-000085
+  - DCAP-000091
+  - DCAP-000163
+  - DCAP-000168
+  - DCAP-000173
+  - DCAP-000179
+  - DCAP-000186
+  - DCAP-000191
+  - DCAP-000198
+- R3F-0007 Queue an arrival (competitor-supported; parent R3S-008)
+  - DCAP-000007
+- R3F-0043 Check a guest out (competitor-supported; parent R3S-008)
+  - DCAP-000052
+  - DCAP-000088
+  - DCAP-000092
+  - DCAP-000106
+  - DCAP-000108
+  - DCAP-000164
+  - DCAP-000170
+  - DCAP-000175
+  - DCAP-000180
+  - DCAP-000187
+  - DCAP-000188
+  - DCAP-000192
+- R3F-0089 Check out from a departure list or report (competitor-supported; parent R3S-008)
+  - DCAP-000152
+- R3F-0096 Add an accompanying guest (competitor-supported; parent R3S-008)
+  - DCAP-000199
+- R3F-0113 Complete mobile or guest self check-in (competitor-supported; parent R3S-008)
+  - DCAP-000227
+- R3F-0163 Flag an arrival for advance check-in (competitor-supported; parent R3S-008)
+  - DCAP-000102
+- R3F-0164 Check in multiple arrivals together (competitor-supported; parent R3S-008)
+  - DCAP-000103
+- R3F-0165 Reverse a same-day check-in (competitor-supported; parent R3S-008)
+  - DCAP-000104
+- R3F-0166 Reinstate a checked-out reservation (competitor-supported; parent R3S-008)
+  - DCAP-000109
+
+##### R3S-009 Night audit and cashier close
+
+- R3F-0011 Close the business date (competitor-supported; parent R3S-009)
+  - DCAP-000011
+  - DCAP-000165
+- R3F-0045 Close a cashier shift (competitor-supported; parent R3S-009)
+  - DCAP-000054
+
+#### R3M-005 Guest folio and billing
+
+Parent domain: R3D-01. Commercial classification: dependent_component.
+
+##### R3S-010 Folio charges and adjustments
+
+- R3F-0010 Open and manage a guest folio (competitor-supported; parent R3S-010)
+  - DCAP-000010
+  - DCAP-000046
+  - DCAP-000086
+  - DCAP-000093
+  - DCAP-000097
+- R3F-0038 Post a reservation charge (competitor-supported; parent R3S-010)
+  - DCAP-000047
+  - DCAP-000156
+- R3F-0039 Adjust a reservation charge (competitor-supported; parent R3S-010)
+  - DCAP-000048
+  - DCAP-000158
+- R3F-0040 Transfer reservation charges (competitor-supported; parent R3S-010)
+  - DCAP-000049
+- R3F-0091 Split a bill and adjust folio lines (competitor-supported; parent R3S-010)
+  - DCAP-000087
+
+##### R3S-011 Folio settlement and invoicing
+
+- R3F-0041 Post a folio payment (competitor-supported; parent R3S-011)
+  - DCAP-000050
+  - DCAP-000157
+  - DCAP-000174
+  - DCAP-000181
+- R3F-0042 Generate a folio or invoice (competitor-supported; parent R3S-011)
+  - DCAP-000051
+  - DCAP-000160
+  - DCAP-000196
+- R3F-0066 Keep a folio open after departure (competitor-supported; parent R3S-011)
+  - DCAP-000107
+- R3F-0076 Export folio or fiscal supporting documents (competitor-supported; parent R3S-011)
+  - DCAP-000130
+- R3F-0092 Refund a folio payment (competitor-supported; parent R3S-011)
+  - DCAP-000159
+- R3F-0182 Maintain fiscal supporting documents (competitor-supported; parent R3S-011)
+  - DCAP-000131
+
+#### R3M-006 Housekeeping management
+
+Parent domain: R3D-01. Commercial classification: viable_standalone_candidate.
+
+##### R3S-012 Cleaning assignment and status
+
+- R3F-0009 Generate and assign housekeeping tasks (competitor-supported; parent R3S-012)
+  - DCAP-000009
+  - DCAP-000094
+  - DCAP-000135
+  - DCAP-000139
+  - DCAP-000228
+  - DCAP-000250
+- R3F-0017 Assign cleaning jobs and show the housekeeping timeline (competitor-supported; parent R3S-012)
+  - DCAP-000017
+  - DCAP-000018
+  - DCAP-000019
+  - DCAP-000058
+- R3F-0020 Synchronize housekeeping with the property system (competitor-supported; parent R3S-012)
+  - DCAP-000022
+  - DCAP-000023
+- R3F-0046 Predict or record cleaning duration (competitor-supported; parent R3S-012)
+  - DCAP-000055
+- R3F-0047 View housekeeping work above one property (competitor-supported; parent R3S-012)
+  - DCAP-000056
+  - DCAP-000057
+- R3F-0097 Configure housekeeping status codes and cleaning schedules (competitor-supported; parent R3S-012)
+  - DCAP-000182
+  - DCAP-000183
+- R3F-0183 Use the housekeeping board (competitor-supported; parent R3S-012)
+  - DCAP-000116
+- R3F-0184 Track housekeeping attendant progress (competitor-supported; parent R3S-012)
+  - DCAP-000121
+
+##### R3S-013 Housekeeping inspection and exceptions
+
+- R3F-0018 Use housekeeping checklists and inspections (competitor-supported; parent R3S-013)
+  - DCAP-000020
+- R3F-0069 Record housekeeping discrepancies and room conditions (competitor-supported; parent R3S-013)
+  - DCAP-000117
+- R3F-0080 Record housekeeping exceptions (competitor-supported; parent R3S-013)
+  - DCAP-000140
+
+### R3D-02 Distribution and revenue
+
+#### R3M-007 Channel management
+
+Parent domain: R3D-02. Commercial classification: viable_standalone_candidate.
+
+##### R3S-014 Channel inventory publication
+
+- R3F-0090 Publish channel rates, availability, and restrictions (competitor-supported; parent R3S-014)
+  - DCAP-000154
+  - DCAP-000222
+- R3F-0173 Set channel sell limits (competitor-supported; parent R3S-014)
+  - DCAP-000122
+- R3F-0174 Bulk-update channel inventory (competitor-supported; parent R3S-014)
+  - DCAP-000243
+- R3F-0175 Distribute a multi-property rate plan (competitor-supported; parent R3S-014)
+  - DCAP-000244
+
+#### R3M-008 Direct booking
+
+Parent domain: R3D-02. Commercial classification: viable_standalone_candidate.
+
+##### R3S-015 Booking engine
+
+- R3F-0110 Create a direct-booking widget (competitor-supported; parent R3S-015)
+  - DCAP-000224
+- R3F-0141 Publish a hospitality website (competitor-supported; parent R3S-015)
+  - DCAP-000282
+
+#### R3M-009 Central reservations
+
+Parent domain: R3D-02. Commercial classification: viable_standalone_candidate.
+
+##### R3S-016 Central reservation intake
+
+- R3F-0109 Create a central reservation (competitor-supported; parent R3S-016)
+  - DCAP-000223
+- R3F-0177 Guide a call-center reservation (competitor-supported; parent R3S-016)
+  - DCAP-000280
+
+#### R3M-010 Revenue management
+
+Parent domain: R3D-02. Commercial classification: viable_standalone_candidate.
 
-- P3F-029 Create work order
-- P3F-030 Complete work order
+##### R3S-017 Price controls and upload
+
+- R3F-0111 Set a base price and upload prices (competitor-supported; parent R3S-017)
+  - DCAP-000225
+  - DCAP-000251
+  - DCAP-000252
 
-Discovered capabilities with a review placement on this submodule:
+#### R3M-011 Hotel content management
 
-- DCAP-000021 Service request integration (PR-0226, CAT-016, VERIFIED, partial_sequence_documented; source placement P3M-005; review placement P3S-017)
-- DCAP-000024 Preventive maintenance projects (PR-0226, CAT-016, VERIFIED, operational_sequence_documented; source placement P3M-005; review placement P3S-017)
-- DCAP-000229 Plan preventive maintenance and CapEx (PR-0089, CAT-016, PARTIALLY VERIFIED, overview_only; source placement P3M-005; review placement P3S-017)
-- DCAP-000247 Schedule preventive maintenance (PR-0089, CAT-016, VERIFIED, operational_sequence_documented; source placement P3M-005; review placement P3S-017)
-- DCAP-000254 Create start and complete a work order (PR-0095, CAT-017, VERIFIED, operational_sequence_documented; source placement P3M-005; review placement P3S-017)
-- DCAP-000262 Create a work order (PR-0097, CAT-046, VERIFIED, operational_sequence_documented; source placement P3M-014; review placement P3S-017)
+Parent domain: R3D-02. Commercial classification: candidate_requiring_additional_evidence.
 
-##### P3S-018 Housekeeping
+##### R3S-018 Content and media
 
-Proposed features:
+- R3F-0129 Manage and distribute hotel content (competitor-supported; parent R3S-018)
+  - DCAP-000266
+  - DCAP-000267
 
-- P3F-031 Assign rooms
-- P3F-032 Update cleaning status
+#### R3M-012 Market intelligence and rate parity
 
-Discovered capabilities with a review placement on this submodule:
+Parent domain: R3D-02. Commercial classification: candidate_requiring_additional_evidence.
 
-- DCAP-000017 Intelligent Job Assignment (PR-0226, CAT-015, VERIFIED, overview_only; source placement P3M-005; review placement P3S-018)
-- DCAP-000018 Timeline View (PR-0226, CAT-015, VERIFIED, overview_only; source placement P3M-005; review placement P3S-018)
-- DCAP-000019 Room attendant mobile jobs (PR-0226, CAT-015, VERIFIED, overview_only; source placement P3M-005; review placement P3S-018)
-- DCAP-000020 Customizable checklists (PR-0226, CAT-015, VERIFIED, overview_only; source placement P3M-005; review placement P3S-018)
-- DCAP-000022 Two-way PMS integration (PR-0226, CAT-015, VERIFIED, partial_sequence_documented; source placement P3M-005; review placement P3S-018)
-- DCAP-000023 Guest reservation details (PR-0226, CAT-015, VERIFIED, partial_sequence_documented; source placement P3M-005; review placement P3S-018)
-- DCAP-000025 Housekeeping reporting (PR-0226, CAT-015, VERIFIED, overview_only; source placement P3M-005; review placement P3S-018)
-- DCAP-000026 Multi-language support (PR-0226, CAT-015, VERIFIED, overview_only; source placement P3M-005; review placement P3S-018)
-- DCAP-000055 Cleaning duration prediction (PR-0226, CAT-015, VERIFIED, overview_only; source placement P3M-005; review placement P3S-018)
-- DCAP-000056 Above-property job status view (PR-0226, CAT-015, VERIFIED, overview_only; source placement P3M-005; review placement P3S-018)
-- DCAP-000057 Above Property Job Items (PR-0226, CAT-015, VERIFIED, operational_sequence_documented; source placement P3M-005; review placement P3S-018)
-- DCAP-000058 Timeline navigation and roster (PR-0226, CAT-015, VERIFIED, operational_sequence_documented; source placement P3M-005; review placement P3S-018)
-- DCAP-000059 Service job board (PR-0226, CAT-015, VERIFIED, partial_sequence_documented; source placement P3M-005; review placement P3S-018)
-- DCAP-000060 Team chat (PR-0226, CAT-015, VERIFIED, partial_sequence_documented; source placement P3M-005; review placement P3S-018)
-- DCAP-000061 Optional staff schedule for job assignment (PR-0226, CAT-015, VERIFIED, partial_sequence_documented; source placement P3M-005; review placement P3S-018)
-- DCAP-000062 Preventive maintenance cycle control (PR-0226, CAT-015, VERIFIED, partial_sequence_documented; source placement P3M-005; review placement P3S-018)
-- DCAP-000063 Vacant-room-first maintenance assignment (PR-0226, CAT-015, VERIFIED, partial_sequence_documented; source placement P3M-005; review placement P3S-018)
-- DCAP-000064 Asset register for maintenance projects (PR-0226, CAT-015, VERIFIED, operational_sequence_documented; source placement P3M-005; review placement P3S-018)
-- DCAP-000139 Housekeeping room assignment (PR-0226, CAT-015, VERIFIED, operational_sequence_documented; source placement P3M-005; review placement P3S-018)
-- DCAP-000140 Housekeeping room exception actions (PR-0226, CAT-015, VERIFIED, operational_sequence_documented; source placement P3M-005; review placement P3S-018)
-- DCAP-000141 Housekeeping history report (PR-0226, CAT-015, VERIFIED, partial_sequence_documented; source placement P3M-005; review placement P3S-018)
-- DCAP-000228 Schedule and assign housekeeping (PR-0094, CAT-015, PARTIALLY VERIFIED, overview_only; source placement P3M-005; review placement P3S-018)
-- DCAP-000250 Schedule and assign housekeeping rooms (PR-0094, CAT-015, PARTIALLY VERIFIED, partial_sequence_documented; source placement P3M-005; review placement P3S-018)
+##### R3S-019 Market comparison and parity
 
-##### P3S-019 Concierge
+- R3F-0130 Review market rates and parity violations (competitor-supported; parent R3S-019)
+  - DCAP-000268
+  - DCAP-000269
+- R3F-0142 Bid and match metasearch prices (competitor-supported; parent R3S-019)
+  - DCAP-000283
 
-Proposed features:
+### R3D-03 Guest and customer relationships
 
-- P3F-033 Update guest itinerary
+#### R3M-013 Customer relationship management
 
-Discovered capabilities with a review placement on this submodule:
+Parent domain: R3D-03. Commercial classification: viable_standalone_candidate.
 
-- DCAP-000274 Build a shared guest itinerary (PR-0233, CAT-018, PARTIALLY VERIFIED, overview_only; source placement P3M-005; review placement P3S-019)
+##### R3S-020 Customer and account profiles
 
-Capabilities retained at P3M-005 because the source taxonomy does not assign a submodule:
+- R3F-0001 Create and maintain a customer profile (competitor-supported; parent R3S-020)
+  - DCAP-000001
+- R3F-0112 Unify guest profiles across outlets (competitor-supported; parent R3S-020)
+  - DCAP-000226
+- R3F-0128 Apply a group guest-profile hierarchy (competitor-supported; parent R3S-020)
+  - DCAP-000265
 
-- DCAP-000279 Raise a staff safety alert (PR-0239, CAT-027, PARTIALLY VERIFIED, overview_only; source placement P3M-005; review placement module level; submodule not assigned in the source taxonomy)
+##### R3S-021 Pipelines, campaigns, and sales activity
 
-#### P3M-013 Guest technology and access
+- R3F-0124 Create and customize a CRM pipeline (competitor-supported; parent R3S-021)
+  - DCAP-000260
 
-Business module. Standalone commercial potential is assessed separately in the standalone candidate catalog.
+#### R3M-014 Loyalty and rewards
 
-##### P3S-034 Digital access
+Parent domain: R3D-03. Commercial classification: candidate_requiring_additional_evidence.
 
-Proposed features:
+##### R3S-022 Tiers, awards, and claims
 
-- P3F-050 Issue guest access
+- R3F-0016 Manage loyalty claims, tiers, and awards (competitor-supported; parent R3S-022)
+  - DCAP-000016
+  - DCAP-000271
 
-Discovered capabilities with a review placement on this submodule:
+#### R3M-015 Guest communication and concierge
 
-- DCAP-000273 Manage guest and staff access (PR-0215, CAT-014, PARTIALLY VERIFIED, overview_only; source placement P3M-013; review placement P3S-034)
+Parent domain: R3D-03. Commercial classification: candidate_requiring_additional_evidence.
 
-##### P3S-035 Guest Wi-Fi
+##### R3S-023 Guest messages and concierge
 
-Proposed features:
+- R3F-0067 Send a guest message or set a wake-up call (competitor-supported; parent R3S-023)
+  - DCAP-000110
+- R3F-0131 Sell ancillary offers and guide a call-center booking (competitor-supported; parent R3S-023)
+  - DCAP-000270
+- R3F-0134 Build a shared guest itinerary (competitor-supported; parent R3S-023)
+  - DCAP-000274
+- R3F-0161 Schedule a wake-up call (competitor-supported; parent R3S-023)
+  - DCAP-000111
 
-- P3F-051 Grant guest Wi-Fi access
+#### R3M-016 Reputation and guest feedback
 
-Discovered capabilities with a review placement on this submodule:
+Parent domain: R3D-03. Commercial classification: candidate_requiring_additional_evidence.
 
-- DCAP-000291 Manage guest Wi-Fi access (PR-0218, CAT-054, PARTIALLY VERIFIED, overview_only; source placement P3M-013; review placement P3S-035)
+##### R3S-024 Reviews and feedback
 
-##### P3S-036 In-room media
+- R3F-0132 Collect reviews and guest feedback (competitor-supported; parent R3S-024)
+  - DCAP-000272
 
-Proposed features:
+### R3D-04 Outlets, events, and leisure
 
-- P3F-052 Present in-room offers
+#### R3M-017 Restaurant management
 
-Discovered capabilities with a review placement on this submodule:
+Parent domain: R3D-04. Commercial classification: candidate_requiring_additional_evidence.
 
-- DCAP-000290 Present interactive guest-room television (PR-0219, CAT-053, PARTIALLY VERIFIED, overview_only; source placement P3M-013; review placement P3S-036)
+##### R3S-025 Restaurant operations
 
-Capabilities retained at P3M-013 because the source taxonomy does not assign a submodule:
+- R3F-0152 Represent restaurant management beyond the register (proposed; parent R3S-025)
 
-- None.
+#### R3M-018 Point of sale
 
-### P3D-02 Commercial management
+Parent domain: R3D-04. Commercial classification: viable_standalone_candidate.
 
-#### P3M-002 Distribution and booking
+##### R3S-026 Outlet checks and menu
 
-Business module. Standalone commercial potential is assessed separately in the standalone candidate catalog.
+- R3F-0114 Take an outlet payment and maintain menu items (competitor-supported; parent R3S-026)
+  - DCAP-000230
+- R3F-0171 Add or archive a menu item (competitor-supported; parent R3S-026)
+  - DCAP-000231
 
-##### P3S-005 Channel inventory
+#### R3M-019 Dining reservations
 
-Proposed features:
+Parent domain: R3D-04. Commercial classification: viable_standalone_candidate.
 
-- P3F-010 Publish availability
-- P3F-011 Update restrictions
+##### R3S-027 Dining booking
 
-Discovered capabilities with a review placement on this submodule:
+- R3F-0127 Book a dining reservation (competitor-supported; parent R3S-027)
+  - DCAP-000264
 
-- DCAP-000222 Review channel rate restrictions (PR-0052, CAT-003, PARTIALLY VERIFIED, operational_sequence_documented; source placement P3M-002; review placement P3S-005)
-- DCAP-000243 Bulk update inventory (PR-0052, CAT-003, VERIFIED, operational_sequence_documented; source placement P3M-002; review placement P3S-005)
-- DCAP-000244 Create a multi-property rate plan (PR-0052, CAT-003, VERIFIED, operational_sequence_documented; source placement P3M-002; review placement P3S-005)
+#### R3M-020 Spa and wellness
 
-##### P3S-006 Direct booking
+Parent domain: R3D-04. Commercial classification: candidate_requiring_additional_evidence.
 
-Proposed features:
+##### R3S-028 Spa schedule
 
-- P3F-012 Complete a direct booking
+- R3F-0135 Schedule spa services (competitor-supported; parent R3S-028)
+  - DCAP-000275
 
-Discovered capabilities with a review placement on this submodule:
+#### R3M-021 Golf and recreation
 
-- DCAP-000224 Create a booking engine widget (PR-0113, CAT-005, PARTIALLY VERIFIED, operational_sequence_documented; source placement P3M-002; review placement P3S-006)
+Parent domain: R3D-04. Commercial classification: candidate_requiring_additional_evidence.
 
-##### P3S-007 Central reservations
+##### R3S-029 Tee sheet and multi-course operations
 
-Proposed features:
+- R3F-0144 Operate a golf tee sheet and multi-course operation (competitor-supported; parent R3S-029)
+  - DCAP-000285
+  - DCAP-000286
 
-- P3F-013 Create a central reservation
+#### R3M-022 Sales and event management
 
-Discovered capabilities with a review placement on this submodule:
+Parent domain: R3D-04. Commercial classification: viable_standalone_candidate.
 
-- DCAP-000223 Create a reservation (PR-0208, CAT-002, PARTIALLY VERIFIED, partial_sequence_documented; source placement P3M-002; review placement P3S-007)
+##### R3S-030 Event booking
 
-##### P3S-008 Hotel content
+- R3F-0136 Create an event (competitor-supported; parent R3S-030)
+  - DCAP-000276
 
-Proposed features:
+##### R3S-031 Group opportunity intelligence
 
-- P3F-014 Maintain property content
-- P3F-015 Distribute content
+- R3F-0143 Identify group meeting opportunities (competitor-supported; parent R3S-031)
+  - DCAP-000284
 
-Discovered capabilities with a review placement on this submodule:
+### R3D-05 Work, maintenance, and assets
 
-- DCAP-000266 Manage and distribute hotel content (PR-0068, CAT-004, PARTIALLY VERIFIED, overview_only; source placement P3M-002; review placement P3S-008)
-- DCAP-000267 Centralize hotel media content (PR-0230, CAT-004, PARTIALLY VERIFIED, overview_only; source placement P3M-002; review placement P3S-008)
+#### R3M-023 Task management
 
-Capabilities retained at P3M-002 because the source taxonomy does not assign a submodule:
+Parent domain: R3D-05. Commercial classification: viable_standalone_candidate.
 
-- None.
+##### R3S-032 Work items and assignment
 
-#### P3M-003 Revenue and market intelligence
+- R3F-0030 Create and update a work item (competitor-supported; parent R3S-032)
+  - DCAP-000035
+- R3F-0031 Break work into subtasks and checklists (competitor-supported; parent R3S-032)
+  - DCAP-000036
+- R3F-0034 Configure custom fields and task types (competitor-supported; parent R3S-032)
+  - DCAP-000039
+  - DCAP-000079
+  - DCAP-000080
+  - DCAP-000081
+- R3F-0036 Share a work item (competitor-supported; parent R3S-032)
+  - DCAP-000041
+- R3F-0049 Send internal team messages (competitor-supported; parent R3S-032)
+  - DCAP-000060
+  - DCAP-000150
+- R3F-0058 Attach files and comments to a work item (competitor-supported; parent R3S-032)
+  - DCAP-000074
+- R3F-0059 Follow a work item (competitor-supported; parent R3S-032)
+  - DCAP-000076
+- R3F-0061 Import work items from a spreadsheet (competitor-supported; parent R3S-032)
+  - DCAP-000078
+- R3F-0081 Assign a shift task list (competitor-supported; parent R3S-032)
+  - DCAP-000142
+- R3F-0087 Track time against work items (competitor-supported; parent R3S-032)
+  - DCAP-000149
+- R3F-0158 Define custom task types (competitor-supported; parent R3S-032)
+  - DCAP-000070
+- R3F-0159 Use a task checklist (competitor-supported; parent R3S-032)
+  - DCAP-000073
+- R3F-0160 Comment on a work item (competitor-supported; parent R3S-032)
+  - DCAP-000075
+- R3F-0188 Assign a work item to one or more people (competitor-supported; parent R3S-032)
+  - DCAP-000071
 
-Business module. Standalone commercial potential is assessed separately in the standalone candidate catalog.
+##### R3S-033 Task templates and recurring work
 
-##### P3S-009 Pricing controls
+- R3F-0035 Create recurring work (competitor-supported; parent R3S-033)
+  - DCAP-000040
+- R3F-0060 Save and apply a task template (competitor-supported; parent R3S-033)
+  - DCAP-000077
 
-Proposed features:
+#### R3M-024 Project management
 
-- P3F-016 Set base price
-- P3F-017 Upload prices
+Parent domain: R3D-05. Commercial classification: viable_standalone_candidate.
 
-Discovered capabilities with a review placement on this submodule:
+##### R3S-034 Projects and workspaces
 
-- DCAP-000225 Optimize pricing and inventory controls (PR-0092, CAT-006, PARTIALLY VERIFIED, overview_only; source placement P3M-003; review placement P3S-009)
-- DCAP-000251 Set base price (PR-0109, CAT-006, VERIFIED, operational_sequence_documented; source placement P3M-003; review placement P3S-009)
-- DCAP-000252 Upload prices (PR-0109, CAT-006, VERIFIED, operational_sequence_documented; source placement P3M-003; review placement P3S-009)
+- R3F-0032 View work in list, board, and timeline forms (competitor-supported; parent R3S-034)
+  - DCAP-000037
+- R3F-0086 Create project documents and dashboards (competitor-supported; parent R3S-034)
+  - DCAP-000147
+- R3F-0104 Create a project workspace (competitor-supported; parent R3S-034)
+  - DCAP-000207
+- R3F-0178 Create a project dashboard (competitor-supported; parent R3S-034)
+  - DCAP-000148
 
-##### P3S-010 Market intelligence
+##### R3S-035 Dependencies, statuses, and delivery
 
-Proposed features:
+- R3F-0057 Define task dependencies (competitor-supported; parent R3S-035)
+  - DCAP-000072
+- R3F-0103 Configure statuses and workflow transitions (competitor-supported; parent R3S-035)
+  - DCAP-000205
+  - DCAP-000206
+- R3F-0153 Support software delivery and testing statuses (stakeholder-requested; parent R3S-035)
 
-- P3F-018 Review competitor rates
+#### R3M-025 Configurable workflow management
 
-Discovered capabilities with a review placement on this submodule:
+Parent domain: R3D-05. Commercial classification: viable_standalone_candidate.
 
-- DCAP-000268 Review market demand and competitor rates (PR-0050, CAT-007, PARTIALLY VERIFIED, overview_only; source placement P3M-003; review placement P3S-010)
+##### R3S-036 Workflow design and execution
 
-##### P3S-011 Rate parity
+- R3F-0033 Automate a workflow from a trigger (competitor-supported; parent R3S-036)
+  - DCAP-000038
+  - DCAP-000042
+  - DCAP-000208
+- R3F-0099 Run a workflow instance (competitor-supported; parent R3S-036)
+  - DCAP-000201
+- R3F-0101 Configure conditional workflow logic (competitor-supported; parent R3S-036)
+  - DCAP-000203
 
-Proposed features:
+##### R3S-037 Workflow versioning and approvals
 
-- P3F-019 Review parity violations
+- R3F-0100 Add an approval step to a workflow (competitor-supported; parent R3S-037)
+  - DCAP-000202
+- R3F-0126 Enable workflow version control (competitor-supported; parent R3S-037)
+  - DCAP-000263
 
-Discovered capabilities with a review placement on this submodule:
+#### R3M-026 Hotel service requests
 
-- DCAP-000269 Monitor rate parity violations (PR-0234, CAT-008, PARTIALLY VERIFIED, overview_only; source placement P3M-003; review placement P3S-011)
+Parent domain: R3D-05. Commercial classification: dependent_component.
 
-Capabilities retained at P3M-003 because the source taxonomy does not assign a submodule:
+##### R3S-038 Guest and internal requests
 
-- None.
+- R3F-0048 Track hotel service jobs (competitor-supported; parent R3S-038)
+  - DCAP-000059
+  - DCAP-000061
+- R3F-0071 Record a guest request, complaint, or incident (competitor-supported; parent R3S-038)
+  - DCAP-000124
+- R3F-0139 Raise a staff safety alert (competitor-supported; parent R3S-038)
+  - DCAP-000279
+- R3F-0185 Create and manage a hotel request ticket (competitor-supported; parent R3S-038)
+  - DCAP-000253
+- R3F-0191 Manage hotel service orders (competitor-supported; parent R3S-038)
+  - DCAP-000133
 
-#### P3M-015 Demand generation
+##### R3S-039 Shift handover and item tracking
 
-Business module. Standalone commercial potential is assessed separately in the standalone candidate catalog.
+- R3F-0073 Record a shift handover (competitor-supported; parent R3S-039)
+  - DCAP-000126
+- R3F-0074 Track parcels, valet, baggage, or lost items (competitor-supported; parent R3S-039)
+  - DCAP-000127
 
-##### P3S-040 Website publishing
+#### R3M-027 Maintenance management and CMMS
 
-Proposed features:
+Parent domain: R3D-05. Commercial classification: viable_standalone_candidate.
 
-- P3F-056 Publish website content
+##### R3S-040 Work orders
 
-Discovered capabilities with a review placement on this submodule:
+- R3F-0019 Create a maintenance request from housekeeping (competitor-supported; parent R3S-040)
+  - DCAP-000021
+  - DCAP-000118
+- R3F-0051 Prioritize maintenance by room occupancy (competitor-supported; parent R3S-040)
+  - DCAP-000063
+- R3F-0123 Create, start, and complete a work order (competitor-supported; parent R3S-040)
+  - DCAP-000254
+  - DCAP-000262
 
-- DCAP-000282 Publish a hospitality website (PR-0244, CAT-051, PARTIALLY VERIFIED, overview_only; source placement P3M-015; review placement P3S-040)
+##### R3S-041 Preventive maintenance
 
-##### P3S-041 Metasearch
+- R3F-0021 Plan and schedule preventive maintenance (competitor-supported; parent R3S-041)
+  - DCAP-000024
+  - DCAP-000229
+  - DCAP-000247
+- R3F-0050 Control a preventive-maintenance cycle (competitor-supported; parent R3S-041)
+  - DCAP-000062
 
-Proposed features:
+#### R3M-028 Asset management
 
-- P3F-057 Manage metasearch bids
+Parent domain: R3D-05. Commercial classification: candidate_requiring_additional_evidence.
 
-Discovered capabilities with a review placement on this submodule:
+##### R3S-042 Asset register
 
-- DCAP-000283 Bid and match metasearch prices (PR-0245, CAT-052, PARTIALLY VERIFIED, overview_only; source placement P3M-015; review placement P3S-041)
+- R3F-0052 Register assets for maintenance (competitor-supported; parent R3S-042)
+  - DCAP-000064
 
-##### P3S-042 Ancillary offers
+### R3D-06 People and workforce
 
-Proposed features:
+#### R3M-029 Human resource and employee management
 
-- P3F-058 Sell an ancillary offer
+Parent domain: R3D-06. Commercial classification: viable_standalone_candidate.
 
-Discovered capabilities with a review placement on this submodule:
+##### R3S-043 Employee records and organization membership
 
-- DCAP-000270 Sell ancillary offers (PR-0210, CAT-009, PARTIALLY VERIFIED, overview_only; source placement P3M-015; review placement P3S-042)
+- R3F-0151 Configure location and workforce settings (competitor-supported; parent R3S-043)
+  - DCAP-000221
 
-Capabilities retained at P3M-015 because the source taxonomy does not assign a submodule:
+##### R3S-044 HR approvals and self-service
 
-- DCAP-000280 Guide a call-center reservation (PR-0214, CAT-035, PARTIALLY VERIFIED, overview_only; source placement P3M-015; review placement module level; submodule not assigned in the source taxonomy)
+- R3F-0084 Send a team announcement (competitor-supported; parent R3S-044)
+  - DCAP-000145
+- R3F-0107 Configure an HR approval process (competitor-supported; parent R3S-044)
+  - DCAP-000214
+- R3F-0186 Automate an HR workflow (competitor-supported; parent R3S-044)
+  - DCAP-000215
 
-### P3D-03 Guest and customer relationships
+#### R3M-030 Recruitment
 
-#### P3M-004 Guest relationship and loyalty
+Parent domain: R3D-06. Commercial classification: candidate_requiring_additional_evidence.
 
-Business module. Standalone commercial potential is assessed separately in the standalone candidate catalog.
+##### R3S-045 Job posting and hiring intake
 
-##### P3S-012 Customer profiles
+- R3F-0085 Post a job and collect hiring intake (competitor-supported; parent R3S-045)
+  - DCAP-000146
 
-Proposed features:
+#### R3M-031 Attendance and time management
 
-- P3F-020 Create profile
-- P3F-021 Merge duplicate profiles
+Parent domain: R3D-06. Commercial classification: viable_standalone_candidate.
 
-Discovered capabilities with a review placement on this submodule:
+##### R3S-046 Clock events
 
-- DCAP-000226 Unify guest profiles (PR-0115, CAT-010, PARTIALLY VERIFIED, overview_only; source placement P3M-004; review placement P3S-012)
-- DCAP-000265 Group guest-profile hierarchy (PR-0115, CAT-010, PARTIALLY VERIFIED, overview_only; source placement P3M-004; review placement P3S-012)
+- R3F-0023 Clock in and clock out (competitor-supported; parent R3S-046)
+  - DCAP-000027
+  - DCAP-000028
+  - DCAP-000216
+- R3F-0024 Apply location controls to clock events (competitor-supported; parent R3S-046)
+  - DCAP-000029
 
-##### P3S-013 Campaigns and segmentation
+##### R3S-047 Time-card and timesheet approval
 
-Proposed features:
+- R3F-0056 Review a time card (competitor-supported; parent R3S-047)
+  - DCAP-000068
+- R3F-0108 Approve a timesheet (competitor-supported; parent R3S-047)
+  - DCAP-000217
+  - DCAP-000220
 
-- P3F-022 Create a segment
-- P3F-023 Create a pipeline
+#### R3M-032 Leave management
 
-Discovered capabilities with a review placement on this submodule:
+Parent domain: R3D-06. Commercial classification: viable_standalone_candidate.
 
-- DCAP-000260 Create and customize pipelines (PR-0159, CAT-038, VERIFIED, operational_sequence_documented; source placement P3M-004; review placement P3S-013)
+##### R3S-048 Leave requests and balances
 
-##### P3S-014 Loyalty
+- R3F-0026 Record time off on the schedule (competitor-supported; parent R3S-048)
+  - DCAP-000031
+- R3F-0053 Request time off (competitor-supported; parent R3S-048)
+  - DCAP-000065
+- R3F-0055 Maintain leave balances and policies (competitor-supported; parent R3S-048)
+  - DCAP-000067
 
-Proposed features:
+##### R3S-049 Leave approval
 
-- P3F-024 Maintain membership tier
-- P3F-025 Redeem an award
+- R3F-0054 Approve or decline time off (competitor-supported; parent R3S-049)
+  - DCAP-000066
 
-Discovered capabilities with a review placement on this submodule:
+#### R3M-033 Workforce scheduling
 
-- DCAP-000016 Membership claims and loyalty awards (PR-0001, CAT-011, VERIFIED, operational_sequence_documented; source placement P3M-004; review placement P3S-014)
-- DCAP-000271 Configure loyalty tiers and awards (PR-0006, CAT-011, PARTIALLY VERIFIED, procedure_not_retrieved; source placement P3M-004; review placement P3S-014)
+Parent domain: R3D-06. Commercial classification: viable_standalone_candidate.
 
-##### P3S-015 Reputation
+##### R3S-050 Shift planning and publication
 
-Proposed features:
+- R3F-0025 Create and publish shifts (competitor-supported; parent R3S-050)
+  - DCAP-000030
+  - DCAP-000219
+- R3F-0028 Generate a draft or recommended schedule (competitor-supported; parent R3S-050)
+  - DCAP-000033
+- R3F-0192 Generate a recommended weekly schedule (competitor-supported; parent R3S-050)
+  - DCAP-000069
 
-- P3F-026 Review guest feedback
+##### R3S-051 Labor forecast
 
-Discovered capabilities with a review placement on this submodule:
+- R3F-0027 Forecast labor for a schedule (competitor-supported; parent R3S-051)
+  - DCAP-000032
 
-- DCAP-000272 Collect reviews and guest feedback (PR-0132, CAT-012, PARTIALLY VERIFIED, overview_only; source placement P3M-004; review placement P3S-015)
+#### R3M-034 Payroll management
 
-Capabilities retained at P3M-004 because the source taxonomy does not assign a submodule:
+Parent domain: R3D-06. Commercial classification: viable_standalone_candidate.
 
-- DCAP-000227 Complete mobile check-in (PR-0117, CAT-013, PARTIALLY VERIFIED, partial_sequence_documented; source placement P3M-004; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000264 Book a dining reservation (PR-0121, CAT-010, PARTIALLY VERIFIED, partial_sequence_documented; source placement P3M-004; review placement module level; submodule not assigned in the source taxonomy)
+##### R3S-052 Regular and multi-location payroll
 
-### P3D-04 Outlets and leisure
+- R3F-0029 Run payroll across locations (competitor-supported; parent R3S-052)
+  - DCAP-000034
+- R3F-0082 Run a regular payroll from time records (competitor-supported; parent R3S-052)
+  - DCAP-000143
+  - DCAP-000218
 
-#### P3M-006 Outlet operations
+##### R3S-053 Off-cycle payroll
 
-Business module. Standalone commercial potential is assessed separately in the standalone candidate catalog.
+- R3F-0083 Run an off-cycle payroll (competitor-supported; parent R3S-053)
+  - DCAP-000144
 
-##### P3S-020 Restaurant POS
+#### R3M-035 Learning management
 
-Proposed features:
+Parent domain: R3D-06. Commercial classification: candidate_requiring_additional_evidence.
 
-- P3F-034 Take an outlet payment
-- P3F-035 Maintain menu items
+##### R3S-054 Training assignment
 
-Discovered capabilities with a review placement on this submodule:
+- R3F-0140 Assign hospitality training (competitor-supported; parent R3S-054)
+  - DCAP-000281
 
-- DCAP-000230 Take a cash payment (PR-0118, CAT-020, VERIFIED, operational_sequence_documented; source placement P3M-006; review placement P3S-020)
-- DCAP-000231 Add a menu item (PR-0118, CAT-020, VERIFIED, operational_sequence_documented; source placement P3M-006; review placement P3S-020)
+### R3D-07 Finance and performance
 
-##### P3S-021 Spa schedule
+#### R3M-036 Accounting management
 
-Proposed features:
+Parent domain: R3D-07. Commercial classification: viable_standalone_candidate.
 
-- P3F-036 Book a treatment
+##### R3S-055 Invoices and receivables
 
-Discovered capabilities with a review placement on this submodule:
+- R3F-0078 Manage accounts receivable (competitor-supported; parent R3S-055)
+  - DCAP-000134
+- R3F-0115 Create and send an accounting invoice (competitor-supported; parent R3S-055)
+  - DCAP-000232
 
-- DCAP-000275 Schedule spa services (PR-0017, CAT-019, PARTIALLY VERIFIED, overview_only; source placement P3M-006; review placement P3S-021)
+##### R3S-056 Accounting actuals
 
-##### P3S-022 Golf tee sheet
+- R3F-0150 Import accounting actuals (competitor-supported; parent R3S-056)
+  - DCAP-000258
 
-Proposed features:
+#### R3M-037 Expense management
 
-- P3F-037 Book a tee time
+Parent domain: R3D-07. Commercial classification: viable_standalone_candidate.
 
-Discovered capabilities with a review placement on this submodule:
+##### R3S-057 Expense reports
 
-- DCAP-000285 Operate a golf tee sheet (PR-0250, CAT-022, PARTIALLY VERIFIED, overview_only; source placement P3M-006; review placement P3S-022)
-- DCAP-000286 Run multi-course golf operations (PR-0251, CAT-022, PARTIALLY VERIFIED, overview_only; source placement P3M-006; review placement P3S-022)
+- R3F-0125 Create and submit an expense report (competitor-supported; parent R3S-057)
+  - DCAP-000261
 
-##### P3S-023 Outlet inventory
+#### R3M-038 Budgeting and forecasting
 
-Proposed features:
+Parent domain: R3D-07. Commercial classification: viable_standalone_candidate.
 
-- P3F-038 Record outlet stock
+##### R3S-058 Budgets and forecasts
 
-Discovered capabilities with a review placement on this submodule:
+- R3F-0149 Create a budget and rolling forecast (competitor-supported; parent R3S-058)
+  - DCAP-000256
+  - DCAP-000257
 
-- None. No discovered capability was placed here in this review overview.
+#### R3M-039 Payment management
 
-Capabilities retained at P3M-006 because the source taxonomy does not assign a submodule:
+Parent domain: R3D-07. Commercial classification: dependent_component.
 
-- None.
+##### R3S-059 Payment capture and refund
 
-#### P3M-007 Sales, events, and groups
+- R3F-0119 Take a hospitality payment (competitor-supported; parent R3S-059)
+  - DCAP-000237
+  - DCAP-000255
+- R3F-0157 Separate business payment management from payment integration (proposed; parent R3S-059)
 
-Business module. Standalone commercial potential is assessed separately in the standalone candidate catalog.
+##### R3S-060 Payment fraud review
 
-##### P3S-024 Event booking
+- R3F-0138 Score card-authorization fraud risk (competitor-supported; parent R3S-060)
+  - DCAP-000278
 
-Proposed features:
+#### R3M-040 Business intelligence
 
-- P3F-039 Create an event
+Parent domain: R3D-07. Commercial classification: candidate_requiring_additional_evidence.
 
-Discovered capabilities with a review placement on this submodule:
+##### R3S-061 Operational performance reporting
 
-- DCAP-000276 Create an event (PR-0123, CAT-021, PARTIALLY VERIFIED, partial_sequence_documented; source placement P3M-007; review placement P3S-024)
+- R3F-0015 Run operational reports (competitor-supported; parent R3S-061)
+  - DCAP-000015
+  - DCAP-000025
+  - DCAP-000098
+  - DCAP-000141
 
-##### P3S-025 Group intelligence
+### R3D-08 Procurement and inventory
 
-Proposed features:
+#### R3M-041 Procurement management
 
-- P3F-040 Review group opportunities
+Parent domain: R3D-08. Commercial classification: viable_standalone_candidate.
 
-Discovered capabilities with a review placement on this submodule:
+##### R3S-062 Requisitions and purchase orders
 
-- DCAP-000284 Identify group meeting opportunities (PR-0247, CAT-055, PARTIALLY VERIFIED, overview_only; source placement P3M-007; review placement P3S-025)
+- R3F-0117 Create a requisition or purchase order (competitor-supported; parent R3S-062)
+  - DCAP-000234
+  - DCAP-000235
+  - DCAP-000239
+- R3F-0176 Create and post a purchase order (competitor-supported; parent R3S-062)
+  - DCAP-000240
 
-Capabilities retained at P3M-007 because the source taxonomy does not assign a submodule:
+##### R3S-063 Procurement approval
 
-- None.
+- R3F-0121 Approve a procurement document (competitor-supported; parent R3S-063)
+  - DCAP-000242
 
-#### P3M-016 Membership and specialist operations
+#### R3M-042 Inventory and warehouse management
 
-Business module. Standalone commercial potential is assessed separately in the standalone candidate catalog.
+Parent domain: R3D-08. Commercial classification: viable_standalone_candidate.
 
-##### P3S-043 Membership
+##### R3S-064 Storerooms and sites
 
-Proposed features:
+- R3F-0116 Create a storeroom or inventory site (competitor-supported; parent R3S-064)
+  - DCAP-000233
+  - DCAP-000241
 
-- P3F-059 Manage membership billing
+### R3D-09 Specialist operations
 
-Discovered capabilities with a review placement on this submodule:
+#### R3M-043 Membership and club management
 
-- DCAP-000277 Manage club membership operations (PR-0216, CAT-023, PARTIALLY VERIFIED, overview_only; source placement P3M-016; review placement P3S-043)
+Parent domain: R3D-09. Commercial classification: candidate_requiring_additional_evidence.
 
-##### P3S-044 Casino integration
+##### R3S-065 Membership operations
 
-Proposed features:
+- R3F-0137 Manage club membership operations (competitor-supported; parent R3S-065)
+  - DCAP-000277
 
-- P3F-060 Exchange casino and hotel guest data
+#### R3M-044 Parking and valet
 
-Discovered capabilities with a review placement on this submodule:
+Parent domain: R3D-09. Commercial classification: candidate_requiring_additional_evidence.
 
-- None. No discovered capability was placed here in this review overview.
+##### R3S-066 Parking access
 
-Capabilities retained at P3M-016 because the source taxonomy does not assign a submodule:
+- R3F-0145 Control parking access and payment (competitor-supported; parent R3S-066)
+  - DCAP-000287
 
-- None.
+#### R3M-045 Guest technology and access
 
-### P3D-05 Finance and supply
+Parent domain: R3D-09. Commercial classification: candidate_requiring_additional_evidence.
 
-#### P3M-008 Payments and settlement
+##### R3S-067 Digital keys and access
 
-Business module. Standalone commercial potential is assessed separately in the standalone candidate catalog.
+- R3F-0070 Encode or issue a room key (competitor-supported; parent R3S-067)
+  - DCAP-000123
+  - DCAP-000200
+- R3F-0133 Manage guest and staff access (competitor-supported; parent R3S-067)
+  - DCAP-000273
 
-##### P3S-026 Payment capture
+##### R3S-068 Guest Wi-Fi and in-room media
 
-Proposed features:
+- R3F-0148 Present in-room media and manage guest Wi-Fi (competitor-supported; parent R3S-068)
+  - DCAP-000290
+- R3F-0172 Manage guest Wi-Fi access (competitor-supported; parent R3S-068)
+  - DCAP-000291
 
-- P3F-041 Take a folio payment
+#### R3M-046 Sustainability and energy
 
-Discovered capabilities with a review placement on this submodule:
+Parent domain: R3D-09. Commercial classification: candidate_requiring_additional_evidence.
 
-- DCAP-000237 Process hospitality payments (PR-0018, CAT-028, PARTIALLY VERIFIED, overview_only; source placement P3M-008; review placement P3S-026)
-- DCAP-000255 Take a folio payment (PR-0063, CAT-028, VERIFIED, partial_sequence_documented; source placement P3M-008; review placement P3S-026)
+##### R3S-069 Energy control
 
-##### P3S-027 Fraud review
+- R3F-0146 Control guestroom energy use (competitor-supported; parent R3S-069)
+  - DCAP-000288
 
-Proposed features:
+##### R3S-070 Sustainability records
 
-- P3F-042 Review a fraud score
+- R3F-0147 Collect hotel sustainability data (competitor-supported; parent R3S-070)
+  - DCAP-000289
 
-Discovered capabilities with a review placement on this submodule:
+#### R3M-047 Casino hospitality integration
 
-- DCAP-000278 Score card authorization fraud risk (PR-0224, CAT-034, PARTIALLY VERIFIED, overview_only; source placement P3M-008; review placement P3S-027)
+Parent domain: R3D-09. Commercial classification: candidate_requiring_additional_evidence.
 
-Capabilities retained at P3M-008 because the source taxonomy does not assign a submodule:
+##### R3S-071 Casino and hotel data exchange
 
-- None.
+- R3F-0154 Exchange casino and hotel guest data (proposed; parent R3S-071)
 
-#### P3M-009 Finance, planning, and expense
+### R3D-10 Shared platform
 
-Business module. Standalone commercial potential is assessed separately in the standalone candidate catalog.
+#### R3V-001 Identity and access
 
-##### P3S-028 Accounting records
+- R3F-0098 Sign in through the shared access service (competitor-supported; parent R3V-001)
+  - DCAP-000184
+- R3F-0118 Assign an application and create an access realm (competitor-supported; parent R3V-001)
+  - DCAP-000236
+  - DCAP-000249
 
-Proposed features:
+#### R3V-002 Roles and permissions
 
-- P3F-043 Create an invoice
+- R3F-0013 Configure roles and permissions (competitor-supported; parent R3V-002)
+  - DCAP-000013
+  - DCAP-000155
+- R3F-0062 Restrict who can configure custom fields (competitor-supported; parent R3V-002)
+  - DCAP-000082
+  - DCAP-000083
 
-Discovered capabilities with a review placement on this submodule:
+#### R3V-003 Tenant and organization structure
 
-- DCAP-000232 Create and send an invoice (PR-0129, CAT-029, PARTIALLY VERIFIED, partial_sequence_documented; source placement P3M-009; review placement P3S-028)
+- R3F-0102 Switch or separate organizational accounts (competitor-supported; parent R3V-003)
+  - DCAP-000204
+  - DCAP-000246
+- R3F-0105 Create a legal entity and organization hierarchy (competitor-supported; parent R3V-003)
+  - DCAP-000209
+  - DCAP-000210
+  - DCAP-000211
+- R3F-0122 Enable organization structure inside one account (competitor-supported; parent R3V-003)
+  - DCAP-000245
+- R3F-0155 Operate multiple businesses inside one tenant (stakeholder-requested; parent R3V-003)
+- R3F-0187 Add another business to an account (competitor-supported; parent R3V-003)
+  - DCAP-000248
+- R3F-0189 Share or restrict a record by company (competitor-supported; parent R3V-003)
+  - DCAP-000212
+- R3F-0190 Configure inter-company transactions (competitor-supported; parent R3V-003)
+  - DCAP-000213
 
-##### P3S-029 Budget and forecast
+#### R3V-004 Shared workflow execution service
 
-Proposed features:
+- R3F-0156 Use a shared workflow runtime inside business modules (stakeholder-requested; parent R3V-004)
 
-- P3F-044 Create a budget
+#### R3V-005 Notifications
 
-Discovered capabilities with a review placement on this submodule:
+- R3F-0196 Deliver operational notifications (stakeholder-requested; parent R3V-005)
 
-- DCAP-000256 Create a budget with the Planning Wizard (PR-0157, CAT-030, VERIFIED, operational_sequence_documented; source placement P3M-009; review placement P3S-029)
-- DCAP-000257 Hotel budget and rolling forecast (PR-0240, CAT-030, PARTIALLY VERIFIED, overview_only; source placement P3M-009; review placement P3S-029)
+#### R3V-006 Audit and change history
 
-##### P3S-030 Expense reports
+- R3F-0072 Review an operational change log (competitor-supported; parent R3V-006)
+  - DCAP-000125
 
-Proposed features:
+#### R3V-007 Integration and API gateway
 
-- P3F-045 Submit an expense report
+- R3F-0014 Exchange data with external systems (competitor-supported; parent R3V-007)
+  - DCAP-000014
+- R3F-0077 Monitor asynchronous integration requests (competitor-supported; parent R3V-007)
+  - DCAP-000132
+- R3F-0120 Create an integration process and call hospitality APIs (competitor-supported; parent R3V-007)
+  - DCAP-000238
+  - DCAP-000259
 
-Discovered capabilities with a review placement on this submodule:
+#### R3V-008 Data import and export
 
-- DCAP-000261 Create and submit an expense report (PR-0158, CAT-045, VERIFIED, operational_sequence_documented; source placement P3M-009; review placement P3S-030)
+- R3F-0075 Create and schedule a data export (competitor-supported; parent R3V-008)
+  - DCAP-000128
+- R3F-0181 Schedule a data export (competitor-supported; parent R3V-008)
+  - DCAP-000129
 
-Capabilities retained at P3M-009 because the source taxonomy does not assign a submodule:
+#### R3V-009 Reporting services
 
-- DCAP-000015 Operational reports (PR-0001, CAT-033, VERIFIED, operational_sequence_documented; source placement P3M-009; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000209 Create a legal entity (PR-0152, CAT-037, VERIFIED, operational_sequence_documented; source placement P3M-009; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000210 Define organization types and hierarchies (PR-0152, CAT-037, VERIFIED, overview_only; source placement P3M-009; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000211 Create or edit a company (PR-0139, CAT-037, VERIFIED, operational_sequence_documented; source placement P3M-009; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000212 Share or restrict a record by company (PR-0139, CAT-037, VERIFIED, partial_sequence_documented; source placement P3M-009; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000213 Configure inter-company transactions (PR-0139, CAT-037, VERIFIED, partial_sequence_documented; source placement P3M-009; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000258 Import accounting actuals (PR-0086, CAT-033, VERIFIED, operational_sequence_documented; source placement P3M-009; review placement module level; submodule not assigned in the source taxonomy)
+- R3F-0197 Produce operational and consolidated reports (stakeholder-requested; parent R3V-009)
 
-#### P3M-010 Procurement and inventory
+#### R3V-010 Master data and configuration
 
-Business module. Standalone commercial potential is assessed separately in the standalone candidate catalog.
+- R3F-0012 Configure screens and property controls (competitor-supported; parent R3V-010)
+  - DCAP-000012
+  - DCAP-000137
+- R3F-0079 Recalculate synchronized operational data (competitor-supported; parent R3V-010)
+  - DCAP-000138
 
-##### P3S-031 Purchasing and stock
+#### R3V-011 Payment integration service
 
-Proposed features:
+- R3F-0198 Connect a payment provider (proposed; parent R3V-011)
 
-- P3F-046 Create a requisition
+#### R3V-012 Localization and mobile access
 
-Discovered capabilities with a review placement on this submodule:
-
-- DCAP-000233 Create a storeroom location (PR-0229, CAT-031, VERIFIED, operational_sequence_documented; source placement P3M-010; review placement P3S-031)
-- DCAP-000234 Create and submit a storeroom requisition (PR-0229, CAT-031, VERIFIED, operational_sequence_documented; source placement P3M-010; review placement P3S-031)
-- DCAP-000235 Manage inventory and procurement (PR-0016, CAT-047, PARTIALLY VERIFIED, overview_only; source placement P3M-010; review placement P3S-031)
-- DCAP-000239 Create a requisition (PR-0016, CAT-047, VERIFIED, operational_sequence_documented; source placement P3M-010; review placement P3S-031)
-- DCAP-000240 Create and post a purchase order (PR-0016, CAT-047, VERIFIED, operational_sequence_documented; source placement P3M-010; review placement P3S-031)
-- DCAP-000241 Create a site (PR-0016, CAT-047, VERIFIED, operational_sequence_documented; source placement P3M-010; review placement P3S-031)
-- DCAP-000242 Approve a procurement document (PR-0016, CAT-047, VERIFIED, operational_sequence_documented; source placement P3M-010; review placement P3S-031)
-
-Capabilities retained at P3M-010 because the source taxonomy does not assign a submodule:
-
-- None.
-
-### P3D-06 People
-
-#### P3M-011 Workforce
-
-Business module. Standalone commercial potential is assessed separately in the standalone candidate catalog.
-
-##### P3S-032 Time and schedule
-
-Proposed features:
-
-- P3F-047 Publish a schedule
-- P3F-048 Approve time
-
-Discovered capabilities with a review placement on this submodule:
-
-- DCAP-000027 Time clocks (PR-0227, CAT-042, VERIFIED, operational_sequence_documented; source placement P3M-011; review placement P3S-032)
-- DCAP-000028 POS time clock integration (PR-0227, CAT-042, VERIFIED, procedure_not_retrieved; source placement P3M-011; review placement P3S-032)
-- DCAP-000029 GPS snapshots and geofencing (PR-0227, CAT-042, VERIFIED, operational_sequence_documented; source placement P3M-011; review placement P3S-032)
-- DCAP-000030 Schedule shifts (PR-0227, CAT-041, VERIFIED, operational_sequence_documented; source placement P3M-011; review placement P3S-032)
-- DCAP-000031 Time off on the schedule (PR-0227, CAT-041, VERIFIED, operational_sequence_documented; source placement P3M-011; review placement P3S-032)
-- DCAP-000032 Labor forecast bar (PR-0227, CAT-041, VERIFIED, partial_sequence_documented; source placement P3M-011; review placement P3S-032)
-- DCAP-000033 Schedule Builder draft (PR-0227, CAT-041, VERIFIED, operational_sequence_documented; source placement P3M-011; review placement P3S-032)
-- DCAP-000034 Multi-location payroll (PR-0227, CAT-040, VERIFIED, operational_sequence_documented; source placement P3M-011; review placement P3S-032)
-- DCAP-000065 Employee time-off request (PR-0227, CAT-041, VERIFIED, operational_sequence_documented; source placement P3M-011; review placement P3S-032)
-- DCAP-000066 Time-off approval (PR-0227, CAT-041, VERIFIED, operational_sequence_documented; source placement P3M-011; review placement P3S-032)
-- DCAP-000067 Time-off balances and policies (PR-0227, CAT-041, VERIFIED, partial_sequence_documented; source placement P3M-011; review placement P3S-032)
-- DCAP-000068 Time card review (PR-0227, CAT-041, VERIFIED, operational_sequence_documented; source placement P3M-011; review placement P3S-032)
-- DCAP-000069 Recommended weekly schedule (PR-0227, CAT-041, VERIFIED, operational_sequence_documented; source placement P3M-011; review placement P3S-032)
-- DCAP-000142 Shift task lists (PR-0227, CAT-041, VERIFIED, operational_sequence_documented; source placement P3M-011; review placement P3S-032)
-- DCAP-000143 Run payroll from timecards (PR-0227, CAT-040, VERIFIED, partial_sequence_documented; source placement P3M-011; review placement P3S-032)
-- DCAP-000144 Off-cycle payroll (PR-0227, CAT-040, VERIFIED, operational_sequence_documented; source placement P3M-011; review placement P3S-032)
-- DCAP-000145 Team announcements (PR-0227, CAT-041, VERIFIED, operational_sequence_documented; source placement P3M-011; review placement P3S-032)
-- DCAP-000146 Job posting and hiring intake (PR-0227, CAT-041, VERIFIED, operational_sequence_documented; source placement P3M-011; review placement P3S-032)
-- DCAP-000214 Configure an approval process (PR-0136, CAT-039, VERIFIED, operational_sequence_documented; source placement P3M-011; review placement P3S-032)
-- DCAP-000215 Create a workflow automation (PR-0136, CAT-039, VERIFIED, operational_sequence_documented; source placement P3M-011; review placement P3S-032)
-- DCAP-000216 Clock in on the web app (PR-0138, CAT-042, VERIFIED, operational_sequence_documented; source placement P3M-011; review placement P3S-032)
-- DCAP-000217 Approve a pay period timesheet (PR-0138, CAT-042, VERIFIED, operational_sequence_documented; source placement P3M-011; review placement P3S-032)
-- DCAP-000218 Start a regular payroll (PR-0128, CAT-040, PARTIALLY VERIFIED, operational_sequence_documented; source placement P3M-011; review placement P3S-032)
-- DCAP-000219 Schedule and publish shifts (PR-0090, CAT-032, VERIFIED, operational_sequence_documented; source placement P3M-011; review placement P3S-032)
-- DCAP-000220 Approve a timesheet (PR-0090, CAT-032, VERIFIED, operational_sequence_documented; source placement P3M-011; review placement P3S-032)
-- DCAP-000221 Customize location settings (PR-0090, CAT-032, VERIFIED, partial_sequence_documented; source placement P3M-011; review placement P3S-032)
-
-Capabilities retained at P3M-011 because the source taxonomy does not assign a submodule:
-
-- DCAP-000245 Enable organization structure (PR-0136, CAT-039, VERIFIED, operational_sequence_documented; source placement P3M-011; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000246 Add a separate organization (PR-0136, CAT-039, VERIFIED, operational_sequence_documented; source placement P3M-011; review placement module level; submodule not assigned in the source taxonomy)
-- DCAP-000248 Add another business (PR-0090, CAT-032, VERIFIED, operational_sequence_documented; source placement P3M-011; review placement module level; submodule not assigned in the source taxonomy)
-
-#### P3M-012 Learning and standards
-
-Business module. Standalone commercial potential is assessed separately in the standalone candidate catalog.
-
-##### P3S-033 Training assignment
-
-Proposed features:
-
-- P3F-049 Assign training
-
-Discovered capabilities with a review placement on this submodule:
-
-- DCAP-000281 Assign hospitality training (PR-0243, CAT-050, PARTIALLY VERIFIED, overview_only; source placement P3M-012; review placement P3S-033)
-
-Capabilities retained at P3M-012 because the source taxonomy does not assign a submodule:
-
-- None.
-
-### P3D-07 Assets and responsible operations
-
-#### P3M-014 Facilities, energy, and sustainability
-
-Business module. Standalone commercial potential is assessed separately in the standalone candidate catalog.
-
-##### P3S-037 Energy control
-
-Proposed features:
-
-- P3F-053 Set occupancy energy rules
-
-Discovered capabilities with a review placement on this submodule:
-
-- DCAP-000288 Control guestroom energy use (PR-0223, CAT-025, PARTIALLY VERIFIED, overview_only; source placement P3M-014; review placement P3S-037)
-
-##### P3S-038 Sustainability records
-
-Proposed features:
-
-- P3F-054 Record sustainability data
-
-Discovered capabilities with a review placement on this submodule:
-
-- DCAP-000289 Collect hotel sustainability data (PR-0238, CAT-026, PARTIALLY VERIFIED, overview_only; source placement P3M-014; review placement P3S-038)
-
-##### P3S-039 Parking access
-
-Proposed features:
-
-- P3F-055 Control parking access
-
-Discovered capabilities with a review placement on this submodule:
-
-- DCAP-000287 Control parking access and payment (PR-0217, CAT-024, PARTIALLY VERIFIED, overview_only; source placement P3M-014; review placement P3S-039)
-
-Capabilities retained at P3M-014 because the source taxonomy does not assign a submodule:
-
-- None.
-
-### P3D-08 Shared platform
-
-Shared platform services are listed in the shared-service section. They are not business modules.
-
-## Shared platform services
-
-These services support more than one business module. They are not listed as standalone products.
-
-### P3S-045 Organization structure
-
-Proposed features:
-
-- P3F-061 Define a business unit
-
-Discovered capabilities placed on this shared service in the source traceability matrix:
-
-- None in the source traceability matrix. Related evidence is described in the shared-service catalog.
-
-### P3S-046 Workflow definition
-
-Proposed features:
-
-- P3F-062 Create a workflow
-- P3F-063 Run a workflow
-
-Discovered capabilities placed on this shared service in the source traceability matrix:
-
-- DCAP-000035 Tasks (PR-0228, CAT-044, VERIFIED, partial_sequence_documented; source placement P3S-046; review placement P3S-046)
-- DCAP-000036 Subtasks (PR-0228, CAT-044, VERIFIED, overview_only; source placement P3S-046; review placement P3S-046)
-- DCAP-000037 Task views (PR-0228, CAT-044, VERIFIED, partial_sequence_documented; source placement P3S-046; review placement P3S-046)
-- DCAP-000038 Automations (PR-0228, CAT-043, VERIFIED, partial_sequence_documented; source placement P3S-046; review placement P3S-046)
-- DCAP-000039 Custom Fields (PR-0228, CAT-044, VERIFIED, partial_sequence_documented; source placement P3S-046; review placement P3S-046)
-- DCAP-000040 Recurring tasks (PR-0228, CAT-044, VERIFIED, overview_only; source placement P3S-046; review placement P3S-046)
-- DCAP-000041 Task sharing (PR-0228, CAT-044, VERIFIED, partial_sequence_documented; source placement P3S-046; review placement P3S-046)
-- DCAP-000042 Integration automations (PR-0228, CAT-043, VERIFIED, overview_only; source placement P3S-046; review placement P3S-046)
-- DCAP-000070 Custom task types (PR-0228, CAT-044, VERIFIED, overview_only; source placement P3S-046; review placement P3S-046)
-- DCAP-000071 Multiple assignees (PR-0228, CAT-044, VERIFIED, overview_only; source placement P3S-046; review placement P3S-046)
-- DCAP-000072 Task dependencies (PR-0228, CAT-044, VERIFIED, partial_sequence_documented; source placement P3S-046; review placement P3S-046)
-- DCAP-000073 Task checklists (PR-0228, CAT-044, VERIFIED, operational_sequence_documented; source placement P3S-046; review placement P3S-046)
-- DCAP-000074 Task attachments (PR-0228, CAT-044, VERIFIED, partial_sequence_documented; source placement P3S-046; review placement P3S-046)
-- DCAP-000075 Assigned comments (PR-0228, CAT-044, VERIFIED, partial_sequence_documented; source placement P3S-046; review placement P3S-046)
-- DCAP-000076 Task followers (PR-0228, CAT-044, VERIFIED, overview_only; source placement P3S-046; review placement P3S-046)
-- DCAP-000077 Task templates (PR-0228, CAT-044, VERIFIED, operational_sequence_documented; source placement P3S-046; review placement P3S-046)
-- DCAP-000078 Spreadsheet task import (PR-0228, CAT-044, VERIFIED, operational_sequence_documented; source placement P3S-046; review placement P3S-046)
-- DCAP-000079 Custom field location scope (PR-0228, CAT-044, VERIFIED, overview_only; source placement P3S-046; review placement P3S-046)
-- DCAP-000080 Custom fields by task type (PR-0228, CAT-044, VERIFIED, overview_only; source placement P3S-046; review placement P3S-046)
-- DCAP-000081 Custom field types (PR-0228, CAT-044, VERIFIED, overview_only; source placement P3S-046; review placement P3S-046)
-- DCAP-000082 Custom field permissions (PR-0228, CAT-044, VERIFIED, partial_sequence_documented; source placement P3S-046; review placement P3S-046)
-- DCAP-000083 Custom field plan limits (PR-0228, CAT-044, VERIFIED, overview_only; source placement P3S-046; review placement P3S-046)
-- DCAP-000147 Docs and wikis (PR-0228, CAT-044, VERIFIED, partial_sequence_documented; source placement P3S-046; review placement P3S-046)
-- DCAP-000148 Dashboards (PR-0228, CAT-044, VERIFIED, partial_sequence_documented; source placement P3S-046; review placement P3S-046)
-- DCAP-000149 Time tracking (PR-0228, CAT-044, VERIFIED, overview_only; source placement P3S-046; review placement P3S-046)
-- DCAP-000150 Chat channels and direct messages (PR-0228, CAT-044, VERIFIED, partial_sequence_documented; source placement P3S-046; review placement P3S-046)
-- DCAP-000151 Mobile task and communication access (PR-0228, CAT-044, VERIFIED, partial_sequence_documented; source placement P3S-046; review placement P3S-046)
-- DCAP-000201 Run a workflow (PR-0149, CAT-043, VERIFIED, operational_sequence_documented; source placement P3S-046; review placement P3S-046)
-- DCAP-000202 Create an approval task (PR-0149, CAT-043, VERIFIED, operational_sequence_documented; source placement P3S-046; review placement P3S-046)
-- DCAP-000203 Configure conditional logic (PR-0149, CAT-043, VERIFIED, operational_sequence_documented; source placement P3S-046; review placement P3S-046)
-- DCAP-000204 Switch organizations (PR-0149, CAT-043, VERIFIED, operational_sequence_documented; source placement P3S-046; review placement P3S-046)
-- DCAP-000205 Create a workflow transition (PR-0143, CAT-044, VERIFIED, operational_sequence_documented; source placement P3S-046; review placement P3S-046)
-- DCAP-000206 Configure a workflow scheme (PR-0143, CAT-044, VERIFIED, operational_sequence_documented; source placement P3S-046; review placement P3S-046)
-- DCAP-000207 Create a workspace (PR-0126, CAT-044, VERIFIED, operational_sequence_documented; source placement P3S-046; review placement P3S-046)
-- DCAP-000208 Create a custom automation (PR-0126, CAT-044, VERIFIED, operational_sequence_documented; source placement P3S-046; review placement P3S-046)
-- DCAP-000263 Enable workflow version control (PR-0149, CAT-043, VERIFIED, partial_sequence_documented; source placement P3S-046; review placement P3S-046)
-
-### P3S-047 Approvals and escalation
-
-Proposed features:
-
-- P3F-064 Submit for approval
-- P3F-065 Escalate overdue work
-
-Discovered capabilities placed on this shared service in the source traceability matrix:
-
-- None in the source traceability matrix. Related evidence is described in the shared-service catalog.
-
-### P3S-048 Roles and permissions
-
-Proposed features:
-
-- P3F-066 Assign a scoped role
-
-Discovered capabilities placed on this shared service in the source traceability matrix:
-
-- DCAP-000236 Assign an application to a user (PR-0220, CAT-048, VERIFIED, operational_sequence_documented; source placement P3S-048; review placement P3S-048)
-- DCAP-000249 Create a realm (PR-0220, CAT-048, VERIFIED, operational_sequence_documented; source placement P3S-048; review placement P3S-048)
-
-### P3S-049 Notifications
-
-Proposed features:
-
-- P3F-067 Send a task notification
-
-Discovered capabilities placed on this shared service in the source traceability matrix:
-
-- None in the source traceability matrix. Related evidence is described in the shared-service catalog.
-
-### P3S-050 Audit and version history
-
-Proposed features:
-
-- P3F-068 Review version history
-
-Discovered capabilities placed on this shared service in the source traceability matrix:
-
-- None in the source traceability matrix. Related evidence is described in the shared-service catalog.
-
-### P3S-051 Integration gateway
-
-Proposed features:
-
-- P3F-069 Call a connected system
-
-Discovered capabilities placed on this shared service in the source traceability matrix:
-
-- DCAP-000014 OPERA Cloud Exchange interfaces (PR-0001, CAT-036, VERIFIED, partial_sequence_documented; source placement P3S-051; review placement P3S-051)
-- DCAP-000128 Data exports (PR-0001, CAT-036, VERIFIED, operational_sequence_documented; source placement P3S-051; review placement P3S-051)
-- DCAP-000129 Scheduled exports (PR-0001, CAT-036, VERIFIED, operational_sequence_documented; source placement P3S-051; review placement P3S-051)
-- DCAP-000132 Async API queue monitoring (PR-0001, CAT-036, VERIFIED, operational_sequence_documented; source placement P3S-051; review placement P3S-051)
-- DCAP-000238 Create an integration process (PR-0242, CAT-049, VERIFIED, operational_sequence_documented; source placement P3S-051; review placement P3S-051)
-- DCAP-000259 Call hospitality APIs (PR-0008, CAT-036, VERIFIED, partial_sequence_documented; source placement P3S-051; review placement P3S-051)
-
-### P3S-052 Reporting
-
-Proposed features:
-
-- P3F-070 Produce a consolidated report
-
-Discovered capabilities placed on this shared service in the source traceability matrix:
-
-- None in the source traceability matrix. Related evidence is described in the shared-service catalog.
-
-### P3S-012 Customer profiles
-
-Customer profiles remain a guest-relationship submodule. The shared-service catalog also lists P3S-012 because other modules depend on shared or isolated customer master data. MBD-005 remains open.
-
-### P3V-001 Payment service
-
-The shared-service catalog records payment authorization and recording as a provisional service dependency. P3V-001 is not a module or feature identifier. Whether payment is only a shared service remains P3Q-003.
-
-## Proposed innovations
-
-These proposed features are stakeholder-requested. They are not approved workzenX behavior.
-
-- P3F-071 Allow one employee to hold different roles in different businesses inside one tenant. MBD-004.
-- P3F-072 Activate modules per business without creating a separate tenant. MBD-009.
-- P3F-073 Keep business data isolated while permitting authorized consolidated reporting. MBD-005 and MBD-008.
-
-## Standalone product candidates
-
-These candidates are commercial review options. They are not approved products. Shared platform services are excluded.
-
-| Candidate | Functional basis | Assessment recorded in the source catalog |
-| --- | --- | --- |
-| P3P-001 Property operations | P3M-001 | Candidate complete solution for lodging. Packaging not approved. |
-| P3P-002 Channel management | P3S-005 | Candidate standalone or add-on. Depends on an inventory source. |
-| P3P-003 Direct booking | P3S-006 | Candidate add-on to property operations. Website boundary unresolved. |
-| P3P-004 Revenue management | P3M-003 | Candidate standalone for lodging revenue teams. |
-| P3P-005 Hospitality CRM | P3M-004 | Candidate standalone. Overlaps horizontal CRM. |
-| P3P-006 Service operations | P3M-005 | Candidate standalone for hotel operations. |
-| P3P-007 Maintenance CMMS | P3S-017 | Candidate standalone for facilities. Overlaps hotel work orders. |
-| P3P-008 Restaurant POS | P3S-020 | Candidate standalone for outlets. |
-| P3P-009 Spa operations | P3S-021 | Candidate specialist product. Procedure evidence missing. |
-| P3P-010 Golf operations | P3S-022 | Candidate specialist product. Procedure evidence missing. |
-| P3P-011 Sales and events | P3M-007 | Candidate standalone. Dated procedure evidence. |
-| P3P-012 Expense management | P3S-030 | Candidate horizontal product. |
-| P3P-013 Workforce scheduling | P3M-011 | Candidate horizontal product. Payroll may remain separate. |
-| P3P-014 Learning | P3M-012 | Candidate, low confidence. Overview evidence only. |
-| P3P-015 Payments | P3M-008 | Independent commercialization is not supported by current evidence. |
-| P3P-016 Casino integration | P3S-044 | Not supported as a workzenX standalone candidate on current evidence. |
-| P3P-017 Guest technology | P3M-013 | Candidate specialist set, not one approved product. |
-| P3P-018 Sustainability | P3S-038 | Candidate specialist product, low confidence. |
-
-## Industry-specific solution bundles
-
-A bundle groups functions for an operator type. It does not change the hierarchy above.
-
-| Bundle | Intended operator | Included functional areas |
-| --- | --- | --- |
-| P3B-001 Hotel operations | Hotel or hotel group | Property operations, distribution, revenue, housekeeping, guest folio, payments |
-| P3B-002 Hotel commercial | Hotel commercial team | Revenue, market intelligence, parity, content, website, metasearch, ancillary offers |
-| P3B-003 Hotel guest experience | Front office and guest services | Profiles, loyalty, reputation, concierge, messaging, digital access |
-| P3B-004 Resort outlets | Resort with restaurants, spa, and golf | POS, spa, golf, events, payments, inventory |
-| P3B-005 Hotel finance and supply | Hotel finance and purchasing | Accounting, budget, expenses, procurement, BI |
-| P3B-006 Multi-business operator | Tenant operating more than one business type | Shared platform plus business-specific modules |
-| P3B-007 Horizontal operations | Non-hospitality business in the same tenant | CRM, workflow, workforce, expenses, CMMS, reporting |
-| P3B-008 Specialist hospitality | Club, casino hotel, or parking operation | Membership, golf, casino integration, parking |
-
-## Evidence limits carried into this overview
-
-- Phase 2 competitor research is not complete.
-- Overview-only capabilities remain overview-only.
-- CAT-056 has no discovered capability because the OASIS page returned HTTP 403. P3S-044 remains an evidence gap.
-- MBD-001 through MBD-010 remain open.
-- Capability existence and workflow completeness remain separate fields.
+- R3F-0022 Use the product in more than one language (competitor-supported; parent R3V-012)
+  - DCAP-000026
+- R3F-0088 Use task management on a mobile device (competitor-supported; parent R3V-012)
+  - DCAP-000151
 
 ## Stop
 
-This overview is part of the sponsor review package. Canonical identifiers are not finalized. The taxonomy is unchanged. Phase 4 has not started.
+The revised taxonomy is ready for sponsor approval. Canonical identifiers are not finalized. Phase 4, workflows, pricing, architecture, and implementation have not started.

@@ -1,0 +1,72 @@
+submodule_id,module_id,submodule_name,status
+R3S-001,R3M-001,Property operating controls,provisional_revised_draft
+R3S-002,R3M-002,Room inventory and status,provisional_revised_draft
+R3S-003,R3M-002,Room allocation,provisional_revised_draft
+R3S-004,R3M-002,Room availability and restrictions,provisional_revised_draft
+R3S-005,R3M-003,Individual reservations,provisional_revised_draft
+R3S-006,R3M-003,Group and block reservations,provisional_revised_draft
+R3S-007,R3M-003,Rates and packages,provisional_revised_draft
+R3S-008,R3M-004,Check-in and check-out,provisional_revised_draft
+R3S-009,R3M-004,Night audit and cashier close,provisional_revised_draft
+R3S-010,R3M-005,Folio charges and adjustments,provisional_revised_draft
+R3S-011,R3M-005,Folio settlement and invoicing,provisional_revised_draft
+R3S-012,R3M-006,Cleaning assignment and status,provisional_revised_draft
+R3S-013,R3M-006,Housekeeping inspection and exceptions,provisional_revised_draft
+R3S-014,R3M-007,Channel inventory publication,provisional_revised_draft
+R3S-015,R3M-008,Booking engine,provisional_revised_draft
+R3S-016,R3M-009,Central reservation intake,provisional_revised_draft
+R3S-017,R3M-010,Price controls and upload,provisional_revised_draft
+R3S-018,R3M-011,Content and media,provisional_revised_draft
+R3S-019,R3M-012,Market comparison and parity,provisional_revised_draft
+R3S-020,R3M-013,Customer and account profiles,provisional_revised_draft
+R3S-021,R3M-013,"Pipelines, campaigns, and sales activity",provisional_revised_draft
+R3S-022,R3M-014,"Tiers, awards, and claims",provisional_revised_draft
+R3S-023,R3M-015,Guest messages and concierge,provisional_revised_draft
+R3S-024,R3M-016,Reviews and feedback,provisional_revised_draft
+R3S-025,R3M-017,Restaurant operations,provisional_revised_draft
+R3S-026,R3M-018,Outlet checks and menu,provisional_revised_draft
+R3S-027,R3M-019,Dining booking,provisional_revised_draft
+R3S-028,R3M-020,Spa schedule,provisional_revised_draft
+R3S-029,R3M-021,Tee sheet and multi-course operations,provisional_revised_draft
+R3S-030,R3M-022,Event booking,provisional_revised_draft
+R3S-031,R3M-022,Group opportunity intelligence,provisional_revised_draft
+R3S-032,R3M-023,Work items and assignment,provisional_revised_draft
+R3S-033,R3M-023,Task templates and recurring work,provisional_revised_draft
+R3S-034,R3M-024,Projects and workspaces,provisional_revised_draft
+R3S-035,R3M-024,"Dependencies, statuses, and delivery",provisional_revised_draft
+R3S-036,R3M-025,Workflow design and execution,provisional_revised_draft
+R3S-037,R3M-025,Workflow versioning and approvals,provisional_revised_draft
+R3S-038,R3M-026,Guest and internal requests,provisional_revised_draft
+R3S-039,R3M-026,Shift handover and item tracking,provisional_revised_draft
+R3S-040,R3M-027,Work orders,provisional_revised_draft
+R3S-041,R3M-027,Preventive maintenance,provisional_revised_draft
+R3S-042,R3M-028,Asset register,provisional_revised_draft
+R3S-043,R3M-029,Employee records and organization membership,provisional_revised_draft
+R3S-044,R3M-029,HR approvals and self-service,provisional_revised_draft
+R3S-045,R3M-030,Job posting and hiring intake,provisional_revised_draft
+R3S-046,R3M-031,Clock events,provisional_revised_draft
+R3S-047,R3M-031,Time-card and timesheet approval,provisional_revised_draft
+R3S-048,R3M-032,Leave requests and balances,provisional_revised_draft
+R3S-049,R3M-032,Leave approval,provisional_revised_draft
+R3S-050,R3M-033,Shift planning and publication,provisional_revised_draft
+R3S-051,R3M-033,Labor forecast,provisional_revised_draft
+R3S-052,R3M-034,Regular and multi-location payroll,provisional_revised_draft
+R3S-053,R3M-034,Off-cycle payroll,provisional_revised_draft
+R3S-054,R3M-035,Training assignment,provisional_revised_draft
+R3S-055,R3M-036,Invoices and receivables,provisional_revised_draft
+R3S-056,R3M-036,Accounting actuals,provisional_revised_draft
+R3S-057,R3M-037,Expense reports,provisional_revised_draft
+R3S-058,R3M-038,Budgets and forecasts,provisional_revised_draft
+R3S-059,R3M-039,Payment capture and refund,provisional_revised_draft
+R3S-060,R3M-039,Payment fraud review,provisional_revised_draft
+R3S-061,R3M-040,Operational performance reporting,provisional_revised_draft
+R3S-062,R3M-041,Requisitions and purchase orders,provisional_revised_draft
+R3S-063,R3M-041,Procurement approval,provisional_revised_draft
+R3S-064,R3M-042,Storerooms and sites,provisional_revised_draft
+R3S-065,R3M-043,Membership operations,provisional_revised_draft
+R3S-066,R3M-044,Parking access,provisional_revised_draft
+R3S-067,R3M-045,Digital keys and access,provisional_revised_draft
+R3S-068,R3M-045,Guest Wi-Fi and in-room media,provisional_revised_draft
+R3S-069,R3M-046,Energy control,provisional_revised_draft
+R3S-070,R3M-046,Sustainability records,provisional_revised_draft
+R3S-071,R3M-047,Casino and hotel data exchange,provisional_revised_draft

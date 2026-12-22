@@ -1,8 +1,8 @@
 # Research progress
 
 Last updated: 2026-12-22
-Current phase: Phase 2 B-2.XG complete as partial domain research; provisional Phase 3 draft ready for sponsor review
-Phase gate: Phase 0 closed. Phase 1 discovery is Complete with sponsor-accepted limitations. B-2.B1.2 and B-2.XD remain accepted with reported limitations. B-2.XG completed the authorized targeted research and the provisional taxonomy draft. Phase 2 competitor research is not complete.
+Current phase: Revised provisional Phase 3 taxonomy ready for sponsor approval
+Phase gate: Phase 0 closed. Phase 1 discovery is Complete with sponsor-accepted limitations. B-2.B1.2, B-2.XD, and B-2.XG remain accepted or completed with reported limitations. The sponsor accepted the overall direction of the first provisional taxonomy and required a revised taxonomy. Phase 2 competitor research is not complete.
 Clarification status: Amendments approved and applied; Phase 0 not reopened. The original mandate remains unchanged. The multi-business requirement is recorded as an addendum.
 
 ## Completed
@@ -28,17 +28,17 @@ Clarification status: Amendments approved and applied; Phase 0 not reopened. The
 | Stakeholder addendum and tiered investigation register | Recorded |
 | Phase 2 Batch B-2.XD controlled cross-domain tranche | Complete, partial product coverage |
 | Phase 2 Batch B-2.XG targeted domain and workflow gap research | Complete, partial product coverage |
-| Provisional Phase 3 taxonomy draft | Ready for sponsor review; not approved |
+| Provisional Phase 3 taxonomy draft | First draft reviewed; revised draft ready for sponsor approval; not approved |
 
 ## Ongoing
 
-B-2.XG recorded partial investigations for the priority domains. Remaining competitor research may continue later. The provisional taxonomy is a draft only.
+B-2.XG recorded partial investigations for the priority domains. Remaining competitor research may continue later. The revised taxonomy is a draft only. The first draft is preserved.
 
 ## Pending
 
 | Task | Blocked by |
 | --- | --- |
-| Sponsor review of the provisional taxonomy | Sponsor decision |
+| Sponsor approval of the revised provisional taxonomy | Sponsor decision |
 | Remaining competitor investigations | Not represented as completed; may continue later |
 | Remaining consecutive B-2.B1 through B-2.B4 products | Not authorized as consecutive batches |
 | Documentation retry | Access limits recorded in GAP-0025 and GAP-0026 |
@@ -82,7 +82,7 @@ B-2.XG recorded partial investigations for the priority domains. Remaining compe
 | Identified modules | 0 |
 | Identified submodules | 0 |
 | Identified features | 0 |
-| Provisional taxonomy draft | Ready for sponsor review; canonical tables remain empty |
+| Provisional taxonomy draft | Revised draft ready for sponsor approval; canonical tables remain empty |
 | Discovered capabilities | 291 |
 | Evidence claims | 517 |
 | Documented functional requirements | 0 |
@@ -114,13 +114,13 @@ VALIDATION PASSED (pre_phase2)
 FIXTURE TESTS PASSED
 ```
 
-All three commands exited 0 on 2026-12-22 after B-2.XG population, the provisional taxonomy draft, and the documentation corrections. Details: [reports/B2_XG_END_OF_BATCH_REPORT.md](reports/B2_XG_END_OF_BATCH_REPORT.md).
+All three commands exited 0 on 2026-12-22 after the revised Phase 3 taxonomy revision. Canonical dashboard counts are unchanged. Details of the preceding B-2.XG batch remain in [reports/B2_XG_END_OF_BATCH_REPORT.md](reports/B2_XG_END_OF_BATCH_REPORT.md).
 
 The dashboard researched-company count remains 4 under the existing definition used for the pilot companies. Partial investigations are not completed-investigation counts.
 
 ## Next task required to resume
 
-Stop. The provisional Phase 3 taxonomy is ready for sponsor review.
+Stop. The revised Phase 3 taxonomy is ready for sponsor approval.
 Do not finalize the workzenX taxonomy.
 Do not assign canonical workzenX feature IDs.
 Do not write full functional specifications, final workflows, or use cases.

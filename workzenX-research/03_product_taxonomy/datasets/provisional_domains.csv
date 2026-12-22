@@ -1,0 +1,11 @@
+domain_id,domain_name,purpose,status
+R3D-01,Property stay operations,"Run rooms, reservations, front desk, folios, and housekeeping.",provisional_revised_draft
+R3D-02,Distribution and revenue,Sell and price inventory across direct and indirect channels.,provisional_revised_draft
+R3D-03,Guest and customer relationships,Hold customer records and manage guest communication.,provisional_revised_draft
+R3D-04,"Outlets, events, and leisure","Operate restaurants, dining, spa, golf, and events.",provisional_revised_draft
+R3D-05,"Work, maintenance, and assets","Manage tasks, projects, service requests, maintenance, and assets.",provisional_revised_draft
+R3D-06,People and workforce,"Employ, schedule, attend, leave, pay, and train people.",provisional_revised_draft
+R3D-07,Finance and performance,"Account, budget, expense, pay, and report.",provisional_revised_draft
+R3D-08,Procurement and inventory,"Buy, receive, store, and consume stock.",provisional_revised_draft
+R3D-09,Specialist operations,"Cover membership, parking, guest technology, sustainability, and casino integration.",provisional_revised_draft
+R3D-10,Shared platform,Provide services used by more than one business module.,provisional_revised_draft
