@@ -47,3 +47,20 @@ These records extend the approved baseline. They do not rewrite the original 195
 - FEAT-00237 Produce task reports: parent SUB-0032, owner MOD-023. Priority task scenario.
 
 These additions do not create provisional R3 predecessors. They are recorded in the crosswalk as controlled specification changes.
+
+## Tranche 2 controlled specification changes
+
+- FEAT-00238 Create and update a project: parent SUB-0034, owner MOD-024. Project management needs a project record. Not separately named in the approved baseline.
+- FEAT-00239 Assign project members: parent SUB-0034, owner MOD-024. A project needs members from the owning business.
+- FEAT-00240 Close and reopen a project: parent SUB-0035, owner MOD-024. Project lifecycle needs close and reopen.
+- FEAT-00241 Record a candidate application: parent SUB-0045, owner MOD-030. Recruitment intake alone does not complete hiring. Proposed because competitor procedure depth is limited.
+- FEAT-00242 Move an application through hiring statuses: parent SUB-0045, owner MOD-030. Application status handling is required for recruitment operation.
+- FEAT-00243 Record an interview outcome: parent SUB-0045, owner MOD-030. Interview outcome is a proposed recruitment control.
+- FEAT-00244 Record a hiring decision: parent SUB-0045, owner MOD-030. Hiring decision is proposed and does not invent statutory hiring rules.
+- FEAT-00245 Cancel a leave request: parent SUB-0048, owner MOD-032. Leave operation needs cancellation before or after submission according to business policy.
+- FEAT-00246 Operate leave without payroll: parent SUB-0048, owner MOD-032. Leave must not automatically require payroll.
+- FEAT-00247 Configure a business-specific shift policy: parent SUB-0050, owner MOD-033. Different businesses need different shift policies.
+- FEAT-00248 Assign an employee to a shift: parent SUB-0050, owner MOD-033. A published shift needs assigned employees.
+- FEAT-00249 Configure payroll calculation inputs: parent SUB-0052, owner MOD-034. Calculation inputs are configurable. Statutory formulas are not invented.
+- FEAT-00250 Record unresolved jurisdiction payroll obligations: parent SUB-0052, owner MOD-034. Jurisdiction obligations remain evidence and localization requirements.
+- FEAT-00251 Run payroll from imported time without leave management: parent SUB-0052, owner MOD-034. Payroll may use imported time when leave is not purchased.

@@ -49,9 +49,11 @@ Canonical map of the workzenX research workspace. Update this file when a new ca
 | [03_product_taxonomy/](03_product_taxonomy/README.md) | Approved functional baseline with canonical crosswalk; historical drafts preserved |
 | [WORKZENX_MASTER_MODULE_OVERVIEW.md](../WORKZENX_MASTER_MODULE_OVERVIEW.md) | Revised master module overview retained as the approved review hierarchy |
 | [04_module_specifications/WORKZENX_PRIORITY_TRANCHE_OVERVIEW.md](04_module_specifications/WORKZENX_PRIORITY_TRANCHE_OVERVIEW.md) | Priority tranche overview and module-status reconciliation |
-| [04_module_specifications/](04_module_specifications/README.md) | Priority-tranche draft specifications; remaining modules not specified |
-| [05_workflows/](05_workflows/README.md) | Draft Phase 5 workflows for the priority tranche |
-| [06_use_cases/](06_use_cases/README.md) | Draft Phase 5 use cases for the priority tranche |
+| [WORKZENX_TRANCHE1_DEVELOPMENT_HANDOVER.md](WORKZENX_TRANCHE1_DEVELOPMENT_HANDOVER.md) | Tranche 1 handover for developer discussion; not implementation approval |
+| [reports/PHASE4_PHASE5_TRANCHE2_STATUS.md](reports/PHASE4_PHASE5_TRANCHE2_STATUS.md) | Tranche 1 correction and Tranche 2 coverage status |
+| [04_module_specifications/](04_module_specifications/README.md) | Draft specifications for Tranche 1 and Tranche 2; remaining modules not specified |
+| [05_workflows/](05_workflows/README.md) | Draft Phase 5 workflows for Tranche 1 and Tranche 2 |
+| [06_use_cases/](06_use_cases/README.md) | Draft Phase 5 use cases for Tranche 1 and Tranche 2 |
 | [07_business_rules/](07_business_rules/README.md) | Draft rules for the priority specification tranche |
 | [08_roles_and_permissions/](08_roles_and_permissions/README.md) | Draft roles and permissions for the priority specification tranche |
 | [09_data_and_integrations/](09_data_and_integrations/README.md) | Not started |

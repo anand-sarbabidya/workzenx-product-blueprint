@@ -1,24 +1,26 @@
 # Role and permission requirements
 
-Status: Draft for the priority tranche. Not an approved permission architecture.
+Status: Corrected draft for Tranche 1, with Tranche 2 role additions. Not a technical permission architecture. MBD-004 and MBD-008 remain proposed.
 
-## Roles
+## Scope rules
 
-- ROLE-001 Tenant administrator: tenant lifecycle, businesses, invitations, and tenant grants.
-- ROLE-002 Business administrator: one business, including module activation where entitled.
-- ROLE-003 Attendance manager: review attendance and approve corrections and timesheets for permitted businesses.
-- ROLE-004 Employee: clock attendance and complete assigned tasks in permitted businesses.
-- ROLE-005 Task manager: create, assign, reassign, and report tasks in permitted businesses.
-- ROLE-006 Workflow designer: create, version, publish, and deactivate workflows for a permitted business.
-- ROLE-007 Approver: approve or reject assigned workflow, attendance, or task decisions.
-- ROLE-008 Parent-level manager: view consolidated reports only with an explicit grant.
+- Tenant administration covers tenant lifecycle, business creation, invitations, entitlement, and tenant grants.
+- Business administration covers one business, including module activation where the customer is entitled.
+- A business role applies only in the business where it is assigned.
+- Record ownership stays with the business that created the record unless an explicit share exists.
+- A user sees only records in the permitted business, or consolidated reports when a parent-level grant exists.
+- Approval authority is separate from execution permission.
+- Cross-business task assignment requires PERM-0010 and an explicit grant.
+- The Approver role holds timesheet, correction, and workflow approval permissions.
+- Tranche 2 adds project management, recruitment, leave request and approval, shift scheduling, payroll run, leave-policy configuration, and hiring-decision permissions.
+- A project manager sees projects in the permitted business. A leave approver sees requests awaiting that approver. A payroll administrator sees payroll runs for authorized locations.
+- Hiring-decision authority is separate from recruitment intake. Jurisdiction hiring rules remain unresolved.
 
-## Permission rules
+## Restrictions
 
-- Business-specific roles are required.
-- Tenant-level and business-level authorization are both enforced.
-- A business-level manager cannot access another business without a separate grant.
-- Module deactivation removes the ability to perform that module's operations in the business.
-- A user in two businesses receives the role for the selected business only.
+- A business-level manager cannot open another business without a separate grant.
+- Deactivation removes new operations for that module in that business.
+- Employees can record only their own attendance and execute only assigned tasks or workflow steps.
+- Consolidated reporting is not implied by a parent-company relationship. That access rule remains unresolved under MBD-008.
 
-Canonical role, permission, and assignment records are in the role and permission datasets.
+Canonical assignments, including data visibility and approval authority, are in `data/role_permission_assignments.csv`.

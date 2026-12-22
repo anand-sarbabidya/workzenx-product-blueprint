@@ -1,6 +1,6 @@
 # 06_use_cases
 
-Draft Phase 5 use cases for the priority tranche.
+Draft Phase 5 use cases for Tranche 1 and Tranche 2.
 
 - [USE_CASE_CATALOG.md](USE_CASE_CATALOG.md)
 - [MULTI_BUSINESS_DEMONSTRATION_USE_CASES.md](MULTI_BUSINESS_DEMONSTRATION_USE_CASES.md)

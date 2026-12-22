@@ -84,3 +84,43 @@ FR-000082,MOD-023,SUB-0032,FEAT-00234,The system shall allow an authorized user 
 FR-000083,MOD-048,SUB-0072,FEAT-00235,The system shall require a user who belongs to more than one business to select an authorized business context before business-scoped actions are accepted.,priority_tranche,PROPOSED,stakeholder_requirement,FEAT-00235,
 FR-000084,MOD-031,SUB-0046,FEAT-00236,The system shall allow an employee to record attendance from the web channel when web attendance is enabled.,priority_tranche,PROPOSED,stakeholder_requirement,FEAT-00236,
 FR-000085,MOD-023,SUB-0032,FEAT-00237,"The system shall produce task reports for the business context the requester is permitted to see, and consolidated task reports only when a parent-level grant exists.",priority_tranche,PROPOSED,stakeholder_requirement,FEAT-00237,
+FR-000086,MOD-059,SUB-0083,FEAT-00022,The system shall allow a user to use the product in a supported language.,tranche_2,VERIFIED,competitor_evidence,FEAT-00022,SRC-000364
+FR-000087,MOD-033,SUB-0050,FEAT-00025,The system shall allow an authorized user to create and publish shifts.,tranche_2,VERIFIED,competitor_evidence,FEAT-00025,SRC-000369 SRC-000508
+FR-000088,MOD-032,SUB-0048,FEAT-00026,The system shall show approved time off on the schedule when scheduling context is available.,tranche_2,VERIFIED,competitor_evidence,FEAT-00026,SRC-000369
+FR-000089,MOD-033,SUB-0051,FEAT-00027,The system shall forecast labor for a schedule.,tranche_2,VERIFIED,competitor_evidence,FEAT-00027,SRC-000369
+FR-000090,MOD-033,SUB-0050,FEAT-00028,The system shall allow an authorized user to generate a draft or recommended schedule.,tranche_2,VERIFIED,competitor_evidence,FEAT-00028,SRC-000370
+FR-000091,MOD-034,SUB-0052,FEAT-00029,The system shall run payroll across the locations included in the payroll scope.,tranche_2,VERIFIED,competitor_evidence,FEAT-00029,SRC-000372
+FR-000092,MOD-024,SUB-0034,FEAT-00032,"The system shall show project work in list, board, and timeline forms.",tranche_2,VERIFIED,competitor_evidence,FEAT-00032,SRC-000374
+FR-000093,MOD-032,SUB-0048,FEAT-00053,The system shall allow an employee to request time off.,tranche_2,VERIFIED,competitor_evidence,FEAT-00053,SRC-000390
+FR-000094,MOD-032,SUB-0049,FEAT-00054,The system shall allow an authorized approver to approve or decline time off.,tranche_2,VERIFIED,competitor_evidence,FEAT-00054,SRC-000389
+FR-000095,MOD-032,SUB-0048,FEAT-00055,The system shall maintain leave balances and policies for a business.,tranche_2,VERIFIED,competitor_evidence,FEAT-00055,SRC-000389
+FR-000096,MOD-024,SUB-0035,FEAT-00057,The system shall allow an authorized user to define a dependency between project tasks.,tranche_2,VERIFIED,competitor_evidence,FEAT-00057,SRC-000383
+FR-000097,MOD-053,SUB-0077,FEAT-00070,The system shall allow an authorized user to review an operational change log.,tranche_2,VERIFIED,competitor_evidence,FEAT-00070,SRC-000362
+FR-000098,MOD-055,SUB-0079,FEAT-00073,The system shall allow an authorized user to create a data export.,tranche_2,VERIFIED,competitor_evidence,FEAT-00073,SRC-000362
+FR-000099,MOD-034,SUB-0052,FEAT-00080,The system shall run a regular payroll from available time records.,tranche_2,PARTIALLY VERIFIED,competitor_evidence,FEAT-00080,SRC-000372 SRC-000416 SRC-000506
+FR-000100,MOD-034,SUB-0053,FEAT-00081,The system shall allow an authorized user to run an off-cycle payroll.,tranche_2,VERIFIED,competitor_evidence,FEAT-00081,SRC-000413 SRC-000416
+FR-000101,MOD-030,SUB-0045,FEAT-00083,The system shall allow an authorized user to post a job and collect hiring intake.,tranche_2,VERIFIED,competitor_evidence,FEAT-00083,SRC-000415
+FR-000102,MOD-024,SUB-0034,FEAT-00084,The system shall allow an authorized user to create project documents and dashboards.,tranche_2,VERIFIED,competitor_evidence,FEAT-00084,SRC-000422
+FR-000103,MOD-059,SUB-0083,FEAT-00086,The system shall allow an authorized user to use enabled task functions on a mobile device.,tranche_2,VERIFIED,competitor_evidence,FEAT-00086,SRC-000426
+FR-000104,MOD-024,SUB-0035,FEAT-00101,The system shall allow an authorized administrator to configure project statuses and transitions.,tranche_2,VERIFIED,competitor_evidence,FEAT-00101,SRC-000495 SRC-000496
+FR-000105,MOD-024,SUB-0034,FEAT-00102,The system shall allow an authorized user to create a project workspace in one business.,tranche_2,VERIFIED,competitor_evidence,FEAT-00102,SRC-000497
+FR-000106,MOD-024,SUB-0035,FEAT-00150,The system shall support software delivery and testing statuses where the business configures them.,tranche_2,PROPOSED,stakeholder_requirement,FEAT-00150,
+FR-000107,MOD-024,SUB-0034,FEAT-00175,The system shall allow an authorized user to create a project dashboard.,tranche_2,VERIFIED,competitor_evidence,FEAT-00175,SRC-000423
+FR-000108,MOD-055,SUB-0079,FEAT-00178,The system shall allow an authorized user to schedule a data export.,tranche_2,VERIFIED,competitor_evidence,FEAT-00178,SRC-000362
+FR-000109,MOD-033,SUB-0050,FEAT-00189,The system shall allow an authorized user to generate a recommended weekly schedule.,tranche_2,VERIFIED,competitor_evidence,FEAT-00189,SRC-000393
+FR-000110,MOD-052,SUB-0076,FEAT-00193,The system shall deliver an operational notification to the intended recipient.,tranche_2,PROPOSED,stakeholder_requirement,FEAT-00193,
+FR-000111,MOD-056,SUB-0080,FEAT-00194,The system shall produce operational reports for the permitted business and consolidated reports only with a grant.,tranche_2,PROPOSED,stakeholder_requirement,FEAT-00194,
+FR-000112,MOD-024,SUB-0034,FEAT-00238,The system shall allow an authorized user to create and update a project in one business.,tranche_2,PROPOSED,stakeholder_requirement,FEAT-00238,
+FR-000113,MOD-024,SUB-0034,FEAT-00239,The system shall allow an authorized user to assign project members from the owning business.,tranche_2,PROPOSED,stakeholder_requirement,FEAT-00239,
+FR-000114,MOD-024,SUB-0035,FEAT-00240,"The system shall allow an authorized user to close a project and, where permitted, reopen it.",tranche_2,PROPOSED,stakeholder_requirement,FEAT-00240,
+FR-000115,MOD-030,SUB-0045,FEAT-00241,The system shall allow a candidate application to be recorded against a posted job.,tranche_2,PROPOSED,stakeholder_requirement,FEAT-00241,
+FR-000116,MOD-030,SUB-0045,FEAT-00242,The system shall allow an authorized user to move an application through configured hiring statuses.,tranche_2,PROPOSED,stakeholder_requirement,FEAT-00242,
+FR-000117,MOD-030,SUB-0045,FEAT-00243,The system shall allow an authorized user to record an interview outcome.,tranche_2,PROPOSED,stakeholder_requirement,FEAT-00243,
+FR-000118,MOD-030,SUB-0045,FEAT-00244,The system shall allow an authorized user to record a hiring decision.,tranche_2,PROPOSED,stakeholder_requirement,FEAT-00244,
+FR-000119,MOD-032,SUB-0048,FEAT-00245,The system shall allow a leave request to be cancelled according to the business leave policy.,tranche_2,PROPOSED,stakeholder_requirement,FEAT-00245,
+FR-000120,MOD-032,SUB-0048,FEAT-00246,The system shall allow leave management to operate when payroll is not purchased.,tranche_2,PROPOSED,stakeholder_requirement,FEAT-00246,
+FR-000121,MOD-033,SUB-0050,FEAT-00247,The system shall allow each business to configure its own shift policy.,tranche_2,PROPOSED,stakeholder_requirement,FEAT-00247,
+FR-000122,MOD-033,SUB-0050,FEAT-00248,The system shall allow an authorized user to assign an eligible employee to a shift.,tranche_2,PROPOSED,stakeholder_requirement,FEAT-00248,
+FR-000123,MOD-034,SUB-0052,FEAT-00249,The system shall calculate payroll from configured inputs. Statutory formulas are not fixed by this draft.,tranche_2,PROPOSED,stakeholder_requirement,FEAT-00249,
+FR-000124,MOD-034,SUB-0052,FEAT-00250,The system shall record jurisdiction payroll obligations as unresolved localization requirements until evidence confirms them.,tranche_2,PROPOSED,stakeholder_requirement,FEAT-00250,
+FR-000125,MOD-034,SUB-0052,FEAT-00251,The system shall allow payroll to use imported time when leave management is not purchased.,tranche_2,PROPOSED,stakeholder_requirement,FEAT-00251,

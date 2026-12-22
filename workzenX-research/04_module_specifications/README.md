@@ -1,8 +1,8 @@
 # 04_module_specifications
 
-Priority-tranche draft functional specifications. Not implementation-ready.
+Draft functional specifications for Tranche 1 and Tranche 2. Not implementation-ready.
 
-Specified in this tranche:
+Specified as drafts:
 
 - Tenant and organization structure
 - Identity and access
@@ -13,5 +13,7 @@ Specified in this tranche:
 - Configurable workflow management
 - Task management
 - Shared workflow execution service
+- Project management, recruitment, leave management, workforce scheduling, and payroll management
+- Notifications, audit, import and export, reporting, and localization and mobile access
 
-See [SPECIFICATION_COVERAGE_MATRIX.md](SPECIFICATION_COVERAGE_MATRIX.md), [REMAINING_MODULE_SPECIFICATION_BACKLOG.md](REMAINING_MODULE_SPECIFICATION_BACKLOG.md), and [WORKZENX_PRIORITY_TRANCHE_OVERVIEW.md](WORKZENX_PRIORITY_TRANCHE_OVERVIEW.md).
+See [SPECIFICATION_COVERAGE_MATRIX.md](SPECIFICATION_COVERAGE_MATRIX.md), [REMAINING_MODULE_SPECIFICATION_BACKLOG.md](REMAINING_MODULE_SPECIFICATION_BACKLOG.md), [WORKZENX_PRIORITY_TRANCHE_OVERVIEW.md](WORKZENX_PRIORITY_TRANCHE_OVERVIEW.md), and [../WORKZENX_TRANCHE1_DEVELOPMENT_HANDOVER.md](../WORKZENX_TRANCHE1_DEVELOPMENT_HANDOVER.md).

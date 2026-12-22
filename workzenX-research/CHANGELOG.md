@@ -2,6 +2,13 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-22 — Tranche 1 correction, handover, and Tranche 2 drafts
+
+- Accepted Tranche 1 as a functional draft with recorded limitations and corrected business rules, acceptance criteria, workflows, use-case coverage, permissions, and dependency contracts.
+- Added `WORKZENX_TRANCHE1_DEVELOPMENT_HANDOVER.md` for developer discussion. Unresolved requirements are not approved for implementation.
+- Drafted Tranche 2 specifications and workflows for project management, recruitment, leave, workforce scheduling, payroll, and the shared services those modules require.
+- Recorded controlled feature additions FEAT-00238 through FEAT-00251. No module is fully specified. Further tranches, implementation, architecture, and pricing were not started.
+
 ## 2026-12-22 — Phase 4 and Phase 5 tranche 1 review package
 
 - Prepared `workzenX_Phase4_Phase5_Tranche1_Review.zip` for sponsor review.

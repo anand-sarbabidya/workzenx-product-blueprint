@@ -1,6 +1,6 @@
 # Remaining module specification backlog
 
-The priority tranche does not specify all 47 modules.
+Tranche 1 and Tranche 2 drafts do not specify all 47 business modules. Drafts are not implementation approval.
 
 ## Unresolved mandate seed items retained
 
@@ -67,14 +67,9 @@ The priority tranche does not specify all 47 modules.
 - MOD-020 Spa and wellness: baseline approved, specification not started.
 - MOD-021 Golf and recreation: baseline approved, specification not started.
 - MOD-022 Sales and event management: baseline approved, specification not started.
-- MOD-024 Project management: baseline approved, specification not started.
 - MOD-026 Hotel service requests: baseline approved, specification not started.
 - MOD-027 Maintenance management and CMMS: baseline approved, specification not started.
 - MOD-028 Asset management: baseline approved, specification not started.
-- MOD-030 Recruitment: baseline approved, specification not started.
-- MOD-032 Leave management: baseline approved, specification not started.
-- MOD-033 Workforce scheduling: baseline approved, specification not started.
-- MOD-034 Payroll management: baseline approved, specification not started.
 - MOD-035 Learning management: baseline approved, specification not started.
 - MOD-036 Accounting management: baseline approved, specification not started.
 - MOD-037 Expense management: baseline approved, specification not started.
@@ -88,3 +83,7 @@ The priority tranche does not specify all 47 modules.
 - MOD-045 Guest technology and access: baseline approved, specification not started.
 - MOD-046 Sustainability and energy: baseline approved, specification not started.
 - MOD-047 Casino hospitality integration: baseline approved, specification not started.
+- MOD-054 Integration gateway: shared service, specification not started.
+- MOD-058 Payment integration: shared service, specification not started.
+
+Remaining unstarted modules: 40. No further specification tranche is authorized.

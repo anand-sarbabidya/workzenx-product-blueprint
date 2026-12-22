@@ -1,0 +1,143 @@
+# Use-case coverage reconciliation
+
+Status: Tranche 1 correction and Tranche 2 mapping. A dedicated use case is not required for every feature.
+
+## Justified supporting features
+
+- FEAT-00012 | FR-000001 | WF-00008 | Screen and property control is supporting configuration. UC-00004 covers module activation, and no separate user journey is required.
+- FEAT-00034 | FR-000008 | WF-00019 | Custom-field configuration is supporting administration for task creation already covered by UC-00008.
+- FEAT-00077 | FR-000018 | WF-00008 | Recalculation is a system consequence of an authorized configuration change, not a separate user journey.
+- FEAT-00115 | FR-000030 | WF-00003 | Access-realm setup is an identity administration step inside tenant onboarding and sign-in.
+- FEAT-00183 | FR-000039 | WF-00011 | HR workflow automation is the execution of the approval process configured in UC-00022.
+- FEAT-00187 | FR-000043 | WF-00002 | Inter-company transaction configuration is recorded as a requirement, but accounting execution is outside this tranche and remains unresolved.
+
+## Named coverage
+
+- FEAT-00012 covered by justification
+- FEAT-00013 named in UC-00003
+- FEAT-00023 named in UC-00005 UC-00012 UC-00013
+- FEAT-00024 named in UC-00005
+- FEAT-00030 named in UC-00008 UC-00014 UC-00016
+- FEAT-00031 named in UC-00008
+- FEAT-00033 named in UC-00025
+- FEAT-00034 covered by justification
+- FEAT-00035 named in UC-00009
+- FEAT-00036 named in UC-00024
+- FEAT-00049 named in UC-00024
+- FEAT-00056 named in UC-00006
+- FEAT-00058 named in UC-00008
+- FEAT-00059 named in UC-00024
+- FEAT-00060 named in UC-00009
+- FEAT-00061 named in UC-00016
+- FEAT-00062 named in UC-00003
+- FEAT-00077 covered by justification
+- FEAT-00079 named in UC-00023
+- FEAT-00082 named in UC-00022
+- FEAT-00085 named in UC-00023
+- FEAT-00096 named in UC-00002
+- FEAT-00097 named in UC-00007
+- FEAT-00098 named in UC-00020
+- FEAT-00099 named in UC-00007
+- FEAT-00100 named in UC-00001
+- FEAT-00103 named in UC-00001
+- FEAT-00104 named in UC-00022
+- FEAT-00105 named in UC-00006
+- FEAT-00115 covered by justification
+- FEAT-00119 named in UC-00001
+- FEAT-00123 named in UC-00014 UC-00020
+- FEAT-00148 named in UC-00010
+- FEAT-00152 named in UC-00001
+- FEAT-00153 named in UC-00007
+- FEAT-00155 named in UC-00011
+- FEAT-00156 named in UC-00008
+- FEAT-00157 named in UC-00008
+- FEAT-00183 covered by justification
+- FEAT-00184 named in UC-00001
+- FEAT-00185 named in UC-00008 UC-00016
+- FEAT-00186 named in UC-00019
+- FEAT-00187 covered by justification
+- FEAT-00196 named in UC-00005 UC-00013
+- FEAT-00197 named in UC-00005 UC-00017
+- FEAT-00198 named in UC-00005
+- FEAT-00199 named in UC-00006
+- FEAT-00200 named in UC-00006
+- FEAT-00201 named in UC-00006
+- FEAT-00202 named in UC-00006 UC-00013 UC-00015
+- FEAT-00203 named in UC-00013
+- FEAT-00204 named in UC-00008
+- FEAT-00205 named in UC-00008 UC-00011
+- FEAT-00206 named in UC-00008 UC-00021
+- FEAT-00207 named in UC-00021
+- FEAT-00208 named in UC-00008
+- FEAT-00209 named in UC-00012
+- FEAT-00210 named in UC-00007
+- FEAT-00211 named in UC-00007 UC-00014
+- FEAT-00212 named in UC-00007
+- FEAT-00213 named in UC-00007 UC-00011
+- FEAT-00214 named in UC-00020
+- FEAT-00215 named in UC-00007
+- FEAT-00216 named in UC-00001
+- FEAT-00217 named in UC-00001
+- FEAT-00218 named in UC-00002
+- FEAT-00219 named in UC-00004 UC-00013
+- FEAT-00220 named in UC-00004 UC-00013
+- FEAT-00221 named in UC-00002
+- FEAT-00222 named in UC-00003 UC-00012
+- FEAT-00223 named in UC-00003 UC-00015
+- FEAT-00224 named in UC-00010
+- FEAT-00225 named in UC-00010
+- FEAT-00226 named in UC-00010
+- FEAT-00227 named in UC-00005
+- FEAT-00228 named in UC-00017
+- FEAT-00229 named in UC-00018
+- FEAT-00230 named in UC-00003 UC-00012
+- FEAT-00231 named in UC-00001
+- FEAT-00232 named in UC-00019
+- FEAT-00233 named in UC-00007 UC-00011 UC-00014
+- FEAT-00234 named in UC-00008
+- FEAT-00235 named in UC-00012
+- FEAT-00236 named in UC-00005
+- FEAT-00237 named in UC-00014 UC-00015 UC-00016
+
+## Tranche 2 mapping
+
+- FEAT-00022 | FR-000086 | WF-00043 | Language selection is a shared-service behavior used by signed-in users. It does not need a separate business journey.
+- FEAT-00070 | FR-000097 | WF-00040 | Change-history review is a shared-service control used after protected actions already covered by module use cases.
+- FEAT-00073 | FR-000098 | WF-00041 | Export is a shared-service operation used when a module must return records.
+- FEAT-00086 | FR-000103 | WF-00043 | Mobile access is a channel for functions already covered by module use cases.
+- FEAT-00178 | FR-000108 | WF-00041 | Scheduled export is a configuration of the same export service.
+- FEAT-00193 | FR-000110 | WF-00039 | Notification delivery is a shared-service consequence of assignment, approval, and status events.
+- FEAT-00194 | FR-000111 | WF-00042 | Report production is a shared-service operation. Business and consolidated scope are specified in the reporting workflow.
+- FEAT-00025 named in UC-00029
+- FEAT-00026 named in UC-00028
+- FEAT-00027 named in UC-00029
+- FEAT-00028 named in UC-00029
+- FEAT-00029 named in UC-00030
+- FEAT-00032 named in UC-00026
+- FEAT-00053 named in UC-00028
+- FEAT-00054 named in UC-00028
+- FEAT-00055 named in UC-00028
+- FEAT-00057 named in UC-00031
+- FEAT-00080 named in UC-00030
+- FEAT-00081 named in UC-00030
+- FEAT-00083 named in UC-00027
+- FEAT-00084 named in UC-00026
+- FEAT-00101 named in UC-00031
+- FEAT-00102 named in UC-00026
+- FEAT-00150 named in UC-00031
+- FEAT-00175 named in UC-00026
+- FEAT-00189 named in UC-00029
+- FEAT-00238 named in UC-00026
+- FEAT-00239 named in UC-00026
+- FEAT-00240 named in UC-00031
+- FEAT-00241 named in UC-00027
+- FEAT-00242 named in UC-00027
+- FEAT-00243 named in UC-00027
+- FEAT-00244 named in UC-00027
+- FEAT-00245 named in UC-00028
+- FEAT-00246 named in UC-00028
+- FEAT-00247 named in UC-00029
+- FEAT-00248 named in UC-00029
+- FEAT-00249 named in UC-00030
+- FEAT-00250 named in UC-00030
+- FEAT-00251 named in UC-00030

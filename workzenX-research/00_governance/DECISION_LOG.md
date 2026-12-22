@@ -181,3 +181,7 @@ Record the stakeholder requirement that one tenant must support multiple distinc
 ### DEC-031 — Approved
 
 Approve the revised Phase 3 taxonomy as the initial functional scope baseline, with its documented evidence and stakeholder limitations. Promote that baseline to canonical identifiers while preserving historical R3 identifiers. Authorize the first Phase 4 specification tranche and the corresponding draft Phase 5 workflows and use cases for tenant and multi-business management, identity, roles and permissions, module entitlement and activation, human resource and employee management, attendance, configurable workflow, and task management. This approval does not approve commercial packaging, technical architecture, data architecture, pricing, or implementation readiness. MBD-001 through MBD-010 remain proposed directions. All 26 research gaps remain open.
+
+### DEC-032 — Approved
+
+Accept Phase 4 and Phase 5 Tranche 1 as functional specification and workflow drafts with recorded limitations. Keep the canonical taxonomy as the functional scope baseline. Do not reopen Phases 1, 2, or 3. Authorize the targeted Tranche 1 corrections, the development-team handover, and Tranche 2 drafts for project management, recruitment, leave management, workforce scheduling, payroll management, and the shared services those modules require. This decision does not approve implementation, database design, technical architecture, pricing, or unresolved stakeholder policies. MBD-001 through MBD-010 remain proposed. All 26 research gaps remain open.

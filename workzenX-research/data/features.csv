@@ -236,3 +236,17 @@ FEAT-00234,SUB-0032,Record a task dependency,MOD-023,PROPOSED,,Priority task sce
 FEAT-00235,SUB-0072,Select an authorized business context after sign-in,MOD-048,PROPOSED,,A user in multiple businesses must act inside one selected authorized context.
 FEAT-00236,SUB-0046,Record web attendance,MOD-031,PROPOSED,,Priority attendance scenario requires web attendance in addition to evidenced clock events.
 FEAT-00237,SUB-0032,Produce task reports,MOD-023,PROPOSED,,Priority task scenario. Business-level and authorized consolidated reporting remain distinct.
+FEAT-00238,SUB-0034,Create and update a project,MOD-024,PROPOSED,,Project management needs a project record. Not separately named in the approved baseline.
+FEAT-00239,SUB-0034,Assign project members,MOD-024,PROPOSED,,A project needs members from the owning business.
+FEAT-00240,SUB-0035,Close and reopen a project,MOD-024,PROPOSED,,Project lifecycle needs close and reopen.
+FEAT-00241,SUB-0045,Record a candidate application,MOD-030,PROPOSED,,Recruitment intake alone does not complete hiring. Proposed because competitor procedure depth is limited.
+FEAT-00242,SUB-0045,Move an application through hiring statuses,MOD-030,PROPOSED,,Application status handling is required for recruitment operation.
+FEAT-00243,SUB-0045,Record an interview outcome,MOD-030,PROPOSED,,Interview outcome is a proposed recruitment control.
+FEAT-00244,SUB-0045,Record a hiring decision,MOD-030,PROPOSED,,Hiring decision is proposed and does not invent statutory hiring rules.
+FEAT-00245,SUB-0048,Cancel a leave request,MOD-032,PROPOSED,,Leave operation needs cancellation before or after submission according to business policy.
+FEAT-00246,SUB-0048,Operate leave without payroll,MOD-032,PROPOSED,,Leave must not automatically require payroll.
+FEAT-00247,SUB-0050,Configure a business-specific shift policy,MOD-033,PROPOSED,,Different businesses need different shift policies.
+FEAT-00248,SUB-0050,Assign an employee to a shift,MOD-033,PROPOSED,,A published shift needs assigned employees.
+FEAT-00249,SUB-0052,Configure payroll calculation inputs,MOD-034,PROPOSED,,Calculation inputs are configurable. Statutory formulas are not invented.
+FEAT-00250,SUB-0052,Record unresolved jurisdiction payroll obligations,MOD-034,PROPOSED,,Jurisdiction obligations remain evidence and localization requirements.
+FEAT-00251,SUB-0052,Run payroll from imported time without leave management,MOD-034,PROPOSED,,Payroll may use imported time when leave is not purchased.

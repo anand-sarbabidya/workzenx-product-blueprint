@@ -1,91 +1,134 @@
 # Business rules register
 
-Status: Draft for the priority tranche.
+Status: Corrected draft. Rules are operational constraints.
 
-One-workflow-per-tenant is not a permitted rule.
-
-- BR-00001 | SUB-0081 | VERIFIED | The system shall allow an authorized administrator to configure screens and property controls for the business that owns those controls.
-- BR-00002 | SUB-0073 | VERIFIED | The system shall allow an authorized administrator to configure roles and the permissions attached to those roles.
-- BR-00003 | SUB-0046 | VERIFIED | The system shall allow an employee to clock in and clock out for the business in which the attendance is attributed.
-- BR-00004 | SUB-0046 | VERIFIED | The system shall apply the configured location control before accepting a clock event that is subject to that control.
-- BR-00005 | SUB-0032 | VERIFIED | The system shall allow an authorized user to create and update a work item in the permitted business.
-- BR-00006 | SUB-0032 | VERIFIED | The system shall allow an authorized user to break a work item into subtasks.
-- BR-00007 | SUB-0036 | VERIFIED | The system shall start or advance an automated workflow when its configured trigger occurs.
-- BR-00008 | SUB-0032 | VERIFIED | The system shall allow an authorized administrator to configure custom fields and task types for a business.
-- BR-00009 | SUB-0033 | VERIFIED | The system shall create recurring work from a configured recurrence rule.
-- BR-00010 | SUB-0032 | VERIFIED | The system shall allow an authorized user to share a work item with another permitted participant.
-- BR-00011 | SUB-0032 | VERIFIED | The system shall allow permitted participants to send an internal team message about work.
-- BR-00012 | SUB-0047 | VERIFIED | The system shall allow an authorized reviewer to review a time card for a permitted business.
-- BR-00013 | SUB-0032 | VERIFIED | The system shall allow an authorized user to attach a file or comment to a work item.
-- BR-00014 | SUB-0032 | VERIFIED | The system shall allow a permitted user to follow a work item and receive its updates.
-- BR-00015 | SUB-0033 | VERIFIED | The system shall allow an authorized user to save a task template and apply it to create a task.
-- BR-00016 | SUB-0032 | VERIFIED | The system shall allow an authorized user to import work items from a spreadsheet into the permitted business.
-- BR-00017 | SUB-0073 | VERIFIED | The system shall restrict custom-field configuration to users who hold that permission.
-- BR-00018 | SUB-0081 | VERIFIED | The system shall recalculate synchronized operational data when an authorized configuration change requires recalculation.
-- BR-00019 | SUB-0032 | VERIFIED | The system shall allow an authorized user to assign a shift task list to the employees covered by that shift.
-- BR-00020 | SUB-0044 | VERIFIED | The system shall allow an authorized HR user to send a team announcement to the intended audience.
-- BR-00021 | SUB-0032 | VERIFIED | The system shall allow a permitted user to track time against a work item.
-- BR-00022 | SUB-0072 | PARTIALLY VERIFIED | The system shall require a user to sign in through the shared access service before business data is shown.
-- BR-00023 | SUB-0036 | VERIFIED | The system shall run a workflow instance for an authorized business operation.
-- BR-00024 | SUB-0037 | VERIFIED | The system shall allow a workflow definition to include an approval step.
-- BR-00025 | SUB-0036 | VERIFIED | The system shall evaluate configured conditional workflow logic when an instance reaches that decision.
-- BR-00026 | SUB-0074 | VERIFIED | The system shall allow an authorized user to switch between organizational accounts they are permitted to use, and shall separate data that belongs to another account.
-- BR-00027 | SUB-0074 | VERIFIED | The system shall allow an authorized administrator to record a legal entity and an organization hierarchy where the customer uses that structure.
-- BR-00028 | SUB-0044 | VERIFIED | The system shall allow an authorized administrator to configure an HR approval process.
-- BR-00029 | SUB-0047 | VERIFIED | The system shall allow an authorized approver to approve or reject a timesheet.
-- BR-00030 | SUB-0072 | VERIFIED | The system shall allow an authorized administrator to assign an application and create an access realm for the tenant.
-- BR-00031 | SUB-0074 | VERIFIED | The system shall allow organization structure to be enabled inside one account without requiring a separate account for each unit.
-- BR-00032 | SUB-0037 | VERIFIED | The system shall retain workflow versions and identify which version an instance is running.
-- BR-00033 | SUB-0043 | VERIFIED | The system shall allow an authorized administrator to configure location and workforce settings for the business.
-- BR-00034 | SUB-0074 | PROPOSED | The system shall allow one tenant to operate more than one business, including businesses of different types.
-- BR-00035 | SUB-0075 | PROPOSED | The system shall allow a business module to start and advance a workflow instance through the shared workflow runtime.
-- BR-00036 | SUB-0032 | VERIFIED | The system shall allow an authorized administrator to define custom task types for a business.
-- BR-00037 | SUB-0032 | VERIFIED | The system shall allow an authorized user to add and complete checklist items on a task.
-- BR-00038 | SUB-0032 | VERIFIED | The system shall allow a permitted participant to comment on a work item.
-- BR-00039 | SUB-0044 | VERIFIED | The system shall allow an authorized administrator to automate a configured HR workflow.
-- BR-00040 | SUB-0074 | VERIFIED | The system shall allow an authorized administrator to add another business to an existing account.
-- BR-00041 | SUB-0032 | VERIFIED | The system shall allow an authorized user to assign a work item to one or more people.
-- BR-00042 | SUB-0074 | VERIFIED | The system shall allow an authorized administrator to share a record with another company or restrict that record to the owning company.
-- BR-00043 | SUB-0074 | VERIFIED | The system shall allow an authorized administrator to configure an inter-company transaction rule. This requirement does not approve accounting architecture.
-- BR-00044 | SUB-0046 | PROPOSED | The system shall allow an attendance subscriber to register or import the minimum employee data required to operate attendance when the full HRM module is not purchased.
-- BR-00045 | SUB-0046 | PROPOSED | The system shall allow an authorized administrator to configure attendance policies for a business.
-- BR-00046 | SUB-0046 | PROPOSED | The system shall allow an employee to record attendance from a mobile channel when mobile attendance is enabled.
-- BR-00047 | SUB-0047 | PROPOSED | The system shall identify late arrival and early departure against the applicable attendance policy or shift.
-- BR-00048 | SUB-0047 | PROPOSED | The system shall identify a missing attendance entry and place it in a reviewable exception state.
-- BR-00049 | SUB-0047 | PROPOSED | The system shall allow an attendance correction to be submitted and then approved or rejected.
-- BR-00050 | SUB-0047 | PROPOSED | The system shall produce attendance reports for the business context the requester is permitted to see.
-- BR-00051 | SUB-0047 | PROPOSED | The system shall export approved time only when optional payroll integration is enabled, and attendance shall remain operable when that integration is absent.
-- BR-00052 | SUB-0032 | PROPOSED | The system shall allow an authorized user to set a task priority and deadline.
-- BR-00053 | SUB-0032 | PROPOSED | The system shall allow an authorized approver to approve or reject a task when approval is required.
-- BR-00054 | SUB-0032 | PROPOSED | The system shall allow an authorized user to reassign a task and shall record the previous and new assignees.
-- BR-00055 | SUB-0032 | PROPOSED | The system shall escalate a task when its deadline passes without the required completion or approval.
-- BR-00056 | SUB-0032 | PROPOSED | The system shall allow an authorized user to complete a task and, where permitted, reopen a completed task.
-- BR-00057 | SUB-0032 | PROPOSED | The system shall allow a task to be assigned across businesses only when an explicit cross-business grant exists.
-- BR-00058 | SUB-0036 | PROPOSED | The system shall allow a workflow designer to define stages, statuses, and transition rules.
-- BR-00059 | SUB-0036 | PROPOSED | The system shall require a workflow definition to be published before a new instance can use it.
-- BR-00060 | SUB-0036 | PROPOSED | The system shall allow an authorized user to deactivate a workflow definition so that new instances cannot start from it.
-- BR-00061 | SUB-0036 | PROPOSED | The system shall allow one business, and one tenant, to run more than one workflow definition at the same time.
-- BR-00062 | SUB-0037 | PROPOSED | The system shall escalate a workflow step when its deadline passes.
-- BR-00063 | SUB-0037 | PROPOSED | The system shall restrict workflow design, publication, and approval to the roles granted those actions.
-- BR-00064 | SUB-0074 | PROPOSED | The system shall allow an authorized operator to onboard a tenant and record its initial administrator.
-- BR-00065 | SUB-0074 | PROPOSED | The system shall allow an authorized tenant administrator to create a business inside an existing tenant.
-- BR-00066 | SUB-0074 | PROPOSED | The system shall allow an authorized administrator to invite a user into a tenant and into one or more businesses.
-- BR-00067 | SUB-0081 | PROPOSED | The system shall record which modules the customer is entitled to use. Entitlement is not commercial pricing approval.
-- BR-00068 | SUB-0081 | PROPOSED | The system shall allow an entitled module to be activated or deactivated for one business, and deactivation shall refuse that module's operations in that business.
-- BR-00069 | SUB-0072 | PROPOSED | The system shall provision a user account for an invited person and shall deny access while the account is inactive.
-- BR-00070 | SUB-0073 | PROPOSED | The system shall allow a role assignment to be scoped to one business, and one user may hold different roles in different businesses.
-- BR-00071 | SUB-0073 | PROPOSED | The system shall enforce tenant-level and business-level authorization on each protected action.
-- BR-00072 | SUB-0043 | PROPOSED | The system shall allow an authorized administrator to create and maintain an employee record with the identity data required for workforce operations.
-- BR-00073 | SUB-0043 | PROPOSED | The system shall allow an employee to be assigned to one or more businesses inside the same tenant.
-- BR-00074 | SUB-0043 | PROPOSED | The system shall allow an authorized administrator to onboard an employee and later offboard that employee, ending active access while retaining the required history.
-- BR-00075 | SUB-0046 | PROPOSED | The system shall evaluate attendance against a shift when a shift definition is available, and attendance shall not require purchase of the workforce scheduling module.
-- BR-00076 | SUB-0047 | PROPOSED | The system shall record overtime against attendance when the business policy requires overtime to be identified.
-- BR-00077 | SUB-0074 | PROPOSED | The system shall allow an authorized operator to move a tenant through its lifecycle states, including suspension, and a suspended tenant shall not perform ordinary business operations.
-- BR-00078 | SUB-0074 | PROPOSED | The system shall allow one user to hold membership in more than one business inside the same tenant.
-- BR-00079 | SUB-0074 | PROPOSED | The system shall allow an authorized administrator to manage business units and locations under a business.
-- BR-00080 | SUB-0081 | PROPOSED | The system shall allow master data to be classified as tenant-shared or business-specific. The default classification remains an unresolved stakeholder decision.
-- BR-00081 | SUB-0036 | PROPOSED | The system shall allow a workflow designer to create a workflow template and customize it for a business.
-- BR-00082 | SUB-0032 | PROPOSED | The system shall allow an authorized user to record that one task depends on another task.
-- BR-00083 | SUB-0072 | PROPOSED | The system shall require a user who belongs to more than one business to select an authorized business context before business-scoped actions are accepted.
-- BR-00084 | SUB-0046 | PROPOSED | The system shall allow an employee to record attendance from the web channel when web attendance is enabled.
-- BR-00085 | SUB-0032 | PROPOSED | The system shall produce task reports for the business context the requester is permitted to see, and consolidated task reports only when a parent-level grant exists.
+- BR-00001 | SUB-0081 | configurable_policy | VERIFIED | A screen or property control applies only to the business that owns it. Changing that control does not alter another business.
+- BR-00002 | SUB-0073 | confirmed_constraint | VERIFIED | A permission takes effect only through a role assignment. An unassigned permission grants no access.
+- BR-00003 | SUB-0046 | configurable_policy | VERIFIED | A clock-out is accepted only when the same employee has an open clock-in in the same business, unless the business attendance policy allows a missing clock-out to be corrected later.
+- BR-00004 | SUB-0046 | configurable_policy | VERIFIED | When location control is enabled for a business, a clock event that fails the configured location check is refused or flagged according to that business policy. The policy value is configurable and is not a fixed approved distance.
+- BR-00005 | SUB-0032 | confirmed_constraint | VERIFIED | A work item belongs to exactly one business. An update cannot move the work item to another business.
+- BR-00006 | SUB-0032 | confirmed_constraint | VERIFIED | A subtask belongs to its parent work item and to the same business as that parent.
+- BR-00007 | SUB-0036 | configurable_policy | VERIFIED | An automated workflow starts only when its configured trigger occurs and the definition is published and not deactivated.
+- BR-00008 | SUB-0032 | confirmed_constraint | VERIFIED | Custom fields and task types configured for one business are not available in another business unless an explicit share exists.
+- BR-00009 | SUB-0033 | configurable_policy | VERIFIED | Recurring work is created only while the recurrence rule is active and the owning module is active for that business.
+- BR-00010 | SUB-0032 | confirmed_constraint | VERIFIED | A work item may be shared only with a participant who is authorized for the owning business, unless a cross-business grant exists.
+- BR-00011 | SUB-0032 | confirmed_constraint | VERIFIED | An internal team message is visible only to permitted participants in the business context of the related work.
+- BR-00012 | SUB-0047 | confirmed_constraint | VERIFIED | A reviewer may open a time card only for a business included in that reviewer's permission scope.
+- BR-00013 | SUB-0032 | configurable_policy | VERIFIED | An attachment is accepted only when its type and size meet the business configuration. Rejected attachments are not stored as task content.
+- BR-00014 | SUB-0032 | confirmed_constraint | VERIFIED | Following a work item does not grant permission to change it.
+- BR-00015 | SUB-0033 | confirmed_constraint | VERIFIED | A retired task template cannot create a new task. Applying a template copies defaults and does not change the template.
+- BR-00016 | SUB-0032 | confirmed_constraint | VERIFIED | A spreadsheet import writes work items only into the selected business. Rows that fail validation are rejected and reported.
+- BR-00017 | SUB-0073 | confirmed_constraint | VERIFIED | Custom-field configuration is refused unless the actor holds the custom-field configuration permission in that business.
+- BR-00018 | SUB-0081 | confirmed_constraint | VERIFIED | Recalculation runs only after an authorized configuration change. A failed recalculation does not silently replace the previous operational result.
+- BR-00019 | SUB-0032 | confirmed_constraint | VERIFIED | A shift task list may be assigned only to employees covered by that shift in the same business.
+- BR-00020 | SUB-0044 | confirmed_constraint | VERIFIED | A team announcement is delivered only to the configured audience inside the permitted business.
+- BR-00021 | SUB-0032 | configurable_policy | VERIFIED | Time tracked against a work item is recorded in the work item's business and does not by itself approve attendance or payroll.
+- BR-00022 | SUB-0072 | confirmed_constraint | PARTIALLY VERIFIED | Business data remains hidden until sign-in succeeds. A failed sign-in does not reveal whether a business record exists.
+- BR-00023 | SUB-0036 | confirmed_constraint | VERIFIED | A workflow instance runs against the published version that was current when the instance started, unless a recorded migration changes that version.
+- BR-00024 | SUB-0037 | configurable_policy | VERIFIED | When a definition includes an approval step, the instance cannot pass that step until an authorized approver approves or rejects it.
+- BR-00025 | SUB-0036 | configurable_policy | VERIFIED | Conditional routing uses only the conditions stored on the published definition. An unmatched condition follows the definition's configured fallback, or the instance waits if no fallback is configured.
+- BR-00026 | SUB-0074 | confirmed_constraint | VERIFIED | Switching organizational account context ends visibility of the previous account's data for that session.
+- BR-00027 | SUB-0074 | unresolved_decision | VERIFIED | A legal entity may be recorded where the customer uses one. Whether every business must be a legal entity remains unresolved under MBD-002.
+- BR-00028 | SUB-0044 | configurable_policy | VERIFIED | An HR request follows an approval process only when that process is configured for the business and the request type.
+- BR-00029 | SUB-0047 | confirmed_constraint | VERIFIED | A timesheet rejection requires a reason and returns the timesheet to a correctable state. Approval records the approver and time.
+- BR-00030 | SUB-0072 | confirmed_constraint | VERIFIED | An access realm belongs to one tenant. A user outside that tenant cannot use the realm.
+- BR-00031 | SUB-0074 | confirmed_constraint | VERIFIED | Enabling organization structure inside one account does not create a separate customer account for each unit.
+- BR-00032 | SUB-0037 | confirmed_constraint | VERIFIED | Publishing a new workflow version does not change the version already running on an open instance.
+- BR-00033 | SUB-0043 | configurable_policy | VERIFIED | Location and workforce settings apply to the business that saved them. They do not require the business to purchase a separate scheduling product.
+- BR-00034 | SUB-0074 | confirmed_constraint | PROPOSED | One tenant may contain businesses of different types. Business type does not by itself grant access to another business.
+- BR-00035 | SUB-0075 | confirmed_constraint | PROPOSED | The shared runtime may start an instance only from a published definition supplied by an active calling module.
+- BR-00036 | SUB-0032 | configurable_policy | VERIFIED | A task type is available only in the business that defined it, unless that type is explicitly shared.
+- BR-00037 | SUB-0032 | confirmed_constraint | VERIFIED | Completing a checklist item does not complete the parent task unless the business policy says checklist completion is sufficient.
+- BR-00038 | SUB-0032 | confirmed_constraint | VERIFIED | A comment is stored on the work item and remains subject to the same business visibility as the work item.
+- BR-00039 | SUB-0044 | configurable_policy | VERIFIED | An automated HR workflow runs only for the HR process the business configured. It does not run for an unconfigured request type.
+- BR-00040 | SUB-0074 | confirmed_constraint | VERIFIED | A newly added business starts without another business's operational records.
+- BR-00041 | SUB-0032 | confirmed_constraint | VERIFIED | Every assignee must be eligible in the task's business, or covered by an explicit cross-business grant.
+- BR-00042 | SUB-0074 | unresolved_decision | VERIFIED | A record remains restricted to the owning business unless an authorized administrator records a share. The default sharing model remains subject to MBD-005.
+- BR-00043 | SUB-0074 | unresolved_decision | VERIFIED | An inter-company transaction rule may be recorded, but it does not approve accounting architecture or create a financial posting design.
+- BR-00044 | SUB-0046 | confirmed_constraint | PROPOSED | Attendance may use a minimum employee record when HRM is not purchased. Purchase of HRM is not an eligibility condition for attendance.
+- BR-00045 | SUB-0046 | configurable_policy | PROPOSED | Late, early, location, and missing-entry thresholds are business configuration. No sponsor-approved numeric threshold is fixed by this draft.
+- BR-00046 | SUB-0046 | configurable_policy | PROPOSED | Mobile attendance is accepted only when mobile attendance is enabled for the business and the same business policy used for other channels is applied.
+- BR-00047 | SUB-0047 | configurable_policy | PROPOSED | Late arrival and early departure are calculated against the applicable shift when a shift exists, otherwise against the business attendance policy.
+- BR-00048 | SUB-0047 | configurable_policy | PROPOSED | A missing attendance entry remains an open exception until it is corrected, excused by an authorized reviewer, or closed by the business review rule.
+- BR-00049 | SUB-0047 | confirmed_constraint | PROPOSED | An attendance correction changes accepted time only after approval. A rejection leaves the previous time card unchanged and records the reason.
+- BR-00050 | SUB-0047 | confirmed_constraint | PROPOSED | An attendance report includes only businesses the requester is permitted to see. Consolidated attendance reporting requires a parent-level grant.
+- BR-00051 | SUB-0047 | confirmed_constraint | PROPOSED | Payroll export is refused when payroll integration is disabled. Refusal of export does not block attendance review or timesheet approval.
+- BR-00052 | SUB-0032 | configurable_policy | PROPOSED | Whether priority and deadline are mandatory is a business task policy. When a deadline is set, escalation uses that deadline.
+- BR-00053 | SUB-0032 | configurable_policy | PROPOSED | When the task type requires approval, completion is not final until an authorized approver approves it. Rejection requires a reason.
+- BR-00054 | SUB-0032 | confirmed_constraint | PROPOSED | Reassignment records the previous assignees, the new assignees, the actor, and the time. The previous assignee loses execution rights unless retained.
+- BR-00055 | SUB-0032 | configurable_policy | PROPOSED | A task escalates when its deadline passes without the completion or approval required by the business policy. The escalation recipient is configured by the business.
+- BR-00056 | SUB-0032 | configurable_policy | PROPOSED | A completed task may be reopened only by an actor whose role permits reopening. Reopening records the actor and returns the task to an open state.
+- BR-00057 | SUB-0032 | unresolved_decision | PROPOSED | Cross-business task assignment is refused unless an explicit grant exists. The grant model remains unresolved under MBD-004.
+- BR-00058 | SUB-0036 | confirmed_constraint | PROPOSED | A transition may name only statuses that exist on the same workflow definition. A transition to an unknown status is rejected.
+- BR-00059 | SUB-0036 | confirmed_constraint | PROPOSED | A draft or deactivated workflow definition cannot start a new instance.
+- BR-00060 | SUB-0036 | configurable_policy | PROPOSED | Deactivating a workflow stops new instances. Open instances continue on their starting version unless the designer records a different disposition.
+- BR-00061 | SUB-0036 | confirmed_constraint | PROPOSED | A tenant and a business may run more than one workflow at the same time. A one-workflow-per-tenant restriction is not permitted.
+- BR-00062 | SUB-0037 | configurable_policy | PROPOSED | When an approval or work step passes its configured deadline, the step is escalated and is not treated as approved.
+- BR-00063 | SUB-0037 | confirmed_constraint | PROPOSED | Workflow design, publication, execution, and approval are separate permissions. Holding one does not grant the others.
+- BR-00064 | SUB-0074 | unresolved_decision | PROPOSED | Tenant onboarding creates the customer account and its initial administrator. The legal meaning of tenant remains unresolved under MBD-001.
+- BR-00065 | SUB-0074 | confirmed_constraint | PROPOSED | A business can be created only inside an active tenant. A suspended or closed tenant cannot create a business.
+- BR-00066 | SUB-0074 | confirmed_constraint | PROPOSED | An invitation names the tenant and at least one business. Accepting it does not grant a business that was not named.
+- BR-00067 | SUB-0081 | confirmed_constraint | PROPOSED | A module cannot be activated for a business unless the customer entitlement for that module is recorded. Entitlement is not a price.
+- BR-00068 | SUB-0081 | confirmed_constraint | PROPOSED | After a module is deactivated for a business, new operations of that module are refused in that business and historical records remain available to authorized reviewers.
+- BR-00069 | SUB-0072 | confirmed_constraint | PROPOSED | An inactive account cannot sign in or open business data. Provisioning from an expired invitation is refused.
+- BR-00070 | SUB-0073 | unresolved_decision | PROPOSED | A business role applies only in the business where it was assigned. Which role governs a cross-business task remains unresolved under MBD-004.
+- BR-00071 | SUB-0073 | confirmed_constraint | PROPOSED | A protected action is allowed only when both the tenant scope and the active business scope permit it.
+- BR-00072 | SUB-0043 | configurable_policy | PROPOSED | The minimum employee fields required for workforce operations are configurable. The proposed minimum is recorded in the dependency analysis and is not an approved privacy design.
+- BR-00073 | SUB-0043 | confirmed_constraint | PROPOSED | Ending membership in one business does not end membership in another business of the same tenant.
+- BR-00074 | SUB-0043 | confirmed_constraint | PROPOSED | Offboarding ends active access for the affected membership and retains attendance, task, and audit history. FSEED-041 remains open for competitor evidence.
+- BR-00075 | SUB-0046 | confirmed_constraint | PROPOSED | When no scheduling module is purchased, attendance may evaluate a minimum shift definition held for attendance. Purchase of workforce scheduling is not required.
+- BR-00076 | SUB-0047 | configurable_policy | PROPOSED | Overtime is identified only when the business policy requires it. Identification does not calculate pay. FSEED-046 remains open.
+- BR-00077 | SUB-0074 | unresolved_decision | PROPOSED | A suspended tenant cannot perform ordinary business operations. The full lifecycle model remains a working assumption under MBD-001.
+- BR-00078 | SUB-0074 | confirmed_constraint | PROPOSED | Membership in a second business does not copy the role held in the first business.
+- BR-00079 | SUB-0074 | unresolved_decision | PROPOSED | Units and locations belong to one business. How they nest under legal entities remains unresolved under MBD-003.
+- BR-00080 | SUB-0081 | unresolved_decision | PROPOSED | Master data classified as business-specific is not visible to another business without a share. The default classification remains unresolved under MBD-005.
+- BR-00081 | SUB-0036 | unresolved_decision | PROPOSED | A customized template belongs to the business that customized it unless a tenant share is recorded. Template authority remains unresolved under MBD-007.
+- BR-00082 | SUB-0032 | configurable_policy | PROPOSED | A task with an open blocking dependency cannot be completed unless an authorized override is recorded. Whether a dependency is blocking is configured on the dependency.
+- BR-00083 | SUB-0072 | unresolved_decision | PROPOSED | A user with more than one business membership must select an authorized business before a business-scoped action is accepted. The selection method is not approved architecture.
+- BR-00084 | SUB-0046 | configurable_policy | PROPOSED | Web attendance is accepted only when web attendance is enabled for the business. Disabling web attendance does not by itself disable mobile attendance.
+- BR-00085 | SUB-0032 | confirmed_constraint | PROPOSED | A business task report excludes other businesses. A consolidated task report is produced only when the requester holds the consolidated reporting grant.
+- BR-00086 | SUB-0073 | confirmed_constraint | PROPOSED | A protected action is refused when the actor's business scope does not include the record's business, unless an explicit grant exists.
+- BR-00087 | SUB-0046 | confirmed_constraint | PROPOSED | Purchase of HRM is not required for attendance when the minimum employee record can be maintained or imported.
+- BR-00088 | SUB-0032 | confirmed_constraint | PROPOSED | Purchase of Attendance Management is not required to assign a task when a minimum assignee record exists.
+- BR-00089 | SUB-0036 | confirmed_constraint | PROPOSED | A one-workflow-per-tenant restriction is not a permitted business rule.
+- BR-00090 | SUB-0046 | unresolved_decision | PROPOSED | Privacy, retention, and regional attendance rules remain unresolved under GAP-0018 and GAP-0020 and are not fixed by this draft.
+- BR-00091 | SUB-0083 | configurable_policy | VERIFIED | Supported languages are configuration. Absence of a translation falls back to the configured default language.
+- BR-00092 | SUB-0050 | confirmed_constraint | VERIFIED | A published shift belongs to one business and uses that business shift policy.
+- BR-00093 | SUB-0048 | confirmed_constraint | VERIFIED | Approved time off appears on the schedule only for the business that owns the leave request.
+- BR-00094 | SUB-0051 | configurable_policy | VERIFIED | Labor forecast uses the inputs configured for the business. Forecast method is not an approved architecture decision.
+- BR-00095 | SUB-0050 | confirmed_constraint | VERIFIED | A recommended schedule remains a draft until an authorized user publishes it.
+- BR-00096 | SUB-0052 | confirmed_constraint | VERIFIED | A multi-location payroll run includes only locations inside the authorized payroll scope.
+- BR-00097 | SUB-0034 | configurable_policy | VERIFIED | A project view shows only work in the project business that the viewer is permitted to see.
+- BR-00098 | SUB-0048 | configurable_policy | VERIFIED | A leave request is accepted for review only when the employee has the required balance or the business policy allows a negative or unpaid request.
+- BR-00099 | SUB-0049 | confirmed_constraint | VERIFIED | A leave rejection requires a reason. Approval records the approver and time.
+- BR-00100 | SUB-0048 | configurable_policy | VERIFIED | Leave balances and accrual values are business policy. No sponsor-approved accrual number is fixed by this draft.
+- BR-00101 | SUB-0035 | configurable_policy | VERIFIED | A project task with an open blocking dependency cannot be completed unless an authorized override is recorded.
+- BR-00102 | SUB-0077 | confirmed_constraint | VERIFIED | A change-log reviewer sees only businesses included in the reviewer scope.
+- BR-00103 | SUB-0079 | confirmed_constraint | VERIFIED | An export contains only records from the permitted business scope.
+- BR-00104 | SUB-0052 | confirmed_constraint | PARTIALLY VERIFIED | A regular payroll run uses available time records and does not invent missing time.
+- BR-00105 | SUB-0053 | confirmed_constraint | VERIFIED | An off-cycle payroll is a separate run and does not rewrite a completed regular run.
+- BR-00106 | SUB-0045 | confirmed_constraint | VERIFIED | A job posting belongs to one business and may be used by a non-hospitality organization.
+- BR-00107 | SUB-0034 | confirmed_constraint | VERIFIED | A project document belongs to one project and one business.
+- BR-00108 | SUB-0083 | configurable_policy | VERIFIED | Mobile use is available only for functions the business has enabled for mobile access. Web use remains available.
+- BR-00109 | SUB-0035 | configurable_policy | VERIFIED | Project statuses and transitions are business configuration. No single status set is mandatory for every business.
+- BR-00110 | SUB-0034 | confirmed_constraint | VERIFIED | A project workspace belongs to exactly one business. Hotel PMS is not required to create it.
+- BR-00111 | SUB-0035 | configurable_policy | PROPOSED | Software delivery and testing statuses apply only when the business configures them. A hotel project is not required to use them.
+- BR-00112 | SUB-0034 | confirmed_constraint | VERIFIED | A project dashboard reads only projects the viewer is permitted to see.
+- BR-00113 | SUB-0079 | configurable_policy | VERIFIED | A scheduled export runs only while the schedule is active and the requester remains authorized.
+- BR-00114 | SUB-0050 | confirmed_constraint | VERIFIED | A recommended weekly schedule does not assign employees until it is published and assignment is confirmed.
+- BR-00115 | SUB-0076 | confirmed_constraint | PROPOSED | A notification is sent only to the intended recipient. Delivery failure does not reverse the originating business transaction unless that transaction requires delivery.
+- BR-00116 | SUB-0080 | confirmed_constraint | PROPOSED | A business report excludes other businesses. A consolidated report requires the consolidated reporting grant.
+- BR-00117 | SUB-0034 | confirmed_constraint | PROPOSED | A project cannot be moved to another business by an ordinary update.
+- BR-00118 | SUB-0034 | confirmed_constraint | PROPOSED | A project member must belong to the project business unless an explicit cross-business grant exists.
+- BR-00119 | SUB-0035 | configurable_policy | PROPOSED | A closed project accepts no new work unless an authorized user reopens it.
+- BR-00120 | SUB-0045 | confirmed_constraint | PROPOSED | An application is recorded against one job in one business.
+- BR-00121 | SUB-0045 | configurable_policy | PROPOSED | Hiring statuses are business configuration. No statutory hiring sequence is invented by this draft.
+- BR-00122 | SUB-0045 | confirmed_constraint | PROPOSED | An interview outcome is recorded against one application and does not itself hire the candidate.
+- BR-00123 | SUB-0045 | unresolved_decision | PROPOSED | A hiring decision records hire or no-hire. Jurisdiction hiring rules remain unresolved under GAP-0022.
+- BR-00124 | SUB-0048 | configurable_policy | PROPOSED | Cancellation rules, including whether approved leave can be cancelled, are business policy.
+- BR-00125 | SUB-0048 | confirmed_constraint | PROPOSED | Leave approval does not require payroll to be purchased or active.
+- BR-00126 | SUB-0050 | configurable_policy | PROPOSED | Shift length, rest, and publication rules are business configuration. One tenant may use different shift policies in different businesses.
+- BR-00127 | SUB-0050 | confirmed_constraint | PROPOSED | An employee may be assigned to a shift only in a business where that employee is eligible.
+- BR-00128 | SUB-0052 | configurable_policy | PROPOSED | Pay calculation uses configured inputs. This draft does not approve a statutory formula.
+- BR-00129 | SUB-0052 | unresolved_decision | PROPOSED | Tax, contribution, and other jurisdiction obligations remain unresolved under GAP-0018 and GAP-0022 until evidence confirms them.
+- BR-00130 | SUB-0052 | confirmed_constraint | PROPOSED | Payroll may use imported time when leave management is absent. Leave purchase is not an eligibility condition for a payroll run.

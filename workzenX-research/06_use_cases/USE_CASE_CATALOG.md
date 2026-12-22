@@ -1,6 +1,6 @@
 # Use-case catalog
 
-Status: Draft Phase 5 catalog for the priority tranche.
+Status: Draft Phase 5 catalog.
 
 - [UC-00001 Tenant onboarding and second business creation](catalog/UC-00001.md)
 - [UC-00002 User invitation and employee provisioning](catalog/UC-00002.md)
@@ -18,3 +18,18 @@ Status: Draft Phase 5 catalog for the priority tranche.
 - [UC-00014 Scenario D task management with different workflow templates](demonstrations/UC-00014.md)
 - [UC-00015 Scenario E consolidated and business-level reporting](demonstrations/UC-00015.md)
 - [UC-00016 Standalone task management without attendance or HRM](catalog/UC-00016.md)
+- [UC-00017 Configure attendance policy and identify overtime](catalog/UC-00017.md)
+- [UC-00018 Suspend a tenant and refuse business creation](catalog/UC-00018.md)
+- [UC-00019 Classify employee master data as business-specific](catalog/UC-00019.md)
+- [UC-00020 Approve and escalate a workflow step](catalog/UC-00020.md)
+- [UC-00021 Escalate and reassign an overdue task](catalog/UC-00021.md)
+- [UC-00022 Send an HR announcement and configure HR approval](catalog/UC-00022.md)
+- [UC-00023 Assign a shift task list and track task time](catalog/UC-00023.md)
+- [UC-00024 Share a work item and follow its updates](catalog/UC-00024.md)
+- [UC-00025 Start a workflow from a configured trigger](catalog/UC-00025.md)
+- [UC-00026 Create a project without Hotel PMS](catalog/UC-00026.md)
+- [UC-00027 Hire a candidate in a non-hospitality business](catalog/UC-00027.md)
+- [UC-00028 Approve leave without payroll](catalog/UC-00028.md)
+- [UC-00029 Publish different shift policies in two businesses](catalog/UC-00029.md)
+- [UC-00030 Run payroll from imported time without leave](catalog/UC-00030.md)
+- [UC-00031 Close and reopen a project](catalog/UC-00031.md)

@@ -65,11 +65,9 @@ Notify the audience of an announcement and the employee of an approval outcome.
 
 ## Business rules
 
-HR approval does not grant access to another business.
-
-- BR-00020 (VERIFIED): The system shall allow an authorized HR user to send a team announcement to the intended audience.
-- BR-00028 (VERIFIED): The system shall allow an authorized administrator to configure an HR approval process.
-- BR-00039 (VERIFIED): The system shall allow an authorized administrator to automate a configured HR workflow.
+- BR-00020 (confirmed_constraint): A team announcement is delivered only to the configured audience inside the permitted business.
+- BR-00028 (configurable_policy): An HR request follows an approval process only when that process is configured for the business and the request type.
+- BR-00039 (configurable_policy): An automated HR workflow runs only for the HR process the business configured. It does not run for an unconfigured request type.
 
 ## Exceptions and error scenarios
 
@@ -85,9 +83,9 @@ HR administrators can review request volumes and outcomes for the permitted busi
 
 ## Acceptance criteria
 
-- AC-000020: An authorized actor can complete the behavior in FR-000020, and an unauthorized actor or wrong business context is refused. Given Send a team announcement is available in an activated business and the actor is authorized, when the actor performs that action, then the system records the permitted result. Given the actor lacks permission, the module is inactive, or the business context is wrong, when the same action is attempted, then the system refuses it and retains the refusal in the audit history.
-- AC-000028: An authorized actor can complete the behavior in FR-000028, and an unauthorized actor or wrong business context is refused. Given Configure an HR approval process is available in an activated business and the actor is authorized, when the actor performs that action, then the system records the permitted result. Given the actor lacks permission, the module is inactive, or the business context is wrong, when the same action is attempted, then the system refuses it and retains the refusal in the audit history.
-- AC-000039: An authorized actor can complete the behavior in FR-000039, and an unauthorized actor or wrong business context is refused. Given Automate an HR workflow is available in an activated business and the actor is authorized, when the actor performs that action, then the system records the permitted result. Given the actor lacks permission, the module is inactive, or the business context is wrong, when the same action is attempted, then the system refuses it and retains the refusal in the audit history.
+- AC-000020: FR-000020 / FEAT-00082: Hotel-A employees in the audience receive it. This is a draft acceptance criterion, not an executed software test. Initial data and state: Audience 'Hotel-A employees' is configured. Configuration: HR active in Hotel-A. Actor and permission scope: HR administrator. Action or trigger: Send an announcement to that audience. Expected result: Hotel-A employees in the audience receive it. Expected state transition or data change: Announcement stored as sent. Alternative outcome: Administrator saves a draft and does not send. Failure and exception behavior: An audience outside Hotel-A is refused. Example values are illustrative.
+- AC-000028: FR-000028 / FEAT-00104: Later profile-change requests use that process. This is a draft acceptance criterion, not an executed software test. Initial data and state: No approval process exists for request type 'profile change'. Configuration: HR active. Actor and permission scope: HR administrator. Action or trigger: Configure a one-step approval for that request type. Expected result: Later profile-change requests use that process. Expected state transition or data change: Approval process stored as active. Alternative outcome: Administrator disables the process. Failure and exception behavior: A request type with no process does not invent an approver. Example values are illustrative.
+- AC-000039: FR-000039 / FEAT-00183: A workflow instance is created for that request. This is a draft acceptance criterion, not an executed software test. Initial data and state: HR process 'profile change' is configured to start a workflow. Configuration: HR active. Actor and permission scope: Employee submits the request. Action or trigger: The configured HR process starts. Expected result: A workflow instance is created for that request. Expected state transition or data change: Request submitted and workflow running. Alternative outcome: A request type with automation disabled stays in manual approval. Failure and exception behavior: Automation does not run for an unconfigured request type. Example values are illustrative.
 
 ## Unresolved decisions
 

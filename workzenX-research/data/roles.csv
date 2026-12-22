@@ -7,3 +7,9 @@ ROLE-005,Task manager,business,"Assigns, reassigns, and reviews tasks in permitt
 ROLE-006,Workflow designer,business,"Creates, versions, publishes, and deactivates workflows.",Draft role for the priority tranche.
 ROLE-007,Approver,business,"Approves or rejects assigned workflow, attendance, or task decisions.",Draft role for the priority tranche.
 ROLE-008,Parent-level manager,tenant,Views authorized consolidated reports across businesses.,Draft role for the priority tranche.
+ROLE-009,Project manager,business,Creates projects and assigns project members.,Tranche 2 draft role.
+ROLE-010,Recruiter,business,Posts jobs and records applications and interview outcomes.,Tranche 2 draft role.
+ROLE-011,Leave approver,business,Approves or declines leave for a permitted business.,Tranche 2 draft role.
+ROLE-012,Scheduler,business,"Creates, publishes, and assigns shifts for a permitted business.",Tranche 2 draft role.
+ROLE-013,Payroll administrator,business,Runs payroll for authorized locations.,Tranche 2 draft role.
+ROLE-014,Hiring manager,business,Records the hiring decision for a permitted business.,Tranche 2 draft role. Not a technical permission architecture.

@@ -9,3 +9,21 @@ PERM-0007,Manage business tasks,business,"Create, assign, and report tasks in on
 PERM-0008,Design business workflows,business,Create and publish workflows for one business.,Draft permission. Unresolved MBD assumptions are recorded in the specifications.
 PERM-0009,View consolidated reports,tenant,View authorized reports across businesses.,Draft permission. Unresolved MBD assumptions are recorded in the specifications.
 PERM-0010,Assign cross-business task,tenant,Assign a task across businesses only with an explicit grant.,Draft permission. Unresolved MBD assumptions are recorded in the specifications.
+PERM-0011,Administer employees,business,"Create, update, onboard, and offboard employee records.",Functional permission for the authorized scope. Not a technical permission architecture.
+PERM-0012,Configure attendance policy,business,Configure attendance policy for one business.,Functional permission for the authorized scope. Not a technical permission architecture.
+PERM-0013,Correct attendance,business,Submit or review an attendance correction.,Functional permission for the authorized scope. Not a technical permission architecture.
+PERM-0014,Approve timesheets,business,Approve or reject a timesheet.,Functional permission for the authorized scope. Not a technical permission architecture.
+PERM-0015,Publish workflows,business,Publish or deactivate a workflow definition.,Functional permission for the authorized scope. Not a technical permission architecture.
+PERM-0016,Execute workflow steps,business,Complete an assigned workflow step.,Functional permission for the authorized scope. Not a technical permission architecture.
+PERM-0017,Approve workflow steps,business,Approve or reject a workflow approval step.,Functional permission for the authorized scope. Not a technical permission architecture.
+PERM-0018,Execute assigned tasks,business,Update and complete tasks assigned to the employee.,Functional permission for the authorized scope. Not a technical permission architecture.
+PERM-0019,View business reports,business,View reports for permitted businesses only.,Functional permission for the authorized scope. Not a technical permission architecture.
+PERM-0020,Record module entitlement,tenant,Record customer module entitlement without setting a price.,Functional permission for the authorized scope. Not a technical permission architecture.
+PERM-0021,Manage projects,business,Create projects and assign members.,Tranche 2 draft permission.
+PERM-0022,Manage recruitment,business,Post jobs and record hiring decisions.,Tranche 2 draft permission.
+PERM-0023,Request leave,business,Submit and cancel own leave.,Tranche 2 draft permission.
+PERM-0024,Approve leave,business,Approve or decline leave.,Tranche 2 draft permission.
+PERM-0025,Manage schedules,business,Publish and assign shifts.,Tranche 2 draft permission.
+PERM-0026,Run payroll,business,Run payroll for authorized locations.,Tranche 2 draft permission.
+PERM-0027,Configure leave policy,business,Maintain leave balances and leave policy for one business.,Tranche 2 draft permission. Accrual values remain configurable and unapproved.
+PERM-0028,Record hiring decision,business,Record hire or no-hire for an application in one business.,Tranche 2 draft permission. Jurisdiction hiring rules remain unresolved.

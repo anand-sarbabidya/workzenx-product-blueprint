@@ -61,9 +61,7 @@ Notify the next participant when a step becomes available.
 
 ## Business rules
 
-Design changes create versions. Running instances keep their starting version unless a recorded migration occurs.
-
-- BR-00035 (PROPOSED): The system shall allow a business module to start and advance a workflow instance through the shared workflow runtime.
+- BR-00035 (confirmed_constraint): The shared runtime may start an instance only from a published definition supplied by an active calling module.
 
 ## Exceptions and error scenarios
 
@@ -79,7 +77,7 @@ Calling modules may report instance aging for the permitted business.
 
 ## Acceptance criteria
 
-- AC-000035: An authorized actor can complete the behavior in FR-000035, and an unauthorized actor or wrong business context is refused. Given Use a shared workflow runtime inside business modules is available in an activated business and the actor is authorized, when the actor performs that action, then the system records the permitted result. Given the actor lacks permission, the module is inactive, or the business context is wrong, when the same action is attempted, then the system refuses it and retains the refusal in the audit history.
+- AC-000035: FR-000035 / FEAT-00153: The runtime creates the instance and returns its identifier. This is a draft acceptance criterion, not an executed software test. Initial data and state: Task module requests a workflow instance. Configuration: Published definition available. Actor and permission scope: Task module as caller. Action or trigger: Start the instance through the shared runtime. Expected result: The runtime creates the instance and returns its identifier. Expected state transition or data change: Instance running. Alternative outcome: Caller cancels the business action before start. Failure and exception behavior: Runtime refuses a start from an inactive calling module. Example values are illustrative.
 
 ## Unresolved decisions
 

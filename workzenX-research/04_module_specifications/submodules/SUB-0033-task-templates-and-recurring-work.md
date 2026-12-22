@@ -63,10 +63,8 @@ Notify assignees when a recurring task is created.
 
 ## Business rules
 
-Templates do not cross businesses unless an explicit share is configured.
-
-- BR-00009 (VERIFIED): The system shall create recurring work from a configured recurrence rule.
-- BR-00015 (VERIFIED): The system shall allow an authorized user to save a task template and apply it to create a task.
+- BR-00009 (configurable_policy): Recurring work is created only while the recurrence rule is active and the owning module is active for that business.
+- BR-00015 (confirmed_constraint): A retired task template cannot create a new task. Applying a template copies defaults and does not change the template.
 
 ## Exceptions and error scenarios
 
@@ -82,8 +80,8 @@ Managers can list templates and recurring tasks for the permitted business.
 
 ## Acceptance criteria
 
-- AC-000009: An authorized actor can complete the behavior in FR-000009, and an unauthorized actor or wrong business context is refused. Given Create recurring work is available in an activated business and the actor is authorized, when the actor performs that action, then the system records the permitted result. Given the actor lacks permission, the module is inactive, or the business context is wrong, when the same action is attempted, then the system refuses it and retains the refusal in the audit history.
-- AC-000015: An authorized actor can complete the behavior in FR-000015, and an unauthorized actor or wrong business context is refused. Given Save and apply a task template is available in an activated business and the actor is authorized, when the actor performs that action, then the system records the permitted result. Given the actor lacks permission, the module is inactive, or the business context is wrong, when the same action is attempted, then the system refuses it and retains the refusal in the audit history.
+- AC-000009: FR-000009 / FEAT-00035: One recurring work item is created in Hotel-A. This is a draft acceptance criterion, not an executed software test. Initial data and state: Recurrence rule R-1 is active for Hotel-A and due today. Illustrative date only. Configuration: Task management active. Actor and permission scope: Scheduled recurrence. Action or trigger: The due time arrives. Expected result: One recurring work item is created in Hotel-A. Expected state transition or data change: Recurrence remains active. New work item is open. Alternative outcome: Manager stops the recurrence and the next due time creates nothing. Failure and exception behavior: A deactivated task module creates no recurring work. Example values are illustrative.
+- AC-000015: FR-000015 / FEAT-00060: A new task is created with the template defaults. This is a draft acceptance criterion, not an executed software test. Initial data and state: Template 'Daily opening' is active in Hotel-A. Configuration: Task management active. Actor and permission scope: Task manager. Action or trigger: Apply the template. Expected result: A new task is created with the template defaults. Expected state transition or data change: Template unchanged. New task open. Alternative outcome: Manager saves a revised template for future use. Failure and exception behavior: A retired template cannot create a task. Example values are illustrative.
 
 ## Unresolved decisions
 

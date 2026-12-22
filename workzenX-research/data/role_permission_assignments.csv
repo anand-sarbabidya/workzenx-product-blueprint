@@ -1,12 +1,34 @@
 assignment_id,role_id,permission_id,module_id,data_visibility,approval_authority,notes
-RPA-0001,ROLE-001,PERM-0001,MOD-050,,,Draft assignment for the priority tranche.
-RPA-0002,ROLE-001,PERM-0002,MOD-048,,,Draft assignment for the priority tranche.
-RPA-0003,ROLE-001,PERM-0009,MOD-057,,,Draft assignment for the priority tranche.
-RPA-0004,ROLE-002,PERM-0003,MOD-049,,,Draft assignment for the priority tranche.
-RPA-0005,ROLE-002,PERM-0004,MOD-057,,,Draft assignment for the priority tranche.
-RPA-0006,ROLE-003,PERM-0006,MOD-031,,,Draft assignment for the priority tranche.
-RPA-0007,ROLE-004,PERM-0005,MOD-031,,,Draft assignment for the priority tranche.
-RPA-0008,ROLE-005,PERM-0007,MOD-023,,,Draft assignment for the priority tranche.
-RPA-0009,ROLE-006,PERM-0008,MOD-025,,,Draft assignment for the priority tranche.
-RPA-0010,ROLE-008,PERM-0009,MOD-057,,,Draft assignment for the priority tranche.
-RPA-0011,ROLE-001,PERM-0010,MOD-023,,,Draft assignment for the priority tranche.
+RPA-0001,ROLE-001,PERM-0001,MOD-050,All businesses in the tenant,May approve tenant suspension,Corrected Tranche 1 assignment. MBD decisions remain unresolved.
+RPA-0002,ROLE-001,PERM-0002,MOD-048,Tenant user accounts,No approval authority,Corrected Tranche 1 assignment. MBD decisions remain unresolved.
+RPA-0003,ROLE-001,PERM-0009,MOD-057,Consolidated reports only with this grant,No approval authority,Corrected Tranche 1 assignment. MBD decisions remain unresolved.
+RPA-0004,ROLE-002,PERM-0003,MOD-049,One business,No approval authority,Corrected Tranche 1 assignment. MBD decisions remain unresolved.
+RPA-0005,ROLE-002,PERM-0004,MOD-057,One business module activation,Confirms deactivation,Corrected Tranche 1 assignment. MBD decisions remain unresolved.
+RPA-0006,ROLE-003,PERM-0006,MOD-031,Attendance records for permitted businesses,May approve corrections,Corrected Tranche 1 assignment. MBD decisions remain unresolved.
+RPA-0007,ROLE-004,PERM-0005,MOD-031,Own attendance only,No approval authority,Corrected Tranche 1 assignment. MBD decisions remain unresolved.
+RPA-0008,ROLE-005,PERM-0007,MOD-023,Tasks in permitted businesses,No approval authority,Corrected Tranche 1 assignment. MBD decisions remain unresolved.
+RPA-0009,ROLE-006,PERM-0008,MOD-025,Workflow definitions in permitted businesses,No approval authority,Corrected Tranche 1 assignment. MBD decisions remain unresolved.
+RPA-0010,ROLE-008,PERM-0009,MOD-057,Consolidated reports across granted businesses,No approval authority,Corrected Tranche 1 assignment. MBD decisions remain unresolved.
+RPA-0011,ROLE-001,PERM-0010,MOD-023,Cross-business task assignment only with grant,No approval authority,Corrected Tranche 1 assignment. MBD decisions remain unresolved.
+RPA-0012,ROLE-007,PERM-0014,MOD-031,Timesheets awaiting this approver,May approve or reject timesheets,Corrected Tranche 1 assignment. Not a technical permission architecture.
+RPA-0013,ROLE-007,PERM-0017,MOD-025,Workflow steps assigned to this approver,May approve or reject workflow steps,Corrected Tranche 1 assignment. Not a technical permission architecture.
+RPA-0014,ROLE-007,PERM-0013,MOD-031,Attendance corrections awaiting this approver,May approve or reject corrections,Corrected Tranche 1 assignment. Not a technical permission architecture.
+RPA-0015,ROLE-002,PERM-0011,MOD-029,Employees in the permitted business,May approve onboarding when configured,Corrected Tranche 1 assignment. Not a technical permission architecture.
+RPA-0016,ROLE-002,PERM-0012,MOD-031,Attendance policy for one business,No approval authority,Corrected Tranche 1 assignment. Not a technical permission architecture.
+RPA-0017,ROLE-004,PERM-0013,MOD-031,Own attendance corrections,No approval authority,Corrected Tranche 1 assignment. Not a technical permission architecture.
+RPA-0018,ROLE-006,PERM-0015,MOD-025,Workflow definitions in the permitted business,No approval authority,Corrected Tranche 1 assignment. Not a technical permission architecture.
+RPA-0019,ROLE-004,PERM-0016,MOD-025,Workflow steps assigned to the employee,No approval authority,Corrected Tranche 1 assignment. Not a technical permission architecture.
+RPA-0020,ROLE-004,PERM-0018,MOD-023,Tasks assigned to the employee,No approval authority,Corrected Tranche 1 assignment. Not a technical permission architecture.
+RPA-0021,ROLE-003,PERM-0019,MOD-031,Attendance reports for permitted businesses,No approval authority,Corrected Tranche 1 assignment. Not a technical permission architecture.
+RPA-0022,ROLE-005,PERM-0019,MOD-023,Task reports for permitted businesses,No approval authority,Corrected Tranche 1 assignment. Not a technical permission architecture.
+RPA-0023,ROLE-001,PERM-0020,MOD-057,Tenant entitlement records,No approval authority,Corrected Tranche 1 assignment. Not a technical permission architecture.
+RPA-0024,ROLE-008,PERM-0019,MOD-056,Business reports only where separately granted,No approval authority,Corrected Tranche 1 assignment. Not a technical permission architecture.
+RPA-0025,ROLE-009,PERM-0021,MOD-024,Projects in the permitted business,No approval authority,Tranche 2 draft assignment. Not a technical permission architecture.
+RPA-0026,ROLE-010,PERM-0022,MOD-030,Jobs and applications in the permitted business,May record hiring decision,Tranche 2 draft assignment. Not a technical permission architecture.
+RPA-0027,ROLE-004,PERM-0023,MOD-032,Own leave requests,No approval authority,Tranche 2 draft assignment. Not a technical permission architecture.
+RPA-0028,ROLE-011,PERM-0024,MOD-032,Leave requests awaiting this approver,May approve or decline leave,Tranche 2 draft assignment. Not a technical permission architecture.
+RPA-0029,ROLE-012,PERM-0025,MOD-033,Shifts in the permitted business,No approval authority,Tranche 2 draft assignment. Not a technical permission architecture.
+RPA-0030,ROLE-013,PERM-0026,MOD-034,Payroll runs for authorized locations,May complete a reviewed payroll run,Tranche 2 draft assignment. Not a technical permission architecture.
+RPA-0031,ROLE-002,PERM-0027,MOD-032,Leave policy and balances for the permitted business,No approval authority,Tranche 2 draft assignment. Not a technical permission architecture.
+RPA-0032,ROLE-014,PERM-0028,MOD-030,Applications awaiting a hiring decision in the permitted business,May record hire or no-hire,Tranche 2 draft assignment. Not a technical permission architecture.
+RPA-0033,ROLE-002,PERM-0025,MOD-033,Shift policy for the permitted business,No approval authority,Tranche 2 draft assignment. Not a technical permission architecture.
