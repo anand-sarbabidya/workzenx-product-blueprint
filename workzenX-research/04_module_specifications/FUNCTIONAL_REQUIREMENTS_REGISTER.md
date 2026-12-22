@@ -1,6 +1,6 @@
 # Functional requirements register
 
-Status: Draft requirements for Tranche 1 and Tranche 2.
+Status: Draft requirements for Tranche 1, Tranche 2, and Tranche 3.
 
 - FR-000001 | MOD-057 | FEAT-00012 | VERIFIED | The system shall allow an authorized administrator to configure screens and property controls for the business that owns those controls.
 - FR-000002 | MOD-049 | FEAT-00013 | VERIFIED | The system shall allow an authorized administrator to configure roles and the permissions attached to those roles.
@@ -127,3 +127,146 @@ Status: Draft requirements for Tranche 1 and Tranche 2.
 - FR-000123 | MOD-034 | FEAT-00249 | PROPOSED | The system shall calculate payroll from configured inputs. Statutory formulas are not fixed by this draft.
 - FR-000124 | MOD-034 | FEAT-00250 | PROPOSED | The system shall record jurisdiction payroll obligations as unresolved localization requirements until evidence confirms them.
 - FR-000125 | MOD-034 | FEAT-00251 | PROPOSED | The system shall allow payroll to use imported time when leave management is not purchased.
+- FR-000126 | MOD-003 | FEAT-00002 | PARTIALLY VERIFIED | The system shall allow an authorized user to search availability and create a reservation.
+- FR-000127 | MOD-003 | FEAT-00003 | VERIFIED | The system shall allow an authorized user to cancel or reinstate a reservation.
+- FR-000128 | MOD-003 | FEAT-00004 | VERIFIED | The system shall allow an authorized user to create and manage a group block.
+- FR-000129 | MOD-002 | FEAT-00005 | PARTIALLY VERIFIED | The system shall allow an authorized user to view the room diary and assign a room to a reservation.
+- FR-000130 | MOD-004 | FEAT-00006 | PARTIALLY VERIFIED | The system shall allow an authorized user to check a guest in.
+- FR-000131 | MOD-004 | FEAT-00007 | VERIFIED | The system shall allow an authorized user to queue an arrival.
+- FR-000132 | MOD-002 | FEAT-00008 | PARTIALLY VERIFIED | The system shall allow an authorized user to review and update room status for a room in the active property.
+- FR-000133 | MOD-006 | FEAT-00009 | PARTIALLY VERIFIED | The system shall generate and assign housekeeping tasks for rooms that require cleaning.
+- FR-000134 | MOD-005 | FEAT-00010 | PARTIALLY VERIFIED | The system shall allow an authorized user to open and manage a guest folio.
+- FR-000135 | MOD-004 | FEAT-00011 | PARTIALLY VERIFIED | The system shall allow an authorized user to close the business date.
+- FR-000136 | MOD-006 | FEAT-00017 | VERIFIED | The system shall allow an authorized user to assign cleaning jobs and view the housekeeping timeline.
+- FR-000137 | MOD-006 | FEAT-00018 | VERIFIED | The system shall allow an authorized user to use housekeeping checklists and inspections.
+- FR-000138 | MOD-006 | FEAT-00020 | VERIFIED | The system shall synchronize housekeeping status with the property system when that integration is active.
+- FR-000139 | MOD-003 | FEAT-00037 | VERIFIED | The system shall allow an authorized user to book a member rate or a multi-leg stay.
+- FR-000140 | MOD-005 | FEAT-00038 | VERIFIED | The system shall allow an authorized user to post a reservation charge.
+- FR-000141 | MOD-005 | FEAT-00039 | VERIFIED | The system shall allow an authorized user to adjust a reservation charge.
+- FR-000142 | MOD-005 | FEAT-00040 | VERIFIED | The system shall allow an authorized user to transfer reservation charges.
+- FR-000143 | MOD-005 | FEAT-00041 | PARTIALLY VERIFIED | The system shall allow an authorized user to post a folio payment.
+- FR-000144 | MOD-005 | FEAT-00042 | VERIFIED | The system shall allow an authorized user to generate a folio or invoice.
+- FR-000145 | MOD-004 | FEAT-00043 | PARTIALLY VERIFIED | The system shall allow an authorized user to check a guest out.
+- FR-000146 | MOD-002 | FEAT-00044 | VERIFIED | The system shall allow an authorized user to take a room out of order or out of service.
+- FR-000147 | MOD-004 | FEAT-00045 | VERIFIED | The system shall allow an authorized user to close a cashier shift.
+- FR-000148 | MOD-006 | FEAT-00046 | VERIFIED | The system shall record or estimate cleaning duration for a housekeeping task.
+- FR-000149 | MOD-006 | FEAT-00047 | VERIFIED | The system shall allow an authorized user to view housekeeping work above one property.
+- FR-000150 | MOD-026 | FEAT-00048 | VERIFIED | The system shall allow an authorized user to track hotel service jobs.
+- FR-000151 | MOD-003 | FEAT-00063 | PARTIALLY VERIFIED | The system shall allow an authorized user to create a walk-in reservation.
+- FR-000152 | MOD-005 | FEAT-00064 | VERIFIED | The system shall allow an authorized user to keep a folio open after departure.
+- FR-000153 | MOD-002 | FEAT-00066 | VERIFIED | The system shall allow an authorized user to set availability, restrictions, and sell limits for a property.
+- FR-000154 | MOD-006 | FEAT-00067 | VERIFIED | The system shall allow an authorized user to record housekeeping discrepancies and room conditions.
+- FR-000155 | MOD-026 | FEAT-00069 | VERIFIED | The system shall allow an authorized user to record a guest request, complaint, or incident.
+- FR-000156 | MOD-026 | FEAT-00071 | VERIFIED | The system shall allow an authorized user to record a shift handover.
+- FR-000157 | MOD-026 | FEAT-00072 | VERIFIED | The system shall allow an authorized user to track parcels, valet, baggage, or lost items.
+- FR-000158 | MOD-005 | FEAT-00074 | VERIFIED | The system shall allow an authorized user to export folio or fiscal supporting documents.
+- FR-000159 | MOD-006 | FEAT-00078 | VERIFIED | The system shall allow an authorized user to record a housekeeping exception.
+- FR-000160 | MOD-004 | FEAT-00087 | VERIFIED | The system shall allow an authorized user to check a guest out from a departure list.
+- FR-000161 | MOD-005 | FEAT-00089 | VERIFIED | The system shall allow an authorized user to split a bill and adjust folio lines.
+- FR-000162 | MOD-005 | FEAT-00090 | VERIFIED | The system shall allow an authorized user to refund a folio payment.
+- FR-000163 | MOD-003 | FEAT-00091 | VERIFIED | The system shall allow an authorized user to create a split-stay reservation.
+- FR-000164 | MOD-003 | FEAT-00092 | VERIFIED | The system shall allow an authorized user to create a rate plan.
+- FR-000165 | MOD-003 | FEAT-00093 | PARTIALLY VERIFIED | The system shall allow an authorized user to issue a booking confirmation.
+- FR-000166 | MOD-004 | FEAT-00094 | PARTIALLY VERIFIED | The system shall allow an authorized user to add an accompanying guest to a stay.
+- FR-000167 | MOD-006 | FEAT-00095 | PARTIALLY VERIFIED | The system shall allow an authorized user to configure housekeeping status codes and cleaning schedules.
+- FR-000168 | MOD-004 | FEAT-00110 | PARTIALLY VERIFIED | The system shall allow a guest to complete mobile or self check-in when that channel is enabled.
+- FR-000169 | MOD-026 | FEAT-00136 | PARTIALLY VERIFIED | The system shall allow an authorized user to raise a staff safety alert.
+- FR-000170 | MOD-002 | FEAT-00159 | VERIFIED | The system shall allow an authorized user to take a room out of service separately from an out-of-order condition.
+- FR-000171 | MOD-004 | FEAT-00160 | VERIFIED | The system shall allow an authorized user to flag an arrival for advance check-in.
+- FR-000172 | MOD-004 | FEAT-00161 | VERIFIED | The system shall allow an authorized user to check in multiple arrivals together.
+- FR-000173 | MOD-004 | FEAT-00162 | VERIFIED | The system shall allow an authorized user to reverse a same-day check-in.
+- FR-000174 | MOD-004 | FEAT-00163 | VERIFIED | The system shall allow an authorized user to reinstate a checked-out reservation.
+- FR-000175 | MOD-002 | FEAT-00164 | VERIFIED | The system shall allow an authorized user to place a room on hold.
+- FR-000176 | MOD-002 | FEAT-00165 | VERIFIED | The system shall allow an authorized user to swap or shift assigned rooms.
+- FR-000177 | MOD-002 | FEAT-00166 | VERIFIED | The system shall allow an authorized user to move an in-house guest to another room.
+- FR-000178 | MOD-002 | FEAT-00167 | VERIFIED | The system shall allow an authorized user to batch-assign rooms to arrivals.
+- FR-000179 | MOD-003 | FEAT-00176 | VERIFIED | The system shall allow an authorized user to book a multi-leg stay.
+- FR-000180 | MOD-002 | FEAT-00177 | VERIFIED | The system shall allow an authorized user to review property availability.
+- FR-000181 | MOD-005 | FEAT-00179 | VERIFIED | The system shall allow an authorized user to maintain fiscal supporting documents.
+- FR-000182 | MOD-006 | FEAT-00180 | VERIFIED | The system shall allow an authorized user to use the housekeeping board.
+- FR-000183 | MOD-006 | FEAT-00181 | VERIFIED | The system shall track housekeeping attendant progress.
+- FR-000184 | MOD-026 | FEAT-00182 | VERIFIED | The system shall allow an authorized user to create and manage a hotel request ticket.
+- FR-000185 | MOD-026 | FEAT-00188 | VERIFIED | The system shall allow an authorized user to manage hotel service orders.
+- FR-000186 | MOD-002 | FEAT-00190 | VERIFIED | The system shall allow an authorized user to maintain sell limits.
+- FR-000187 | MOD-002 | FEAT-00191 | VERIFIED | The system shall allow an authorized user to apply a temporary room condition.
+- FR-000188 | MOD-001 | FEAT-00192 | PARTIALLY VERIFIED | The system shall coordinate a lodging stay across the modules activated for the property without taking over room, reservation, front-desk, folio, or housekeeping ownership.
+- FR-000189 | MOD-001 | FEAT-00252 | PROPOSED | The system shall allow an authorized user to configure a hotel property.
+- FR-000190 | MOD-001 | FEAT-00253 | PROPOSED | The system shall allow an authorized tenant to operate more than one hotel property.
+- FR-000191 | MOD-001 | FEAT-00254 | PROPOSED | The system shall allow an authorized user to maintain property operational settings and policies.
+- FR-000192 | MOD-001 | FEAT-00255 | PROPOSED | The system shall maintain a business date for each hotel property.
+- FR-000193 | MOD-001 | FEAT-00256 | PROPOSED | The system shall allow an authorized user to define accommodation types for a property.
+- FR-000194 | MOD-001 | FEAT-00257 | PROPOSED | The system shall show an operational dashboard for the selected property.
+- FR-000195 | MOD-001 | FEAT-00258 | PROPOSED | The system shall coordinate reservations, rooms, front desk, folios, and housekeeping when those modules are activated for the property.
+- FR-000196 | MOD-001 | FEAT-00259 | PROPOSED | The system shall restrict hotel operations to the properties and businesses the user is authorized to access.
+- FR-000197 | MOD-001 | FEAT-00260 | PROPOSED | The system shall produce operational reports for the selected property.
+- FR-000198 | MOD-001 | FEAT-00261 | PROPOSED | The system shall synchronize stay status across activated lodging modules.
+- FR-000199 | MOD-001 | FEAT-00262 | PROPOSED | The system shall record exceptions when property configuration or cross-module synchronization fails.
+- FR-000200 | MOD-002 | FEAT-00263 | PROPOSED | The system shall allow an authorized user to define room types and categories.
+- FR-000201 | MOD-002 | FEAT-00264 | PROPOSED | The system shall maintain the physical room inventory of a property.
+- FR-000202 | MOD-002 | FEAT-00265 | PROPOSED | The system shall allow an authorized user to configure room amenities.
+- FR-000203 | MOD-002 | FEAT-00266 | PROPOSED | The system shall store occupancy capacity for a room or room type.
+- FR-000204 | MOD-002 | FEAT-00267 | PROPOSED | The system shall reconcile physical occupancy with front-office occupancy.
+- FR-000205 | MOD-002 | FEAT-00268 | PROPOSED | The system shall store housekeeping status separately from front-office occupancy.
+- FR-000206 | MOD-002 | FEAT-00269 | PROPOSED | The system shall record a room inspection result against the room.
+- FR-000207 | MOD-002 | FEAT-00270 | PROPOSED | The system shall apply a maintenance restriction to room availability.
+- FR-000208 | MOD-002 | FEAT-00271 | PROPOSED | The system shall allow a reservation to hold a room type before a physical room is assigned.
+- FR-000209 | MOD-002 | FEAT-00272 | PROPOSED | The system shall allow an authorized user to change an assigned room.
+- FR-000210 | MOD-002 | FEAT-00273 | PROPOSED | The system shall report room availability for a property.
+- FR-000211 | MOD-002 | FEAT-00274 | PROPOSED | The system shall calculate sellable availability separately from physical room inventory.
+- FR-000212 | MOD-003 | FEAT-00275 | PROPOSED | The system shall allow an authorized user to create a corporate reservation.
+- FR-000213 | MOD-003 | FEAT-00276 | PROPOSED | The system shall allow an authorized user to modify a reservation.
+- FR-000214 | MOD-003 | FEAT-00277 | PROPOSED | The system shall allow an authorized user to record a reservation deposit or guarantee.
+- FR-000215 | MOD-003 | FEAT-00278 | PROPOSED | The system shall allow an authorized user to process a reservation no-show.
+- FR-000216 | MOD-003 | FEAT-00279 | PROPOSED | The system shall allow an authorized user to place a request on a waiting list when availability is absent.
+- FR-000217 | MOD-003 | FEAT-00280 | PROPOSED | The system shall store scheduled arrival and departure for a reservation.
+- FR-000218 | MOD-003 | FEAT-00281 | PROPOSED | The system shall record booking source and guest details on a reservation.
+- FR-000219 | MOD-003 | FEAT-00282 | PROPOSED | The system shall allow an authorized user to select a room type during booking.
+- FR-000220 | MOD-003 | FEAT-00283 | PROPOSED | The system shall apply overbooking and sell-limit policy to group inventory.
+- FR-000221 | MOD-003 | FEAT-00284 | PROPOSED | The system shall allow an authorized user to attach a package to a rate plan.
+- FR-000222 | MOD-003 | FEAT-00285 | PROPOSED | The system shall produce reservation reports for the selected property.
+- FR-000223 | MOD-004 | FEAT-00286 | PROPOSED | The system shall allow an authorized user to register a guest at arrival.
+- FR-000224 | MOD-004 | FEAT-00287 | PROPOSED | The system shall record whether required identity verification was completed.
+- FR-000225 | MOD-004 | FEAT-00288 | PROPOSED | The system shall allow early check-in when property policy allows it.
+- FR-000226 | MOD-004 | FEAT-00289 | PROPOSED | The system shall allow an authorized user to check in a walk-in guest.
+- FR-000227 | MOD-004 | FEAT-00290 | PROPOSED | The system shall allow an authorized user to operate an in-house stay.
+- FR-000228 | MOD-004 | FEAT-00291 | PROPOSED | The system shall allow late check-out when property policy allows it.
+- FR-000229 | MOD-004 | FEAT-00292 | PROPOSED | The system shall allow express checkout when the folio and stay meet the property checkout rules.
+- FR-000230 | MOD-004 | FEAT-00293 | PROPOSED | The system shall record a check-out exception when check-out cannot complete.
+- FR-000231 | MOD-004 | FEAT-00294 | PROPOSED | The system shall allow an authorized user to change the room of an in-house stay.
+- FR-000232 | MOD-004 | FEAT-00295 | PROPOSED | The system shall allow an authorized cashier to open a cashier shift.
+- FR-000233 | MOD-004 | FEAT-00296 | PROPOSED | The system shall allow an authorized user to hand over a front-desk shift.
+- FR-000234 | MOD-004 | FEAT-00297 | PROPOSED | The system shall reconcile reservation status with room occupancy before business-date close.
+- FR-000235 | MOD-004 | FEAT-00298 | PROPOSED | The system shall run night audit checks for the property business date.
+- FR-000236 | MOD-004 | FEAT-00299 | PROPOSED | The system shall advance the property business date after a successful close.
+- FR-000237 | MOD-004 | FEAT-00300 | PROPOSED | The system shall record a night-audit exception.
+- FR-000238 | MOD-004 | FEAT-00301 | PROPOSED | The system shall produce front-desk operational reports for the property.
+- FR-000239 | MOD-005 | FEAT-00302 | PROPOSED | The system shall allow a folio to hold more than one window.
+- FR-000240 | MOD-005 | FEAT-00303 | PROPOSED | The system shall allow an authorized user to configure charge types.
+- FR-000241 | MOD-005 | FEAT-00304 | PROPOSED | The system shall post a room charge to the guest folio.
+- FR-000242 | MOD-005 | FEAT-00305 | PROPOSED | The system shall post an ancillary charge to the guest folio.
+- FR-000243 | MOD-005 | FEAT-00306 | PROPOSED | The system shall allow an authorized user to apply a folio discount.
+- FR-000244 | MOD-005 | FEAT-00307 | PROPOSED | The system shall post a recorded deposit to the guest folio.
+- FR-000245 | MOD-005 | FEAT-00308 | PROPOSED | The system shall route designated charges to a corporate billing folio.
+- FR-000246 | MOD-005 | FEAT-00309 | PROPOSED | The system shall require approval before a refund is completed when refund approval is configured.
+- FR-000247 | MOD-005 | FEAT-00310 | PROPOSED | The system shall settle a folio when the balance is cleared.
+- FR-000248 | MOD-005 | FEAT-00311 | PROPOSED | The system shall allow a property to configure tax and service charge display from stored configuration.
+- FR-000249 | MOD-005 | FEAT-00312 | PROPOSED | The system shall reconcile folio postings for the business date.
+- FR-000250 | MOD-005 | FEAT-00313 | PROPOSED | The system shall retain folio history for authorized review.
+- FR-000251 | MOD-006 | FEAT-00314 | PROPOSED | The system shall maintain housekeeping personnel eligible for assignment at a property.
+- FR-000252 | MOD-006 | FEAT-00315 | PROPOSED | The system shall allow cleaning tasks to be assigned manually or automatically.
+- FR-000253 | MOD-006 | FEAT-00316 | PROPOSED | The system shall allow an authorized user to set cleaning priority.
+- FR-000254 | MOD-006 | FEAT-00317 | PROPOSED | The system shall release a room after cleaning and any required inspection.
+- FR-000255 | MOD-006 | FEAT-00318 | PROPOSED | The system shall report housekeeping productivity for the property.
+- FR-000256 | MOD-006 | FEAT-00319 | PROPOSED | The system shall return a failed room inspection to cleaning rework.
+- FR-000257 | MOD-006 | FEAT-00320 | PROPOSED | The system shall allow a housekeeping finding to be escalated to maintenance.
+- FR-000258 | MOD-006 | FEAT-00321 | PROPOSED | The system shall record linen and laundry handling as proposed or unresolved scope where evidence is insufficient.
+- FR-000259 | MOD-006 | FEAT-00322 | PROPOSED | The system shall allow housekeeping to record a lost-and-found item found in a room.
+- FR-000260 | MOD-026 | FEAT-00323 | PROPOSED | The system shall classify a hotel service request by category.
+- FR-000261 | MOD-026 | FEAT-00324 | PROPOSED | The system shall assign a hotel service request to a department or person.
+- FR-000262 | MOD-026 | FEAT-00325 | PROPOSED | The system shall store priority and deadline on a hotel service request.
+- FR-000263 | MOD-026 | FEAT-00326 | PROPOSED | The system shall escalate a hotel service request that passes its deadline.
+- FR-000264 | MOD-026 | FEAT-00327 | PROPOSED | The system shall transfer a hotel service request from one department to another.
+- FR-000265 | MOD-026 | FEAT-00328 | PROPOSED | The system shall allow an authorized user to complete a hotel service request.
+- FR-000266 | MOD-026 | FEAT-00329 | PROPOSED | The system shall record guest feedback on a completed hotel service request.
+- FR-000267 | MOD-026 | FEAT-00330 | PROPOSED | The system shall refer a hotel service request to maintenance when the request is a maintenance issue.
+- FR-000268 | MOD-026 | FEAT-00331 | PROPOSED | The system shall report hotel service requests for the selected property.

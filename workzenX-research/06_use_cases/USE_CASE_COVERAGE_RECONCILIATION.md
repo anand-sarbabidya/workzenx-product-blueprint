@@ -141,3 +141,123 @@ Status: Tranche 1 correction and Tranche 2 mapping. A dedicated use case is not 
 - FEAT-00249 named in UC-00030
 - FEAT-00250 named in UC-00030
 - FEAT-00251 named in UC-00030
+
+## Tranche 3 mapping
+
+A dedicated use case is not required for every lodging feature. Features named below are covered by the listed use case. Other Tranche 3 features are supporting operations specified in the submodule requirement and workflow.
+
+- UC-00032 covers FEAT-00002 FEAT-00005 FEAT-00006 FEAT-00043
+- UC-00033 covers FEAT-00063 FEAT-00289 FEAT-00005
+- UC-00034 covers FEAT-00043 FEAT-00009 FEAT-00018 FEAT-00317 FEAT-00319
+- UC-00035 covers FEAT-00044 FEAT-00270 FEAT-00273
+- UC-00036 covers FEAT-00069 FEAT-00323 FEAT-00324 FEAT-00328 FEAT-00329
+- UC-00037 covers FEAT-00304 FEAT-00305 FEAT-00041 FEAT-00310
+- UC-00038 covers FEAT-00039 FEAT-00309 FEAT-00090
+- UC-00039 covers FEAT-00297 FEAT-00298 FEAT-00011 FEAT-00299 FEAT-00300
+- UC-00040 covers FEAT-00003 FEAT-00177
+- UC-00041 covers FEAT-00253 FEAT-00255 FEAT-00259
+- UC-00042 covers FEAT-00259 FEAT-00192
+- UC-00043 covers FEAT-00264 FEAT-00005 FEAT-00177
+- UC-00044 covers FEAT-00260 FEAT-00047
+- UC-00045 covers FEAT-00264 FEAT-00274 FEAT-00008
+- UC-00046 covers FEAT-00314 FEAT-00009 FEAT-00020
+- UC-00047 covers FEAT-00192 FEAT-00258 FEAT-00261
+
+- FEAT-00004 | FR-000128 | supporting operation specified with SUB-0006; no separate user journey is required.
+- FEAT-00007 | FR-000131 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FEAT-00010 | FR-000134 | supporting operation specified with SUB-0010; no separate user journey is required.
+- FEAT-00017 | FR-000136 | supporting operation specified with SUB-0012; no separate user journey is required.
+- FEAT-00037 | FR-000139 | supporting operation specified with SUB-0005; no separate user journey is required.
+- FEAT-00038 | FR-000140 | supporting operation specified with SUB-0010; no separate user journey is required.
+- FEAT-00040 | FR-000142 | supporting operation specified with SUB-0010; no separate user journey is required.
+- FEAT-00042 | FR-000144 | supporting operation specified with SUB-0011; no separate user journey is required.
+- FEAT-00045 | FR-000147 | supporting operation specified with SUB-0009; no separate user journey is required.
+- FEAT-00046 | FR-000148 | supporting operation specified with SUB-0012; no separate user journey is required.
+- FEAT-00048 | FR-000150 | supporting operation specified with SUB-0038; no separate user journey is required.
+- FEAT-00064 | FR-000152 | supporting operation specified with SUB-0011; no separate user journey is required.
+- FEAT-00066 | FR-000153 | supporting operation specified with SUB-0004; no separate user journey is required.
+- FEAT-00067 | FR-000154 | supporting operation specified with SUB-0013; no separate user journey is required.
+- FEAT-00071 | FR-000156 | supporting operation specified with SUB-0039; no separate user journey is required.
+- FEAT-00072 | FR-000157 | supporting operation specified with SUB-0039; no separate user journey is required.
+- FEAT-00074 | FR-000158 | supporting operation specified with SUB-0011; no separate user journey is required.
+- FEAT-00078 | FR-000159 | supporting operation specified with SUB-0013; no separate user journey is required.
+- FEAT-00087 | FR-000160 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FEAT-00089 | FR-000161 | supporting operation specified with SUB-0010; no separate user journey is required.
+- FEAT-00091 | FR-000163 | supporting operation specified with SUB-0005; no separate user journey is required.
+- FEAT-00092 | FR-000164 | supporting operation specified with SUB-0007; no separate user journey is required.
+- FEAT-00093 | FR-000165 | supporting operation specified with SUB-0005; no separate user journey is required.
+- FEAT-00094 | FR-000166 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FEAT-00095 | FR-000167 | supporting operation specified with SUB-0012; no separate user journey is required.
+- FEAT-00110 | FR-000168 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FEAT-00136 | FR-000169 | supporting operation specified with SUB-0038; no separate user journey is required.
+- FEAT-00159 | FR-000170 | supporting operation specified with SUB-0002; no separate user journey is required.
+- FEAT-00160 | FR-000171 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FEAT-00161 | FR-000172 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FEAT-00162 | FR-000173 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FEAT-00163 | FR-000174 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FEAT-00164 | FR-000175 | supporting operation specified with SUB-0003; no separate user journey is required.
+- FEAT-00165 | FR-000176 | supporting operation specified with SUB-0003; no separate user journey is required.
+- FEAT-00166 | FR-000177 | supporting operation specified with SUB-0003; no separate user journey is required.
+- FEAT-00167 | FR-000178 | supporting operation specified with SUB-0003; no separate user journey is required.
+- FEAT-00176 | FR-000179 | supporting operation specified with SUB-0005; no separate user journey is required.
+- FEAT-00179 | FR-000181 | supporting operation specified with SUB-0011; no separate user journey is required.
+- FEAT-00180 | FR-000182 | supporting operation specified with SUB-0012; no separate user journey is required.
+- FEAT-00181 | FR-000183 | supporting operation specified with SUB-0012; no separate user journey is required.
+- FEAT-00182 | FR-000184 | supporting operation specified with SUB-0038; no separate user journey is required.
+- FEAT-00188 | FR-000185 | supporting operation specified with SUB-0038; no separate user journey is required.
+- FEAT-00190 | FR-000186 | supporting operation specified with SUB-0004; no separate user journey is required.
+- FEAT-00191 | FR-000187 | supporting operation specified with SUB-0004; no separate user journey is required.
+- FEAT-00252 | FR-000189 | supporting operation specified with SUB-0001; no separate user journey is required.
+- FEAT-00254 | FR-000191 | supporting operation specified with SUB-0001; no separate user journey is required.
+- FEAT-00256 | FR-000193 | supporting operation specified with SUB-0001; no separate user journey is required.
+- FEAT-00257 | FR-000194 | supporting operation specified with SUB-0001; no separate user journey is required.
+- FEAT-00262 | FR-000199 | supporting operation specified with SUB-0001; no separate user journey is required.
+- FEAT-00263 | FR-000200 | supporting operation specified with SUB-0002; no separate user journey is required.
+- FEAT-00265 | FR-000202 | supporting operation specified with SUB-0002; no separate user journey is required.
+- FEAT-00266 | FR-000203 | supporting operation specified with SUB-0002; no separate user journey is required.
+- FEAT-00267 | FR-000204 | supporting operation specified with SUB-0002; no separate user journey is required.
+- FEAT-00268 | FR-000205 | supporting operation specified with SUB-0002; no separate user journey is required.
+- FEAT-00269 | FR-000206 | supporting operation specified with SUB-0002; no separate user journey is required.
+- FEAT-00271 | FR-000208 | supporting operation specified with SUB-0003; no separate user journey is required.
+- FEAT-00272 | FR-000209 | supporting operation specified with SUB-0003; no separate user journey is required.
+- FEAT-00275 | FR-000212 | supporting operation specified with SUB-0005; no separate user journey is required.
+- FEAT-00276 | FR-000213 | supporting operation specified with SUB-0005; no separate user journey is required.
+- FEAT-00277 | FR-000214 | supporting operation specified with SUB-0005; no separate user journey is required.
+- FEAT-00278 | FR-000215 | supporting operation specified with SUB-0005; no separate user journey is required.
+- FEAT-00279 | FR-000216 | supporting operation specified with SUB-0005; no separate user journey is required.
+- FEAT-00280 | FR-000217 | supporting operation specified with SUB-0005; no separate user journey is required.
+- FEAT-00281 | FR-000218 | supporting operation specified with SUB-0005; no separate user journey is required.
+- FEAT-00282 | FR-000219 | supporting operation specified with SUB-0005; no separate user journey is required.
+- FEAT-00283 | FR-000220 | supporting operation specified with SUB-0006; no separate user journey is required.
+- FEAT-00284 | FR-000221 | supporting operation specified with SUB-0007; no separate user journey is required.
+- FEAT-00285 | FR-000222 | supporting operation specified with SUB-0007; no separate user journey is required.
+- FEAT-00286 | FR-000223 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FEAT-00287 | FR-000224 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FEAT-00288 | FR-000225 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FEAT-00290 | FR-000227 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FEAT-00291 | FR-000228 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FEAT-00292 | FR-000229 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FEAT-00293 | FR-000230 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FEAT-00294 | FR-000231 | supporting operation specified with SUB-0008; no separate user journey is required.
+- FEAT-00295 | FR-000232 | supporting operation specified with SUB-0009; no separate user journey is required.
+- FEAT-00296 | FR-000233 | supporting operation specified with SUB-0009; no separate user journey is required.
+- FEAT-00301 | FR-000238 | supporting operation specified with SUB-0009; no separate user journey is required.
+- FEAT-00302 | FR-000239 | supporting operation specified with SUB-0010; no separate user journey is required.
+- FEAT-00303 | FR-000240 | supporting operation specified with SUB-0010; no separate user journey is required.
+- FEAT-00306 | FR-000243 | supporting operation specified with SUB-0010; no separate user journey is required.
+- FEAT-00307 | FR-000244 | supporting operation specified with SUB-0010; no separate user journey is required.
+- FEAT-00308 | FR-000245 | supporting operation specified with SUB-0010; no separate user journey is required.
+- FEAT-00311 | FR-000248 | supporting operation specified with SUB-0011; no separate user journey is required.
+- FEAT-00312 | FR-000249 | supporting operation specified with SUB-0011; no separate user journey is required.
+- FEAT-00313 | FR-000250 | supporting operation specified with SUB-0011; no separate user journey is required.
+- FEAT-00315 | FR-000252 | supporting operation specified with SUB-0012; no separate user journey is required.
+- FEAT-00316 | FR-000253 | supporting operation specified with SUB-0012; no separate user journey is required.
+- FEAT-00318 | FR-000255 | supporting operation specified with SUB-0012; no separate user journey is required.
+- FEAT-00320 | FR-000257 | supporting operation specified with SUB-0013; no separate user journey is required.
+- FEAT-00321 | FR-000258 | supporting operation specified with SUB-0013; no separate user journey is required.
+- FEAT-00322 | FR-000259 | supporting operation specified with SUB-0013; no separate user journey is required.
+- FEAT-00325 | FR-000262 | supporting operation specified with SUB-0038; no separate user journey is required.
+- FEAT-00326 | FR-000263 | supporting operation specified with SUB-0038; no separate user journey is required.
+- FEAT-00327 | FR-000264 | supporting operation specified with SUB-0038; no separate user journey is required.
+- FEAT-00330 | FR-000267 | supporting operation specified with SUB-0038; no separate user journey is required.
+- FEAT-00331 | FR-000268 | supporting operation specified with SUB-0039; no separate user journey is required.

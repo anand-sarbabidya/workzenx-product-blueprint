@@ -32,3 +32,17 @@ RPA-0030,ROLE-013,PERM-0026,MOD-034,Payroll runs for authorized locations,May co
 RPA-0031,ROLE-002,PERM-0027,MOD-032,Leave policy and balances for the permitted business,No approval authority,Tranche 2 draft assignment. Not a technical permission architecture.
 RPA-0032,ROLE-014,PERM-0028,MOD-030,Applications awaiting a hiring decision in the permitted business,May record hire or no-hire,Tranche 2 draft assignment. Not a technical permission architecture.
 RPA-0033,ROLE-002,PERM-0025,MOD-033,Shift policy for the permitted business,No approval authority,Tranche 2 draft assignment. Not a technical permission architecture.
+RPA-0034,ROLE-015,PERM-0029,MOD-001,Property configuration for authorized properties,May authorize a configuration exception,Tranche 3 draft assignment. MBD decisions remain unresolved.
+RPA-0035,ROLE-016,PERM-0030,MOD-003,Reservations for authorized properties,No approval authority,Tranche 3 draft assignment. MBD decisions remain unresolved.
+RPA-0036,ROLE-024,PERM-0031,MOD-002,Room inventory and availability for authorized properties,May release an out-of-order room,Tranche 3 draft assignment. MBD decisions remain unresolved.
+RPA-0037,ROLE-017,PERM-0032,MOD-004,"Arrivals, in-house stays, and departures for authorized properties",No approval authority,Tranche 3 draft assignment. MBD decisions remain unresolved.
+RPA-0038,ROLE-018,PERM-0033,MOD-004,Night-audit checks for the assigned property,May record a night-audit exception,Tranche 3 draft assignment. MBD decisions remain unresolved.
+RPA-0039,ROLE-019,PERM-0034,MOD-004,Own cashier shift and related payments,No approval authority,Tranche 3 draft assignment. MBD decisions remain unresolved.
+RPA-0040,ROLE-019,PERM-0035,MOD-005,Folios for authorized properties,No approval authority,Tranche 3 draft assignment. MBD decisions remain unresolved.
+RPA-0041,ROLE-015,PERM-0036,MOD-005,Refund requests awaiting approval,May approve or refuse a refund,Tranche 3 draft assignment. MBD decisions remain unresolved.
+RPA-0042,ROLE-020,PERM-0037,MOD-006,Housekeeping tasks for authorized properties,May release a room after required inspection,Tranche 3 draft assignment. MBD decisions remain unresolved.
+RPA-0043,ROLE-021,PERM-0037,MOD-006,Cleaning tasks assigned to this attendant,No approval authority,Tranche 3 draft assignment. MBD decisions remain unresolved.
+RPA-0044,ROLE-022,PERM-0038,MOD-006,Rooms awaiting inspection,May fail or pass an inspection,Tranche 3 draft assignment. MBD decisions remain unresolved.
+RPA-0045,ROLE-023,PERM-0039,MOD-026,Hotel requests for authorized properties,No approval authority,Tranche 3 draft assignment. MBD decisions remain unresolved.
+RPA-0046,ROLE-015,PERM-0040,MOD-001,Property reports for authorized properties,No approval authority,Tranche 3 draft assignment. MBD decisions remain unresolved.
+RPA-0047,ROLE-008,PERM-0040,MOD-001,Consolidated hotel reports only with this grant,No approval authority,Tranche 3 draft assignment. MBD decisions remain unresolved.

@@ -13,3 +13,13 @@ ROLE-011,Leave approver,business,Approves or declines leave for a permitted busi
 ROLE-012,Scheduler,business,"Creates, publishes, and assigns shifts for a permitted business.",Tranche 2 draft role.
 ROLE-013,Payroll administrator,business,Runs payroll for authorized locations.,Tranche 2 draft role.
 ROLE-014,Hiring manager,business,Records the hiring decision for a permitted business.,Tranche 2 draft role. Not a technical permission architecture.
+ROLE-015,Property manager,business,Configures a hotel property and reviews property operations.,Tranche 3 draft role. Not a technical permission architecture.
+ROLE-016,Reservation agent,business,"Searches availability and creates, changes, and cancels reservations.",Tranche 3 draft role. Not a technical permission architecture.
+ROLE-017,Front-desk agent,business,"Registers arrivals, checks guests in and out, and assigns rooms.",Tranche 3 draft role. Not a technical permission architecture.
+ROLE-018,Night auditor,business,Runs night audit and closes the property business date.,Tranche 3 draft role. Not a technical permission architecture.
+ROLE-019,Cashier,business,Opens and closes a cashier shift and posts folio payments.,Tranche 3 draft role. Not a technical permission architecture.
+ROLE-020,Housekeeping supervisor,business,Assigns cleaning and releases rooms.,Tranche 3 draft role. Not a technical permission architecture.
+ROLE-021,Room attendant,business,Completes assigned cleaning tasks.,Tranche 3 draft role. Not a technical permission architecture.
+ROLE-022,Housekeeping inspector,business,Inspects rooms and records pass or fail.,Tranche 3 draft role. Not a technical permission architecture.
+ROLE-023,Service coordinator,business,"Records, assigns, and completes hotel service requests.",Tranche 3 draft role. Not a technical permission architecture.
+ROLE-024,Room manager,business,"Maintains room inventory, status, and restrictions.",Tranche 3 draft role. Not a technical permission architecture.

@@ -30,3 +30,19 @@ UC-00028,Approve leave without payroll,MOD-032,SUB-0049,FEAT-00053 FEAT-00055 FE
 UC-00029,Publish different shift policies in two businesses,MOD-033,SUB-0050,FEAT-00247 FEAT-00025 FEAT-00028 FEAT-00189 FEAT-00248 FEAT-00027,draft,PROPOSED
 UC-00030,Run payroll from imported time without leave,MOD-034,SUB-0052,FEAT-00029 FEAT-00080 FEAT-00249 FEAT-00250 FEAT-00251 FEAT-00081,draft,PROPOSED
 UC-00031,Close and reopen a project,MOD-024,SUB-0035,FEAT-00101 FEAT-00150 FEAT-00057 FEAT-00240,draft,PROPOSED
+UC-00032,"Reserve, check in, and check out a hotel guest",MOD-003,SUB-0005,FEAT-00002 FEAT-00005 FEAT-00006 FEAT-00043,draft,PROPOSED
+UC-00033,Assign a room to a walk-in guest,MOD-004,SUB-0008,FEAT-00063 FEAT-00289 FEAT-00005,draft,PROPOSED
+UC-00034,Release a room after checkout and inspection,MOD-006,SUB-0013,FEAT-00043 FEAT-00009 FEAT-00018 FEAT-00317 FEAT-00319,draft,PROPOSED
+UC-00035,Restrict a room and restore availability,MOD-002,SUB-0002,FEAT-00044 FEAT-00270 FEAT-00273,draft,PROPOSED
+UC-00036,Complete a guest service request,MOD-026,SUB-0038,FEAT-00069 FEAT-00323 FEAT-00324 FEAT-00328 FEAT-00329,draft,PROPOSED
+UC-00037,Settle a folio after charge posting,MOD-005,SUB-0011,FEAT-00304 FEAT-00305 FEAT-00041 FEAT-00310,draft,PROPOSED
+UC-00038,Approve a charge adjustment and refund,MOD-005,SUB-0011,FEAT-00039 FEAT-00309 FEAT-00090,draft,PROPOSED
+UC-00039,Close the business date after night audit,MOD-004,SUB-0009,FEAT-00297 FEAT-00298 FEAT-00011 FEAT-00299 FEAT-00300,draft,PROPOSED
+UC-00040,Cancel a reservation and restore availability,MOD-003,SUB-0005,FEAT-00003 FEAT-00177,draft,PROPOSED
+UC-00041,Operate two hotel properties in one tenant,MOD-001,SUB-0001,FEAT-00253 FEAT-00255 FEAT-00259,draft,PROPOSED
+UC-00042,Operate a hotel and a software business in one tenant,MOD-001,SUB-0001,FEAT-00259 FEAT-00192,draft,PROPOSED
+UC-00043,Keep independent room inventories for two hotels,MOD-002,SUB-0002,FEAT-00264 FEAT-00005 FEAT-00177,draft,PROPOSED
+UC-00044,Report hotel and consolidated occupancy,MOD-001,SUB-0001,FEAT-00260 FEAT-00047,draft,PROPOSED
+UC-00045,Operate standalone Room Management,MOD-002,SUB-0004,FEAT-00264 FEAT-00274 FEAT-00008,draft,PROPOSED
+UC-00046,Operate standalone Housekeeping with optional PMS integration,MOD-006,SUB-0012,FEAT-00314 FEAT-00009 FEAT-00020,draft,PROPOSED
+UC-00047,Run the integrated hotel PMS bundle,MOD-001,SUB-0001,FEAT-00192 FEAT-00258 FEAT-00261,draft,PROPOSED

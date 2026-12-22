@@ -37,3 +37,21 @@ DEP-0035,MOD-034,MOD-055,required,yes,Allow manual time entry if import is unava
 DEP-0036,MOD-034,MOD-032,optional,no,Run payroll from imported time.,Leave is not required for a payroll run.
 DEP-0037,MOD-034,MOD-031,optional,no,Run payroll from imported time.,Attendance is not required when time is imported.
 DEP-0038,MOD-034,MOD-059,required,yes,Record jurisdiction obligations as unresolved localization requirements.,Statutory payroll rules are not invented.
+DEP-0039,MOD-001,MOD-003,optional,no,Coordinate only the lodging modules that are activated.,PMS coordination reads reservations when reservation management is active.
+DEP-0040,MOD-001,MOD-002,optional,no,Coordinate only the lodging modules that are activated.,PMS coordination reads room status when room management is active.
+DEP-0041,MOD-001,MOD-004,optional,no,Coordinate only the lodging modules that are activated.,PMS coordination reads stay status when front desk is active.
+DEP-0042,MOD-001,MOD-005,optional,no,Coordinate only the lodging modules that are activated.,PMS coordination reads folio status when folio is active.
+DEP-0043,MOD-001,MOD-006,optional,no,Coordinate only the lodging modules that are activated.,PMS coordination reads housekeeping status when housekeeping is active.
+DEP-0044,MOD-003,MOD-002,optional,no,Use a local availability view when room management is absent.,Reservation availability may come from room management.
+DEP-0045,MOD-004,MOD-003,required,yes,Block check-in and record the missing reservation context.,Front desk needs a reservation or walk-in reservation.
+DEP-0046,MOD-004,MOD-002,required,yes,Block room assignment and record the missing room context.,Check-in needs an assignable room.
+DEP-0047,MOD-004,MOD-005,optional,no,Check out without folio settlement when folio is not active.,Folio settlement is required only when folio is active and policy requires it.
+DEP-0048,MOD-005,MOD-004,required,yes,Block stay folio opening and record the missing stay.,A guest folio needs a stay context.
+DEP-0049,MOD-005,MOD-036,optional,no,Keep folio records inside guest billing.,Accounting is a separate module and is not specified in this tranche.
+DEP-0050,MOD-005,MOD-039,optional,no,Record payment without executing a payment service.,Payment management remains a separate module.
+DEP-0051,MOD-005,MOD-058,optional,no,Record tender without gateway execution.,Payment integration remains unstarted.
+DEP-0052,MOD-006,MOD-002,optional,no,Use a minimum room list maintained by housekeeping.,PMS room synchronization is optional.
+DEP-0053,MOD-006,MOD-027,optional,no,Store a local maintenance referral and room restriction.,Full maintenance management is not required to record a referral.
+DEP-0054,MOD-026,MOD-023,optional,no,Assign the hotel request without a generic task record.,Task services may be reused without transferring hotel-request ownership.
+DEP-0055,MOD-026,MOD-050,required,yes,Block the request and record the missing property context.,A hotel request belongs to a property.
+DEP-0056,MOD-002,MOD-050,required,yes,Block room operations and record the missing property context.,Rooms belong to a property.

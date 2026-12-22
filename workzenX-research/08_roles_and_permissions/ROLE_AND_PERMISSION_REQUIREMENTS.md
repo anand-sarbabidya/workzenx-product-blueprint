@@ -15,6 +15,9 @@ Status: Corrected draft for Tranche 1, with Tranche 2 role additions. Not a tech
 - Tranche 2 adds project management, recruitment, leave request and approval, shift scheduling, payroll run, leave-policy configuration, and hiring-decision permissions.
 - A project manager sees projects in the permitted business. A leave approver sees requests awaiting that approver. A payroll administrator sees payroll runs for authorized locations.
 - Hiring-decision authority is separate from recruitment intake. Jurisdiction hiring rules remain unresolved.
+- Tranche 3 adds property manager, reservation agent, front-desk agent, night auditor, cashier, room manager, housekeeping supervisor, room attendant, inspector, and service coordinator.
+- Hotel roles see only authorized properties. Refund approval, night-audit exception, room release after inspection, and configuration exception are approval or authority scopes, not implied by ordinary execution permission.
+- Consolidated hotel reporting requires an explicit grant. MBD-008 remains unresolved.
 
 ## Restrictions
 

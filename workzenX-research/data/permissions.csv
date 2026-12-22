@@ -27,3 +27,15 @@ PERM-0025,Manage schedules,business,Publish and assign shifts.,Tranche 2 draft p
 PERM-0026,Run payroll,business,Run payroll for authorized locations.,Tranche 2 draft permission.
 PERM-0027,Configure leave policy,business,Maintain leave balances and leave policy for one business.,Tranche 2 draft permission. Accrual values remain configurable and unapproved.
 PERM-0028,Record hiring decision,business,Record hire or no-hire for an application in one business.,Tranche 2 draft permission. Jurisdiction hiring rules remain unresolved.
+PERM-0029,Configure hotel property,business,"Configure property settings, policies, and business date.",Tranche 3 draft permission. Not a technical permission architecture.
+PERM-0030,Manage reservations,business,"Create, modify, cancel, and confirm reservations.",Tranche 3 draft permission. Not a technical permission architecture.
+PERM-0031,Manage rooms,business,"Maintain inventory, availability, assignment, and restrictions.",Tranche 3 draft permission. Not a technical permission architecture.
+PERM-0032,Operate front desk,business,Check guests in and out and operate in-house stays.,Tranche 3 draft permission. Not a technical permission architecture.
+PERM-0033,Close business date,business,Run night audit and advance the business date.,Tranche 3 draft permission. Not a technical permission architecture.
+PERM-0034,Operate cashier,business,Open and close a cashier shift and post payments.,Tranche 3 draft permission. Not a technical permission architecture.
+PERM-0035,Manage folio,business,"Post, adjust, and settle folio charges.",Tranche 3 draft permission. Not a technical permission architecture.
+PERM-0036,Approve refund,business,Approve or refuse a folio refund.,Tranche 3 draft permission. Not a technical permission architecture.
+PERM-0037,Manage housekeeping,business,Assign cleaning and release rooms.,Tranche 3 draft permission. Not a technical permission architecture.
+PERM-0038,Inspect rooms,business,Inspect rooms and record rework.,Tranche 3 draft permission. Not a technical permission architecture.
+PERM-0039,Manage hotel requests,business,"Create, assign, and complete hotel service requests.",Tranche 3 draft permission. Not a technical permission architecture.
+PERM-0040,View hotel reports,business,View property reports and consolidated hotel reports only with a grant.,Tranche 3 draft permission. Not a technical permission architecture.

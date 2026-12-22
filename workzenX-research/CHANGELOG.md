@@ -2,6 +2,13 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-22 — Phase 4 and Phase 5 Tranche 3 lodging drafts
+
+- Accepted Tranche 1 and Tranche 2 drafts with documented limitations and authorized Tranche 3.
+- Drafted specifications, workflows, and use cases for hotel property management, rooms, reservations, front desk and night audit, guest folio, housekeeping, and hotel service requests.
+- Added controlled features FEAT-00252 through FEAT-00331. Night audit is not treated as a standalone product. Tax and linen scope remain unresolved.
+- Did not start Tranche 4, implementation, architecture, or pricing.
+
 ## 2026-12-22 — Tranche 1 correction, handover, and Tranche 2 drafts
 
 - Accepted Tranche 1 as a functional draft with recorded limitations and corrected business rules, acceptance criteria, workflows, use-case coverage, permissions, and dependency contracts.

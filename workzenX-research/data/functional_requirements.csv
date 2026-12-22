@@ -124,3 +124,146 @@ FR-000122,MOD-033,SUB-0050,FEAT-00248,The system shall allow an authorized user 
 FR-000123,MOD-034,SUB-0052,FEAT-00249,The system shall calculate payroll from configured inputs. Statutory formulas are not fixed by this draft.,tranche_2,PROPOSED,stakeholder_requirement,FEAT-00249,
 FR-000124,MOD-034,SUB-0052,FEAT-00250,The system shall record jurisdiction payroll obligations as unresolved localization requirements until evidence confirms them.,tranche_2,PROPOSED,stakeholder_requirement,FEAT-00250,
 FR-000125,MOD-034,SUB-0052,FEAT-00251,The system shall allow payroll to use imported time when leave management is not purchased.,tranche_2,PROPOSED,stakeholder_requirement,FEAT-00251,
+FR-000126,MOD-003,SUB-0005,FEAT-00002,The system shall allow an authorized user to search availability and create a reservation.,tranche_3,PARTIALLY VERIFIED,competitor_evidence,FEAT-00002,SRC-000362 SRC-000363 SRC-000395 SRC-000400 SRC-000406 SRC-000433 SRC-000440 SRC-000441 SRC-000447 SRC-000449 SRC-000454 SRC-000463 SRC-000471
+FR-000127,MOD-003,SUB-0005,FEAT-00003,The system shall allow an authorized user to cancel or reinstate a reservation.,tranche_3,VERIFIED,competitor_evidence,FEAT-00003,SRC-000362 SRC-000474
+FR-000128,MOD-003,SUB-0006,FEAT-00004,The system shall allow an authorized user to create and manage a group block.,tranche_3,VERIFIED,competitor_evidence,FEAT-00004,SRC-000362 SRC-000363
+FR-000129,MOD-002,SUB-0003,FEAT-00005,The system shall allow an authorized user to view the room diary and assign a room to a reservation.,tranche_3,PARTIALLY VERIFIED,competitor_evidence,FEAT-00005,SRC-000362 SRC-000444 SRC-000451 SRC-000475
+FR-000130,MOD-004,SUB-0008,FEAT-00006,The system shall allow an authorized user to check a guest in.,tranche_3,PARTIALLY VERIFIED,competitor_evidence,FEAT-00006,SRC-000362 SRC-000363 SRC-000396 SRC-000401 SRC-000432 SRC-000442 SRC-000449 SRC-000455 SRC-000464 SRC-000472 SRC-000481
+FR-000131,MOD-004,SUB-0008,FEAT-00007,The system shall allow an authorized user to queue an arrival.,tranche_3,VERIFIED,competitor_evidence,FEAT-00007,SRC-000362
+FR-000132,MOD-002,SUB-0002,FEAT-00008,The system shall allow an authorized user to review and update room status for a room in the active property.,tranche_3,PARTIALLY VERIFIED,competitor_evidence,FEAT-00008,SRC-000362 SRC-000406 SRC-000411 SRC-000437 SRC-000476
+FR-000133,MOD-006,SUB-0012,FEAT-00009,The system shall generate and assign housekeeping tasks for rooms that require cleaning.,tranche_3,PARTIALLY VERIFIED,competitor_evidence,FEAT-00009,SRC-000361 SRC-000362 SRC-000403 SRC-000419 SRC-000518 SRC-000542
+FR-000134,MOD-005,SUB-0010,FEAT-00010,The system shall allow an authorized user to open and manage a guest folio.,tranche_3,PARTIALLY VERIFIED,competitor_evidence,FEAT-00010,SRC-000362 SRC-000397 SRC-000402 SRC-000406
+FR-000135,MOD-004,SUB-0009,FEAT-00011,The system shall allow an authorized user to close the business date.,tranche_3,PARTIALLY VERIFIED,competitor_evidence,FEAT-00011,SRC-000362 SRC-000363 SRC-000436
+FR-000136,MOD-006,SUB-0012,FEAT-00017,The system shall allow an authorized user to assign cleaning jobs and view the housekeeping timeline.,tranche_3,VERIFIED,competitor_evidence,FEAT-00017,SRC-000364 SRC-000378
+FR-000137,MOD-006,SUB-0013,FEAT-00018,The system shall allow an authorized user to use housekeeping checklists and inspections.,tranche_3,VERIFIED,competitor_evidence,FEAT-00018,SRC-000364
+FR-000138,MOD-006,SUB-0012,FEAT-00020,The system shall synchronize housekeeping status with the property system when that integration is active.,tranche_3,VERIFIED,competitor_evidence,FEAT-00020,SRC-000364 SRC-000365 SRC-000367
+FR-000139,MOD-003,SUB-0005,FEAT-00037,The system shall allow an authorized user to book a member rate or a multi-leg stay.,tranche_3,VERIFIED,competitor_evidence,FEAT-00037,SRC-000362
+FR-000140,MOD-005,SUB-0010,FEAT-00038,The system shall allow an authorized user to post a reservation charge.,tranche_3,VERIFIED,competitor_evidence,FEAT-00038,SRC-000362 SRC-000402
+FR-000141,MOD-005,SUB-0010,FEAT-00039,The system shall allow an authorized user to adjust a reservation charge.,tranche_3,VERIFIED,competitor_evidence,FEAT-00039,SRC-000362 SRC-000402
+FR-000142,MOD-005,SUB-0010,FEAT-00040,The system shall allow an authorized user to transfer reservation charges.,tranche_3,VERIFIED,competitor_evidence,FEAT-00040,SRC-000362
+FR-000143,MOD-005,SUB-0011,FEAT-00041,The system shall allow an authorized user to post a folio payment.,tranche_3,PARTIALLY VERIFIED,competitor_evidence,FEAT-00041,SRC-000362 SRC-000402 SRC-000449 SRC-000457
+FR-000144,MOD-005,SUB-0011,FEAT-00042,The system shall allow an authorized user to generate a folio or invoice.,tranche_3,VERIFIED,competitor_evidence,FEAT-00042,SRC-000362 SRC-000402 SRC-000477
+FR-000145,MOD-004,SUB-0008,FEAT-00043,The system shall allow an authorized user to check a guest out.,tranche_3,PARTIALLY VERIFIED,competitor_evidence,FEAT-00043,SRC-000362 SRC-000397 SRC-000401 SRC-000435 SRC-000443 SRC-000449 SRC-000456 SRC-000465 SRC-000466 SRC-000473
+FR-000146,MOD-002,SUB-0002,FEAT-00044,The system shall allow an authorized user to take a room out of order or out of service.,tranche_3,VERIFIED,competitor_evidence,FEAT-00044,SRC-000362
+FR-000147,MOD-004,SUB-0009,FEAT-00045,The system shall allow an authorized user to close a cashier shift.,tranche_3,VERIFIED,competitor_evidence,FEAT-00045,SRC-000362
+FR-000148,MOD-006,SUB-0012,FEAT-00046,The system shall record or estimate cleaning duration for a housekeeping task.,tranche_3,VERIFIED,competitor_evidence,FEAT-00046,SRC-000364
+FR-000149,MOD-006,SUB-0012,FEAT-00047,The system shall allow an authorized user to view housekeeping work above one property.,tranche_3,VERIFIED,competitor_evidence,FEAT-00047,SRC-000364 SRC-000377
+FR-000150,MOD-026,SUB-0038,FEAT-00048,The system shall allow an authorized user to track hotel service jobs.,tranche_3,VERIFIED,competitor_evidence,FEAT-00048,SRC-000379
+FR-000151,MOD-003,SUB-0005,FEAT-00063,The system shall allow an authorized user to create a walk-in reservation.,tranche_3,PARTIALLY VERIFIED,competitor_evidence,FEAT-00063,SRC-000362 SRC-000434
+FR-000152,MOD-005,SUB-0011,FEAT-00064,The system shall allow an authorized user to keep a folio open after departure.,tranche_3,VERIFIED,competitor_evidence,FEAT-00064,SRC-000362
+FR-000153,MOD-002,SUB-0004,FEAT-00066,"The system shall allow an authorized user to set availability, restrictions, and sell limits for a property.",tranche_3,VERIFIED,competitor_evidence,FEAT-00066,SRC-000362
+FR-000154,MOD-006,SUB-0013,FEAT-00067,The system shall allow an authorized user to record housekeeping discrepancies and room conditions.,tranche_3,VERIFIED,competitor_evidence,FEAT-00067,SRC-000362
+FR-000155,MOD-026,SUB-0038,FEAT-00069,"The system shall allow an authorized user to record a guest request, complaint, or incident.",tranche_3,VERIFIED,competitor_evidence,FEAT-00069,SRC-000362
+FR-000156,MOD-026,SUB-0039,FEAT-00071,The system shall allow an authorized user to record a shift handover.,tranche_3,VERIFIED,competitor_evidence,FEAT-00071,SRC-000362
+FR-000157,MOD-026,SUB-0039,FEAT-00072,"The system shall allow an authorized user to track parcels, valet, baggage, or lost items.",tranche_3,VERIFIED,competitor_evidence,FEAT-00072,SRC-000362
+FR-000158,MOD-005,SUB-0011,FEAT-00074,The system shall allow an authorized user to export folio or fiscal supporting documents.,tranche_3,VERIFIED,competitor_evidence,FEAT-00074,SRC-000362
+FR-000159,MOD-006,SUB-0013,FEAT-00078,The system shall allow an authorized user to record a housekeeping exception.,tranche_3,VERIFIED,competitor_evidence,FEAT-00078,SRC-000419
+FR-000160,MOD-004,SUB-0008,FEAT-00087,The system shall allow an authorized user to check a guest out from a departure list.,tranche_3,VERIFIED,competitor_evidence,FEAT-00087,SRC-000410
+FR-000161,MOD-005,SUB-0010,FEAT-00089,The system shall allow an authorized user to split a bill and adjust folio lines.,tranche_3,VERIFIED,competitor_evidence,FEAT-00089,SRC-000397
+FR-000162,MOD-005,SUB-0011,FEAT-00090,The system shall allow an authorized user to refund a folio payment.,tranche_3,VERIFIED,competitor_evidence,FEAT-00090,SRC-000402
+FR-000163,MOD-003,SUB-0005,FEAT-00091,The system shall allow an authorized user to create a split-stay reservation.,tranche_3,VERIFIED,competitor_evidence,FEAT-00091,SRC-000400
+FR-000164,MOD-003,SUB-0007,FEAT-00092,The system shall allow an authorized user to create a rate plan.,tranche_3,VERIFIED,competitor_evidence,FEAT-00092,SRC-000478
+FR-000165,MOD-003,SUB-0005,FEAT-00093,The system shall allow an authorized user to issue a booking confirmation.,tranche_3,PARTIALLY VERIFIED,competitor_evidence,FEAT-00093,SRC-000468
+FR-000166,MOD-004,SUB-0008,FEAT-00094,The system shall allow an authorized user to add an accompanying guest to a stay.,tranche_3,PARTIALLY VERIFIED,competitor_evidence,FEAT-00094,SRC-000482
+FR-000167,MOD-006,SUB-0012,FEAT-00095,The system shall allow an authorized user to configure housekeeping status codes and cleaning schedules.,tranche_3,PARTIALLY VERIFIED,competitor_evidence,FEAT-00095,SRC-000458 SRC-000459
+FR-000168,MOD-004,SUB-0008,FEAT-00110,The system shall allow a guest to complete mobile or self check-in when that channel is enabled.,tranche_3,PARTIALLY VERIFIED,competitor_evidence,FEAT-00110,SRC-000517
+FR-000169,MOD-026,SUB-0038,FEAT-00136,The system shall allow an authorized user to raise a staff safety alert.,tranche_3,PARTIALLY VERIFIED,competitor_evidence,FEAT-00136,SRC-000574
+FR-000170,MOD-002,SUB-0002,FEAT-00159,The system shall allow an authorized user to take a room out of service separately from an out-of-order condition.,tranche_3,VERIFIED,competitor_evidence,FEAT-00159,SRC-000362
+FR-000171,MOD-004,SUB-0008,FEAT-00160,The system shall allow an authorized user to flag an arrival for advance check-in.,tranche_3,VERIFIED,competitor_evidence,FEAT-00160,SRC-000362
+FR-000172,MOD-004,SUB-0008,FEAT-00161,The system shall allow an authorized user to check in multiple arrivals together.,tranche_3,VERIFIED,competitor_evidence,FEAT-00161,SRC-000362
+FR-000173,MOD-004,SUB-0008,FEAT-00162,The system shall allow an authorized user to reverse a same-day check-in.,tranche_3,VERIFIED,competitor_evidence,FEAT-00162,SRC-000362
+FR-000174,MOD-004,SUB-0008,FEAT-00163,The system shall allow an authorized user to reinstate a checked-out reservation.,tranche_3,VERIFIED,competitor_evidence,FEAT-00163,SRC-000362
+FR-000175,MOD-002,SUB-0003,FEAT-00164,The system shall allow an authorized user to place a room on hold.,tranche_3,VERIFIED,competitor_evidence,FEAT-00164,SRC-000362
+FR-000176,MOD-002,SUB-0003,FEAT-00165,The system shall allow an authorized user to swap or shift assigned rooms.,tranche_3,VERIFIED,competitor_evidence,FEAT-00165,SRC-000362
+FR-000177,MOD-002,SUB-0003,FEAT-00166,The system shall allow an authorized user to move an in-house guest to another room.,tranche_3,VERIFIED,competitor_evidence,FEAT-00166,SRC-000362
+FR-000178,MOD-002,SUB-0003,FEAT-00167,The system shall allow an authorized user to batch-assign rooms to arrivals.,tranche_3,VERIFIED,competitor_evidence,FEAT-00167,SRC-000362
+FR-000179,MOD-003,SUB-0005,FEAT-00176,The system shall allow an authorized user to book a multi-leg stay.,tranche_3,VERIFIED,competitor_evidence,FEAT-00176,SRC-000362
+FR-000180,MOD-002,SUB-0004,FEAT-00177,The system shall allow an authorized user to review property availability.,tranche_3,VERIFIED,competitor_evidence,FEAT-00177,SRC-000362
+FR-000181,MOD-005,SUB-0011,FEAT-00179,The system shall allow an authorized user to maintain fiscal supporting documents.,tranche_3,VERIFIED,competitor_evidence,FEAT-00179,SRC-000362
+FR-000182,MOD-006,SUB-0012,FEAT-00180,The system shall allow an authorized user to use the housekeeping board.,tranche_3,VERIFIED,competitor_evidence,FEAT-00180,SRC-000362
+FR-000183,MOD-006,SUB-0012,FEAT-00181,The system shall track housekeeping attendant progress.,tranche_3,VERIFIED,competitor_evidence,FEAT-00181,SRC-000362
+FR-000184,MOD-026,SUB-0038,FEAT-00182,The system shall allow an authorized user to create and manage a hotel request ticket.,tranche_3,VERIFIED,competitor_evidence,FEAT-00182,SRC-000547
+FR-000185,MOD-026,SUB-0038,FEAT-00188,The system shall allow an authorized user to manage hotel service orders.,tranche_3,VERIFIED,competitor_evidence,FEAT-00188,SRC-000362
+FR-000186,MOD-002,SUB-0004,FEAT-00190,The system shall allow an authorized user to maintain sell limits.,tranche_3,VERIFIED,competitor_evidence,FEAT-00190,SRC-000362
+FR-000187,MOD-002,SUB-0004,FEAT-00191,The system shall allow an authorized user to apply a temporary room condition.,tranche_3,VERIFIED,competitor_evidence,FEAT-00191,SRC-000362
+FR-000188,MOD-001,SUB-0001,FEAT-00192,"The system shall coordinate a lodging stay across the modules activated for the property without taking over room, reservation, front-desk, folio, or housekeeping ownership.",tranche_3,PARTIALLY VERIFIED,competitor_evidence,FEAT-00192,SRC-000451
+FR-000189,MOD-001,SUB-0001,FEAT-00252,The system shall allow an authorized user to configure a hotel property.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00252,
+FR-000190,MOD-001,SUB-0001,FEAT-00253,The system shall allow an authorized tenant to operate more than one hotel property.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00253,
+FR-000191,MOD-001,SUB-0001,FEAT-00254,The system shall allow an authorized user to maintain property operational settings and policies.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00254,
+FR-000192,MOD-001,SUB-0001,FEAT-00255,The system shall maintain a business date for each hotel property.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00255,
+FR-000193,MOD-001,SUB-0001,FEAT-00256,The system shall allow an authorized user to define accommodation types for a property.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00256,
+FR-000194,MOD-001,SUB-0001,FEAT-00257,The system shall show an operational dashboard for the selected property.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00257,
+FR-000195,MOD-001,SUB-0001,FEAT-00258,"The system shall coordinate reservations, rooms, front desk, folios, and housekeeping when those modules are activated for the property.",tranche_3,PROPOSED,stakeholder_requirement,FEAT-00258,
+FR-000196,MOD-001,SUB-0001,FEAT-00259,The system shall restrict hotel operations to the properties and businesses the user is authorized to access.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00259,
+FR-000197,MOD-001,SUB-0001,FEAT-00260,The system shall produce operational reports for the selected property.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00260,
+FR-000198,MOD-001,SUB-0001,FEAT-00261,The system shall synchronize stay status across activated lodging modules.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00261,
+FR-000199,MOD-001,SUB-0001,FEAT-00262,The system shall record exceptions when property configuration or cross-module synchronization fails.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00262,
+FR-000200,MOD-002,SUB-0002,FEAT-00263,The system shall allow an authorized user to define room types and categories.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00263,
+FR-000201,MOD-002,SUB-0002,FEAT-00264,The system shall maintain the physical room inventory of a property.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00264,
+FR-000202,MOD-002,SUB-0002,FEAT-00265,The system shall allow an authorized user to configure room amenities.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00265,
+FR-000203,MOD-002,SUB-0002,FEAT-00266,The system shall store occupancy capacity for a room or room type.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00266,
+FR-000204,MOD-002,SUB-0002,FEAT-00267,The system shall reconcile physical occupancy with front-office occupancy.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00267,
+FR-000205,MOD-002,SUB-0002,FEAT-00268,The system shall store housekeeping status separately from front-office occupancy.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00268,
+FR-000206,MOD-002,SUB-0002,FEAT-00269,The system shall record a room inspection result against the room.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00269,
+FR-000207,MOD-002,SUB-0002,FEAT-00270,The system shall apply a maintenance restriction to room availability.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00270,
+FR-000208,MOD-002,SUB-0003,FEAT-00271,The system shall allow a reservation to hold a room type before a physical room is assigned.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00271,
+FR-000209,MOD-002,SUB-0003,FEAT-00272,The system shall allow an authorized user to change an assigned room.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00272,
+FR-000210,MOD-002,SUB-0004,FEAT-00273,The system shall report room availability for a property.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00273,
+FR-000211,MOD-002,SUB-0004,FEAT-00274,The system shall calculate sellable availability separately from physical room inventory.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00274,
+FR-000212,MOD-003,SUB-0005,FEAT-00275,The system shall allow an authorized user to create a corporate reservation.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00275,
+FR-000213,MOD-003,SUB-0005,FEAT-00276,The system shall allow an authorized user to modify a reservation.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00276,
+FR-000214,MOD-003,SUB-0005,FEAT-00277,The system shall allow an authorized user to record a reservation deposit or guarantee.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00277,
+FR-000215,MOD-003,SUB-0005,FEAT-00278,The system shall allow an authorized user to process a reservation no-show.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00278,
+FR-000216,MOD-003,SUB-0005,FEAT-00279,The system shall allow an authorized user to place a request on a waiting list when availability is absent.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00279,
+FR-000217,MOD-003,SUB-0005,FEAT-00280,The system shall store scheduled arrival and departure for a reservation.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00280,
+FR-000218,MOD-003,SUB-0005,FEAT-00281,The system shall record booking source and guest details on a reservation.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00281,
+FR-000219,MOD-003,SUB-0005,FEAT-00282,The system shall allow an authorized user to select a room type during booking.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00282,
+FR-000220,MOD-003,SUB-0006,FEAT-00283,The system shall apply overbooking and sell-limit policy to group inventory.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00283,
+FR-000221,MOD-003,SUB-0007,FEAT-00284,The system shall allow an authorized user to attach a package to a rate plan.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00284,
+FR-000222,MOD-003,SUB-0007,FEAT-00285,The system shall produce reservation reports for the selected property.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00285,
+FR-000223,MOD-004,SUB-0008,FEAT-00286,The system shall allow an authorized user to register a guest at arrival.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00286,
+FR-000224,MOD-004,SUB-0008,FEAT-00287,The system shall record whether required identity verification was completed.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00287,
+FR-000225,MOD-004,SUB-0008,FEAT-00288,The system shall allow early check-in when property policy allows it.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00288,
+FR-000226,MOD-004,SUB-0008,FEAT-00289,The system shall allow an authorized user to check in a walk-in guest.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00289,
+FR-000227,MOD-004,SUB-0008,FEAT-00290,The system shall allow an authorized user to operate an in-house stay.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00290,
+FR-000228,MOD-004,SUB-0008,FEAT-00291,The system shall allow late check-out when property policy allows it.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00291,
+FR-000229,MOD-004,SUB-0008,FEAT-00292,The system shall allow express checkout when the folio and stay meet the property checkout rules.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00292,
+FR-000230,MOD-004,SUB-0008,FEAT-00293,The system shall record a check-out exception when check-out cannot complete.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00293,
+FR-000231,MOD-004,SUB-0008,FEAT-00294,The system shall allow an authorized user to change the room of an in-house stay.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00294,
+FR-000232,MOD-004,SUB-0009,FEAT-00295,The system shall allow an authorized cashier to open a cashier shift.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00295,
+FR-000233,MOD-004,SUB-0009,FEAT-00296,The system shall allow an authorized user to hand over a front-desk shift.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00296,
+FR-000234,MOD-004,SUB-0009,FEAT-00297,The system shall reconcile reservation status with room occupancy before business-date close.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00297,
+FR-000235,MOD-004,SUB-0009,FEAT-00298,The system shall run night audit checks for the property business date.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00298,
+FR-000236,MOD-004,SUB-0009,FEAT-00299,The system shall advance the property business date after a successful close.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00299,
+FR-000237,MOD-004,SUB-0009,FEAT-00300,The system shall record a night-audit exception.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00300,
+FR-000238,MOD-004,SUB-0009,FEAT-00301,The system shall produce front-desk operational reports for the property.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00301,
+FR-000239,MOD-005,SUB-0010,FEAT-00302,The system shall allow a folio to hold more than one window.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00302,
+FR-000240,MOD-005,SUB-0010,FEAT-00303,The system shall allow an authorized user to configure charge types.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00303,
+FR-000241,MOD-005,SUB-0010,FEAT-00304,The system shall post a room charge to the guest folio.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00304,
+FR-000242,MOD-005,SUB-0010,FEAT-00305,The system shall post an ancillary charge to the guest folio.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00305,
+FR-000243,MOD-005,SUB-0010,FEAT-00306,The system shall allow an authorized user to apply a folio discount.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00306,
+FR-000244,MOD-005,SUB-0010,FEAT-00307,The system shall post a recorded deposit to the guest folio.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00307,
+FR-000245,MOD-005,SUB-0010,FEAT-00308,The system shall route designated charges to a corporate billing folio.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00308,
+FR-000246,MOD-005,SUB-0011,FEAT-00309,The system shall require approval before a refund is completed when refund approval is configured.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00309,
+FR-000247,MOD-005,SUB-0011,FEAT-00310,The system shall settle a folio when the balance is cleared.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00310,
+FR-000248,MOD-005,SUB-0011,FEAT-00311,The system shall allow a property to configure tax and service charge display from stored configuration.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00311,
+FR-000249,MOD-005,SUB-0011,FEAT-00312,The system shall reconcile folio postings for the business date.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00312,
+FR-000250,MOD-005,SUB-0011,FEAT-00313,The system shall retain folio history for authorized review.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00313,
+FR-000251,MOD-006,SUB-0012,FEAT-00314,The system shall maintain housekeeping personnel eligible for assignment at a property.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00314,
+FR-000252,MOD-006,SUB-0012,FEAT-00315,The system shall allow cleaning tasks to be assigned manually or automatically.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00315,
+FR-000253,MOD-006,SUB-0012,FEAT-00316,The system shall allow an authorized user to set cleaning priority.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00316,
+FR-000254,MOD-006,SUB-0012,FEAT-00317,The system shall release a room after cleaning and any required inspection.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00317,
+FR-000255,MOD-006,SUB-0012,FEAT-00318,The system shall report housekeeping productivity for the property.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00318,
+FR-000256,MOD-006,SUB-0013,FEAT-00319,The system shall return a failed room inspection to cleaning rework.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00319,
+FR-000257,MOD-006,SUB-0013,FEAT-00320,The system shall allow a housekeeping finding to be escalated to maintenance.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00320,
+FR-000258,MOD-006,SUB-0013,FEAT-00321,The system shall record linen and laundry handling as proposed or unresolved scope where evidence is insufficient.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00321,
+FR-000259,MOD-006,SUB-0013,FEAT-00322,The system shall allow housekeeping to record a lost-and-found item found in a room.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00322,
+FR-000260,MOD-026,SUB-0038,FEAT-00323,The system shall classify a hotel service request by category.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00323,
+FR-000261,MOD-026,SUB-0038,FEAT-00324,The system shall assign a hotel service request to a department or person.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00324,
+FR-000262,MOD-026,SUB-0038,FEAT-00325,The system shall store priority and deadline on a hotel service request.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00325,
+FR-000263,MOD-026,SUB-0038,FEAT-00326,The system shall escalate a hotel service request that passes its deadline.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00326,
+FR-000264,MOD-026,SUB-0038,FEAT-00327,The system shall transfer a hotel service request from one department to another.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00327,
+FR-000265,MOD-026,SUB-0038,FEAT-00328,The system shall allow an authorized user to complete a hotel service request.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00328,
+FR-000266,MOD-026,SUB-0038,FEAT-00329,The system shall record guest feedback on a completed hotel service request.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00329,
+FR-000267,MOD-026,SUB-0038,FEAT-00330,The system shall refer a hotel service request to maintenance when the request is a maintenance issue.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00330,
+FR-000268,MOD-026,SUB-0039,FEAT-00331,The system shall report hotel service requests for the selected property.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00331,

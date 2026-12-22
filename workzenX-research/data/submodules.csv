@@ -1,17 +1,17 @@
 submodule_id,module_id,submodule_name,canonical_owner_module_id,specification_status,notes
-SUB-0001,MOD-001,Property operating controls,MOD-001,baseline_approved_not_fully_specified,Promoted from R3S-001.
-SUB-0002,MOD-002,Room inventory and status,MOD-002,baseline_approved_not_fully_specified,Promoted from R3S-002.
-SUB-0003,MOD-002,Room allocation,MOD-002,baseline_approved_not_fully_specified,Promoted from R3S-003.
-SUB-0004,MOD-002,Room availability and restrictions,MOD-002,baseline_approved_not_fully_specified,Promoted from R3S-004.
-SUB-0005,MOD-003,Individual reservations,MOD-003,baseline_approved_not_fully_specified,Promoted from R3S-005.
-SUB-0006,MOD-003,Group and block reservations,MOD-003,baseline_approved_not_fully_specified,Promoted from R3S-006.
-SUB-0007,MOD-003,Rates and packages,MOD-003,baseline_approved_not_fully_specified,Promoted from R3S-007.
-SUB-0008,MOD-004,Check-in and check-out,MOD-004,baseline_approved_not_fully_specified,Promoted from R3S-008.
-SUB-0009,MOD-004,Night audit and cashier close,MOD-004,baseline_approved_not_fully_specified,Promoted from R3S-009.
-SUB-0010,MOD-005,Folio charges and adjustments,MOD-005,baseline_approved_not_fully_specified,Promoted from R3S-010.
-SUB-0011,MOD-005,Folio settlement and invoicing,MOD-005,baseline_approved_not_fully_specified,Promoted from R3S-011.
-SUB-0012,MOD-006,Cleaning assignment and status,MOD-006,baseline_approved_not_fully_specified,Promoted from R3S-012.
-SUB-0013,MOD-006,Housekeeping inspection and exceptions,MOD-006,baseline_approved_not_fully_specified,Promoted from R3S-013.
+SUB-0001,MOD-001,Property operating controls,MOD-001,tranche3_draft,Promoted from R3S-001.
+SUB-0002,MOD-002,Room inventory and status,MOD-002,tranche3_draft,Promoted from R3S-002.
+SUB-0003,MOD-002,Room allocation,MOD-002,tranche3_draft,Promoted from R3S-003.
+SUB-0004,MOD-002,Room availability and restrictions,MOD-002,tranche3_draft,Promoted from R3S-004.
+SUB-0005,MOD-003,Individual reservations,MOD-003,tranche3_draft,Promoted from R3S-005.
+SUB-0006,MOD-003,Group and block reservations,MOD-003,tranche3_draft,Promoted from R3S-006.
+SUB-0007,MOD-003,Rates and packages,MOD-003,tranche3_draft,Promoted from R3S-007.
+SUB-0008,MOD-004,Check-in and check-out,MOD-004,tranche3_draft,Promoted from R3S-008.
+SUB-0009,MOD-004,Night audit and cashier close,MOD-004,tranche3_draft,Promoted from R3S-009.
+SUB-0010,MOD-005,Folio charges and adjustments,MOD-005,tranche3_draft,Promoted from R3S-010.
+SUB-0011,MOD-005,Folio settlement and invoicing,MOD-005,tranche3_draft,Promoted from R3S-011.
+SUB-0012,MOD-006,Cleaning assignment and status,MOD-006,tranche3_draft,Promoted from R3S-012.
+SUB-0013,MOD-006,Housekeeping inspection and exceptions,MOD-006,tranche3_draft,Promoted from R3S-013.
 SUB-0014,MOD-007,Channel inventory publication,MOD-007,baseline_approved_not_fully_specified,Promoted from R3S-014.
 SUB-0015,MOD-008,Booking engine,MOD-008,baseline_approved_not_fully_specified,Promoted from R3S-015.
 SUB-0016,MOD-009,Central reservation intake,MOD-009,baseline_approved_not_fully_specified,Promoted from R3S-016.
@@ -36,8 +36,8 @@ SUB-0034,MOD-024,Projects and workspaces,MOD-024,tranche2_draft,Promoted from R3
 SUB-0035,MOD-024,"Dependencies, statuses, and delivery",MOD-024,tranche2_draft,Promoted from R3S-035.
 SUB-0036,MOD-025,Workflow design and execution,MOD-025,priority_tranche_draft,Promoted from R3S-036.
 SUB-0037,MOD-025,Workflow versioning and approvals,MOD-025,priority_tranche_draft,Promoted from R3S-037.
-SUB-0038,MOD-026,Guest and internal requests,MOD-026,baseline_approved_not_fully_specified,Promoted from R3S-038.
-SUB-0039,MOD-026,Shift handover and item tracking,MOD-026,baseline_approved_not_fully_specified,Promoted from R3S-039.
+SUB-0038,MOD-026,Guest and internal requests,MOD-026,tranche3_draft,Promoted from R3S-038.
+SUB-0039,MOD-026,Shift handover and item tracking,MOD-026,tranche3_draft,Promoted from R3S-039.
 SUB-0040,MOD-027,Work orders,MOD-027,baseline_approved_not_fully_specified,Promoted from R3S-040.
 SUB-0041,MOD-027,Preventive maintenance,MOD-027,baseline_approved_not_fully_specified,Promoted from R3S-041.
 SUB-0042,MOD-028,Asset register,MOD-028,baseline_approved_not_fully_specified,Promoted from R3S-042.

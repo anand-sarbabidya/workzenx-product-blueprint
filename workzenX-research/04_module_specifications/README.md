@@ -14,6 +14,7 @@ Specified as drafts:
 - Task management
 - Shared workflow execution service
 - Project management, recruitment, leave management, workforce scheduling, and payroll management
+- Hotel property management, room management, reservation management, front desk and night audit, guest folio and billing, housekeeping, and hotel service requests
 - Notifications, audit, import and export, reporting, and localization and mobile access
 
 See [SPECIFICATION_COVERAGE_MATRIX.md](SPECIFICATION_COVERAGE_MATRIX.md), [REMAINING_MODULE_SPECIFICATION_BACKLOG.md](REMAINING_MODULE_SPECIFICATION_BACKLOG.md), [WORKZENX_PRIORITY_TRANCHE_OVERVIEW.md](WORKZENX_PRIORITY_TRANCHE_OVERVIEW.md), and [../WORKZENX_TRANCHE1_DEVELOPMENT_HANDOVER.md](../WORKZENX_TRANCHE1_DEVELOPMENT_HANDOVER.md).

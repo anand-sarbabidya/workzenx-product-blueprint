@@ -64,3 +64,86 @@ These additions do not create provisional R3 predecessors. They are recorded in 
 - FEAT-00249 Configure payroll calculation inputs: parent SUB-0052, owner MOD-034. Calculation inputs are configurable. Statutory formulas are not invented.
 - FEAT-00250 Record unresolved jurisdiction payroll obligations: parent SUB-0052, owner MOD-034. Jurisdiction obligations remain evidence and localization requirements.
 - FEAT-00251 Run payroll from imported time without leave management: parent SUB-0052, owner MOD-034. Payroll may use imported time when leave is not purchased.
+
+## Tranche 3 controlled specification changes
+
+- FEAT-00252 Configure a hotel property: parent SUB-0001, owner MOD-001. Proposed lodging behavior requested by the sponsor.
+- FEAT-00253 Manage multiple properties in one tenant: parent SUB-0001, owner MOD-001. Proposed lodging behavior requested by the sponsor.
+- FEAT-00254 Maintain property operational settings and policies: parent SUB-0001, owner MOD-001. Proposed lodging behavior requested by the sponsor.
+- FEAT-00255 Maintain the property business date: parent SUB-0001, owner MOD-001. Proposed lodging behavior requested by the sponsor.
+- FEAT-00256 Define accommodation types: parent SUB-0001, owner MOD-001. Proposed lodging behavior requested by the sponsor.
+- FEAT-00257 Show a property operational dashboard: parent SUB-0001, owner MOD-001. Proposed lodging behavior requested by the sponsor.
+- FEAT-00258 Coordinate activated lodging modules: parent SUB-0001, owner MOD-001. Proposed lodging behavior requested by the sponsor.
+- FEAT-00259 Control multi-property and multi-business access: parent SUB-0001, owner MOD-001. Proposed lodging behavior requested by the sponsor.
+- FEAT-00260 Produce property operational reports: parent SUB-0001, owner MOD-001. Proposed lodging behavior requested by the sponsor.
+- FEAT-00261 Synchronize cross-module stay status: parent SUB-0001, owner MOD-001. Proposed lodging behavior requested by the sponsor.
+- FEAT-00262 Record property configuration exceptions: parent SUB-0001, owner MOD-001. Proposed lodging behavior requested by the sponsor.
+- FEAT-00263 Define room types and categories: parent SUB-0002, owner MOD-002. Proposed lodging behavior requested by the sponsor.
+- FEAT-00264 Maintain physical room inventory: parent SUB-0002, owner MOD-002. Proposed lodging behavior requested by the sponsor.
+- FEAT-00265 Configure room amenities: parent SUB-0002, owner MOD-002. Proposed lodging behavior requested by the sponsor.
+- FEAT-00266 Set room occupancy capacity: parent SUB-0002, owner MOD-002. Proposed lodging behavior requested by the sponsor.
+- FEAT-00267 Reconcile room occupancy: parent SUB-0002, owner MOD-002. Proposed lodging behavior requested by the sponsor.
+- FEAT-00268 Record housekeeping status on a room: parent SUB-0002, owner MOD-002. Proposed lodging behavior requested by the sponsor.
+- FEAT-00269 Record a room inspection result: parent SUB-0002, owner MOD-002. Proposed lodging behavior requested by the sponsor.
+- FEAT-00270 Apply a maintenance restriction to a room: parent SUB-0002, owner MOD-002. Proposed lodging behavior requested by the sponsor.
+- FEAT-00271 Allocate a room type to a reservation: parent SUB-0003, owner MOD-002. Proposed lodging behavior requested by the sponsor.
+- FEAT-00272 Change an assigned room: parent SUB-0003, owner MOD-002. Proposed lodging behavior requested by the sponsor.
+- FEAT-00273 Report room availability: parent SUB-0004, owner MOD-002. Proposed lodging behavior requested by the sponsor.
+- FEAT-00274 Distinguish sellable availability from physical inventory: parent SUB-0004, owner MOD-002. Proposed lodging behavior requested by the sponsor.
+- FEAT-00275 Create a corporate reservation: parent SUB-0005, owner MOD-003. Proposed lodging behavior requested by the sponsor.
+- FEAT-00276 Modify a reservation: parent SUB-0005, owner MOD-003. Proposed lodging behavior requested by the sponsor.
+- FEAT-00277 Record a reservation deposit or guarantee: parent SUB-0005, owner MOD-003. Proposed lodging behavior requested by the sponsor.
+- FEAT-00278 Process a no-show: parent SUB-0005, owner MOD-003. Proposed lodging behavior requested by the sponsor.
+- FEAT-00279 Place a reservation on a waiting list: parent SUB-0005, owner MOD-003. Proposed lodging behavior requested by the sponsor.
+- FEAT-00280 Schedule arrival and departure: parent SUB-0005, owner MOD-003. Proposed lodging behavior requested by the sponsor.
+- FEAT-00281 Record booking source and guest details: parent SUB-0005, owner MOD-003. Proposed lodging behavior requested by the sponsor.
+- FEAT-00282 Select a room type during booking: parent SUB-0005, owner MOD-003. Proposed lodging behavior requested by the sponsor.
+- FEAT-00283 Apply group overbooking and sell-limit policy: parent SUB-0006, owner MOD-003. Proposed lodging behavior requested by the sponsor.
+- FEAT-00284 Attach a package to a rate plan: parent SUB-0007, owner MOD-003. Proposed lodging behavior requested by the sponsor.
+- FEAT-00285 Produce reservation reports: parent SUB-0007, owner MOD-003. Proposed lodging behavior requested by the sponsor.
+- FEAT-00286 Register a guest at arrival: parent SUB-0008, owner MOD-004. Proposed lodging behavior requested by the sponsor.
+- FEAT-00287 Record identity verification status: parent SUB-0008, owner MOD-004. Proposed lodging behavior requested by the sponsor.
+- FEAT-00288 Perform early check-in: parent SUB-0008, owner MOD-004. Proposed lodging behavior requested by the sponsor.
+- FEAT-00289 Check in a walk-in guest: parent SUB-0008, owner MOD-004. Proposed lodging behavior requested by the sponsor.
+- FEAT-00290 Operate an in-house stay: parent SUB-0008, owner MOD-004. Proposed lodging behavior requested by the sponsor.
+- FEAT-00291 Perform late check-out: parent SUB-0008, owner MOD-004. Proposed lodging behavior requested by the sponsor.
+- FEAT-00292 Perform express checkout: parent SUB-0008, owner MOD-004. Proposed lodging behavior requested by the sponsor.
+- FEAT-00293 Handle a check-out exception: parent SUB-0008, owner MOD-004. Proposed lodging behavior requested by the sponsor.
+- FEAT-00294 Change a room during the stay: parent SUB-0008, owner MOD-004. Proposed lodging behavior requested by the sponsor.
+- FEAT-00295 Open a cashier shift: parent SUB-0009, owner MOD-004. Proposed lodging behavior requested by the sponsor.
+- FEAT-00296 Hand over a front-desk shift: parent SUB-0009, owner MOD-004. Proposed lodging behavior requested by the sponsor.
+- FEAT-00297 Reconcile reservations and occupancy: parent SUB-0009, owner MOD-004. Proposed lodging behavior requested by the sponsor.
+- FEAT-00298 Run night audit checks: parent SUB-0009, owner MOD-004. Proposed lodging behavior requested by the sponsor.
+- FEAT-00299 Advance the business date: parent SUB-0009, owner MOD-004. Proposed lodging behavior requested by the sponsor.
+- FEAT-00300 Record a night-audit exception: parent SUB-0009, owner MOD-004. Proposed lodging behavior requested by the sponsor.
+- FEAT-00301 Produce front-desk operational reports: parent SUB-0009, owner MOD-004. Proposed lodging behavior requested by the sponsor.
+- FEAT-00302 Create multiple folio windows: parent SUB-0010, owner MOD-005. Proposed lodging behavior requested by the sponsor.
+- FEAT-00303 Configure charge types: parent SUB-0010, owner MOD-005. Proposed lodging behavior requested by the sponsor.
+- FEAT-00304 Post a room charge: parent SUB-0010, owner MOD-005. Proposed lodging behavior requested by the sponsor.
+- FEAT-00305 Post an ancillary charge: parent SUB-0010, owner MOD-005. Proposed lodging behavior requested by the sponsor.
+- FEAT-00306 Apply a folio discount: parent SUB-0010, owner MOD-005. Proposed lodging behavior requested by the sponsor.
+- FEAT-00307 Post a deposit to a folio: parent SUB-0010, owner MOD-005. Proposed lodging behavior requested by the sponsor.
+- FEAT-00308 Route charges to corporate billing: parent SUB-0010, owner MOD-005. Proposed lodging behavior requested by the sponsor.
+- FEAT-00309 Request and approve a refund: parent SUB-0011, owner MOD-005. Proposed lodging behavior requested by the sponsor.
+- FEAT-00310 Settle a folio: parent SUB-0011, owner MOD-005. Proposed lodging behavior requested by the sponsor.
+- FEAT-00311 Configure tax and service charge display: parent SUB-0011, owner MOD-005. Proposed lodging behavior requested by the sponsor.
+- FEAT-00312 Reconcile folio postings: parent SUB-0011, owner MOD-005. Proposed lodging behavior requested by the sponsor.
+- FEAT-00313 Retain folio history: parent SUB-0011, owner MOD-005. Proposed lodging behavior requested by the sponsor.
+- FEAT-00314 Maintain housekeeping personnel assignments: parent SUB-0012, owner MOD-006. Proposed lodging behavior requested by the sponsor.
+- FEAT-00315 Assign cleaning manually or automatically: parent SUB-0012, owner MOD-006. Proposed lodging behavior requested by the sponsor.
+- FEAT-00316 Set cleaning priority: parent SUB-0012, owner MOD-006. Proposed lodging behavior requested by the sponsor.
+- FEAT-00317 Release a room after cleaning: parent SUB-0012, owner MOD-006. Proposed lodging behavior requested by the sponsor.
+- FEAT-00318 Report housekeeping productivity: parent SUB-0012, owner MOD-006. Proposed lodging behavior requested by the sponsor.
+- FEAT-00319 Return a failed inspection to cleaning rework: parent SUB-0013, owner MOD-006. Proposed lodging behavior requested by the sponsor.
+- FEAT-00320 Escalate a housekeeping finding to maintenance: parent SUB-0013, owner MOD-006. Proposed lodging behavior requested by the sponsor.
+- FEAT-00321 Record linen and laundry as unresolved scope: parent SUB-0013, owner MOD-006. Proposed lodging behavior requested by the sponsor.
+- FEAT-00322 Record a housekeeping lost-and-found item: parent SUB-0013, owner MOD-006. Proposed lodging behavior requested by the sponsor.
+- FEAT-00323 Classify a hotel service request: parent SUB-0038, owner MOD-026. Proposed lodging behavior requested by the sponsor.
+- FEAT-00324 Assign a hotel service request: parent SUB-0038, owner MOD-026. Proposed lodging behavior requested by the sponsor.
+- FEAT-00325 Set request priority and deadline: parent SUB-0038, owner MOD-026. Proposed lodging behavior requested by the sponsor.
+- FEAT-00326 Escalate an overdue service request: parent SUB-0038, owner MOD-026. Proposed lodging behavior requested by the sponsor.
+- FEAT-00327 Transfer a request between departments: parent SUB-0038, owner MOD-026. Proposed lodging behavior requested by the sponsor.
+- FEAT-00328 Complete a hotel service request: parent SUB-0038, owner MOD-026. Proposed lodging behavior requested by the sponsor.
+- FEAT-00329 Record guest feedback on a request: parent SUB-0038, owner MOD-026. Proposed lodging behavior requested by the sponsor.
+- FEAT-00330 Refer a service request to maintenance: parent SUB-0038, owner MOD-026. Proposed lodging behavior requested by the sponsor.
+- FEAT-00331 Report hotel service requests: parent SUB-0039, owner MOD-026. Proposed lodging behavior requested by the sponsor.

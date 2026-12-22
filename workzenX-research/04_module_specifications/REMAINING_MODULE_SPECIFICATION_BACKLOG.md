@@ -1,6 +1,6 @@
 # Remaining module specification backlog
 
-Tranche 1 and Tranche 2 drafts do not specify all 47 business modules. Drafts are not implementation approval.
+Tranche 1, Tranche 2, and Tranche 3 drafts do not specify all 47 business modules. Drafts are not stakeholder approval and are not implementation-ready.
 
 ## Unresolved mandate seed items retained
 
@@ -45,12 +45,6 @@ Tranche 1 and Tranche 2 drafts do not specify all 47 business modules. Drafts ar
 
 ## Modules not in this specification tranche
 
-- MOD-001 Hotel property management: baseline approved, specification not started.
-- MOD-002 Room management: baseline approved, specification not started.
-- MOD-003 Reservation management: baseline approved, specification not started.
-- MOD-004 Front desk and night audit: baseline approved, specification not started.
-- MOD-005 Guest folio and billing: baseline approved, specification not started.
-- MOD-006 Housekeeping management: baseline approved, specification not started.
 - MOD-007 Channel management: baseline approved, specification not started.
 - MOD-008 Direct booking: baseline approved, specification not started.
 - MOD-009 Central reservations: baseline approved, specification not started.
@@ -67,7 +61,6 @@ Tranche 1 and Tranche 2 drafts do not specify all 47 business modules. Drafts ar
 - MOD-020 Spa and wellness: baseline approved, specification not started.
 - MOD-021 Golf and recreation: baseline approved, specification not started.
 - MOD-022 Sales and event management: baseline approved, specification not started.
-- MOD-026 Hotel service requests: baseline approved, specification not started.
 - MOD-027 Maintenance management and CMMS: baseline approved, specification not started.
 - MOD-028 Asset management: baseline approved, specification not started.
 - MOD-035 Learning management: baseline approved, specification not started.
@@ -86,4 +79,16 @@ Tranche 1 and Tranche 2 drafts do not specify all 47 business modules. Drafts ar
 - MOD-054 Integration gateway: shared service, specification not started.
 - MOD-058 Payment integration: shared service, specification not started.
 
-Remaining unstarted modules: 40. No further specification tranche is authorized.
+Remaining unstarted modules: 33. Calculation: 40 previously unstarted minus 7 Tranche 3 modules. No further specification tranche is authorized.
+
+## Tranche 3 development backlog
+
+These items remain open for stakeholder discussion. They are not approved implementation work.
+
+- Confirm whether each hotel property is its own business. MBD-002 and MBD-003 remain unresolved.
+- Confirm minimum room, person, and task data for standalone Room Management and Housekeeping.
+- Confirm identity-document requirements. GAP-0018 and GAP-0022 remain open.
+- Confirm tax, service-charge, and fiscal-document rules. GAP-0015, GAP-0016, and GAP-0022 remain open.
+- Confirm linen and laundry scope. FSEED-020 remains unresolved.
+- Confirm consolidated hotel reporting access. MBD-008 remains unresolved.
+- Specify accounting, payment management, and payment integration only in a later authorized tranche.

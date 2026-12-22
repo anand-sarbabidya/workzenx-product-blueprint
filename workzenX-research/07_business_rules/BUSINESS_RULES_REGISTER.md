@@ -1,6 +1,6 @@
 # Business rules register
 
-Status: Corrected draft. Rules are operational constraints.
+Status: Draft rules. Rules are operational constraints, configurable policies, or unresolved decisions.
 
 - BR-00001 | SUB-0081 | configurable_policy | VERIFIED | A screen or property control applies only to the business that owns it. Changing that control does not alter another business.
 - BR-00002 | SUB-0073 | confirmed_constraint | VERIFIED | A permission takes effect only through a role assignment. An unassigned permission grants no access.
@@ -132,3 +132,146 @@ Status: Corrected draft. Rules are operational constraints.
 - BR-00128 | SUB-0052 | configurable_policy | PROPOSED | Pay calculation uses configured inputs. This draft does not approve a statutory formula.
 - BR-00129 | SUB-0052 | unresolved_decision | PROPOSED | Tax, contribution, and other jurisdiction obligations remain unresolved under GAP-0018 and GAP-0022 until evidence confirms them.
 - BR-00130 | SUB-0052 | confirmed_constraint | PROPOSED | Payroll may use imported time when leave management is absent. Leave purchase is not an eligibility condition for a payroll run.
+- BR-00131 | SUB-0005 | confirmed_constraint | PARTIALLY VERIFIED | A reservation is created only when the search finds sellable availability for the requested property, dates, and room type.
+- BR-00132 | SUB-0005 | configurable_policy | VERIFIED | Cancellation releases the reservation's claim on availability. Whether a cancelled reservation may be reinstated, and until when, is property policy.
+- BR-00133 | SUB-0006 | confirmed_constraint | VERIFIED | A group block holds inventory for the group inside one property until rooms are picked up or the block is released.
+- BR-00134 | SUB-0003 | confirmed_constraint | PARTIALLY VERIFIED | A room assignment must use a room in the same property as the reservation and must not assign a room that is blocked for those dates.
+- BR-00135 | SUB-0008 | confirmed_constraint | PARTIALLY VERIFIED | Check-in requires an active reservation for the current business date, or an authorized walk-in, and an assigned room that can be occupied.
+- BR-00136 | SUB-0008 | confirmed_constraint | VERIFIED | A queued arrival remains not checked in until a room is assigned and check-in is completed.
+- BR-00137 | SUB-0002 | confirmed_constraint | PARTIALLY VERIFIED | A room-status change applies only to the physical room in the property that owns it and does not by itself change sellable availability.
+- BR-00138 | SUB-0012 | configurable_policy | PARTIALLY VERIFIED | A cleaning task is generated from the room condition and the property cleaning schedule. Generation rules are configuration.
+- BR-00139 | SUB-0010 | confirmed_constraint | PARTIALLY VERIFIED | A guest folio belongs to one stay and one property.
+- BR-00140 | SUB-0009 | confirmed_constraint | PARTIALLY VERIFIED | The business date closes only when required night-audit checks for that property are complete or an authorized exception is recorded.
+- BR-00141 | SUB-0012 | confirmed_constraint | VERIFIED | A cleaning job is assigned only to an attendant eligible for that property.
+- BR-00142 | SUB-0013 | confirmed_constraint | VERIFIED | An inspection records pass or fail against the room and the cleaning task.
+- BR-00143 | SUB-0012 | confirmed_constraint | VERIFIED | Housekeeping can operate from its own room list when the property system is not purchased. Synchronization is optional.
+- BR-00144 | SUB-0005 | confirmed_constraint | VERIFIED | A member rate applies only when the guest record carries the required membership. A multi-leg stay keeps each leg's dates and property.
+- BR-00145 | SUB-0010 | confirmed_constraint | VERIFIED | A charge posts to the folio of the reservation and cannot be posted to a settled folio unless the folio is reopened by an authorized action.
+- BR-00146 | SUB-0010 | confirmed_constraint | VERIFIED | A charge adjustment records the original charge, the adjustment, and the actor. It does not delete the original posting.
+- BR-00147 | SUB-0010 | confirmed_constraint | VERIFIED | A charge transfer moves the charge between folios in the same property and records both sides of the transfer.
+- BR-00148 | SUB-0011 | confirmed_constraint | PARTIALLY VERIFIED | A folio payment records the amount and tender on the folio. Card authorization and payment-gateway execution remain outside this module.
+- BR-00149 | SUB-0011 | confirmed_constraint | VERIFIED | A folio or invoice is generated from the stored folio lines and identifies the property and stay.
+- BR-00150 | SUB-0008 | configurable_policy | PARTIALLY VERIFIED | Check-out requires an in-house stay. Whether an unsettled folio blocks check-out is property policy and is not fixed by this draft.
+- BR-00151 | SUB-0002 | confirmed_constraint | VERIFIED | A room that is out of order or out of service is not available for assignment while that condition remains active.
+- BR-00152 | SUB-0009 | confirmed_constraint | VERIFIED | A cashier shift closes only for the cashier and property that opened it, and the close records the counted amounts.
+- BR-00153 | SUB-0012 | configurable_policy | VERIFIED | Cleaning duration may be recorded from actual work or estimated from configuration. The estimation method is not an approved architecture decision.
+- BR-00154 | SUB-0012 | unresolved_decision | VERIFIED | Above-property housekeeping visibility requires an explicit grant. Whether a parent relationship implies that grant remains unresolved under MBD-008.
+- BR-00155 | SUB-0038 | confirmed_constraint | VERIFIED | A hotel service job belongs to one property and is distinct from a generic task record.
+- BR-00156 | SUB-0005 | confirmed_constraint | PARTIALLY VERIFIED | A walk-in reservation uses the current business date as the arrival date and still requires sellable availability.
+- BR-00157 | SUB-0011 | configurable_policy | VERIFIED | A folio may remain open after check-out when property policy allows post-stay charging.
+- BR-00158 | SUB-0004 | configurable_policy | VERIFIED | Availability restrictions and sell limits are property configuration. No sponsor-approved numeric sell limit is fixed by this draft.
+- BR-00159 | SUB-0013 | confirmed_constraint | VERIFIED | A discrepancy records the expected room condition and the observed condition.
+- BR-00160 | SUB-0038 | confirmed_constraint | VERIFIED | A guest request, complaint, or incident is stored against the property and, when known, the stay.
+- BR-00161 | SUB-0039 | confirmed_constraint | VERIFIED | A shift handover records open items for the outgoing and incoming shift at one property.
+- BR-00162 | SUB-0039 | confirmed_constraint | VERIFIED | A tracked item record belongs to one property and stores its current holding state.
+- BR-00163 | SUB-0011 | unresolved_decision | VERIFIED | Fiscal document content and retention remain unresolved under GAP-0015, GAP-0016, and GAP-0022. Export returns only documents the property has stored.
+- BR-00164 | SUB-0013 | confirmed_constraint | VERIFIED | A housekeeping exception remains open until an authorized user resolves it.
+- BR-00165 | SUB-0008 | confirmed_constraint | VERIFIED | A departure-list check-out uses the same check-out rules as an individual check-out.
+- BR-00166 | SUB-0010 | confirmed_constraint | VERIFIED | A bill split allocates selected lines to another folio window or folio and leaves the unselected lines on the original folio.
+- BR-00167 | SUB-0011 | confirmed_constraint | VERIFIED | A refund cannot exceed the refundable payment amount recorded on the folio.
+- BR-00168 | SUB-0005 | confirmed_constraint | VERIFIED | A split stay stores more than one room segment for the same reservation and keeps each segment's dates contiguous or explicitly separated.
+- BR-00169 | SUB-0007 | configurable_policy | VERIFIED | A rate plan belongs to one property. Rate amounts are configuration and are not approved prices.
+- BR-00170 | SUB-0005 | confirmed_constraint | PARTIALLY VERIFIED | A confirmation is issued only for a stored reservation and identifies that reservation and property.
+- BR-00171 | SUB-0008 | confirmed_constraint | PARTIALLY VERIFIED | An accompanying guest is stored on the stay and does not create a second reservation.
+- BR-00172 | SUB-0012 | configurable_policy | PARTIALLY VERIFIED | Housekeeping status codes and cleaning schedules are property configuration.
+- BR-00173 | SUB-0008 | configurable_policy | PARTIALLY VERIFIED | Self check-in is accepted only when the property has enabled it and the same room and reservation checks used at the desk are satisfied.
+- BR-00174 | SUB-0038 | confirmed_constraint | PARTIALLY VERIFIED | A safety alert is visible to the authorized responders for the property and is audited.
+- BR-00175 | SUB-0002 | configurable_policy | VERIFIED | Out of service and out of order are distinct room conditions. Whether each condition removes the room from sellable inventory is property configuration and is not a fixed approved rule.
+- BR-00176 | SUB-0008 | confirmed_constraint | VERIFIED | An advance check-in flag does not itself make the guest in-house.
+- BR-00177 | SUB-0008 | confirmed_constraint | VERIFIED | Mass check-in completes only the arrivals that pass the individual check-in rules and reports the arrivals that fail.
+- BR-00178 | SUB-0008 | configurable_policy | VERIFIED | Same-day check-in reversal returns the stay to arrival status only when property policy allows reversal and later postings do not block it.
+- BR-00179 | SUB-0008 | configurable_policy | VERIFIED | Reinstatement of a checked-out stay is allowed only under property policy and only when the room can be occupied again.
+- BR-00180 | SUB-0003 | configurable_policy | VERIFIED | A held room is withheld from ordinary assignment until the hold is released. Hold duration is property configuration.
+- BR-00181 | SUB-0003 | confirmed_constraint | VERIFIED | A room swap exchanges assignments only when both rooms belong to the same property and both reservations can occupy the target room.
+- BR-00182 | SUB-0003 | confirmed_constraint | VERIFIED | An in-house room move releases the previous room for the remaining stay and assigns the new room only inside the same property.
+- BR-00183 | SUB-0003 | confirmed_constraint | VERIFIED | Batch assignment assigns only arrivals that still lack a room and skips an arrival that fails room eligibility.
+- BR-00184 | SUB-0005 | confirmed_constraint | VERIFIED | Each leg of a multi-leg stay has its own dates. A later leg does not overwrite an earlier leg.
+- BR-00185 | SUB-0004 | confirmed_constraint | VERIFIED | A property availability review shows sellable availability for the selected property and does not expose another property's inventory.
+- BR-00186 | SUB-0011 | unresolved_decision | VERIFIED | Which fiscal supporting documents are required remains unresolved until jurisdiction evidence is confirmed.
+- BR-00187 | SUB-0012 | confirmed_constraint | VERIFIED | The housekeeping board shows rooms and tasks for the selected property only.
+- BR-00188 | SUB-0012 | confirmed_constraint | VERIFIED | Attendant progress is recorded against the assigned task and the property that owns the task.
+- BR-00189 | SUB-0038 | confirmed_constraint | VERIFIED | A hotel request ticket keeps its own hotel request identity even when a common task or workflow service is used for assignment.
+- BR-00190 | SUB-0038 | confirmed_constraint | VERIFIED | A service order records the requested service, property, and completion state.
+- BR-00191 | SUB-0004 | configurable_policy | VERIFIED | A sell limit caps how many rooms of a type may be sold. The limit value is configuration.
+- BR-00192 | SUB-0004 | configurable_policy | VERIFIED | A temporary room condition applies for its recorded period and then expires or is cleared by an authorized user.
+- BR-00193 | SUB-0001 | configurable_policy | PARTIALLY VERIFIED | A stay coordination view may read reservation, room, front-desk, folio, and housekeeping status. It does not rewrite those records unless the owning module accepts the change.
+- BR-00194 | SUB-0001 | confirmed_constraint | PROPOSED | A property configuration belongs to one business and one property. Tenant, legal entity, location, and department remain distinct concepts.
+- BR-00195 | SUB-0001 | unresolved_decision | PROPOSED | One tenant may hold more than one hotel property. Whether each property is its own business remains unresolved under MBD-002 and MBD-003.
+- BR-00196 | SUB-0001 | configurable_policy | PROPOSED | Check-in, check-out, hold, and sell-limit policies are property settings. No numeric policy value is approved by this draft.
+- BR-00197 | SUB-0001 | confirmed_constraint | PROPOSED | Each property has its own business date. Advancing one property date does not advance another property date.
+- BR-00198 | SUB-0001 | confirmed_constraint | PROPOSED | An accommodation type belongs to one property and is distinct from a physical room.
+- BR-00199 | SUB-0001 | confirmed_constraint | PROPOSED | A property dashboard reads arrivals, departures, occupancy, and open exceptions for the selected property only.
+- BR-00200 | SUB-0001 | confirmed_constraint | PROPOSED | Coordination uses the owning module's record. An inactive module is omitted from coordination and is not simulated as purchased.
+- BR-00201 | SUB-0001 | unresolved_decision | PROPOSED | A hotel role applies in the property and business where it is assigned. Cross-business hotel access remains subject to MBD-004.
+- BR-00202 | SUB-0001 | confirmed_constraint | PROPOSED | A property report excludes other properties. A consolidated hotel report requires an explicit grant.
+- BR-00203 | SUB-0001 | confirmed_constraint | PROPOSED | A status change in the owning module is published to dependent modules. A failed synchronization is recorded and retried or left as an exception.
+- BR-00204 | SUB-0001 | confirmed_constraint | PROPOSED | A configuration or synchronization exception remains open until an authorized user resolves it.
+- BR-00205 | SUB-0002 | confirmed_constraint | PROPOSED | A room type is a sellable classification. A physical room may belong to one room type in its property.
+- BR-00206 | SUB-0002 | confirmed_constraint | PROPOSED | Physical inventory is the set of rooms that exist at the property. It is distinct from sellable availability.
+- BR-00207 | SUB-0002 | configurable_policy | PROPOSED | Amenities describe a room or room type. They do not change occupancy by themselves.
+- BR-00208 | SUB-0002 | configurable_policy | PROPOSED | A reservation or check-in that exceeds configured occupancy capacity is refused or flagged according to property policy.
+- BR-00209 | SUB-0002 | confirmed_constraint | PROPOSED | An occupancy mismatch is recorded as a discrepancy and is not silently overwritten.
+- BR-00210 | SUB-0002 | confirmed_constraint | PROPOSED | Housekeeping status and front-office occupancy are separate room states.
+- BR-00211 | SUB-0002 | confirmed_constraint | PROPOSED | A failed inspection keeps the room unavailable for release until rework and a later pass, unless an authorized override is recorded.
+- BR-00212 | SUB-0002 | confirmed_constraint | PROPOSED | An active maintenance restriction removes the room from assignment until the restriction is cleared.
+- BR-00213 | SUB-0003 | confirmed_constraint | PROPOSED | Room-type allocation and physical room assignment are distinct. Allocation does not occupy a physical room.
+- BR-00214 | SUB-0003 | confirmed_constraint | PROPOSED | A room change replaces the assigned physical room and keeps the reservation identity.
+- BR-00215 | SUB-0004 | confirmed_constraint | PROPOSED | An availability report distinguishes physical rooms, sellable rooms, assigned rooms, and restricted rooms.
+- BR-00216 | SUB-0004 | confirmed_constraint | PROPOSED | Sellable availability excludes rooms that restrictions, blocks, or sell limits remove from sale, even when those rooms physically exist.
+- BR-00217 | SUB-0005 | confirmed_constraint | PROPOSED | A corporate reservation stores the company identity and still requires availability.
+- BR-00218 | SUB-0005 | configurable_policy | PROPOSED | A modification that changes dates or room type rechecks availability. Which fields may change after confirmation is property policy.
+- BR-00219 | SUB-0005 | configurable_policy | PROPOSED | Whether a reservation requires a deposit or guarantee is property policy. Payment capture remains outside reservation management.
+- BR-00220 | SUB-0005 | configurable_policy | PROPOSED | A no-show releases the room claim. Whether a no-show charge is posted is property policy and folio behavior.
+- BR-00221 | SUB-0005 | configurable_policy | PROPOSED | A waiting-list entry is not a confirmed reservation and does not consume sellable inventory.
+- BR-00222 | SUB-0005 | confirmed_constraint | PROPOSED | Scheduled arrival and departure dates determine the stay window used by availability and front desk.
+- BR-00223 | SUB-0005 | confirmed_constraint | PROPOSED | A reservation stores the booking source and the primary guest. Guest privacy and retention rules remain unresolved under GAP-0020.
+- BR-00224 | SUB-0005 | confirmed_constraint | PROPOSED | Booking selects a room type. Physical room assignment may happen later.
+- BR-00225 | SUB-0006 | configurable_policy | PROPOSED | Overbooking and sell limits are property configuration. No overbooking percentage is approved by this draft.
+- BR-00226 | SUB-0007 | configurable_policy | PROPOSED | A package adds configured inclusions to a rate plan. Package prices are configuration, not approved commercial prices.
+- BR-00227 | SUB-0007 | confirmed_constraint | PROPOSED | A reservation report includes only reservations of the permitted property.
+- BR-00228 | SUB-0008 | confirmed_constraint | PROPOSED | Registration records the arriving guest on the reservation before or during check-in.
+- BR-00229 | SUB-0008 | unresolved_decision | PROPOSED | Which identity documents are required remains unresolved under GAP-0018 and GAP-0022. The system records verification status and does not invent a document rule.
+- BR-00230 | SUB-0008 | configurable_policy | PROPOSED | Early check-in is allowed only when the property policy permits it and the room can be occupied.
+- BR-00231 | SUB-0008 | confirmed_constraint | PROPOSED | Walk-in check-in requires a walk-in reservation, an assignable room, and the same occupancy checks as a reserved arrival.
+- BR-00232 | SUB-0008 | confirmed_constraint | PROPOSED | In-house operations, including messages and accompanying guests, apply only while the stay is in-house.
+- BR-00233 | SUB-0008 | configurable_policy | PROPOSED | Late check-out extends occupancy past the scheduled departure only under property policy.
+- BR-00234 | SUB-0008 | configurable_policy | PROPOSED | Express checkout uses the same settlement and occupancy rules as desk checkout.
+- BR-00235 | SUB-0008 | confirmed_constraint | PROPOSED | A check-out exception leaves the stay in-house until the exception is resolved.
+- BR-00236 | SUB-0008 | confirmed_constraint | PROPOSED | A stay room change uses Room Management assignment and keeps the front-desk stay identity.
+- BR-00237 | SUB-0009 | confirmed_constraint | PROPOSED | A cashier may have only one open shift at a property.
+- BR-00238 | SUB-0009 | confirmed_constraint | PROPOSED | Front-desk handover records open arrivals, departures, and cashier exceptions for the incoming shift.
+- BR-00239 | SUB-0009 | confirmed_constraint | PROPOSED | A reservation and occupancy mismatch is an audit exception and blocks date close until resolved or authorized as an exception.
+- BR-00240 | SUB-0009 | confirmed_constraint | PROPOSED | Night audit is a front-desk business-date process. This draft does not treat night audit as a standalone commercial product.
+- BR-00241 | SUB-0009 | confirmed_constraint | PROPOSED | Business-date advancement occurs only after the property close succeeds.
+- BR-00242 | SUB-0009 | confirmed_constraint | PROPOSED | An authorized night-audit exception records why a failed check did not block close.
+- BR-00243 | SUB-0009 | confirmed_constraint | PROPOSED | Front-desk reports cover arrivals, in-house stays, departures, and cashier status for the selected property.
+- BR-00244 | SUB-0010 | confirmed_constraint | PROPOSED | Each folio window keeps its own lines. The folio balance is the sum of its windows.
+- BR-00245 | SUB-0010 | configurable_policy | PROPOSED | Charge types are property configuration. A posting must use an active charge type.
+- BR-00246 | SUB-0010 | confirmed_constraint | PROPOSED | A room charge posts for an in-house stay according to the stored rate. Night audit may post the charge when front desk and folio are both active.
+- BR-00247 | SUB-0010 | confirmed_constraint | PROPOSED | An ancillary charge uses an active charge type and posts to the selected folio window.
+- BR-00248 | SUB-0010 | configurable_policy | PROPOSED | Discount eligibility and amount limits are property policy. No discount percentage is approved by this draft.
+- BR-00249 | SUB-0010 | confirmed_constraint | PROPOSED | A deposit posting reduces the amount due and remains linked to the reservation guarantee.
+- BR-00250 | SUB-0010 | configurable_policy | PROPOSED | Corporate routing applies only to charge types the reservation or company profile designates.
+- BR-00251 | SUB-0011 | configurable_policy | PROPOSED | Refund approval is separate from refund recording. Whether approval is required is property policy.
+- BR-00252 | SUB-0011 | configurable_policy | PROPOSED | Settlement closes the folio for ordinary posting. A zero balance is required unless property policy allows another settlement state.
+- BR-00253 | SUB-0011 | unresolved_decision | PROPOSED | Tax and service-charge rules remain unresolved under GAP-0015, GAP-0016, and GAP-0022. The system stores configuration and does not invent a jurisdiction rate.
+- BR-00254 | SUB-0011 | confirmed_constraint | PROPOSED | Folio reconciliation compares posted charges, payments, and refunds for the property business date.
+- BR-00255 | SUB-0011 | unresolved_decision | PROPOSED | Folio history retention period remains unresolved under GAP-0020.
+- BR-00256 | SUB-0012 | confirmed_constraint | PROPOSED | Housekeeping assignment uses a minimum person record when HRM is not purchased.
+- BR-00257 | SUB-0012 | configurable_policy | PROPOSED | Automatic assignment uses the property assignment rules. Manual assignment remains available.
+- BR-00258 | SUB-0012 | configurable_policy | PROPOSED | Cleaning priority orders work. Priority values are property configuration.
+- BR-00259 | SUB-0012 | configurable_policy | PROPOSED | Room release requires cleaning completion and, when the property requires it, a passed inspection.
+- BR-00260 | SUB-0012 | confirmed_constraint | PROPOSED | Productivity reporting uses completed tasks and recorded duration for the selected property.
+- BR-00261 | SUB-0013 | confirmed_constraint | PROPOSED | A failed inspection creates rework and keeps the room unreleased.
+- BR-00262 | SUB-0013 | confirmed_constraint | PROPOSED | A maintenance escalation does not itself complete the cleaning task. Maintenance module purchase is optional when a local restriction record can be stored.
+- BR-00263 | SUB-0013 | unresolved_decision | PROPOSED | Linen and laundry management remains unresolved under mandate seed FSEED-020. This draft does not treat missing evidence as exclusion and does not invent a linen procedure.
+- BR-00264 | SUB-0013 | confirmed_constraint | PROPOSED | A housekeeping lost-and-found record identifies the room and property. Hotel service requests may later track guest collection.
+- BR-00265 | SUB-0038 | configurable_policy | PROPOSED | Request categories are property configuration and distinguish guest requests from internal requests.
+- BR-00266 | SUB-0038 | confirmed_constraint | PROPOSED | Assignment of a hotel request may use common task assignment, but the hotel request remains owned by hotel service requests.
+- BR-00267 | SUB-0038 | configurable_policy | PROPOSED | Priority and deadline values are property configuration. SLA targets are not approved fixed times.
+- BR-00268 | SUB-0038 | configurable_policy | PROPOSED | Escalation timing follows the stored deadline. No sponsor-approved SLA duration is fixed by this draft.
+- BR-00269 | SUB-0038 | confirmed_constraint | PROPOSED | A department transfer records the previous and new department and keeps the request identity.
+- BR-00270 | SUB-0038 | confirmed_constraint | PROPOSED | Completion records the outcome on the hotel request. A linked task completion does not replace that record.
+- BR-00271 | SUB-0038 | configurable_policy | PROPOSED | Feedback may be recorded after completion. Whether feedback is required is property policy.
+- BR-00272 | SUB-0038 | confirmed_constraint | PROPOSED | A maintenance referral keeps the hotel request open until the referral outcome is recorded. Full maintenance management is optional.
+- BR-00273 | SUB-0039 | confirmed_constraint | PROPOSED | A service report includes only requests of the permitted property.

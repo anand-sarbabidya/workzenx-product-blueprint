@@ -51,6 +51,7 @@ Canonical map of the workzenX research workspace. Update this file when a new ca
 | [04_module_specifications/WORKZENX_PRIORITY_TRANCHE_OVERVIEW.md](04_module_specifications/WORKZENX_PRIORITY_TRANCHE_OVERVIEW.md) | Priority tranche overview and module-status reconciliation |
 | [WORKZENX_TRANCHE1_DEVELOPMENT_HANDOVER.md](WORKZENX_TRANCHE1_DEVELOPMENT_HANDOVER.md) | Tranche 1 handover for developer discussion; not implementation approval |
 | [reports/PHASE4_PHASE5_TRANCHE2_STATUS.md](reports/PHASE4_PHASE5_TRANCHE2_STATUS.md) | Tranche 1 correction and Tranche 2 coverage status |
+| [reports/PHASE4_PHASE5_TRANCHE3_REVIEW.md](reports/PHASE4_PHASE5_TRANCHE3_REVIEW.md) | Tranche 3 lodging draft review report |
 | [04_module_specifications/](04_module_specifications/README.md) | Draft specifications for Tranche 1 and Tranche 2; remaining modules not specified |
 | [05_workflows/](05_workflows/README.md) | Draft Phase 5 workflows for Tranche 1 and Tranche 2 |
 | [06_use_cases/](06_use_cases/README.md) | Draft Phase 5 use cases for Tranche 1 and Tranche 2 |

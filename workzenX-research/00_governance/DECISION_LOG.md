@@ -185,3 +185,7 @@ Approve the revised Phase 3 taxonomy as the initial functional scope baseline, w
 ### DEC-032 — Approved
 
 Accept Phase 4 and Phase 5 Tranche 1 as functional specification and workflow drafts with recorded limitations. Keep the canonical taxonomy as the functional scope baseline. Do not reopen Phases 1, 2, or 3. Authorize the targeted Tranche 1 corrections, the development-team handover, and Tranche 2 drafts for project management, recruitment, leave management, workforce scheduling, payroll management, and the shared services those modules require. This decision does not approve implementation, database design, technical architecture, pricing, or unresolved stakeholder policies. MBD-001 through MBD-010 remain proposed. All 26 research gaps remain open.
+
+### DEC-033 — Approved
+
+Accept the reported completion of Tranche 1 corrections and Tranche 2 functional specification and workflow drafts, with documented limitations. Do not reopen earlier research and taxonomy phases. Authorize Phase 4 and Phase 5 Tranche 3 drafts for hotel property management, room management, reservation management, front desk and night audit, guest folio and billing, housekeeping management, and hotel service requests. This decision does not approve implementation, database design, technical architecture, pricing, or unresolved stakeholder policies. MBD-001 through MBD-010 remain proposed. All 26 research gaps remain open.
