@@ -3,20 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>workzenX management visual workflows</title>
+  <title>workzenX blueprint</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/app.css">
 </head>
 <body>
   <div class="draft">Draft requirements and workflow presentation. This is not the workzenX business application. Unresolved decisions and proposed MBD items remain open. Hotel PMS is not required for every customer.</div>
   <header class="appbar">
+    <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="tree">Menu</button>
     <strong>workzenX</strong>
+    <div class="audience" role="group" aria-label="Audience view">
+      <button type="button" data-audience="management">Management</button>
+      <button type="button" data-audience="analyst">Business analysis and QA</button>
+      <button type="button" data-audience="developer">Developer</button>
+    </div>
     <input id="search" type="search" placeholder="Search by name or identifier" aria-label="Search by name or canonical identifier">
     <button id="search-go" type="button">Search</button>
   </header>
   <div class="layout">
-    <nav class="tree" id="tree" aria-label="Domain and module navigation"></nav>
+    <nav class="tree" id="tree" aria-label="Portal navigation"></nav>
     <main id="view"></main>
   </div>
+  <button id="nav-backdrop" class="nav-backdrop" type="button" hidden aria-label="Close navigation"></button>
   <script src="assets/data.js"></script>
   <script src="assets/app.js"></script>
 </body>

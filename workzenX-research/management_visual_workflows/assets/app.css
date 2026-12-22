@@ -23,8 +23,9 @@ a { color: var(--teal); }
 }
 header.appbar {
   display: flex;
-  gap: 16px;
+  gap: 12px;
   align-items: center;
+  flex-wrap: wrap;
   background: var(--navy);
   color: white;
   padding: 12px 18px;
@@ -32,6 +33,22 @@ header.appbar {
   top: 0;
   z-index: 5;
 }
+.audience { display: flex; flex-wrap: wrap; gap: 6px; }
+.audience button, .menu-toggle, .text-button {
+  border: 1px solid #d5dde6;
+  background: white;
+  color: var(--navy);
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.audience button[aria-pressed="true"] { background: #0f6e6b; color: white; border-color: #0f6e6b; }
+.menu-toggle, .nav-backdrop, nav.tree button.nav-close { display: none; }
+body[data-audience="management"] .source-link { display: none; }
+.tab-panel[hidden] { display: none; }
+.tabs { flex-wrap: wrap; }
+details { margin: 8px 0; }
+details summary { cursor: pointer; }
 header.appbar strong { font-size: 16px; letter-spacing: 0.02em; }
 header.appbar input[type="search"] {
   flex: 1;
@@ -60,6 +77,7 @@ nav.tree button.navitem, nav.tree summary {
 }
 nav.tree details { margin-left: 8px; }
 nav.tree .navitem:hover, nav.tree summary:hover { background: #d5e3e6; }
+nav.tree button.navitem.nav-close { display: none; }
 main { padding: 22px 28px 48px; }
 h1, h2, h3 { color: var(--navy); line-height: 1.2; }
 h1 { margin-top: 0; font-size: 28px; }
@@ -126,9 +144,35 @@ ul.clean { padding-left: 18px; }
 }
 @media (max-width: 860px) {
   .layout { grid-template-columns: 1fr; }
-  nav.tree { max-height: 240px; }
+  .menu-toggle { display: inline-block; }
+  nav.tree {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: min(78vw, 300px);
+    max-height: none;
+    z-index: 8;
+    box-shadow: 4px 0 16px rgba(28, 36, 48, 0.18);
+  }
+  body.nav-open nav.tree { display: block; }
+  body.nav-open nav.tree button.navitem.nav-close { display: block; margin-bottom: 8px; }
+  .nav-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    border: 0;
+    background: rgba(28, 36, 48, 0.35);
+    z-index: 7;
+  }
+  .nav-backdrop[hidden] { display: none; }
   .two { grid-template-columns: 1fr; }
   main { padding: 16px; }
+  header.appbar { padding: 8px 12px; gap: 8px; }
+  header.appbar input[type="search"] { min-width: 120px; flex-basis: 100%; }
+  .audience button { padding: 4px 8px; font-size: 13px; }
+  .draft { padding: 6px 12px; font-size: 12px; }
 }
 @media print {
   .draft, header.appbar, nav.tree, .diagram-toolbar, .filters, .pager, .tabs { display: none !important; }

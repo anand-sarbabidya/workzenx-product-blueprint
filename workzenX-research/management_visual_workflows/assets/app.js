@@ -20,33 +20,77 @@
     return list.find(function (item) { return item[key] === id; });
   }
 
+  let audience = localStorage.getItem("wz-audience") || "management";
+
+  function setAudience(next) {
+    audience = next;
+    localStorage.setItem("wz-audience", next);
+    document.body.dataset.audience = next;
+    document.querySelectorAll("[data-audience]").forEach(function (button) {
+      button.setAttribute("aria-pressed", button.getAttribute("data-audience") === next ? "true" : "false");
+    });
+    renderTree();
+  }
+
+  function closeNav() {
+    document.body.classList.remove("nav-open");
+    const toggle = document.getElementById("menu-toggle");
+    const backdrop = document.getElementById("nav-backdrop");
+    if (toggle) toggle.setAttribute("aria-expanded", "false");
+    if (backdrop) backdrop.hidden = true;
+  }
+
   function renderTree() {
-    const parts = [
-      '<button class="navitem" data-hash="#/">Master end-to-end business flow</button>',
-      '<button class="navitem" data-hash="#/overview">Overview</button>',
-      '<button class="navitem" data-hash="#/model">Multi-business operating model</button>',
-      '<button class="navitem" data-hash="#/engine">Shared workflow engine</button>',
-      '<button class="navitem" data-hash="#/scenarios">Priority scenarios</button>',
-      '<button class="navitem" data-hash="#/workflows">All workflows</button>',
-      '<button class="navitem" data-hash="#/dependencies">Dependencies</button>'
-    ];
-    data.domains.forEach(function (domain) {
-      parts.push("<details><summary>" + esc(domain.domain_id + " " + domain.domain_name) + "</summary>");
-      parts.push('<button class="navitem" data-hash="#/domain/' + domain.domain_id + '">Open domain</button>');
-      data.modules.filter(function (mod) { return mod.domain_id === domain.domain_id; }).forEach(function (mod) {
-        parts.push("<details><summary>" + esc(mod.module_id + " " + mod.module_name) + "</summary>");
-        parts.push('<button class="navitem" data-hash="#/module/' + mod.module_id + '">Open module</button>');
-        data.submodules.filter(function (sub) { return sub.module_id === mod.module_id; }).forEach(function (sub) {
-          parts.push('<button class="navitem" data-hash="#/submodule/' + sub.submodule_id + '">' + esc(sub.submodule_id + " " + sub.submodule_name) + "</button>");
+    const parts = ['<button class="navitem nav-close" type="button" data-close-nav="1">Close menu</button>'];
+    if (audience === "management") {
+      parts.push('<button class="navitem" data-hash="#/">Executive overview</button>');
+      parts.push('<button class="navitem" data-hash="#/model">Operating model</button>');
+      parts.push('<button class="navitem" data-hash="#/flow">Master end-to-end business flow</button>');
+      parts.push('<button class="navitem" data-hash="#/scenario/G">Hotel example</button>');
+      parts.push('<button class="navitem" data-hash="#/scenario/K">Software company example</button>');
+      parts.push('<button class="navitem" data-hash="#/scenario/D">Attendance example</button>');
+      parts.push('<button class="navitem" data-hash="#/analysis">Open detailed documentation</button>');
+    } else if (audience === "developer") {
+      parts.push('<button class="navitem" data-hash="#/develop">Modules</button>');
+      parts.push('<button class="navitem" data-hash="#/dependencies">Dependencies</button>');
+      parts.push('<button class="navitem" data-hash="#/decisions">Unresolved decisions</button>');
+      data.modules.forEach(function (mod) {
+        parts.push('<button class="navitem" data-hash="#/module/' + mod.module_id + '">' + esc(mod.module_name) + "</button>");
+      });
+    } else {
+      parts.push('<button class="navitem" data-hash="#/analysis">Documentation home</button>');
+      parts.push('<button class="navitem" data-hash="#/ecosystem">Domains and modules</button>');
+      parts.push('<button class="navitem" data-hash="#/features">Features</button>');
+      parts.push('<button class="navitem" data-hash="#/requirements">Functional requirements</button>');
+      parts.push('<button class="navitem" data-hash="#/rules">Business rules</button>');
+      parts.push('<button class="navitem" data-hash="#/workflows">Workflows</button>');
+      parts.push('<button class="navitem" data-hash="#/usecases">Use cases</button>');
+      parts.push('<button class="navitem" data-hash="#/acceptance">Acceptance criteria</button>');
+      parts.push('<button class="navitem" data-hash="#/trace">Requirements traceability</button>');
+      parts.push('<button class="navitem" data-hash="#/decisions">Outstanding decisions</button>');
+      data.domains.forEach(function (domain) {
+        parts.push("<details><summary>" + esc(domain.domain_name) + "</summary>");
+        parts.push('<button class="navitem" data-hash="#/domain/' + domain.domain_id + '">Open domain</button>');
+        data.modules.filter(function (mod) { return mod.domain_id === domain.domain_id; }).forEach(function (mod) {
+          parts.push("<details><summary>" + esc(mod.module_name) + "</summary>");
+          parts.push('<button class="navitem" data-hash="#/module/' + mod.module_id + '">Open module</button>');
+          data.submodules.filter(function (sub) { return sub.module_id === mod.module_id; }).forEach(function (sub) {
+            parts.push('<button class="navitem" data-hash="#/submodule/' + sub.submodule_id + '">' + esc(sub.submodule_name) + "</button>");
+          });
+          parts.push("</details>");
         });
         parts.push("</details>");
       });
-      parts.push("</details>");
-    });
+    }
     tree.innerHTML = parts.join("");
     tree.querySelectorAll("[data-hash]").forEach(function (button) {
-      button.addEventListener("click", function () { location.hash = button.getAttribute("data-hash"); });
+      button.addEventListener("click", function () {
+        location.hash = button.getAttribute("data-hash");
+        closeNav();
+      });
     });
+    const closer = tree.querySelector("[data-close-nav]");
+    if (closer) closer.addEventListener("click", closeNav);
   }
 
   function diagramBlock(id, title) {
@@ -61,7 +105,7 @@
       '<button type="button" data-full="1">Fullscreen</button>' +
       "</div>" +
       '<div class="diagram-frame" tabindex="0"><img alt="' + esc(title) + '" src="' + src + '" data-scale="1"></div>' +
-      '<p class="meta">Editable source: ' + link("diagrams/sources/" + id + ".mmd", id + ".mmd") + "</p>" +
+      '<p class="meta source-link">Editable source: ' + link("diagrams/sources/" + id + ".mmd", id + ".mmd") + "</p>" +
       "</section>"
     );
   }
@@ -82,7 +126,9 @@
       });
       section.querySelector('[data-zoom="reset"]').addEventListener("click", function () { apply(1); });
       section.querySelector("[data-full]").addEventListener("click", function () {
-        if (frame.requestFullscreen) frame.requestFullscreen();
+        if (!frame.requestFullscreen) return;
+        const opened = frame.requestFullscreen();
+        if (opened && typeof opened.catch === "function") opened.catch(function () {});
       });
     });
   }
@@ -224,43 +270,127 @@
     return html;
   }
 
+  function panel(id, title, body, selected) {
+    return '<section class="tab-panel" data-panel="' + id + '"' + (selected ? "" : " hidden") + "><h2>" + esc(title) + "</h2>" + body + "</section>";
+  }
+
   function modulePage(id) {
     const mod = byId(data.modules, "module_id", id);
     if (!mod) return missing(id);
     const subs = data.submodules.filter(function (sub) { return sub.module_id === id; });
-    const feats = data.features.filter(function (feat) { return feat.canonical_owner === id; });
+    const feats = data.features.filter(function (feat) { return feat.canonical_owner === id || feat.submodule_id && subs.some(function (sub) { return sub.submodule_id === feat.submodule_id; }); });
     const wfs = data.workflows.filter(function (wf) { return wf.module_id === id; });
     const deps = data.dependencies.filter(function (dep) { return dep.module_id === id; });
-    let html = "<h1>" + esc(mod.module_id + " " + mod.module_name) + "</h1>";
-    html += '<p><span class="pill">' + esc(mod.functional_placement) + '</span><span class="pill warn">Draft</span></p>';
-    html += "<p>" + esc(mod.purpose) + "</p>";
-    html += "<p><strong>Applicability.</strong> " + esc(mod.applicability) + ". Standalone status: " + esc(mod.standalone_viability_status) + ".</p>";
-    html += "<p><strong>Standalone operation.</strong> " + esc(mod.standalone) + "</p>";
-    html += "<h2>Actors</h2><p>" + esc(mod.actors || "Actors are named on the related workflows.") + "</p>";
-    html += diagramBlock(id, mod.module_name + " structure");
-    html += "<h2>Submodules</h2><ul class=\"clean\">";
+    const reqs = data.requirements.filter(function (req) { return req.module_id === id; });
+    const subIds = subs.map(function (sub) { return sub.submodule_id; });
+    const rules = data.rules.filter(function (rule) { return rule.owner_id === id || subIds.indexOf(rule.owner_id) !== -1; });
+    const cases = data.use_cases.filter(function (uc) { return uc.module_id === id; });
+    const reqIds = reqs.map(function (req) { return req.requirement_id; });
+    const criteria = data.acceptance_criteria.filter(function (item) { return reqIds.indexOf(item.parent_id) !== -1; });
+    const assignments = data.role_assignments.filter(function (row) { return row.module_id === id; });
+    const tabs = [
+      ["purpose", "Purpose and scope"],
+      ["structure", "Submodules and features"],
+      ["dependencies", "Dependencies"],
+      ["people", "Actors and permissions"],
+      ["requirements", "Requirements"],
+      ["rules", "Business rules"],
+      ["states", "Statuses and transitions"],
+      ["workflows", "Workflow diagrams"],
+      ["usecases", "Use cases"],
+      ["acceptance", "Acceptance criteria"],
+      ["decisions", "Unresolved decisions"],
+      ["readiness", "Development readiness"]
+    ];
+    let html = "<h1>" + esc(mod.module_name) + "</h1>";
+    html += '<p class="meta">' + esc(mod.module_id) + "</p>";
+    html += '<div class="tabs" role="tablist">';
+    tabs.forEach(function (tab, index) {
+      html += '<button type="button" role="tab" data-tab="' + tab[0] + '" aria-selected="' + (index === 0 ? "true" : "false") + '">' + esc(tab[1]) + "</button>";
+    });
+    html += "</div>";
+    html += panel("purpose", "Purpose and functional scope", "<p>" + esc(mod.purpose) + "</p><p><strong>Functional scope.</strong> " + esc(mod.scope) + "</p><p><strong>Standalone operation.</strong> " + esc(mod.standalone) + "</p>" + diagramBlock(id, mod.module_name + " structure"), true);
+    let structure = "<ul class=\"clean\">";
     subs.forEach(function (sub) {
-      html += "<li>" + link("#/submodule/" + sub.submodule_id, sub.submodule_id + " " + sub.submodule_name) + "</li>";
+      structure += "<li>" + link("#/submodule/" + sub.submodule_id, sub.submodule_id + " " + sub.submodule_name) + "</li>";
     });
-    html += "</ul><h2>Features</h2><ul class=\"clean\">";
+    structure += "</ul><h3>Features</h3><ul class=\"clean\">";
     feats.forEach(function (feat) {
-      html += "<li>" + esc(feat.feature_id + " " + feat.feature_name) + ' <span class="pill">' + esc(feat.verification_status) + "</span></li>";
+      structure += "<li>" + esc(feat.feature_id + " " + feat.feature_name) + "</li>";
     });
-    html += "</ul><h2>Operational workflows</h2><ul class=\"clean\">";
-    wfs.forEach(function (wf) {
-      html += "<li>" + link("#/workflow/" + wf.workflow_id, wf.workflow_id + " " + wf.workflow_name) + "</li>";
-    });
-    html += "</ul><h2>Use cases</h2><ul class=\"clean\">";
-    data.use_cases.filter(function (uc) { return uc.module_id === id; }).forEach(function (uc) {
-      html += "<li>" + link("#/usecase/" + uc.use_case_id, uc.use_case_id + " " + uc.use_case_name) + "</li>";
-    });
-    html += "</ul><h2>Dependencies</h2><table><thead><tr><th>ID</th><th>Depends on</th><th>Type</th><th>If absent</th></tr></thead><tbody>";
+    structure += "</ul>";
+    html += panel("structure", "Submodules and features", structure);
+    let depHtml = deps.length ? "<table><thead><tr><th>Dependency</th><th>Depends on</th><th>Type</th><th>If absent</th></tr></thead><tbody>" : "<p>No module dependency is recorded for this module.</p>";
     deps.forEach(function (dep) {
-      html += "<tr><td>" + esc(dep.dependency_id) + "</td><td>" + link("#/module/" + dep.depends_on_id, dep.depends_on_id) + "</td><td>" + esc(dep.dependency_type) + "</td><td>" + esc(dep.fallback_if_absent) + "</td></tr>";
+      depHtml += "<tr><td>" + esc(dep.dependency_id) + "</td><td>" + link("#/module/" + dep.depends_on_id, dep.depends_on_id) + "</td><td>" + esc(dep.dependency_type) + "</td><td>" + esc(dep.fallback_if_absent) + "</td></tr>";
     });
-    html += "</tbody></table><h2>Outstanding functional decisions</h2><p>" + esc(mod.unresolved || "See the module specification. MBD-001 through MBD-010 remain proposed.") + "</p>";
-    html += "<p class=\"meta\">Integration opportunities are the optional dependencies above. Required shared platform services are not optional business modules.</p>";
+    if (deps.length) depHtml += "</tbody></table>";
+    html += panel("dependencies", "Required and optional dependencies", depHtml);
+    let people = "<p>" + esc(mod.actors || "Actors are named on the related workflows.") + "</p>";
+    if (!assignments.length) people += "<p>No role assignment is recorded for this module in the draft permission register.</p>";
+    else {
+      people += "<table><thead><tr><th>Role</th><th>Permission</th><th>Visibility</th><th>Approval authority</th></tr></thead><tbody>";
+      assignments.forEach(function (row) {
+        const role = byId(data.roles, "role_id", row.role_id) || {};
+        const perm = byId(data.permissions, "permission_id", row.permission_id) || {};
+        people += "<tr><td>" + esc((role.role_name || row.role_id)) + "</td><td>" + esc(perm.permission_name || row.permission_id) + "</td><td>" + esc(row.data_visibility) + "</td><td>" + esc(row.approval_authority) + "</td></tr>";
+      });
+      people += "</tbody></table>";
+    }
+    html += panel("people", "Actors and permissions", people);
+    let reqHtml = "<ul class=\"clean\">";
+    reqs.forEach(function (req) {
+      reqHtml += "<li>" + link("#/requirement/" + req.requirement_id, req.requirement_id) + " " + esc(req.requirement_statement) + "</li>";
+    });
+    reqHtml += "</ul>";
+    html += panel("requirements", "Functional requirements", reqs.length ? reqHtml : "<p>No functional requirement is recorded for this module.</p>");
+    let ruleHtml = "<ul class=\"clean\">";
+    rules.forEach(function (rule) {
+      ruleHtml += "<li>" + esc(rule.rule_id + " (" + rule.rule_type + "): " + rule.rule_name) + "</li>";
+    });
+    ruleHtml += "</ul>";
+    html += panel("rules", "Business rules", rules.length ? ruleHtml : "<p>No business rule is recorded for this module.</p>");
+    let stateHtml = "";
+    wfs.forEach(function (wf) {
+      stateHtml += "<details><summary>" + esc(wf.workflow_name) + "</summary><p>" + esc(wf.state_transitions || "No entity transition is named in this workflow draft.") + "</p>" + diagramBlock(wf.workflow_id + "-state", wf.workflow_name + " state diagram") + "</details>";
+    });
+    html += panel("states", "Entity statuses and transitions", stateHtml || "<p>No workflow state record is available for this module.</p>");
+    let wfHtml = "";
+    wfs.forEach(function (wf) {
+      wfHtml += "<details><summary>" + esc(wf.workflow_id + " " + wf.workflow_name) + "</summary><p>" + link("#/workflow/" + wf.workflow_id, "Open workflow") + "</p>" + diagramBlock(wf.workflow_id + "-flowchart", wf.workflow_name) + "</details>";
+    });
+    html += panel("workflows", "Workflow diagrams", wfHtml || "<p>No workflow is recorded for this module.</p>");
+    let ucHtml = "<ul class=\"clean\">";
+    cases.forEach(function (uc) {
+      ucHtml += "<li>" + link("#/usecase/" + uc.use_case_id, uc.use_case_id + " " + uc.use_case_name) + "</li>";
+    });
+    ucHtml += "</ul>";
+    html += panel("usecases", "Use cases", cases.length ? ucHtml : "<p>No use case is recorded for this module.</p>");
+    let acHtml = "<ul class=\"clean\">";
+    criteria.forEach(function (item) {
+      acHtml += "<li><strong>" + esc(item.acceptance_criterion_id) + "</strong> " + esc(item.criterion_statement) + "</li>";
+    });
+    acHtml += "</ul>";
+    html += panel("acceptance", "Acceptance criteria", criteria.length ? acHtml : "<p>No acceptance criterion is linked to this module's requirements.</p>");
+    html += panel("decisions", "Unresolved functional decisions", "<p>" + esc(mod.unresolved || "MBD-001 through MBD-010 remain proposed.") + "</p>");
+    html += panel("readiness", "Development readiness status", "<p>" + esc(mod.readiness) + "</p><p>This page presents the approved draft specification only. It does not add a database schema, API, architecture decision, or implementation design.</p>");
     return html;
+  }
+
+  function bindModuleTabs() {
+    const buttons = document.querySelectorAll("[data-tab]");
+    if (!buttons.length) return;
+    buttons.forEach(function (button) {
+      button.addEventListener("click", function () {
+        buttons.forEach(function (other) { other.setAttribute("aria-selected", "false"); });
+        button.setAttribute("aria-selected", "true");
+        const selected = button.getAttribute("data-tab");
+        document.querySelectorAll("[data-panel]").forEach(function (panelNode) {
+          panelNode.hidden = panelNode.getAttribute("data-panel") !== selected;
+        });
+        bindDiagrams(view);
+      });
+    });
   }
 
   function submodulePage(id) {
@@ -346,6 +476,8 @@
     html += "<p><strong>Decisions.</strong> " + esc(wf.decisions || "No decision is named in this draft.") + "</p>";
     html += "<p><strong>Successful end condition.</strong> " + esc(wf.successful_end || "No successful end condition is named in this draft.") + "</p>";
     html += "<p><strong>Alternative end conditions.</strong> " + esc(wf.alternative_ends || "No alternative end condition is named in this draft.") + "</p>";
+    html += "<h3>Alternative path</h3><p>" + esc(wf.alternative_flow || "No alternative path is named in this draft.") + "</p>";
+    html += "<h3>Exception path</h3><p>" + esc(wf.exception_flow || "No exception path is named in this draft.") + "</p>";
     html += "<p><strong>Output.</strong> " + esc(wf.output || "No output is named in this draft.") + "</p>";
     html += "<p><strong>Next connected workflow.</strong> ";
     if (wf.next_workflows && wf.next_workflows.length) {
@@ -402,6 +534,10 @@
     html += '<p><span class="pill">' + esc(req.verification_status) + "</span></p><h2>Workflows</h2><ul class=\"clean\">";
     data.workflows.filter(function (wf) { return wf.requirements.indexOf(id) !== -1 || wf.trace_requirements.indexOf(id) !== -1; }).forEach(function (wf) {
       html += "<li>" + link("#/workflow/" + wf.workflow_id, wf.workflow_id + " " + wf.workflow_name) + "</li>";
+    });
+    html += "</ul><h2>Acceptance criteria</h2><ul class=\"clean\">";
+    data.acceptance_criteria.filter(function (item) { return item.parent_id === id; }).forEach(function (item) {
+      html += "<li><strong>" + esc(item.acceptance_criterion_id) + "</strong> " + esc(item.criterion_statement) + "</li>";
     });
     html += "</ul>";
     return html;
@@ -497,6 +633,116 @@
     return html;
   }
 
+  function managementHome() {
+    const flow = data.master_flow;
+    let html = "<h1>workzenX executive overview</h1>";
+    html += '<p class="lede">A short reading path for management. The detailed blueprint stays available when a question needs it.</p>';
+    html += "<h2>Product vision</h2><p>" + esc(data.vision.statement) + "</p><p>" + esc(data.vision.principle) + "</p><p>" + esc(data.vision.purchase) + "</p><p>" + esc(data.vision.boundary) + "</p>";
+    html += "<h2>Operating model</h2><p>One customer organization can run several businesses. Each business keeps its own operations, roles, and workflows. A person may work in more than one business.</p>";
+    html += "<p>" + link("#/model", "Open the operating model") + "</p>";
+    html += "<h2>Master end-to-end business flow</h2><p>" + esc(flow.start) + "</p><p>" + esc(flow.end) + "</p>";
+    html += "<ol class=\"clean\">" + flow.stages.map(function (stage) { return "<li>" + esc(stage.name) + "</li>"; }).join("") + "</ol>";
+    html += "<p>" + link("#/flow", "Open the master flow and its stage links") + "</p>";
+    html += "<h2>Standalone modules and the integrated suite</h2><div class=\"two\">";
+    html += '<article class="card"><h3>Standalone module</h3><p>' + esc(flow.standalone.summary) + "</p></article>";
+    html += '<article class="card"><h3>Integrated suite</h3><p>' + esc(flow.integrated.summary) + "</p></article></div>";
+    html += "<h2>Three operating examples</h2><div class=\"grid\">";
+    html += card("#/scenario/G", "Hotel stay", "A property reserves a room, checks the guest in, and checks the guest out.");
+    html += card("#/scenario/K", "Software company", "A software business plans work, completes tasks, and records delivery.");
+    html += card("#/scenario/D", "Attendance", "A business records working time without a hotel system, payroll, or task management.");
+    html += "</div>";
+    html += "<h2>Go deeper</h2><p>Open the detailed documentation for domains, requirements, workflows, acceptance criteria, and unresolved decisions.</p>";
+    html += '<p><button type="button" class="text-button" data-open-analysis="1">Open detailed documentation</button></p>';
+    return html;
+  }
+
+  function analysisHome() {
+    const items = [
+      ["#/ecosystem", "Domains, modules and submodules", "Start from a domain and open a module or submodule."],
+      ["#/features", "Features and functional requirements", "See what each feature requires the system to do."],
+      ["#/rules", "Business rules", "Confirmed constraints and configurable policies."],
+      ["#/workflows", "Workflows", "Operational paths, including alternative and exception paths."],
+      ["#/usecases", "Use cases", "Actor journeys linked to workflows."],
+      ["#/acceptance", "Acceptance criteria", "Draft checks. These are not executed software tests."],
+      ["#/trace", "Requirements traceability", "Links from a requirement to its workflow, use case, and acceptance criterion."],
+      ["#/decisions", "Outstanding stakeholder decisions", "Proposed decisions that remain open."]
+    ];
+    let html = "<h1>Business analysis and QA</h1><p class=\"lede\">The same specification records, organized for review and test design.</p><div class=\"grid\">";
+    items.forEach(function (item) { html += card(item[0], item[1], item[2]); });
+    html += "</div>";
+    return html;
+  }
+
+  function developerHome() {
+    let html = "<h1>Developer view</h1><p class=\"lede\">Each module page uses the same sections. Open one section at a time. This view does not add schemas, APIs, or implementation design.</p><div class=\"grid\">";
+    data.modules.forEach(function (mod) {
+      html += card("#/module/" + mod.module_id, mod.module_name, mod.purpose);
+    });
+    html += "</div>";
+    return html;
+  }
+
+  function featureList() {
+    let html = "<h1>Features and functional requirements</h1><ul class=\"clean\">";
+    data.features.forEach(function (feat) {
+      const reqs = data.requirements.filter(function (req) { return req.feature_id === feat.feature_id; });
+      html += "<li>" + esc(feat.feature_id + " " + feat.feature_name);
+      reqs.forEach(function (req) { html += " — " + link("#/requirement/" + req.requirement_id, req.requirement_id); });
+      html += "</li>";
+    });
+    html += "</ul>";
+    return html;
+  }
+
+  function requirementList() {
+    let html = "<h1>Functional requirements</h1><ul class=\"clean\">";
+    data.requirements.forEach(function (req) {
+      html += "<li>" + link("#/requirement/" + req.requirement_id, req.requirement_id) + " " + esc(req.requirement_statement) + "</li>";
+    });
+    return html + "</ul>";
+  }
+
+  function ruleList() {
+    let html = "<h1>Business rules</h1><ul class=\"clean\">";
+    data.rules.forEach(function (rule) {
+      html += "<li>" + esc(rule.rule_id + " (" + rule.rule_type + "): " + rule.rule_name) + "</li>";
+    });
+    return html + "</ul>";
+  }
+
+  function useCaseList() {
+    let html = "<h1>Use cases</h1><ul class=\"clean\">";
+    data.use_cases.forEach(function (uc) {
+      html += "<li>" + link("#/usecase/" + uc.use_case_id, uc.use_case_id + " " + uc.use_case_name) + "</li>";
+    });
+    return html + "</ul>";
+  }
+
+  function acceptanceList() {
+    let html = "<h1>Acceptance criteria</h1><p class=\"lede\">Draft criteria for review. They are not executed software tests.</p><ul class=\"clean\">";
+    data.acceptance_criteria.forEach(function (item) {
+      const reqLink = item.parent_type === "requirement" ? link("#/requirement/" + item.parent_id, item.parent_id) : esc(item.parent_id);
+      html += "<li><strong>" + esc(item.acceptance_criterion_id) + "</strong> " + reqLink + " " + esc(item.criterion_statement) + "</li>";
+    });
+    return html + "</ul>";
+  }
+
+  function traceList() {
+    let html = "<h1>Requirements traceability</h1><table><thead><tr><th>Trace</th><th>Requirement</th><th>Workflow</th><th>Use case</th><th>Acceptance</th></tr></thead><tbody>";
+    data.traces.forEach(function (row) {
+      html += "<tr><td>" + esc(row.trace_id) + "</td><td>" + (row.requirement_id ? link("#/requirement/" + row.requirement_id, row.requirement_id) : "") + "</td><td>" + (row.workflow_id ? link("#/workflow/" + row.workflow_id, row.workflow_id) : "") + "</td><td>" + (row.use_case_id ? link("#/usecase/" + row.use_case_id, row.use_case_id) : "") + "</td><td>" + esc(row.acceptance_criterion_id || "") + "</td></tr>";
+    });
+    return html + "</tbody></table>";
+  }
+
+  function decisionList() {
+    let html = "<h1>Outstanding stakeholder decisions</h1><p class=\"lede\">These decisions remain proposed. This presentation does not approve them.</p><ul class=\"clean\">";
+    data.mbd.forEach(function (item) {
+      html += "<li><strong>" + esc(item.id) + "</strong> " + esc(item.question) + "</li>";
+    });
+    return html + "</ul>";
+  }
+
   function missing(id) {
     return "<h1>Not found</h1><p>No record matches " + esc(id) + ".</p>";
   }
@@ -505,7 +751,17 @@
     const hash = location.hash || "#/";
     const parts = hash.replace(/^#\//, "").split("/");
     let html = "";
-    if (hash === "#/" || hash === "#") html = masterFlow();
+    if (hash === "#/" || hash === "#") html = managementHome();
+    else if (parts[0] === "flow") html = masterFlow();
+    else if (parts[0] === "analysis") html = analysisHome();
+    else if (parts[0] === "develop") html = developerHome();
+    else if (parts[0] === "features") html = featureList();
+    else if (parts[0] === "requirements") html = requirementList();
+    else if (parts[0] === "rules") html = ruleList();
+    else if (parts[0] === "usecases") html = useCaseList();
+    else if (parts[0] === "acceptance") html = acceptanceList();
+    else if (parts[0] === "trace") html = traceList();
+    else if (parts[0] === "decisions") html = decisionList();
     else if (parts[0] === "overview") html = home();
     else if (parts[0] === "stage") html = stagePage(parts[1]);
     else if (parts[0] === "ecosystem") html = ecosystem();
@@ -532,6 +788,14 @@
       paintWorkflows();
     }
     if (parts[0] === "workflow") bindWorkflowTabs(parts[1]);
+    if (parts[0] === "module") bindModuleTabs();
+    const analysisButton = view.querySelector("[data-open-analysis]");
+    if (analysisButton) {
+      analysisButton.addEventListener("click", function () {
+        setAudience("analyst");
+        location.hash = "#/analysis";
+      });
+    }
     window.scrollTo(0, 0);
   }
 
@@ -544,6 +808,26 @@
     if (event.key === "Enter") runSearch();
   });
   window.addEventListener("hashchange", route);
-  renderTree();
+  document.querySelectorAll("[data-audience]").forEach(function (button) {
+    button.addEventListener("click", function () {
+      const next = button.getAttribute("data-audience");
+      setAudience(next);
+      if (next === "management") location.hash = "#/";
+      else if (next === "analyst") location.hash = "#/analysis";
+      else location.hash = "#/develop";
+      closeNav();
+    });
+  });
+  document.getElementById("menu-toggle").addEventListener("click", function () {
+    const open = !document.body.classList.contains("nav-open");
+    document.body.classList.toggle("nav-open", open);
+    this.setAttribute("aria-expanded", open ? "true" : "false");
+    document.getElementById("nav-backdrop").hidden = !open;
+  });
+  document.getElementById("nav-backdrop").addEventListener("click", closeNav);
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") closeNav();
+  });
+  setAudience(audience);
   route();
 })();

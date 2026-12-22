@@ -517,6 +517,19 @@ SCENARIOS = [
 ]
 
 
+def spec_line(text: str) -> str:
+    match = re.search(r"^Status:\s*(.+)$", text, re.M)
+    return match.group(1).strip() if match else ""
+
+
+def module_scope(text: str, module: dict[str, str]) -> str:
+    scoped = bullet(text, "Functional scope")
+    if scoped:
+        return scoped
+    purpose = bullet(text, "Business purpose")
+    return purpose or module["notes"]
+
+
 def module_spec(module_id: str) -> str:
     matches = list((ROOT / "04_module_specifications").glob(f"{module_id}-*.md"))
     return matches[0].read_text() if matches else ""
@@ -548,6 +561,10 @@ def main() -> None:
     rules = read_csv("business_rules.csv")
     dependencies = read_csv("module_dependencies.csv")
     traces = read_csv("requirements_traceability.csv")
+    acceptance = read_csv("acceptance_criteria.csv")
+    roles = read_csv("roles.csv")
+    permissions = read_csv("permissions.csv")
+    assignments = read_csv("role_permission_assignments.csv")
 
     module_rows = []
     for module in modules:
@@ -557,7 +574,9 @@ def main() -> None:
         module_rows.append({
             **module,
             "purpose": bullet(spec, "Business purpose") or module["notes"],
+            "scope": module_scope(spec, module),
             "standalone": bullet(spec, "Standalone product applicability") or module["standalone_viability_status"],
+            "readiness": spec_line(spec) or module["specification_status"],
             "unresolved": unresolved,
             "actors": "",
         })
@@ -603,6 +622,9 @@ def main() -> None:
             "decisions": prose(section(text, "## Decision and conditional path")),
             "successful_end": section(text, "## Expected outcome").replace("\n", " ").strip(),
             "alternative_ends": prose(section(text, "## Alternative flow") + "\n" + section(text, "## Exception flow")),
+            "alternative_flow": prose(section(text, "## Alternative flow")),
+            "exception_flow": prose(section(text, "## Exception flow")),
+            "state_transitions": prose(section(text, "## Entity state transitions")),
             "output": section(text, "## Postconditions").replace("\n", " ").strip(),
             "next_workflows": mentioned,
             "requirements": list(dict.fromkeys(reqs)),
@@ -832,6 +854,18 @@ def main() -> None:
         "workflow_types": sorted({row["workflow_type"] for row in workflows}),
         "use_cases": use_case_rows,
         "rules": rules,
+        "acceptance_criteria": acceptance,
+        "traces": traces,
+        "roles": roles,
+        "permissions": permissions,
+        "role_assignments": assignments,
+        "vision": {
+            "statement": "workzenX will be a comprehensive, modular, enterprise-grade, multi-tenant software ecosystem initially focused on the hospitality industry.",
+            "principle": "Every major module must be designed as a complete, independently deployable, independently configurable, and independently marketable software solution while also being capable of seamless integration with the complete workzenX ecosystem.",
+            "purchase": "A customer should be able to purchase one module, multiple modules, an industry-specific bundle, or the complete enterprise suite.",
+            "boundary": "workzenX is hospitality-first, not hospitality-exclusive. Hotel PMS is not required for every customer.",
+            "source": "Approved research mandate, product vision. This presentation does not approve implementation.",
+        },
         "dependencies": dependencies,
         "bundles": BUNDLES,
         "mbd": [{"id": item[0], "question": item[1]} for item in MBD],
@@ -956,7 +990,7 @@ def write_docs(payload: dict) -> None:
         "",
         "Open `index.html` in a browser from this folder. No server and no internet connection are required.",
         "",
-        "The first page is Master End-to-End Business Flow. It shows where workzenX starts, where an operating cycle ends, and the separate paths for a standalone module customer and an integrated-suite customer.",
+        "The first page is the Management View. It explains workzenX, the operating model, and the Master End-to-End Business Flow. Business Analyst and QA, and Developer, are separate views of the same records.",
         "Use the left tree to expand a domain, then a module, then a submodule.",
         "Search by name or canonical identifier such as `MOD-023`, `WF-00171`, or `FR-000355`.",
         "Open Workflows to filter by workflow type, industry grouping, or standalone candidate.",
