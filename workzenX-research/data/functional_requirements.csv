@@ -298,3 +298,42 @@ FR-000296,MOD-042,SUB-0084,FEAT-00346,The system shall record a stock count and 
 FR-000297,MOD-054,SUB-0078,FEAT-00347,The system shall allow an authorized administrator to configure an integration endpoint for a business.,tranche_4,PROPOSED,stakeholder_requirement,FEAT-00347,
 FR-000298,MOD-054,SUB-0078,FEAT-00348,The system shall allow an authorized user to retry a failed integration request.,tranche_4,PROPOSED,stakeholder_requirement,FEAT-00348,
 FR-000299,MOD-054,SUB-0078,FEAT-00349,The system shall allow an authorized user to map business fields to an integration endpoint.,tranche_4,PROPOSED,stakeholder_requirement,FEAT-00349,
+FR-000300,MOD-040,SUB-0061,FEAT-00015,The system shall run an operational report for an authorized business.,tranche_5,PARTIALLY VERIFIED,competitor_evidence,FEAT-00015,SRC-000361 SRC-000362 SRC-000364 SRC-000406 SRC-000420
+FR-000301,MOD-036,SUB-0055,FEAT-00076,The system shall record a customer receivable and its outstanding balance.,tranche_5,VERIFIED,competitor_evidence,FEAT-00076,SRC-000362
+FR-000302,MOD-036,SUB-0055,FEAT-00112,The system shall allow an authorized user to create and issue an accounting invoice.,tranche_5,PARTIALLY VERIFIED,competitor_evidence,FEAT-00112,SRC-000524
+FR-000303,MOD-039,SUB-0059,FEAT-00116,The system shall record a hospitality payment request and its business state.,tranche_5,PARTIALLY VERIFIED,competitor_evidence,FEAT-00116,SRC-000529 SRC-000549
+FR-000304,MOD-037,SUB-0057,FEAT-00122,The system shall allow an authorized claimant to create and submit an expense report.,tranche_5,VERIFIED,competitor_evidence,FEAT-00122,SRC-000555
+FR-000305,MOD-039,SUB-0060,FEAT-00135,The system shall record a card-authorization risk result for a payment.,tranche_5,PARTIALLY VERIFIED,competitor_evidence,FEAT-00135,SRC-000573
+FR-000306,MOD-038,SUB-0058,FEAT-00146,The system shall allow an authorized user to create a budget and a rolling forecast.,tranche_5,PARTIALLY VERIFIED,competitor_evidence,FEAT-00146,SRC-000550 SRC-000551
+FR-000307,MOD-036,SUB-0056,FEAT-00147,The system shall import accounting actuals for a business and period.,tranche_5,VERIFIED,competitor_evidence,FEAT-00147,SRC-000552
+FR-000308,MOD-039,SUB-0059,FEAT-00154,The system shall keep business payment management separate from payment-provider integration.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00154,
+FR-000309,MOD-058,SUB-0082,FEAT-00195,The system shall allow an authorized administrator to connect a payment provider for a business.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00195,
+FR-000310,MOD-036,SUB-0055,FEAT-00350,The system shall allow an authorized user to maintain a billing account for a business.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00350,
+FR-000311,MOD-036,SUB-0055,FEAT-00351,The system shall allocate a recorded receipt to an open receivable.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00351,
+FR-000312,MOD-036,SUB-0055,FEAT-00352,The system shall allow an authorized user to issue a credit note against an issued invoice.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00352,
+FR-000313,MOD-036,SUB-0085,FEAT-00353,The system shall allow an authorized user to maintain account codes for a business.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00353,
+FR-000314,MOD-036,SUB-0085,FEAT-00354,The system shall post a journal only when its lines balance.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00354,
+FR-000315,MOD-036,SUB-0085,FEAT-00355,The system shall record a supplier invoice as a payable for a business.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00355,
+FR-000316,MOD-036,SUB-0085,FEAT-00356,The system shall record a cash or bank movement for a business.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00356,
+FR-000317,MOD-036,SUB-0085,FEAT-00357,The system shall record a reconciliation difference between a stored balance and a compared amount.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00357,
+FR-000318,MOD-036,SUB-0085,FEAT-00358,The system shall allow an authorized user to classify a posting by cost center when cost centers are active.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00358,
+FR-000319,MOD-036,SUB-0085,FEAT-00359,The system shall allow an authorized controller to close an accounting period.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00359,
+FR-000320,MOD-037,SUB-0057,FEAT-00360,The system shall allow a claimant to add an expense line to a draft expense report.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00360,
+FR-000321,MOD-037,SUB-0057,FEAT-00361,The system shall record a receipt reference on an expense line.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00361,
+FR-000322,MOD-037,SUB-0057,FEAT-00362,The system shall allow an authorized approver to approve or reject a submitted expense report.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00362,
+FR-000323,MOD-037,SUB-0057,FEAT-00363,The system shall mark an approved expense report ready for reimbursement.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00363,
+FR-000324,MOD-038,SUB-0058,FEAT-00364,The system shall allow an authorized user to create a budget version.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00364,
+FR-000325,MOD-038,SUB-0058,FEAT-00365,The system shall allow an authorized approver to approve a submitted budget version.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00365,
+FR-000326,MOD-038,SUB-0058,FEAT-00366,The system shall compare an approved budget with imported actuals for the same business and period.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00366,
+FR-000327,MOD-038,SUB-0058,FEAT-00367,The system shall allow an authorized user to revise a rolling forecast.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00367,
+FR-000328,MOD-039,SUB-0059,FEAT-00368,The system shall allow an authorized user to refund a captured payment.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00368,
+FR-000329,MOD-039,SUB-0059,FEAT-00369,The system shall allow an authorized user to void a payment that has not been captured.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00369,
+FR-000330,MOD-039,SUB-0060,FEAT-00370,The system shall place a payment on fraud-review hold.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00370,
+FR-000331,MOD-039,SUB-0060,FEAT-00371,The system shall allow an authorized reviewer to release or reject a held payment.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00371,
+FR-000332,MOD-040,SUB-0061,FEAT-00372,The system shall allow an authorized user to define a report for a business.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00372,
+FR-000333,MOD-040,SUB-0061,FEAT-00373,The system shall schedule delivery of an active report to permitted recipients.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00373,
+FR-000334,MOD-040,SUB-0061,FEAT-00374,The system shall restrict report results to businesses the actor is authorized to see.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00374,
+FR-000335,MOD-058,SUB-0082,FEAT-00375,The system shall submit a payment authorization request to the connected provider.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00375,
+FR-000336,MOD-058,SUB-0082,FEAT-00376,The system shall record the provider result for a payment authorization request.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00376,
+FR-000337,MOD-058,SUB-0082,FEAT-00377,The system shall submit a refund request to the provider for a captured provider payment.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00377,
+FR-000338,MOD-058,SUB-0082,FEAT-00378,The system shall record a payment-provider failure without deleting the business payment request.,tranche_5,PROPOSED,stakeholder_requirement,FEAT-00378,

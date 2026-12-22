@@ -63,3 +63,11 @@ DEP-0061,MOD-041,MOD-042,optional,no,Record receipt without increasing stock.,In
 DEP-0062,MOD-042,MOD-050,required,yes,Block stock operations and record the missing business context.,Stock belongs to a business.
 DEP-0063,MOD-054,MOD-050,required,yes,Block the exchange and record the missing business context.,An integration request belongs to a business.
 DEP-0064,MOD-028,MOD-050,required,yes,Block asset registration and record the missing business context.,An asset belongs to a business.
+DEP-0065,MOD-036,MOD-050,required,yes,Block accounting and record the missing business context.,Accounting records belong to a business.
+DEP-0066,MOD-036,MOD-005,optional,no,Create the invoice without a folio reference.,Folio charges may become invoice lines.
+DEP-0067,MOD-037,MOD-023,optional,no,Record the claimant on the expense report.,Employee master is optional for a standalone expense report.
+DEP-0068,MOD-038,MOD-036,optional,no,Store the budget and report variance as unavailable.,Actuals comparison needs imported actuals.
+DEP-0069,MOD-039,MOD-058,optional,no,Keep the business payment pending and do not mark it captured.,Provider exchange is separate from the business payment.
+DEP-0070,MOD-058,MOD-039,required,yes,Refuse the provider request and record the missing business payment.,A provider request needs a business payment record.
+DEP-0071,MOD-040,MOD-050,required,yes,Block the report and record the missing business context.,Reports are scoped to authorized businesses.
+DEP-0072,MOD-039,MOD-005,optional,no,Record the payment without a folio reference.,Folio settlement may reference a payment.

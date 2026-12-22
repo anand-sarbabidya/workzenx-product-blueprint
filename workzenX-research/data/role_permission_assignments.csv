@@ -53,3 +53,13 @@ RPA-0051,ROLE-028,PERM-0044,MOD-041,Procurement documents created for authorized
 RPA-0052,ROLE-029,PERM-0045,MOD-041,Procurement documents awaiting this approver,May approve or reject procurement documents,Tranche 4 draft assignment.
 RPA-0053,ROLE-030,PERM-0046,MOD-042,Storerooms and stock in authorized businesses,May adjust a counted variance,Tranche 4 draft assignment.
 RPA-0054,ROLE-031,PERM-0047,MOD-054,"Integration requests for authorized businesses, excluding secrets",May change endpoint configuration,Tranche 4 draft assignment.
+RPA-0055,ROLE-032,PERM-0048,MOD-036,Invoices and receivables in authorized businesses,No period-close authority,Tranche 5 draft assignment.
+RPA-0056,ROLE-033,PERM-0049,MOD-036,"Journals, actuals, and accounts in authorized businesses",No period-close authority,Tranche 5 draft assignment.
+RPA-0057,ROLE-034,PERM-0050,MOD-036,Periods and close status in authorized businesses,May close or reopen an accounting period,Tranche 5 draft assignment.
+RPA-0058,ROLE-035,PERM-0051,MOD-037,Own expense reports,No approval authority,Tranche 5 draft assignment.
+RPA-0059,ROLE-036,PERM-0052,MOD-037,Expense reports awaiting this approver,May approve or reject expense reports,Tranche 5 draft assignment.
+RPA-0060,ROLE-037,PERM-0053,MOD-038,Budgets and forecasts in authorized businesses,No approval authority over own submitted version,Tranche 5 draft assignment.
+RPA-0061,ROLE-038,PERM-0054,MOD-039,Payments in authorized businesses,May void an uncaptured payment,Tranche 5 draft assignment.
+RPA-0062,ROLE-039,PERM-0055,MOD-039,Held payments and risk results in authorized businesses,May release or reject a held payment and approve a refund,Tranche 5 draft assignment.
+RPA-0063,ROLE-040,PERM-0056,MOD-040,Report results for authorized businesses only,May publish a business report definition,Tranche 5 draft assignment.
+RPA-0064,ROLE-041,PERM-0057,MOD-058,Provider exchange status excluding secrets,May change a provider connection,Tranche 5 draft assignment.

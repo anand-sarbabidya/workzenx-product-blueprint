@@ -53,13 +53,13 @@ SUB-0051,MOD-033,Labor forecast,MOD-033,tranche2_draft,Promoted from R3S-051.
 SUB-0052,MOD-034,Regular and multi-location payroll,MOD-034,tranche2_draft,Promoted from R3S-052.
 SUB-0053,MOD-034,Off-cycle payroll,MOD-034,tranche2_draft,Promoted from R3S-053.
 SUB-0054,MOD-035,Training assignment,MOD-035,baseline_approved_not_fully_specified,Promoted from R3S-054.
-SUB-0055,MOD-036,Invoices and receivables,MOD-036,baseline_approved_not_fully_specified,Promoted from R3S-055.
-SUB-0056,MOD-036,Accounting actuals,MOD-036,baseline_approved_not_fully_specified,Promoted from R3S-056.
-SUB-0057,MOD-037,Expense reports,MOD-037,baseline_approved_not_fully_specified,Promoted from R3S-057.
-SUB-0058,MOD-038,Budgets and forecasts,MOD-038,baseline_approved_not_fully_specified,Promoted from R3S-058.
-SUB-0059,MOD-039,Payment capture and refund,MOD-039,baseline_approved_not_fully_specified,Promoted from R3S-059.
-SUB-0060,MOD-039,Payment fraud review,MOD-039,baseline_approved_not_fully_specified,Promoted from R3S-060.
-SUB-0061,MOD-040,Operational performance reporting,MOD-040,baseline_approved_not_fully_specified,Promoted from R3S-061.
+SUB-0055,MOD-036,Invoices and receivables,MOD-036,tranche5_draft,Promoted from R3S-055.
+SUB-0056,MOD-036,Accounting actuals,MOD-036,tranche5_draft,Promoted from R3S-056.
+SUB-0057,MOD-037,Expense reports,MOD-037,tranche5_draft,Promoted from R3S-057.
+SUB-0058,MOD-038,Budgets and forecasts,MOD-038,tranche5_draft,Promoted from R3S-058.
+SUB-0059,MOD-039,Payment capture and refund,MOD-039,tranche5_draft,Promoted from R3S-059.
+SUB-0060,MOD-039,Payment fraud review,MOD-039,tranche5_draft,Promoted from R3S-060.
+SUB-0061,MOD-040,Operational performance reporting,MOD-040,tranche5_draft,Promoted from R3S-061.
 SUB-0062,MOD-041,Requisitions and purchase orders,MOD-041,tranche4_draft,Promoted from R3S-062.
 SUB-0063,MOD-041,Procurement approval,MOD-041,tranche4_draft,Promoted from R3S-063.
 SUB-0064,MOD-042,Storerooms and sites,MOD-042,tranche4_draft,Promoted from R3S-064.
@@ -80,6 +80,7 @@ SUB-0078,MOD-054,Integration and API gateway operations,MOD-054,tranche4_draft,C
 SUB-0079,MOD-055,Data import and export operations,MOD-055,tranche2_draft,Canonical placement submodule for shared service R3V-008. Not one of the 71 approved business submodules.
 SUB-0080,MOD-056,Reporting services operations,MOD-056,tranche2_draft,Canonical placement submodule for shared service R3V-009. Not one of the 71 approved business submodules.
 SUB-0081,MOD-057,Master data and configuration operations,MOD-057,priority_tranche_draft,Canonical placement submodule for shared service R3V-010. Not one of the 71 approved business submodules.
-SUB-0082,MOD-058,Payment integration service operations,MOD-058,baseline_approved_not_fully_specified,Canonical placement submodule for shared service R3V-011. Not one of the 71 approved business submodules.
+SUB-0082,MOD-058,Payment integration service operations,MOD-058,tranche5_draft,Canonical placement submodule for shared service R3V-011. Not one of the 71 approved business submodules.
 SUB-0083,MOD-059,Localization and mobile access operations,MOD-059,tranche2_draft,Canonical placement submodule for shared service R3V-012. Not one of the 71 approved business submodules.
 SUB-0084,MOD-042,Stock movements and counts,MOD-042,tranche4_draft,"Controlled Tranche 4 submodule. Storeroom creation alone does not cover stock balances, issues, transfers, or counts."
+SUB-0085,MOD-036,"Journals, payables, and cash",MOD-036,tranche5_draft,"Baseline accounting names receivables, invoices, and actuals. Journals, payables, cash, and period control are required for an operable accounting draft and remain partly unresolved mandate seeds."

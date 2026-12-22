@@ -303,3 +303,42 @@ BR-00301,Stock reconciliation procedure remains an unresolved mandate seed. A va
 BR-00302,An integration endpoint configuration belongs to one business and does not expose credentials in operational reports.,SUB-0078,confirmed_constraint,PROPOSED,
 BR-00303,A retry is allowed only for a failed request. Retry limits are configuration and are not an approved technical architecture.,SUB-0078,configurable_policy,PROPOSED,
 BR-00304,A field map belongs to one endpoint and one business. An unmapped required field blocks the exchange.,SUB-0078,configurable_policy,PROPOSED,
+BR-00305,An operational report returns records only for businesses the actor may see. Running a report does not change the source records.,SUB-0061,confirmed_constraint,PARTIALLY VERIFIED,SRC-000361 SRC-000362 SRC-000364 SRC-000406 SRC-000420
+BR-00306,"A receivable belongs to one business and one billing account. Its outstanding balance changes only by an issued invoice, an allocated receipt, or an issued credit note.",SUB-0055,confirmed_constraint,VERIFIED,SRC-000362
+BR-00307,An issued invoice is no longer an editable draft. Issue does not itself record payment.,SUB-0055,confirmed_constraint,PARTIALLY VERIFIED,SRC-000524
+BR-00308,A payment record belongs to one business. Capture is recorded only after a successful provider result when payment integration is active.,SUB-0059,confirmed_constraint,PARTIALLY VERIFIED,SRC-000529 SRC-000549
+BR-00309,An expense report belongs to one claimant and one business. Submission requires at least one expense line.,SUB-0057,confirmed_constraint,VERIFIED,SRC-000555
+BR-00310,A risk result is stored on the payment. Whether that result places a hold is business configuration. No score threshold is approved by this draft.,SUB-0060,configurable_policy,PARTIALLY VERIFIED,SRC-000573
+BR-00311,A budget and a rolling forecast are separate records for one business. Revising the forecast does not rewrite an approved budget.,SUB-0058,confirmed_constraint,PARTIALLY VERIFIED,SRC-000550 SRC-000551
+BR-00312,Imported actuals belong to one business and one period. A rejected row does not overwrite a previously accepted actual.,SUB-0056,confirmed_constraint,VERIFIED,SRC-000552
+BR-00313,Payment management owns the business payment state. Payment integration owns the provider exchange. A provider failure does not delete the business payment request.,SUB-0059,confirmed_constraint,PROPOSED,
+BR-00314,A provider connection belongs to one business. Credential values are not shown in operational reports.,SUB-0082,confirmed_constraint,PROPOSED,
+BR-00315,A billing account belongs to one business and can hold invoices for that business only.,SUB-0055,confirmed_constraint,PROPOSED,
+BR-00316,A receipt allocation reduces only the receivable in the same business and cannot exceed the outstanding balance.,SUB-0055,confirmed_constraint,PROPOSED,
+BR-00317,A credit note reduces the receivable only after issue. Whether credit-note issue needs approval is business configuration.,SUB-0055,configurable_policy,PROPOSED,
+BR-00318,An account code belongs to one business and cannot be posted after it is inactive.,SUB-0085,confirmed_constraint,PROPOSED,
+BR-00319,A posted journal cannot be edited. A correcting journal is a new record.,SUB-0085,confirmed_constraint,PROPOSED,
+BR-00320,Accounts payable procedure remains an unresolved mandate seed. Recording a payable does not pay the supplier.,SUB-0085,unresolved_decision,PROPOSED,
+BR-00321,Cash and bank management remains an unresolved mandate seed. A recorded movement does not itself reconcile a statement.,SUB-0085,unresolved_decision,PROPOSED,
+BR-00322,Financial reconciliation remains an unresolved mandate seed. A difference does not change the stored balance until an authorized adjustment is posted.,SUB-0085,unresolved_decision,PROPOSED,
+BR-00323,Cost center management remains an unresolved mandate seed. Cost-center use is business configuration and is not required for standalone accounting.,SUB-0085,unresolved_decision,PROPOSED,
+BR-00324,A closed period refuses new posts. Reopening requires controller authority and an audit record. No statutory close calendar is defined.,SUB-0085,confirmed_constraint,PROPOSED,
+BR-00325,An expense line belongs to one draft report. Amount and category are required.,SUB-0057,confirmed_constraint,PROPOSED,
+BR-00326,Whether a receipt reference is required is business configuration. A missing required reference blocks submission.,SUB-0057,configurable_policy,PROPOSED,
+BR-00327,The claimant cannot approve the same report in this draft. Rejection requires a reason.,SUB-0057,confirmed_constraint,PROPOSED,
+BR-00328,Reimbursement readiness requires approval. It does not create a payroll result or a provider payment.,SUB-0057,confirmed_constraint,PROPOSED,
+BR-00329,A budget version belongs to one business. Only one version is the approved budget for a period unless a later decision allows otherwise.,SUB-0058,confirmed_constraint,PROPOSED,
+BR-00330,"When approval is configured, a draft version is not the approved budget. The owner who submitted the version cannot approve it in this draft.",SUB-0058,configurable_policy,PROPOSED,
+BR-00331,Variance is shown only when actuals exist for that business and period. Missing actuals are reported as unavailable.,SUB-0058,confirmed_constraint,PROPOSED,
+BR-00332,A forecast revision records the new amounts and keeps the previous forecast history.,SUB-0058,confirmed_constraint,PROPOSED,
+BR-00333,A refund references a captured payment and cannot exceed the captured amount.,SUB-0059,confirmed_constraint,PROPOSED,
+BR-00334,A captured payment cannot be voided. A refund is the separate correction after capture.,SUB-0059,confirmed_constraint,PROPOSED,
+BR-00335,A held payment cannot be captured until a reviewer releases it.,SUB-0060,configurable_policy,PROPOSED,
+BR-00336,Release returns the payment to the capture path. Rejection stops the payment and records the reason.,SUB-0060,confirmed_constraint,PROPOSED,
+BR-00337,A report definition belongs to one business unless a later consolidated-reporting decision allows a tenant definition.,SUB-0061,confirmed_constraint,PROPOSED,
+BR-00338,Scheduled delivery uses the same business visibility as an interactive run. A failed delivery is recorded.,SUB-0061,configurable_policy,PROPOSED,
+BR-00339,Consolidated reporting access remains unresolved under MBD-008. This draft refuses cross-business results unless a later decision grants that access.,SUB-0061,unresolved_decision,PROPOSED,
+BR-00340,An authorization request references one business payment and one provider connection for the same business.,SUB-0082,confirmed_constraint,PROPOSED,
+BR-00341,A successful result may mark the business payment captured. A decline or failure does not mark it captured.,SUB-0082,confirmed_constraint,PROPOSED,
+BR-00342,A provider refund request references the original successful provider result.,SUB-0082,confirmed_constraint,PROPOSED,
+BR-00343,A provider failure leaves the business payment uncaptured and keeps the failure visible for retry.,SUB-0082,confirmed_constraint,PROPOSED,

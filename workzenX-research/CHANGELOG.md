@@ -2,6 +2,12 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-22 — Phase 4 Tranche 5 finance and performance drafts
+
+- Drafted specifications for accounting, expenses, budgeting, payment management, business intelligence, and payment integration.
+- Added SUB-0085 and FEAT-00350 through FEAT-00378. Accounting mandate seeds remain unresolved. No jurisdiction tax or PCI rule was invented.
+- Phase 5 workflows for these modules remain deferred until the Phase 4 documentation gate.
+
 ## 2026-12-22 — Phase 4 Tranche 4 maintenance, assets, procurement, inventory, and integration drafts
 
 - Accepted Tranche 3 as a completed draft tranche with documented limitations and authorized the remaining Phase 4 specification tranches.

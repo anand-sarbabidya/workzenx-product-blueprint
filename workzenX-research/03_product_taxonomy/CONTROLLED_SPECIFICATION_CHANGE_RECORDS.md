@@ -169,3 +169,36 @@ These additions do not create provisional R3 predecessors. They are recorded in 
 - FEAT-00347 Configure an integration endpoint: parent SUB-0078, owner MOD-054. An integration call needs a configured endpoint. Baseline names exchange and process creation.
 - FEAT-00348 Retry a failed integration request: parent SUB-0078, owner MOD-054. Failed exchanges need a controlled retry. Retry policy is proposed.
 - FEAT-00349 Map integration fields: parent SUB-0078, owner MOD-054. External exchange needs a field map. Mapping is proposed and is not a database design.
+
+## tranche_5 controlled specification changes
+
+- SUB-0085 Journals, payables, and cash: parent MOD-036. Controlled submodule addition for functional decomposition.
+- FEAT-00350 Maintain a billing account: parent SUB-0055, owner MOD-036. Receivables need a billed party. Baseline names receivable management without a separate billing-account function.
+- FEAT-00351 Allocate a receipt to a receivable: parent SUB-0055, owner MOD-036. Receivable settlement needs an allocation step. Payment capture remains in payment management.
+- FEAT-00352 Issue a credit note: parent SUB-0055, owner MOD-036. A receivable correction needs a credit note. Credit policy is proposed and does not invent a fiscal credit document.
+- FEAT-00353 Maintain a chart of accounts: parent SUB-0085, owner MOD-036. Journals and actuals need account codes. The baseline does not name a chart.
+- FEAT-00354 Post a balanced journal: parent SUB-0085, owner MOD-036. Accounting needs a journal post. Baseline names invoices and actuals only.
+- FEAT-00355 Record a supplier payable: parent SUB-0085, owner MOD-036. FSEED-057 remains unresolved. Intended payable recording is specified without closing the seed.
+- FEAT-00356 Record a cash or bank movement: parent SUB-0085, owner MOD-036. FSEED-060 remains unresolved. Intended cash recording is specified without closing the seed.
+- FEAT-00357 Record a reconciliation difference: parent SUB-0085, owner MOD-036. FSEED-066 remains unresolved. A difference can be recorded without claiming a complete reconciliation procedure.
+- FEAT-00358 Classify a posting by cost center: parent SUB-0085, owner MOD-036. FSEED-068 remains unresolved. Cost-center classification is optional intended functionality.
+- FEAT-00359 Close an accounting period: parent SUB-0085, owner MOD-036. Period control is needed so posted journals have a boundary. Statutory close rules are not invented.
+- FEAT-00360 Add an expense line: parent SUB-0057, owner MOD-037. A report needs lines. Baseline names report creation and submission only.
+- FEAT-00361 Record an expense receipt reference: parent SUB-0057, owner MOD-037. Review needs evidence of a receipt when the business requires it. Receipt storage design is not selected.
+- FEAT-00362 Approve or reject an expense report: parent SUB-0057, owner MOD-037. Submission without a decision path cannot complete expense control.
+- FEAT-00363 Mark an approved expense ready for reimbursement: parent SUB-0057, owner MOD-037. Finance needs a readiness state. Payment and payroll remain separate.
+- FEAT-00364 Create a budget version: parent SUB-0058, owner MOD-038. A budget needs versions so an approved budget is not silently replaced.
+- FEAT-00365 Approve a budget version: parent SUB-0058, owner MOD-038. A submitted budget needs a decision before it becomes the approved budget.
+- FEAT-00366 Compare budget with actuals: parent SUB-0058, owner MOD-038. Budget control needs variance against actuals. Actuals remain owned by accounting.
+- FEAT-00367 Revise a rolling forecast: parent SUB-0058, owner MOD-038. A rolling forecast must be revisable without changing the approved budget.
+- FEAT-00368 Refund a captured payment: parent SUB-0059, owner MOD-039. Payment control needs refund. Baseline names capture and the separation from integration.
+- FEAT-00369 Void an uncaptured payment: parent SUB-0059, owner MOD-039. A payment requested in error needs a void before capture.
+- FEAT-00370 Hold a payment for fraud review: parent SUB-0060, owner MOD-039. A risk result needs an operational hold. Thresholds remain undecided.
+- FEAT-00371 Release or reject a held payment: parent SUB-0060, owner MOD-039. A hold needs a decision path.
+- FEAT-00372 Define a business-scoped report: parent SUB-0061, owner MOD-040. Report running needs a definition. Baseline names running operational reports.
+- FEAT-00373 Schedule report delivery: parent SUB-0061, owner MOD-040. Recurring operational reporting needs a schedule. Delivery channel design is not selected.
+- FEAT-00374 Restrict report visibility: parent SUB-0061, owner MOD-040. Multi-business reporting needs an explicit visibility rule while MBD-008 remains open.
+- FEAT-00375 Submit a payment authorization request: parent SUB-0082, owner MOD-058. A provider connection must be able to request authorization.
+- FEAT-00376 Record a provider result: parent SUB-0082, owner MOD-058. The business payment state depends on a stored provider result.
+- FEAT-00377 Submit a provider refund request: parent SUB-0082, owner MOD-058. A business refund needs a provider exchange when the original payment used a provider.
+- FEAT-00378 Record a provider failure: parent SUB-0082, owner MOD-058. Failures must remain visible and must not complete the business payment.

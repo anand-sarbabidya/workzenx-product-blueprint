@@ -1,7 +1,7 @@
 # Research progress
 
 Last updated: 2026-12-22
-Current phase: Phase 4 Tranche 4 checkpoint saved; remaining specification tranches in progress
+Current phase: Phase 4 Tranche 5 checkpoint saved; remaining specification tranches in progress
 Phase gate: Phase 0 closed. Phase 1 discovery is Complete with sponsor-accepted limitations. The revised Phase 3 taxonomy remains the functional scope baseline. Phase 2 competitor research is not complete. Tranche 1, Tranche 2, and Tranche 3 drafts are not approved for implementation.
 Clarification status: Amendments approved and applied; Phase 0 not reopened. The original mandate remains unchanged. The multi-business requirement is recorded as an addendum.
 
@@ -36,6 +36,7 @@ Clarification status: Amendments approved and applied; Phase 0 not reopened. The
 | Phase 4 and Phase 5 Tranche 1 correction and Tranche 2 | Tranche 1 drafts corrected; handover prepared; Tranche 2 drafts prepared; no module fully specified |
 | Phase 4 and Phase 5 Tranche 3 | Lodging draft specifications, workflows, and use cases prepared; no module fully specified |
 | Phase 4 Tranche 4 | Maintenance, assets, procurement, inventory, and integration draft specifications prepared; Phase 5 for these modules deferred to the Phase 4 gate |
+| Phase 4 Tranche 5 | Finance and performance draft specifications prepared; unresolved accounting seeds retained |
 
 ## Ongoing
 
@@ -89,16 +90,16 @@ B-2.XG recorded partial investigations for the priority domains. Remaining compe
 | Regional discovery leads | 12 |
 | Identified domains | 10 |
 | Identified modules | 59 |
-| Identified submodules | 84 |
-| Identified features | 349 |
-| Functional baseline | Approved; 47 business modules and 12 shared services; 155 later specification changes |
+| Identified submodules | 85 |
+| Identified features | 378 |
+| Functional baseline | Approved; 47 business modules and 12 shared services; 185 later specification changes |
 | Discovered capabilities | 291 |
 | Evidence claims | 517 |
-| Documented functional requirements | 299 |
+| Documented functional requirements | 338 |
 | Documented workflows | 81 |
 | Documented use cases | 47 |
-| Acceptance criteria | 309 |
-| Documented business rules | 304 |
+| Acceptance criteria | 348 |
+| Documented business rules | 343 |
 | Research sources | 574 |
 | Tool-assessment sources | 8 |
 | Total sources | 582 |
@@ -127,13 +128,13 @@ VALIDATION PASSED (specs)
 FIXTURE TESTS PASSED
 ```
 
-The validation commands exited 0 on 2026-12-22 after the Tranche 4 specification checkpoint. Details of the preceding B-2.XG batch remain in [reports/B2_XG_END_OF_BATCH_REPORT.md](reports/B2_XG_END_OF_BATCH_REPORT.md). The Tranche 4 checkpoint is [reports/PHASE4_TRANCHE4_CHECKPOINT.md](reports/PHASE4_TRANCHE4_CHECKPOINT.md).
+The validation commands exited 0 on 2026-12-22 after the Tranche 4 specification checkpoint. Details of the preceding B-2.XG batch remain in [reports/B2_XG_END_OF_BATCH_REPORT.md](reports/B2_XG_END_OF_BATCH_REPORT.md). The Tranche 4 checkpoint is [reports/PHASE4_TRANCHE4_CHECKPOINT.md](reports/PHASE4_TRANCHE4_CHECKPOINT.md). The Tranche 5 checkpoint is [reports/PHASE4_TRANCHE5_CHECKPOINT.md](reports/PHASE4_TRANCHE5_CHECKPOINT.md).
 
 The dashboard researched-company count remains 4 under the existing definition used for the pilot companies. Partial investigations are not completed-investigation counts.
 
 ## Next task required to resume
 
-Continue Tranche 5 finance and performance specifications.
+Continue Tranche 6 commercial and guest management specifications.
 Do not claim that all modules are fully specified or approved.
 Do not begin the management visual workflow package.
 Do not select a database architecture or technical stack.

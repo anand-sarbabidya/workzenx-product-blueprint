@@ -1,6 +1,6 @@
 # Specification coverage matrix
 
-Status: Tranche 1 through Tranche 4 drafts. No module is fully specified, stakeholder-approved for implementation, or implementation-ready.
+Status: Tranche 1 through Tranche 5 drafts. No module is fully specified, stakeholder-approved for implementation, or implementation-ready.
 
 | Feature | Module | Submodule | Requirement | Evidence | Tranche |
 | --- | --- | --- | --- | --- | --- |
@@ -304,4 +304,43 @@ Status: Tranche 1 through Tranche 4 drafts. No module is fully specified, stakeh
 | FEAT-00347 | MOD-054 | SUB-0078 | FR-000297 | PROPOSED | Tranche 4 |
 | FEAT-00348 | MOD-054 | SUB-0078 | FR-000298 | PROPOSED | Tranche 4 |
 | FEAT-00349 | MOD-054 | SUB-0078 | FR-000299 | PROPOSED | Tranche 4 |
+| FEAT-00015 | MOD-040 | SUB-0061 | FR-000300 | PARTIALLY VERIFIED | Tranche 5 |
+| FEAT-00076 | MOD-036 | SUB-0055 | FR-000301 | VERIFIED | Tranche 5 |
+| FEAT-00112 | MOD-036 | SUB-0055 | FR-000302 | PARTIALLY VERIFIED | Tranche 5 |
+| FEAT-00116 | MOD-039 | SUB-0059 | FR-000303 | PARTIALLY VERIFIED | Tranche 5 |
+| FEAT-00122 | MOD-037 | SUB-0057 | FR-000304 | VERIFIED | Tranche 5 |
+| FEAT-00135 | MOD-039 | SUB-0060 | FR-000305 | PARTIALLY VERIFIED | Tranche 5 |
+| FEAT-00146 | MOD-038 | SUB-0058 | FR-000306 | PARTIALLY VERIFIED | Tranche 5 |
+| FEAT-00147 | MOD-036 | SUB-0056 | FR-000307 | VERIFIED | Tranche 5 |
+| FEAT-00154 | MOD-039 | SUB-0059 | FR-000308 | PROPOSED | Tranche 5 |
+| FEAT-00195 | MOD-058 | SUB-0082 | FR-000309 | PROPOSED | Tranche 5 |
+| FEAT-00350 | MOD-036 | SUB-0055 | FR-000310 | PROPOSED | Tranche 5 |
+| FEAT-00351 | MOD-036 | SUB-0055 | FR-000311 | PROPOSED | Tranche 5 |
+| FEAT-00352 | MOD-036 | SUB-0055 | FR-000312 | PROPOSED | Tranche 5 |
+| FEAT-00353 | MOD-036 | SUB-0085 | FR-000313 | PROPOSED | Tranche 5 |
+| FEAT-00354 | MOD-036 | SUB-0085 | FR-000314 | PROPOSED | Tranche 5 |
+| FEAT-00355 | MOD-036 | SUB-0085 | FR-000315 | PROPOSED | Tranche 5 |
+| FEAT-00356 | MOD-036 | SUB-0085 | FR-000316 | PROPOSED | Tranche 5 |
+| FEAT-00357 | MOD-036 | SUB-0085 | FR-000317 | PROPOSED | Tranche 5 |
+| FEAT-00358 | MOD-036 | SUB-0085 | FR-000318 | PROPOSED | Tranche 5 |
+| FEAT-00359 | MOD-036 | SUB-0085 | FR-000319 | PROPOSED | Tranche 5 |
+| FEAT-00360 | MOD-037 | SUB-0057 | FR-000320 | PROPOSED | Tranche 5 |
+| FEAT-00361 | MOD-037 | SUB-0057 | FR-000321 | PROPOSED | Tranche 5 |
+| FEAT-00362 | MOD-037 | SUB-0057 | FR-000322 | PROPOSED | Tranche 5 |
+| FEAT-00363 | MOD-037 | SUB-0057 | FR-000323 | PROPOSED | Tranche 5 |
+| FEAT-00364 | MOD-038 | SUB-0058 | FR-000324 | PROPOSED | Tranche 5 |
+| FEAT-00365 | MOD-038 | SUB-0058 | FR-000325 | PROPOSED | Tranche 5 |
+| FEAT-00366 | MOD-038 | SUB-0058 | FR-000326 | PROPOSED | Tranche 5 |
+| FEAT-00367 | MOD-038 | SUB-0058 | FR-000327 | PROPOSED | Tranche 5 |
+| FEAT-00368 | MOD-039 | SUB-0059 | FR-000328 | PROPOSED | Tranche 5 |
+| FEAT-00369 | MOD-039 | SUB-0059 | FR-000329 | PROPOSED | Tranche 5 |
+| FEAT-00370 | MOD-039 | SUB-0060 | FR-000330 | PROPOSED | Tranche 5 |
+| FEAT-00371 | MOD-039 | SUB-0060 | FR-000331 | PROPOSED | Tranche 5 |
+| FEAT-00372 | MOD-040 | SUB-0061 | FR-000332 | PROPOSED | Tranche 5 |
+| FEAT-00373 | MOD-040 | SUB-0061 | FR-000333 | PROPOSED | Tranche 5 |
+| FEAT-00374 | MOD-040 | SUB-0061 | FR-000334 | PROPOSED | Tranche 5 |
+| FEAT-00375 | MOD-058 | SUB-0082 | FR-000335 | PROPOSED | Tranche 5 |
+| FEAT-00376 | MOD-058 | SUB-0082 | FR-000336 | PROPOSED | Tranche 5 |
+| FEAT-00377 | MOD-058 | SUB-0082 | FR-000337 | PROPOSED | Tranche 5 |
+| FEAT-00378 | MOD-058 | SUB-0082 | FR-000338 | PROPOSED | Tranche 5 |
 Draft specification completion is not stakeholder approval and is not implementation readiness.

@@ -62,19 +62,13 @@ Tranche 1 through Tranche 4 drafts do not yet specify every business module. Dra
 - MOD-021 Golf and recreation: baseline approved, specification not started.
 - MOD-022 Sales and event management: baseline approved, specification not started.
 - MOD-035 Learning management: baseline approved, specification not started.
-- MOD-036 Accounting management: baseline approved, specification not started.
-- MOD-037 Expense management: baseline approved, specification not started.
-- MOD-038 Budgeting and forecasting: baseline approved, specification not started.
-- MOD-039 Payment management: baseline approved, specification not started.
-- MOD-040 Business intelligence: baseline approved, specification not started.
 - MOD-043 Membership and club management: baseline approved, specification not started.
 - MOD-044 Parking and valet: baseline approved, specification not started.
 - MOD-045 Guest technology and access: baseline approved, specification not started.
 - MOD-046 Sustainability and energy: baseline approved, specification not started.
 - MOD-047 Casino hospitality integration: baseline approved, specification not started.
-- MOD-058 Payment integration: shared service, specification not started.
 
-Remaining unstarted modules after Tranche 4: 28. Tranche 4 draft specifications are saved. Later authorized tranches continue. Drafts are not approval.
+Remaining unstarted modules after Tranche 5: 22. Tranche 4 and Tranche 5 draft specifications are saved. Later authorized tranches continue. Drafts are not approval.
 
 ## Tranche 3 development backlog
 
@@ -86,4 +80,4 @@ These items remain open for stakeholder discussion. They are not approved implem
 - Confirm tax, service-charge, and fiscal-document rules. GAP-0015, GAP-0016, and GAP-0022 remain open.
 - Confirm linen and laundry scope. FSEED-020 remains unresolved.
 - Confirm consolidated hotel reporting access. MBD-008 remains unresolved.
-- Specify accounting, payment management, and payment integration only in a later authorized tranche.
+- Accounting, payment management, and payment integration now have Tranche 5 drafts. Tax, cash, payables, reconciliation, and cost-center seeds remain unresolved.

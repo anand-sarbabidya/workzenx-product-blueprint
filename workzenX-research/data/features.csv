@@ -348,3 +348,32 @@ FEAT-00346,SUB-0084,Count stock and record a variance,MOD-042,PROPOSED,,Stock re
 FEAT-00347,SUB-0078,Configure an integration endpoint,MOD-054,PROPOSED,,An integration call needs a configured endpoint. Baseline names exchange and process creation.
 FEAT-00348,SUB-0078,Retry a failed integration request,MOD-054,PROPOSED,,Failed exchanges need a controlled retry. Retry policy is proposed.
 FEAT-00349,SUB-0078,Map integration fields,MOD-054,PROPOSED,,External exchange needs a field map. Mapping is proposed and is not a database design.
+FEAT-00350,SUB-0055,Maintain a billing account,MOD-036,PROPOSED,,Receivables need a billed party. Baseline names receivable management without a separate billing-account function.
+FEAT-00351,SUB-0055,Allocate a receipt to a receivable,MOD-036,PROPOSED,,Receivable settlement needs an allocation step. Payment capture remains in payment management.
+FEAT-00352,SUB-0055,Issue a credit note,MOD-036,PROPOSED,,A receivable correction needs a credit note. Credit policy is proposed and does not invent a fiscal credit document.
+FEAT-00353,SUB-0085,Maintain a chart of accounts,MOD-036,PROPOSED,,Journals and actuals need account codes. The baseline does not name a chart.
+FEAT-00354,SUB-0085,Post a balanced journal,MOD-036,PROPOSED,,Accounting needs a journal post. Baseline names invoices and actuals only.
+FEAT-00355,SUB-0085,Record a supplier payable,MOD-036,PROPOSED,,FSEED-057 remains unresolved. Intended payable recording is specified without closing the seed.
+FEAT-00356,SUB-0085,Record a cash or bank movement,MOD-036,PROPOSED,,FSEED-060 remains unresolved. Intended cash recording is specified without closing the seed.
+FEAT-00357,SUB-0085,Record a reconciliation difference,MOD-036,PROPOSED,,FSEED-066 remains unresolved. A difference can be recorded without claiming a complete reconciliation procedure.
+FEAT-00358,SUB-0085,Classify a posting by cost center,MOD-036,PROPOSED,,FSEED-068 remains unresolved. Cost-center classification is optional intended functionality.
+FEAT-00359,SUB-0085,Close an accounting period,MOD-036,PROPOSED,,Period control is needed so posted journals have a boundary. Statutory close rules are not invented.
+FEAT-00360,SUB-0057,Add an expense line,MOD-037,PROPOSED,,A report needs lines. Baseline names report creation and submission only.
+FEAT-00361,SUB-0057,Record an expense receipt reference,MOD-037,PROPOSED,,Review needs evidence of a receipt when the business requires it. Receipt storage design is not selected.
+FEAT-00362,SUB-0057,Approve or reject an expense report,MOD-037,PROPOSED,,Submission without a decision path cannot complete expense control.
+FEAT-00363,SUB-0057,Mark an approved expense ready for reimbursement,MOD-037,PROPOSED,,Finance needs a readiness state. Payment and payroll remain separate.
+FEAT-00364,SUB-0058,Create a budget version,MOD-038,PROPOSED,,A budget needs versions so an approved budget is not silently replaced.
+FEAT-00365,SUB-0058,Approve a budget version,MOD-038,PROPOSED,,A submitted budget needs a decision before it becomes the approved budget.
+FEAT-00366,SUB-0058,Compare budget with actuals,MOD-038,PROPOSED,,Budget control needs variance against actuals. Actuals remain owned by accounting.
+FEAT-00367,SUB-0058,Revise a rolling forecast,MOD-038,PROPOSED,,A rolling forecast must be revisable without changing the approved budget.
+FEAT-00368,SUB-0059,Refund a captured payment,MOD-039,PROPOSED,,Payment control needs refund. Baseline names capture and the separation from integration.
+FEAT-00369,SUB-0059,Void an uncaptured payment,MOD-039,PROPOSED,,A payment requested in error needs a void before capture.
+FEAT-00370,SUB-0060,Hold a payment for fraud review,MOD-039,PROPOSED,,A risk result needs an operational hold. Thresholds remain undecided.
+FEAT-00371,SUB-0060,Release or reject a held payment,MOD-039,PROPOSED,,A hold needs a decision path.
+FEAT-00372,SUB-0061,Define a business-scoped report,MOD-040,PROPOSED,,Report running needs a definition. Baseline names running operational reports.
+FEAT-00373,SUB-0061,Schedule report delivery,MOD-040,PROPOSED,,Recurring operational reporting needs a schedule. Delivery channel design is not selected.
+FEAT-00374,SUB-0061,Restrict report visibility,MOD-040,PROPOSED,,Multi-business reporting needs an explicit visibility rule while MBD-008 remains open.
+FEAT-00375,SUB-0082,Submit a payment authorization request,MOD-058,PROPOSED,,A provider connection must be able to request authorization.
+FEAT-00376,SUB-0082,Record a provider result,MOD-058,PROPOSED,,The business payment state depends on a stored provider result.
+FEAT-00377,SUB-0082,Submit a provider refund request,MOD-058,PROPOSED,,A business refund needs a provider exchange when the original payment used a provider.
+FEAT-00378,SUB-0082,Record a provider failure,MOD-058,PROPOSED,,Failures must remain visible and must not complete the business payment.

@@ -30,3 +30,13 @@ ROLE-028,Buyer,business,Creates and posts procurement documents.,Tranche 4 draft
 ROLE-029,Procurement approver,business,Approves or rejects procurement documents.,Tranche 4 draft role.
 ROLE-030,Storekeeper,business,Maintains storerooms and stock.,Tranche 4 draft role.
 ROLE-031,Integration administrator,business,Configures endpoints and monitors exchanges.,Tranche 4 draft role.
+ROLE-032,Billing clerk,business,Creates invoices and maintains receivables.,Tranche 5 draft role.
+ROLE-033,Accountant,business,Posts journals and imports actuals.,Tranche 5 draft role.
+ROLE-034,Accounting controller,business,Closes periods and reviews accounting controls.,Tranche 5 draft role.
+ROLE-035,Expense claimant,business,Creates and submits own expense reports.,Tranche 5 draft role.
+ROLE-036,Expense approver,business,Approves or rejects expense reports.,Tranche 5 draft role.
+ROLE-037,Budget owner,business,Creates budgets and revises forecasts.,Tranche 5 draft role.
+ROLE-038,Payment cashier,business,Records payment requests and voids.,Tranche 5 draft role.
+ROLE-039,Payment reviewer,business,Reviews held payments and refunds.,Tranche 5 draft role.
+ROLE-040,Report analyst,business,Runs and defines business reports.,Tranche 5 draft role.
+ROLE-041,Payment integration administrator,business,Connects providers and reviews payment exchanges.,Tranche 5 draft role.
