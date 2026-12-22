@@ -1,7 +1,7 @@
 # Research progress
 
 Last updated: 2026-12-22
-Current phase: Phase 4 and Phase 5 Tranche 3 lodging drafts complete; stopped for sponsor review
+Current phase: Phase 4 Tranche 4 checkpoint saved; remaining specification tranches in progress
 Phase gate: Phase 0 closed. Phase 1 discovery is Complete with sponsor-accepted limitations. The revised Phase 3 taxonomy remains the functional scope baseline. Phase 2 competitor research is not complete. Tranche 1, Tranche 2, and Tranche 3 drafts are not approved for implementation.
 Clarification status: Amendments approved and applied; Phase 0 not reopened. The original mandate remains unchanged. The multi-business requirement is recorded as an addendum.
 
@@ -35,6 +35,7 @@ Clarification status: Amendments approved and applied; Phase 0 not reopened. The
 | Phase 4 and Phase 5 tranche 1 review package | Prepared for sponsor review; remaining modules 50; no module fully specified |
 | Phase 4 and Phase 5 Tranche 1 correction and Tranche 2 | Tranche 1 drafts corrected; handover prepared; Tranche 2 drafts prepared; no module fully specified |
 | Phase 4 and Phase 5 Tranche 3 | Lodging draft specifications, workflows, and use cases prepared; no module fully specified |
+| Phase 4 Tranche 4 | Maintenance, assets, procurement, inventory, and integration draft specifications prepared; Phase 5 for these modules deferred to the Phase 4 gate |
 
 ## Ongoing
 
@@ -44,8 +45,9 @@ B-2.XG recorded partial investigations for the priority domains. Remaining compe
 
 | Task | Blocked by |
 | --- | --- |
-| Sponsor review of Tranche 3 lodging drafts | Sponsor decision |
-| Remaining module specification tranches | Not authorized |
+| Remaining Phase 4 specification tranches | Authorized; Tranches 5 through 7 remain |
+| Phase 4 documentation gate and Phase 5 | Authorized after Tranche 7 |
+| Management visual workflow package | Separate later authorization |
 | Remaining competitor investigations | Not represented as completed; may continue later |
 | Remaining consecutive B-2.B1 through B-2.B4 products | Not authorized as consecutive batches |
 | Documentation retry | Access limits recorded in GAP-0025 and GAP-0026 |
@@ -87,23 +89,23 @@ B-2.XG recorded partial investigations for the priority domains. Remaining compe
 | Regional discovery leads | 12 |
 | Identified domains | 10 |
 | Identified modules | 59 |
-| Identified submodules | 83 |
-| Identified features | 331 |
-| Functional baseline | Approved; 47 business modules and 12 shared services; 136 later specification changes |
+| Identified submodules | 84 |
+| Identified features | 349 |
+| Functional baseline | Approved; 47 business modules and 12 shared services; 155 later specification changes |
 | Discovered capabilities | 291 |
 | Evidence claims | 517 |
-| Documented functional requirements | 268 |
+| Documented functional requirements | 299 |
 | Documented workflows | 81 |
 | Documented use cases | 47 |
-| Acceptance criteria | 278 |
-| Documented business rules | 273 |
+| Acceptance criteria | 309 |
+| Documented business rules | 304 |
 | Research sources | 574 |
 | Tool-assessment sources | 8 |
 | Total sources | 582 |
 | Standards requirements rows | 6 |
 | Saturation passes recorded | 16 |
 | Open research gaps | 26 |
-| Approved decisions | 33 |
+| Approved decisions | 34 |
 | Mandate coverage rows | 59 |
 | Final deliverables tracked | 33 |
 
@@ -125,15 +127,15 @@ VALIDATION PASSED (specs)
 FIXTURE TESTS PASSED
 ```
 
-The validation commands exited 0 on 2026-12-22 after the Tranche 3 lodging drafts. Details of the preceding B-2.XG batch remain in [reports/B2_XG_END_OF_BATCH_REPORT.md](reports/B2_XG_END_OF_BATCH_REPORT.md).
+The validation commands exited 0 on 2026-12-22 after the Tranche 4 specification checkpoint. Details of the preceding B-2.XG batch remain in [reports/B2_XG_END_OF_BATCH_REPORT.md](reports/B2_XG_END_OF_BATCH_REPORT.md). The Tranche 4 checkpoint is [reports/PHASE4_TRANCHE4_CHECKPOINT.md](reports/PHASE4_TRANCHE4_CHECKPOINT.md).
 
 The dashboard researched-company count remains 4 under the existing definition used for the pilot companies. Partial investigations are not completed-investigation counts.
 
 ## Next task required to resume
 
-Stop. Tranche 3 lodging drafts are ready for sponsor review.
-Do not claim that all 47 modules are fully specified.
-Do not begin remaining module specification tranches.
+Continue Tranche 5 finance and performance specifications.
+Do not claim that all modules are fully specified or approved.
+Do not begin the management visual workflow package.
 Do not select a database architecture or technical stack.
 Do not implement software.
 Do not set commercial pricing.

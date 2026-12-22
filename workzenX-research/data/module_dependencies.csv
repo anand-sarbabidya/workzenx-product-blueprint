@@ -55,3 +55,11 @@ DEP-0053,MOD-006,MOD-027,optional,no,Store a local maintenance referral and room
 DEP-0054,MOD-026,MOD-023,optional,no,Assign the hotel request without a generic task record.,Task services may be reused without transferring hotel-request ownership.
 DEP-0055,MOD-026,MOD-050,required,yes,Block the request and record the missing property context.,A hotel request belongs to a property.
 DEP-0056,MOD-002,MOD-050,required,yes,Block room operations and record the missing property context.,Rooms belong to a property.
+DEP-0057,MOD-027,MOD-006,optional,no,Accept a maintenance request entered directly.,Housekeeping may raise a maintenance request.
+DEP-0058,MOD-027,MOD-028,optional,no,Record the asset identity on the work order.,Asset register is optional for maintenance.
+DEP-0059,MOD-027,MOD-042,optional,no,Record parts on the work order without reducing stock.,Inventory issue is optional.
+DEP-0060,MOD-027,MOD-002,optional,no,Store the room restriction on the work order.,Room Management may consume the restriction.
+DEP-0061,MOD-041,MOD-042,optional,no,Record receipt without increasing stock.,Inventory update on receipt is optional.
+DEP-0062,MOD-042,MOD-050,required,yes,Block stock operations and record the missing business context.,Stock belongs to a business.
+DEP-0063,MOD-054,MOD-050,required,yes,Block the exchange and record the missing business context.,An integration request belongs to a business.
+DEP-0064,MOD-028,MOD-050,required,yes,Block asset registration and record the missing business context.,An asset belongs to a business.

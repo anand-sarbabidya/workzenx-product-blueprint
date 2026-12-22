@@ -272,3 +272,34 @@ BR-00270,Completion records the outcome on the hotel request. A linked task comp
 BR-00271,Feedback may be recorded after completion. Whether feedback is required is property policy.,SUB-0038,configurable_policy,PROPOSED,
 BR-00272,A maintenance referral keeps the hotel request open until the referral outcome is recorded. Full maintenance management is optional.,SUB-0038,confirmed_constraint,PROPOSED,
 BR-00273,A service report includes only requests of the permitted property.,SUB-0039,confirmed_constraint,PROPOSED,
+BR-00274,"An integration exchange records the business, the external system, and the request outcome. A failed exchange does not silently mark the business transaction complete.",SUB-0078,confirmed_constraint,VERIFIED,SRC-000362 SRC-000363
+BR-00275,A housekeeping maintenance request creates a maintenance record. It does not by itself complete the housekeeping task.,SUB-0040,confirmed_constraint,VERIFIED,SRC-000362 SRC-000364
+BR-00276,Preventive schedules are business configuration. No sponsor-approved service interval is fixed by this draft.,SUB-0041,configurable_policy,PARTIALLY VERIFIED,SRC-000366 SRC-000521 SRC-000539
+BR-00277,A preventive cycle remains open until the due work is completed or an authorized deferral is recorded.,SUB-0041,confirmed_constraint,VERIFIED,SRC-000381
+BR-00278,"Occupied, arrival, and vacant rooms may receive different maintenance priority. The priority order is business configuration.",SUB-0040,configurable_policy,VERIFIED,SRC-000377
+BR-00279,An asset record belongs to one business and can be referenced by maintenance when maintenance is active.,SUB-0042,confirmed_constraint,VERIFIED,SRC-000366
+BR-00280,"An asynchronous request remains visible until it succeeds, fails, or is cancelled by an authorized user.",SUB-0078,confirmed_constraint,VERIFIED,SRC-000362
+BR-00281,A storeroom belongs to one business. Stock balances are held against that storeroom.,SUB-0064,confirmed_constraint,VERIFIED,SRC-000526 SRC-000533
+BR-00282,A requisition or purchase order belongs to one business and remains draft until submitted.,SUB-0062,confirmed_constraint,PARTIALLY VERIFIED,SRC-000526 SRC-000527 SRC-000531
+BR-00283,An integration process runs only for the business that owns it and only with the configured external endpoint.,SUB-0078,confirmed_constraint,VERIFIED,SRC-000530 SRC-000553
+BR-00284,Approval is separate from document creation. The creator cannot approve the same document unless a later stakeholder decision allows self-approval.,SUB-0063,confirmed_constraint,VERIFIED,SRC-000534
+BR-00285,A work order moves from created to started to completed. Completion requires the work record and does not delete the request history.,SUB-0040,confirmed_constraint,VERIFIED,SRC-000548 SRC-000557
+BR-00286,A posted purchase order is no longer an editable draft. Posting does not itself receive the goods.,SUB-0062,confirmed_constraint,VERIFIED,SRC-000532
+BR-00287,A technician may be assigned only in a business where that person is eligible for maintenance work.,SUB-0040,confirmed_constraint,PROPOSED,
+BR-00288,Parts recorded on a work order reduce inventory only when inventory management is active. Otherwise the parts remain a maintenance record.,SUB-0040,confirmed_constraint,PROPOSED,
+BR-00289,A room restriction from maintenance remains active until the work order releases it or an authorized user clears it.,SUB-0040,confirmed_constraint,PROPOSED,
+BR-00290,Due work is generated only while the preventive schedule is active. Generation timing follows the configured interval.,SUB-0041,configurable_policy,PROPOSED,
+BR-00291,A deferral records the reason and the new due point. Whether deferral is allowed is business configuration.,SUB-0041,configurable_policy,PROPOSED,
+BR-00292,Asset location and condition belong to the business that owns the asset.,SUB-0042,confirmed_constraint,PROPOSED,
+BR-00293,An asset link does not transfer ownership of the work order from maintenance management.,SUB-0042,confirmed_constraint,PROPOSED,
+BR-00294,A retired asset cannot be linked to a new work order. Accounting retirement remains outside this module.,SUB-0042,confirmed_constraint,PROPOSED,
+BR-00295,Supplier master management remains an unresolved mandate seed. This draft specifies the intended procurement supplier record and does not close FSEED-075.,SUB-0062,unresolved_decision,PROPOSED,
+BR-00296,Goods receiving procedure remains an unresolved mandate seed. Received quantity cannot exceed the posted order quantity unless a later confirmed policy allows over-receipt.,SUB-0062,unresolved_decision,PROPOSED,
+BR-00297,A procurement rejection requires a reason and returns the document to the requester.,SUB-0063,confirmed_constraint,PROPOSED,
+BR-00298,Stock on hand belongs to one item and one storeroom in one business.,SUB-0084,confirmed_constraint,PROPOSED,
+BR-00299,Stock consumption procedure remains an unresolved mandate seed. An issue cannot exceed stock on hand.,SUB-0084,unresolved_decision,PROPOSED,
+BR-00300,Stock transfer procedure remains an unresolved mandate seed. A transfer reduces the source balance and increases the destination balance.,SUB-0084,unresolved_decision,PROPOSED,
+BR-00301,Stock reconciliation procedure remains an unresolved mandate seed. A variance does not change the balance until an authorized adjustment is recorded.,SUB-0084,unresolved_decision,PROPOSED,
+BR-00302,An integration endpoint configuration belongs to one business and does not expose credentials in operational reports.,SUB-0078,confirmed_constraint,PROPOSED,
+BR-00303,A retry is allowed only for a failed request. Retry limits are configuration and are not an approved technical architecture.,SUB-0078,configurable_policy,PROPOSED,
+BR-00304,A field map belongs to one endpoint and one business. An unmapped required field blocks the exchange.,SUB-0078,configurable_policy,PROPOSED,

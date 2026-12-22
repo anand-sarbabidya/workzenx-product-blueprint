@@ -39,3 +39,10 @@ PERM-0037,Manage housekeeping,business,Assign cleaning and release rooms.,Tranch
 PERM-0038,Inspect rooms,business,Inspect rooms and record rework.,Tranche 3 draft permission. Not a technical permission architecture.
 PERM-0039,Manage hotel requests,business,"Create, assign, and complete hotel service requests.",Tranche 3 draft permission. Not a technical permission architecture.
 PERM-0040,View hotel reports,business,View property reports and consolidated hotel reports only with a grant.,Tranche 3 draft permission. Not a technical permission architecture.
+PERM-0041,Manage maintenance,business,"Create, assign, and complete maintenance work.",Tranche 4 draft permission.
+PERM-0042,Execute assigned work,business,Start and complete assigned work orders.,Tranche 4 draft permission.
+PERM-0043,Manage assets,business,"Register, update, and retire assets.",Tranche 4 draft permission.
+PERM-0044,Manage procurement,business,"Create, post, and receive procurement documents.",Tranche 4 draft permission.
+PERM-0045,Approve procurement,business,Approve or reject procurement documents.,Tranche 4 draft permission.
+PERM-0046,Manage inventory,business,Maintain storerooms and stock.,Tranche 4 draft permission.
+PERM-0047,Manage integrations,business,Configure and monitor integration exchanges.,Tranche 4 draft permission.

@@ -46,3 +46,10 @@ RPA-0044,ROLE-022,PERM-0038,MOD-006,Rooms awaiting inspection,May fail or pass a
 RPA-0045,ROLE-023,PERM-0039,MOD-026,Hotel requests for authorized properties,No approval authority,Tranche 3 draft assignment. MBD decisions remain unresolved.
 RPA-0046,ROLE-015,PERM-0040,MOD-001,Property reports for authorized properties,No approval authority,Tranche 3 draft assignment. MBD decisions remain unresolved.
 RPA-0047,ROLE-008,PERM-0040,MOD-001,Consolidated hotel reports only with this grant,No approval authority,Tranche 3 draft assignment. MBD decisions remain unresolved.
+RPA-0048,ROLE-025,PERM-0041,MOD-027,Work orders in authorized businesses,May defer preventive work and release a room restriction,Tranche 4 draft assignment.
+RPA-0049,ROLE-026,PERM-0042,MOD-027,Work orders assigned to this technician,No approval authority,Tranche 4 draft assignment.
+RPA-0050,ROLE-027,PERM-0043,MOD-028,Assets in authorized businesses,May retire an asset,Tranche 4 draft assignment.
+RPA-0051,ROLE-028,PERM-0044,MOD-041,Procurement documents created for authorized businesses,No approval authority,Tranche 4 draft assignment.
+RPA-0052,ROLE-029,PERM-0045,MOD-041,Procurement documents awaiting this approver,May approve or reject procurement documents,Tranche 4 draft assignment.
+RPA-0053,ROLE-030,PERM-0046,MOD-042,Storerooms and stock in authorized businesses,May adjust a counted variance,Tranche 4 draft assignment.
+RPA-0054,ROLE-031,PERM-0047,MOD-054,"Integration requests for authorized businesses, excluding secrets",May change endpoint configuration,Tranche 4 draft assignment.

@@ -23,3 +23,10 @@ ROLE-021,Room attendant,business,Completes assigned cleaning tasks.,Tranche 3 dr
 ROLE-022,Housekeeping inspector,business,Inspects rooms and records pass or fail.,Tranche 3 draft role. Not a technical permission architecture.
 ROLE-023,Service coordinator,business,"Records, assigns, and completes hotel service requests.",Tranche 3 draft role. Not a technical permission architecture.
 ROLE-024,Room manager,business,"Maintains room inventory, status, and restrictions.",Tranche 3 draft role. Not a technical permission architecture.
+ROLE-025,Maintenance supervisor,business,"Assigns, prioritizes, and reviews maintenance work.",Tranche 4 draft role.
+ROLE-026,Technician,business,Starts and completes assigned work orders.,Tranche 4 draft role.
+ROLE-027,Asset clerk,business,Registers and retires assets.,Tranche 4 draft role.
+ROLE-028,Buyer,business,Creates and posts procurement documents.,Tranche 4 draft role.
+ROLE-029,Procurement approver,business,Approves or rejects procurement documents.,Tranche 4 draft role.
+ROLE-030,Storekeeper,business,Maintains storerooms and stock.,Tranche 4 draft role.
+ROLE-031,Integration administrator,business,Configures endpoints and monitors exchanges.,Tranche 4 draft role.

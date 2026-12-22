@@ -267,3 +267,34 @@ FR-000265,MOD-026,SUB-0038,FEAT-00328,The system shall allow an authorized user 
 FR-000266,MOD-026,SUB-0038,FEAT-00329,The system shall record guest feedback on a completed hotel service request.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00329,
 FR-000267,MOD-026,SUB-0038,FEAT-00330,The system shall refer a hotel service request to maintenance when the request is a maintenance issue.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00330,
 FR-000268,MOD-026,SUB-0039,FEAT-00331,The system shall report hotel service requests for the selected property.,tranche_3,PROPOSED,stakeholder_requirement,FEAT-00331,
+FR-000269,MOD-054,SUB-0078,FEAT-00014,The system shall exchange data with an external system through a controlled integration request.,tranche_4,VERIFIED,competitor_evidence,FEAT-00014,SRC-000362 SRC-000363
+FR-000270,MOD-027,SUB-0040,FEAT-00019,The system shall create a maintenance request from a housekeeping finding.,tranche_4,VERIFIED,competitor_evidence,FEAT-00019,SRC-000362 SRC-000364
+FR-000271,MOD-027,SUB-0041,FEAT-00021,The system shall allow an authorized user to plan and schedule preventive maintenance.,tranche_4,PARTIALLY VERIFIED,competitor_evidence,FEAT-00021,SRC-000366 SRC-000521 SRC-000539
+FR-000272,MOD-027,SUB-0041,FEAT-00050,The system shall control a preventive-maintenance cycle from due work to recorded completion.,tranche_4,VERIFIED,competitor_evidence,FEAT-00050,SRC-000381
+FR-000273,MOD-027,SUB-0040,FEAT-00051,The system shall prioritize maintenance work by room occupancy.,tranche_4,VERIFIED,competitor_evidence,FEAT-00051,SRC-000377
+FR-000274,MOD-028,SUB-0042,FEAT-00052,The system shall allow an authorized user to register an asset for maintenance.,tranche_4,VERIFIED,competitor_evidence,FEAT-00052,SRC-000366
+FR-000275,MOD-054,SUB-0078,FEAT-00075,The system shall monitor asynchronous integration requests.,tranche_4,VERIFIED,competitor_evidence,FEAT-00075,SRC-000362
+FR-000276,MOD-042,SUB-0064,FEAT-00113,The system shall allow an authorized user to create a storeroom or inventory site.,tranche_4,VERIFIED,competitor_evidence,FEAT-00113,SRC-000526 SRC-000533
+FR-000277,MOD-041,SUB-0062,FEAT-00114,The system shall allow an authorized user to create a requisition or purchase order.,tranche_4,PARTIALLY VERIFIED,competitor_evidence,FEAT-00114,SRC-000526 SRC-000527 SRC-000531
+FR-000278,MOD-054,SUB-0078,FEAT-00117,The system shall allow an authorized user to create an integration process and call a hospitality API.,tranche_4,VERIFIED,competitor_evidence,FEAT-00117,SRC-000530 SRC-000553
+FR-000279,MOD-041,SUB-0063,FEAT-00118,The system shall allow an authorized approver to approve a procurement document.,tranche_4,VERIFIED,competitor_evidence,FEAT-00118,SRC-000534
+FR-000280,MOD-027,SUB-0040,FEAT-00120,"The system shall allow an authorized user to create, start, and complete a work order.",tranche_4,VERIFIED,competitor_evidence,FEAT-00120,SRC-000548 SRC-000557
+FR-000281,MOD-041,SUB-0062,FEAT-00173,The system shall allow an authorized user to create and post a purchase order.,tranche_4,VERIFIED,competitor_evidence,FEAT-00173,SRC-000532
+FR-000282,MOD-027,SUB-0040,FEAT-00332,The system shall assign a work order to an eligible technician.,tranche_4,PROPOSED,stakeholder_requirement,FEAT-00332,
+FR-000283,MOD-027,SUB-0040,FEAT-00333,The system shall record labor and parts used on a work order.,tranche_4,PROPOSED,stakeholder_requirement,FEAT-00333,
+FR-000284,MOD-027,SUB-0040,FEAT-00334,The system shall restrict a room when a maintenance work order requires the room to be unavailable.,tranche_4,PROPOSED,stakeholder_requirement,FEAT-00334,
+FR-000285,MOD-027,SUB-0041,FEAT-00335,The system shall generate due preventive-maintenance work from an active schedule.,tranche_4,PROPOSED,stakeholder_requirement,FEAT-00335,
+FR-000286,MOD-027,SUB-0041,FEAT-00336,The system shall allow an authorized user to defer due preventive maintenance.,tranche_4,PROPOSED,stakeholder_requirement,FEAT-00336,
+FR-000287,MOD-028,SUB-0042,FEAT-00337,The system shall record the location and condition of a registered asset.,tranche_4,PROPOSED,stakeholder_requirement,FEAT-00337,
+FR-000288,MOD-028,SUB-0042,FEAT-00338,The system shall link a registered asset to a maintenance work order.,tranche_4,PROPOSED,stakeholder_requirement,FEAT-00338,
+FR-000289,MOD-028,SUB-0042,FEAT-00339,The system shall allow an authorized user to retire an asset.,tranche_4,PROPOSED,stakeholder_requirement,FEAT-00339,
+FR-000290,MOD-041,SUB-0062,FEAT-00340,The system shall allow an authorized user to maintain a supplier record for procurement.,tranche_4,PROPOSED,stakeholder_requirement,FEAT-00340,
+FR-000291,MOD-041,SUB-0062,FEAT-00341,The system shall record goods received against a posted purchase order.,tranche_4,PROPOSED,stakeholder_requirement,FEAT-00341,
+FR-000292,MOD-041,SUB-0063,FEAT-00342,The system shall allow an authorized approver to reject a procurement document with a reason.,tranche_4,PROPOSED,stakeholder_requirement,FEAT-00342,
+FR-000293,MOD-042,SUB-0084,FEAT-00343,The system shall record stock on hand for an item in a storeroom.,tranche_4,PROPOSED,stakeholder_requirement,FEAT-00343,
+FR-000294,MOD-042,SUB-0084,FEAT-00344,The system shall issue stock from a storeroom and reduce the stock balance.,tranche_4,PROPOSED,stakeholder_requirement,FEAT-00344,
+FR-000295,MOD-042,SUB-0084,FEAT-00345,The system shall transfer stock between storerooms in the same business.,tranche_4,PROPOSED,stakeholder_requirement,FEAT-00345,
+FR-000296,MOD-042,SUB-0084,FEAT-00346,The system shall record a stock count and the variance from the stored balance.,tranche_4,PROPOSED,stakeholder_requirement,FEAT-00346,
+FR-000297,MOD-054,SUB-0078,FEAT-00347,The system shall allow an authorized administrator to configure an integration endpoint for a business.,tranche_4,PROPOSED,stakeholder_requirement,FEAT-00347,
+FR-000298,MOD-054,SUB-0078,FEAT-00348,The system shall allow an authorized user to retry a failed integration request.,tranche_4,PROPOSED,stakeholder_requirement,FEAT-00348,
+FR-000299,MOD-054,SUB-0078,FEAT-00349,The system shall allow an authorized user to map business fields to an integration endpoint.,tranche_4,PROPOSED,stakeholder_requirement,FEAT-00349,

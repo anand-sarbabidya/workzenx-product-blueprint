@@ -147,3 +147,25 @@ These additions do not create provisional R3 predecessors. They are recorded in 
 - FEAT-00329 Record guest feedback on a request: parent SUB-0038, owner MOD-026. Proposed lodging behavior requested by the sponsor.
 - FEAT-00330 Refer a service request to maintenance: parent SUB-0038, owner MOD-026. Proposed lodging behavior requested by the sponsor.
 - FEAT-00331 Report hotel service requests: parent SUB-0039, owner MOD-026. Proposed lodging behavior requested by the sponsor.
+
+## tranche_4 controlled specification changes
+
+- SUB-0084 Stock movements and counts: parent MOD-042. Controlled submodule addition for functional decomposition.
+- FEAT-00332 Assign a work order to a technician: parent SUB-0040, owner MOD-027. Work-order execution needs an assignee. Baseline names create, start, and complete, not assignment.
+- FEAT-00333 Record work-order labor and parts: parent SUB-0040, owner MOD-027. Completion needs labor and parts records. Inventory issue is optional when inventory is not purchased.
+- FEAT-00334 Restrict a room from a maintenance work order: parent SUB-0040, owner MOD-027. Lodging maintenance must be able to restrict a room without requiring the full PMS bundle.
+- FEAT-00335 Generate due preventive work: parent SUB-0041, owner MOD-027. A preventive schedule must create due work. Generation is not separately named in the baseline.
+- FEAT-00336 Defer preventive maintenance: parent SUB-0041, owner MOD-027. A due cycle may need an authorized deferral. Deferral rules are not evidenced as a complete procedure.
+- FEAT-00337 Record asset location and condition: parent SUB-0042, owner MOD-028. An asset register needs location and condition. Baseline names registration only.
+- FEAT-00338 Link an asset to a work order: parent SUB-0042, owner MOD-028. Maintenance needs to reference the asset. Asset management can hold the link without owning the work order.
+- FEAT-00339 Retire an asset: parent SUB-0042, owner MOD-028. Asset lifecycle needs retirement. Fixed-asset accounting remains unresolved under FSEED-069.
+- FEAT-00340 Maintain a supplier record: parent SUB-0062, owner MOD-041. Procurement needs a supplier. FSEED-075 remains unresolved; this records the intended function without closing the seed.
+- FEAT-00341 Receive goods against a purchase order: parent SUB-0062, owner MOD-041. Goods receiving is required to complete procurement. FSEED-076 remains unresolved.
+- FEAT-00342 Reject a procurement document: parent SUB-0063, owner MOD-041. Approval evidence does not by itself specify rejection. Rejection needs a recorded reason.
+- FEAT-00343 Record stock on hand: parent SUB-0084, owner MOD-042. A storeroom without a stock balance cannot operate inventory. Stock on hand is proposed operational scope.
+- FEAT-00344 Issue stock from a storeroom: parent SUB-0084, owner MOD-042. Maintenance and outlets need stock issues. Consumption seed FSEED-078 remains unresolved.
+- FEAT-00345 Transfer stock between storerooms: parent SUB-0084, owner MOD-042. Stock transfer seed FSEED-077 remains unresolved. Intended transfer behavior is specified.
+- FEAT-00346 Count stock and record a variance: parent SUB-0084, owner MOD-042. Stock reconciliation seed FSEED-079 remains unresolved. Count and variance are specified as intended functionality.
+- FEAT-00347 Configure an integration endpoint: parent SUB-0078, owner MOD-054. An integration call needs a configured endpoint. Baseline names exchange and process creation.
+- FEAT-00348 Retry a failed integration request: parent SUB-0078, owner MOD-054. Failed exchanges need a controlled retry. Retry policy is proposed.
+- FEAT-00349 Map integration fields: parent SUB-0078, owner MOD-054. External exchange needs a field map. Mapping is proposed and is not a database design.

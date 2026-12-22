@@ -189,3 +189,7 @@ Accept Phase 4 and Phase 5 Tranche 1 as functional specification and workflow dr
 ### DEC-033 — Approved
 
 Accept the reported completion of Tranche 1 corrections and Tranche 2 functional specification and workflow drafts, with documented limitations. Do not reopen earlier research and taxonomy phases. Authorize Phase 4 and Phase 5 Tranche 3 drafts for hotel property management, room management, reservation management, front desk and night audit, guest folio and billing, housekeeping management, and hotel service requests. This decision does not approve implementation, database design, technical architecture, pricing, or unresolved stakeholder policies. MBD-001 through MBD-010 remain proposed. All 26 research gaps remain open.
+
+### DEC-034 — Approved
+
+The sponsor accepts Tranche 3 as a completed draft specification tranche with documented limitations. Authorize remaining Phase 4 specification tranches 4 through 7, the Phase 4 documentation gate, and Phase 5 workflows and use cases for the complete workzenX ecosystem. Temporarily defer Phases 6, 7, and 8. Do not begin the management visual workflow package, commercial packaging, pricing, technical architecture, database design, or implementation. MBD-001 through MBD-010 remain proposed. All 26 research gaps remain open.

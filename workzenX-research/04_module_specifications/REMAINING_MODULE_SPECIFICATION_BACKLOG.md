@@ -1,6 +1,6 @@
 # Remaining module specification backlog
 
-Tranche 1, Tranche 2, and Tranche 3 drafts do not specify all 47 business modules. Drafts are not stakeholder approval and are not implementation-ready.
+Tranche 1 through Tranche 4 drafts do not yet specify every business module. Drafts are not stakeholder approval and are not implementation-ready.
 
 ## Unresolved mandate seed items retained
 
@@ -61,25 +61,20 @@ Tranche 1, Tranche 2, and Tranche 3 drafts do not specify all 47 business module
 - MOD-020 Spa and wellness: baseline approved, specification not started.
 - MOD-021 Golf and recreation: baseline approved, specification not started.
 - MOD-022 Sales and event management: baseline approved, specification not started.
-- MOD-027 Maintenance management and CMMS: baseline approved, specification not started.
-- MOD-028 Asset management: baseline approved, specification not started.
 - MOD-035 Learning management: baseline approved, specification not started.
 - MOD-036 Accounting management: baseline approved, specification not started.
 - MOD-037 Expense management: baseline approved, specification not started.
 - MOD-038 Budgeting and forecasting: baseline approved, specification not started.
 - MOD-039 Payment management: baseline approved, specification not started.
 - MOD-040 Business intelligence: baseline approved, specification not started.
-- MOD-041 Procurement management: baseline approved, specification not started.
-- MOD-042 Inventory and warehouse management: baseline approved, specification not started.
 - MOD-043 Membership and club management: baseline approved, specification not started.
 - MOD-044 Parking and valet: baseline approved, specification not started.
 - MOD-045 Guest technology and access: baseline approved, specification not started.
 - MOD-046 Sustainability and energy: baseline approved, specification not started.
 - MOD-047 Casino hospitality integration: baseline approved, specification not started.
-- MOD-054 Integration gateway: shared service, specification not started.
 - MOD-058 Payment integration: shared service, specification not started.
 
-Remaining unstarted modules: 33. Calculation: 40 previously unstarted minus 7 Tranche 3 modules. No further specification tranche is authorized.
+Remaining unstarted modules after Tranche 4: 28. Tranche 4 draft specifications are saved. Later authorized tranches continue. Drafts are not approval.
 
 ## Tranche 3 development backlog
 
