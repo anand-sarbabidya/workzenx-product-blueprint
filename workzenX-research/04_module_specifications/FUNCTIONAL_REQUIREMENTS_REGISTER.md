@@ -1,5 +1,89 @@
 # Functional requirements register
 
-Status: Draft for the priority tranche.
+Status: Draft for the priority tranche. Each requirement traces to one canonical feature.
 
-Canonical requirements are in `data/functional_requirements.csv`. Each requirement has a unique FR identifier and traces to a feature, submodule, and acceptance criterion.
+- FR-000001 | MOD-057 | SUB-0081 | FEAT-00012 | VERIFIED | The system shall allow an authorized administrator to configure screens and property controls for the business that owns those controls.
+- FR-000002 | MOD-049 | SUB-0073 | FEAT-00013 | VERIFIED | The system shall allow an authorized administrator to configure roles and the permissions attached to those roles.
+- FR-000003 | MOD-031 | SUB-0046 | FEAT-00023 | VERIFIED | The system shall allow an employee to clock in and clock out for the business in which the attendance is attributed.
+- FR-000004 | MOD-031 | SUB-0046 | FEAT-00024 | VERIFIED | The system shall apply the configured location control before accepting a clock event that is subject to that control.
+- FR-000005 | MOD-023 | SUB-0032 | FEAT-00030 | VERIFIED | The system shall allow an authorized user to create and update a work item in the permitted business.
+- FR-000006 | MOD-023 | SUB-0032 | FEAT-00031 | VERIFIED | The system shall allow an authorized user to break a work item into subtasks.
+- FR-000007 | MOD-025 | SUB-0036 | FEAT-00033 | VERIFIED | The system shall start or advance an automated workflow when its configured trigger occurs.
+- FR-000008 | MOD-023 | SUB-0032 | FEAT-00034 | VERIFIED | The system shall allow an authorized administrator to configure custom fields and task types for a business.
+- FR-000009 | MOD-023 | SUB-0033 | FEAT-00035 | VERIFIED | The system shall create recurring work from a configured recurrence rule.
+- FR-000010 | MOD-023 | SUB-0032 | FEAT-00036 | VERIFIED | The system shall allow an authorized user to share a work item with another permitted participant.
+- FR-000011 | MOD-023 | SUB-0032 | FEAT-00049 | VERIFIED | The system shall allow permitted participants to send an internal team message about work.
+- FR-000012 | MOD-031 | SUB-0047 | FEAT-00056 | VERIFIED | The system shall allow an authorized reviewer to review a time card for a permitted business.
+- FR-000013 | MOD-023 | SUB-0032 | FEAT-00058 | VERIFIED | The system shall allow an authorized user to attach a file or comment to a work item.
+- FR-000014 | MOD-023 | SUB-0032 | FEAT-00059 | VERIFIED | The system shall allow a permitted user to follow a work item and receive its updates.
+- FR-000015 | MOD-023 | SUB-0033 | FEAT-00060 | VERIFIED | The system shall allow an authorized user to save a task template and apply it to create a task.
+- FR-000016 | MOD-023 | SUB-0032 | FEAT-00061 | VERIFIED | The system shall allow an authorized user to import work items from a spreadsheet into the permitted business.
+- FR-000017 | MOD-049 | SUB-0073 | FEAT-00062 | VERIFIED | The system shall restrict custom-field configuration to users who hold that permission.
+- FR-000018 | MOD-057 | SUB-0081 | FEAT-00077 | VERIFIED | The system shall recalculate synchronized operational data when an authorized configuration change requires recalculation.
+- FR-000019 | MOD-023 | SUB-0032 | FEAT-00079 | VERIFIED | The system shall allow an authorized user to assign a shift task list to the employees covered by that shift.
+- FR-000020 | MOD-029 | SUB-0044 | FEAT-00082 | VERIFIED | The system shall allow an authorized HR user to send a team announcement to the intended audience.
+- FR-000021 | MOD-023 | SUB-0032 | FEAT-00085 | VERIFIED | The system shall allow a permitted user to track time against a work item.
+- FR-000022 | MOD-048 | SUB-0072 | FEAT-00096 | PARTIALLY VERIFIED | The system shall require a user to sign in through the shared access service before business data is shown.
+- FR-000023 | MOD-025 | SUB-0036 | FEAT-00097 | VERIFIED | The system shall run a workflow instance for an authorized business operation.
+- FR-000024 | MOD-025 | SUB-0037 | FEAT-00098 | VERIFIED | The system shall allow a workflow definition to include an approval step.
+- FR-000025 | MOD-025 | SUB-0036 | FEAT-00099 | VERIFIED | The system shall evaluate configured conditional workflow logic when an instance reaches that decision.
+- FR-000026 | MOD-050 | SUB-0074 | FEAT-00100 | VERIFIED | The system shall allow an authorized user to switch between organizational accounts they are permitted to use, and shall separate data that belongs to another account.
+- FR-000027 | MOD-050 | SUB-0074 | FEAT-00103 | VERIFIED | The system shall allow an authorized administrator to record a legal entity and an organization hierarchy where the customer uses that structure.
+- FR-000028 | MOD-029 | SUB-0044 | FEAT-00104 | VERIFIED | The system shall allow an authorized administrator to configure an HR approval process.
+- FR-000029 | MOD-031 | SUB-0047 | FEAT-00105 | VERIFIED | The system shall allow an authorized approver to approve or reject a timesheet.
+- FR-000030 | MOD-048 | SUB-0072 | FEAT-00115 | VERIFIED | The system shall allow an authorized administrator to assign an application and create an access realm for the tenant.
+- FR-000031 | MOD-050 | SUB-0074 | FEAT-00119 | VERIFIED | The system shall allow organization structure to be enabled inside one account without requiring a separate account for each unit.
+- FR-000032 | MOD-025 | SUB-0037 | FEAT-00123 | VERIFIED | The system shall retain workflow versions and identify which version an instance is running.
+- FR-000033 | MOD-029 | SUB-0043 | FEAT-00148 | VERIFIED | The system shall allow an authorized administrator to configure location and workforce settings for the business.
+- FR-000034 | MOD-050 | SUB-0074 | FEAT-00152 | PROPOSED | The system shall allow one tenant to operate more than one business, including businesses of different types.
+- FR-000035 | MOD-051 | SUB-0075 | FEAT-00153 | PROPOSED | The system shall allow a business module to start and advance a workflow instance through the shared workflow runtime.
+- FR-000036 | MOD-023 | SUB-0032 | FEAT-00155 | VERIFIED | The system shall allow an authorized administrator to define custom task types for a business.
+- FR-000037 | MOD-023 | SUB-0032 | FEAT-00156 | VERIFIED | The system shall allow an authorized user to add and complete checklist items on a task.
+- FR-000038 | MOD-023 | SUB-0032 | FEAT-00157 | VERIFIED | The system shall allow a permitted participant to comment on a work item.
+- FR-000039 | MOD-029 | SUB-0044 | FEAT-00183 | VERIFIED | The system shall allow an authorized administrator to automate a configured HR workflow.
+- FR-000040 | MOD-050 | SUB-0074 | FEAT-00184 | VERIFIED | The system shall allow an authorized administrator to add another business to an existing account.
+- FR-000041 | MOD-023 | SUB-0032 | FEAT-00185 | VERIFIED | The system shall allow an authorized user to assign a work item to one or more people.
+- FR-000042 | MOD-050 | SUB-0074 | FEAT-00186 | VERIFIED | The system shall allow an authorized administrator to share a record with another company or restrict that record to the owning company.
+- FR-000043 | MOD-050 | SUB-0074 | FEAT-00187 | VERIFIED | The system shall allow an authorized administrator to configure an inter-company transaction rule. This requirement does not approve accounting architecture.
+- FR-000044 | MOD-031 | SUB-0046 | FEAT-00196 | PROPOSED | The system shall allow an attendance subscriber to register or import the minimum employee data required to operate attendance when the full HRM module is not purchased.
+- FR-000045 | MOD-031 | SUB-0046 | FEAT-00197 | PROPOSED | The system shall allow an authorized administrator to configure attendance policies for a business.
+- FR-000046 | MOD-031 | SUB-0046 | FEAT-00198 | PROPOSED | The system shall allow an employee to record attendance from a mobile channel when mobile attendance is enabled.
+- FR-000047 | MOD-031 | SUB-0047 | FEAT-00199 | PROPOSED | The system shall identify late arrival and early departure against the applicable attendance policy or shift.
+- FR-000048 | MOD-031 | SUB-0047 | FEAT-00200 | PROPOSED | The system shall identify a missing attendance entry and place it in a reviewable exception state.
+- FR-000049 | MOD-031 | SUB-0047 | FEAT-00201 | PROPOSED | The system shall allow an attendance correction to be submitted and then approved or rejected.
+- FR-000050 | MOD-031 | SUB-0047 | FEAT-00202 | PROPOSED | The system shall produce attendance reports for the business context the requester is permitted to see.
+- FR-000051 | MOD-031 | SUB-0047 | FEAT-00203 | PROPOSED | The system shall export approved time only when optional payroll integration is enabled, and attendance shall remain operable when that integration is absent.
+- FR-000052 | MOD-023 | SUB-0032 | FEAT-00204 | PROPOSED | The system shall allow an authorized user to set a task priority and deadline.
+- FR-000053 | MOD-023 | SUB-0032 | FEAT-00205 | PROPOSED | The system shall allow an authorized approver to approve or reject a task when approval is required.
+- FR-000054 | MOD-023 | SUB-0032 | FEAT-00206 | PROPOSED | The system shall allow an authorized user to reassign a task and shall record the previous and new assignees.
+- FR-000055 | MOD-023 | SUB-0032 | FEAT-00207 | PROPOSED | The system shall escalate a task when its deadline passes without the required completion or approval.
+- FR-000056 | MOD-023 | SUB-0032 | FEAT-00208 | PROPOSED | The system shall allow an authorized user to complete a task and, where permitted, reopen a completed task.
+- FR-000057 | MOD-023 | SUB-0032 | FEAT-00209 | PROPOSED | The system shall allow a task to be assigned across businesses only when an explicit cross-business grant exists.
+- FR-000058 | MOD-025 | SUB-0036 | FEAT-00210 | PROPOSED | The system shall allow a workflow designer to define stages, statuses, and transition rules.
+- FR-000059 | MOD-025 | SUB-0036 | FEAT-00211 | PROPOSED | The system shall require a workflow definition to be published before a new instance can use it.
+- FR-000060 | MOD-025 | SUB-0036 | FEAT-00212 | PROPOSED | The system shall allow an authorized user to deactivate a workflow definition so that new instances cannot start from it.
+- FR-000061 | MOD-025 | SUB-0036 | FEAT-00213 | PROPOSED | The system shall allow one business, and one tenant, to run more than one workflow definition at the same time.
+- FR-000062 | MOD-025 | SUB-0037 | FEAT-00214 | PROPOSED | The system shall escalate a workflow step when its deadline passes.
+- FR-000063 | MOD-025 | SUB-0037 | FEAT-00215 | PROPOSED | The system shall restrict workflow design, publication, and approval to the roles granted those actions.
+- FR-000064 | MOD-050 | SUB-0074 | FEAT-00216 | PROPOSED | The system shall allow an authorized operator to onboard a tenant and record its initial administrator.
+- FR-000065 | MOD-050 | SUB-0074 | FEAT-00217 | PROPOSED | The system shall allow an authorized tenant administrator to create a business inside an existing tenant.
+- FR-000066 | MOD-050 | SUB-0074 | FEAT-00218 | PROPOSED | The system shall allow an authorized administrator to invite a user into a tenant and into one or more businesses.
+- FR-000067 | MOD-057 | SUB-0081 | FEAT-00219 | PROPOSED | The system shall record which modules the customer is entitled to use. Entitlement is not commercial pricing approval.
+- FR-000068 | MOD-057 | SUB-0081 | FEAT-00220 | PROPOSED | The system shall allow an entitled module to be activated or deactivated for one business, and deactivation shall refuse that module's operations in that business.
+- FR-000069 | MOD-048 | SUB-0072 | FEAT-00221 | PROPOSED | The system shall provision a user account for an invited person and shall deny access while the account is inactive.
+- FR-000070 | MOD-049 | SUB-0073 | FEAT-00222 | PROPOSED | The system shall allow a role assignment to be scoped to one business, and one user may hold different roles in different businesses.
+- FR-000071 | MOD-049 | SUB-0073 | FEAT-00223 | PROPOSED | The system shall enforce tenant-level and business-level authorization on each protected action.
+- FR-000072 | MOD-029 | SUB-0043 | FEAT-00224 | PROPOSED | The system shall allow an authorized administrator to create and maintain an employee record with the identity data required for workforce operations.
+- FR-000073 | MOD-029 | SUB-0043 | FEAT-00225 | PROPOSED | The system shall allow an employee to be assigned to one or more businesses inside the same tenant.
+- FR-000074 | MOD-029 | SUB-0043 | FEAT-00226 | PROPOSED | The system shall allow an authorized administrator to onboard an employee and later offboard that employee, ending active access while retaining the required history.
+- FR-000075 | MOD-031 | SUB-0046 | FEAT-00227 | PROPOSED | The system shall evaluate attendance against a shift when a shift definition is available, and attendance shall not require purchase of the workforce scheduling module.
+- FR-000076 | MOD-031 | SUB-0047 | FEAT-00228 | PROPOSED | The system shall record overtime against attendance when the business policy requires overtime to be identified.
+- FR-000077 | MOD-050 | SUB-0074 | FEAT-00229 | PROPOSED | The system shall allow an authorized operator to move a tenant through its lifecycle states, including suspension, and a suspended tenant shall not perform ordinary business operations.
+- FR-000078 | MOD-050 | SUB-0074 | FEAT-00230 | PROPOSED | The system shall allow one user to hold membership in more than one business inside the same tenant.
+- FR-000079 | MOD-050 | SUB-0074 | FEAT-00231 | PROPOSED | The system shall allow an authorized administrator to manage business units and locations under a business.
+- FR-000080 | MOD-057 | SUB-0081 | FEAT-00232 | PROPOSED | The system shall allow master data to be classified as tenant-shared or business-specific. The default classification remains an unresolved stakeholder decision.
+- FR-000081 | MOD-025 | SUB-0036 | FEAT-00233 | PROPOSED | The system shall allow a workflow designer to create a workflow template and customize it for a business.
+- FR-000082 | MOD-023 | SUB-0032 | FEAT-00234 | PROPOSED | The system shall allow an authorized user to record that one task depends on another task.
+- FR-000083 | MOD-048 | SUB-0072 | FEAT-00235 | PROPOSED | The system shall require a user who belongs to more than one business to select an authorized business context before business-scoped actions are accepted.
+- FR-000084 | MOD-031 | SUB-0046 | FEAT-00236 | PROPOSED | The system shall allow an employee to record attendance from the web channel when web attendance is enabled.
+- FR-000085 | MOD-023 | SUB-0032 | FEAT-00237 | PROPOSED | The system shall produce task reports for the business context the requester is permitted to see, and consolidated task reports only when a parent-level grant exists.

@@ -1,6 +1,6 @@
-# Draft use-case catalog
+# Use-case catalog
 
-Status: Draft Phase 5 use cases. Phase 4 records remain separate.
+Status: Draft Phase 5 catalog for the priority tranche.
 
 - [UC-00001 Tenant onboarding and second business creation](catalog/UC-00001.md)
 - [UC-00002 User invitation and employee provisioning](catalog/UC-00002.md)
@@ -17,3 +17,4 @@ Status: Draft Phase 5 use cases. Phase 4 records remain separate.
 - [UC-00013 Scenario C attendance without PMS payroll or tasks](demonstrations/UC-00013.md)
 - [UC-00014 Scenario D task management with different workflow templates](demonstrations/UC-00014.md)
 - [UC-00015 Scenario E consolidated and business-level reporting](demonstrations/UC-00015.md)
+- [UC-00016 Standalone task management without attendance or HRM](catalog/UC-00016.md)

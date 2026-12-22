@@ -30,3 +30,20 @@ These records extend the approved baseline. They do not rewrite the original 195
 - FEAT-00221 Provision a user account for an invited person: parent SUB-0072, owner MOD-048. Priority identity scenario.
 - FEAT-00222 Assign a business-specific role: parent SUB-0073, owner MOD-049. Priority role scenario. MBD-004 remains proposed.
 - FEAT-00223 Enforce tenant-level and business-level authorization: parent SUB-0073, owner MOD-049. Priority authorization scenario.
+
+- FEAT-00224 Create and maintain an employee record: parent SUB-0043, owner MOD-029. HR specification requires an employee record. FEAT-00148 remains limited to location and workforce settings.
+- FEAT-00225 Assign an employee to one or more businesses: parent SUB-0043, owner MOD-029. Multi-business membership is required.
+- FEAT-00226 Onboard and offboard an employee: parent SUB-0043, owner MOD-029. Stakeholder-requested. FSEED-041 remains unresolved for competitor evidence.
+- FEAT-00227 Apply shift rules to attendance without requiring workforce scheduling: parent SUB-0046, owner MOD-031. Shift-based attendance is required. MOD-033 purchase is not required.
+- FEAT-00228 Record overtime against attendance: parent SUB-0047, owner MOD-031. Stakeholder-requested. FSEED-046 remains unresolved for competitor evidence.
+- FEAT-00229 Manage tenant lifecycle states: parent SUB-0074, owner MOD-050. Tenant lifecycle is a required specification topic. MBD-001 remains proposed.
+- FEAT-00230 Grant a user membership in more than one business: parent SUB-0074, owner MOD-050. Required for users who work across businesses.
+- FEAT-00231 Manage business units and locations: parent SUB-0074, owner MOD-050. Organization hierarchy must include units and locations.
+- FEAT-00232 Classify master data as tenant-shared or business-specific: parent SUB-0081, owner MOD-057. MBD-005 remains proposed.
+- FEAT-00233 Create and customize a workflow template: parent SUB-0036, owner MOD-025. Priority workflow scenario.
+- FEAT-00234 Record a task dependency: parent SUB-0032, owner MOD-023. Priority task scenario.
+- FEAT-00235 Select an authorized business context after sign-in: parent SUB-0072, owner MOD-048. Required when a user belongs to multiple businesses.
+- FEAT-00236 Record web attendance: parent SUB-0046, owner MOD-031. Priority attendance scenario.
+- FEAT-00237 Produce task reports: parent SUB-0032, owner MOD-023. Priority task scenario.
+
+These additions do not create provisional R3 predecessors. They are recorded in the crosswalk as controlled specification changes.

@@ -85,15 +85,15 @@ B-2.XG recorded partial investigations for the priority domains. Remaining compe
 | Identified domains | 10 |
 | Identified modules | 59 |
 | Identified submodules | 83 |
-| Identified features | 223 |
-| Functional baseline | Approved; 47 business modules and 12 shared services; 28 later specification changes |
+| Identified features | 237 |
+| Functional baseline | Approved; 47 business modules and 12 shared services; 42 later specification changes |
 | Discovered capabilities | 291 |
 | Evidence claims | 517 |
-| Documented functional requirements | 55 |
-| Documented workflows | 26 |
-| Documented use cases | 15 |
-| Acceptance criteria | 55 |
-| Documented business rules | 55 |
+| Documented functional requirements | 85 |
+| Documented workflows | 28 |
+| Documented use cases | 16 |
+| Acceptance criteria | 85 |
+| Documented business rules | 85 |
 | Research sources | 574 |
 | Tool-assessment sources | 8 |
 | Total sources | 582 |

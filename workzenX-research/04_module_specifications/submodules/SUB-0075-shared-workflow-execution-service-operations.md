@@ -1,46 +1,86 @@
 # SUB-0075 Shared workflow execution service operations
 
-Status: Phase 4 submodule specification draft.
-Parent module: MOD-051
-Purpose: Execute published workflow instances for calling modules.
+Status: Phase 4 submodule specification draft. Not implementation-ready.
+Parent module: MOD-051 Shared workflow execution service
 
 ## Feature inventory
 
-- FEAT-00153 Use a shared workflow runtime inside business modules (PROPOSED)
+- FEAT-00153 Use a shared workflow runtime inside business modules (PROPOSED). FR-000035: The system shall allow a business module to start and advance a workflow instance through the shared workflow runtime.
+
+Evidence-supported, partially evidenced, and proposed features remain distinguishable. A proposed feature is a specified requirement, not verified competitor behavior.
 
 ## Functional requirements
 
-- FR-000054
-- FR-000055
+- FR-000035 (PROPOSED): The system shall allow a business module to start and advance a workflow instance through the shared workflow runtime.
 
-## Actors
+## User roles and actors
 
-Primary actors are the roles listed in the role register for this module. Supporting actors include tenant administrators and auditors.
+A business module requests execution. The runtime advances the instance. Approvers and employees act on assigned steps.
 
-## Master data, preconditions, and triggers
+## Required master data
 
-Required master data includes the tenant, the business, and the acting user. The module must be entitled and activated for the business. The trigger is an authorized user or scheduled action in that business context.
+Published workflow version and workflow instance.
+
+## Preconditions and triggers
+
+- Preconditions: A published definition exists and is not deactivated for new instances.
+- Trigger: A business module starts an instance or a participant completes a step.
 
 ## Inputs and outputs
 
-Inputs are the business-scoped request and the configured policy. Outputs are the stored record, status change, audit entry, and any required notification.
+- Inputs: Definition version, business, calling record, and step outcome.
+- Outputs: Instance state, step outcome, and audit entry.
 
-## Processing, statuses, and validation
+## Processing rules
 
-The system validates business context, permission, module activation, and required fields before changing status. Invalid context is rejected. Status names remain configurable where the approved workflow or task features require configuration.
+Start the instance from the published version. Keep execution separate from later design edits. Return completion, rejection, or escalation to the calling module.
 
-## Configuration, permissions, and approvals
+## Statuses and transitions
 
-Configuration is business-specific unless a confirmed tenant policy says otherwise. Permissions are checked at tenant and business level. Approval and rejection are recorded with actor, time, and reason.
+Instance started, waiting, completed, rejected, escalated, or cancelled.
 
-## Notifications, rules, exceptions, and audit
+## Validation requirements
 
-Affected users are notified of assignment, approval, rejection, and escalation. Exceptions include inactive module, missing business context, unauthorized cross-business action, and failed validation. Audit records retain the before and after state.
+An unpublished or deactivated definition cannot start a new instance. A step outcome must come from an authorized participant.
 
-## Reporting and acceptance
+## Configuration requirements
 
-Reports respect business-level restrictions. Parent-level consolidated reporting requires an explicit grant. Acceptance criteria are recorded against the requirements of this submodule.
+Runtime uses the published business definition. It does not impose one workflow per tenant.
 
-## Evidence basis
+## Permissions
 
-Verified features remain distinguishable from proposed and stakeholder-requested features. A canonical identifier does not mean the feature is fully specified.
+Only authorized participants complete a step. The calling module cannot bypass business authorization.
+
+## Approval and rejection rules
+
+Approval steps wait for the configured approver. Rejection follows the definition.
+
+## Notifications
+
+Notify the next participant when a step becomes available.
+
+## Business rules
+
+Design changes create versions. Running instances keep their starting version unless a recorded migration occurs.
+
+- BR-00035 (PROPOSED): The system shall allow a business module to start and advance a workflow instance through the shared workflow runtime.
+
+## Exceptions and error scenarios
+
+Missing published version, unauthorized step completion, and calling module inactive.
+
+## Audit requirements
+
+Record instance start, each step outcome, and completion.
+
+## Reporting requirements
+
+Calling modules may report instance aging for the permitted business.
+
+## Acceptance criteria
+
+- AC-000035: An authorized actor can complete the behavior in FR-000035, and an unauthorized actor or wrong business context is refused. Given Use a shared workflow runtime inside business modules is available in an activated business and the actor is authorized, when the actor performs that action, then the system records the permitted result. Given the actor lacks permission, the module is inactive, or the business context is wrong, when the same action is attempted, then the system refuses it and retains the refusal in the audit history.
+
+## Unresolved decisions
+
+Working assumptions in this draft are not approved architecture. MBD-001 through MBD-010 remain proposed. Research gaps stay open unless separately resolved through evidence.

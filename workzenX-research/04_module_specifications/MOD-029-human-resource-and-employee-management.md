@@ -1,52 +1,49 @@
 # MOD-029 Human resource and employee management
 
 Status: Phase 4 priority-tranche draft. Not implementation-ready.
-Placement: business module
+Placement: business_module
+Canonical identifier establishes traceability only.
 
 ## Module overview
 
 - Module identifier and name: MOD-029 Human resource and employee management
-- Business purpose: Maintain employee records, organization membership, and HR self-service.
-- Problems addressed: Workforce modules need employee identity, but a customer must not be forced to buy a full HRM product to use attendance.
-- Target industries and users: Hospitality, software companies, and other employers. Users: HR administrators, managers, employees.
-- Functional scope: Employee records, membership in businesses, HR approvals, and announcements.
-- Out-of-scope items: Payroll calculation, recruitment operations beyond the approved baseline, and unresolved onboarding seeds.
-- Standalone product applicability: Viable standalone candidate, not an approved commercial product.
-- Integrated ecosystem applicability: Attendance and tasks consume employee identity. Attendance may keep a minimum employee record if HRM is not purchased.
+- Business purpose: Maintain employee records, business membership, onboarding and offboarding, and HR approvals.
+- Problems addressed: Workforce operations need a person record. Attendance and tasks need that person without forcing every customer to buy a full HR suite for every related function.
+- Target industries and users: HR administrators, managers, and employees. Industries include hospitality, software companies, and other employers.
+- Functional scope: Employee records, location and workforce settings, multi-business membership, onboarding and offboarding, announcements, HR approvals, and HR workflow automation.
+- Out-of-scope items: Recruitment, payroll calculation, leave, learning, and performance management. Those remain later specification modules.
+- Standalone product applicability: HR can be used as the employee master. Attendance may instead keep the minimum employee record when HRM is not purchased.
+- Integrated ecosystem applicability: Attendance, scheduling, leave, and tasks may consume employee identity when those modules are entitled.
 
 ## Submodule inventory
 
-- SUB-0043 Employee records and organization membership
-- SUB-0044 HR approvals and self-service
+- [SUB-0043 Employee records and organization membership](submodules/SUB-0043-employee-records-and-organization-membership.md)
+- [SUB-0044 HR approvals and self-service](submodules/SUB-0044-hr-approvals-and-self-service.md)
 
-## Feature inventory
-
-- - FEAT-00148 Configure location and workforce settings (VERIFIED)
-- - FEAT-00082 Send a team announcement (VERIFIED)
-- - FEAT-00104 Configure an HR approval process (VERIFIED)
-- - FEAT-00183 Automate an HR workflow (VERIFIED)
+Feature count in this draft: 7.
 
 ## Dependencies and standalone operation
 
-- Minimum shared services: identity, roles, tenant context, and module activation.
-- Required master data: tenant, business, user, and, where the module needs people, a minimum employee record.
-- Necessary internal dependencies: see the dependency analysis.
-- Optional integrations: payroll export for attendance; workflow approval for tasks.
-- Operation without Hotel PMS: permitted. This tranche is not hospitality-only.
-- Operation without unrelated modules: permitted when the module is entitled and activated.
-- Data import and export: employee or task import is required where the customer does not use the related master module.
-- Minimum standalone provisioning: tenant, at least one business, administrator, activated module, and business-scoped roles.
+- Minimum shared services: Identity, roles, tenant context, module activation, notifications, and audit.
+- Required master data: Employee, business membership, location, and workforce settings.
+- Necessary internal dependencies: Hotel PMS is not required. Payroll is not required to maintain an employee record.
+- Optional integrations: Attendance, tasks, and payroll may consume the employee record.
+- Operation without Hotel PMS: permitted. Examples in this specification include hospitality and software operations.
+- Operation without unrelated workzenX modules: permitted when this module is entitled and activated, subject to the fallbacks above.
+- Data import and export: Employee import and export are required for standalone HR administration.
+- Minimum standalone provisioning and administration: Tenant, business, HR administrator, and the HR module activated for that business.
 
-A dependency on employee records does not require purchase of the complete HRM product.
+A dependency on employee or person records does not require purchase of the complete HRM product.
 
 ## Multi-business rules
 
 One tenant can operate distinct business types and multiple configurable workflows. This specification does not impose a one-workflow-per-tenant restriction.
 
-MBD-001 through MBD-010 remain proposed directions. Assumptions used here are working assumptions only.
+MBD-001 through MBD-010 remain proposed directions. Working assumptions are identified in the submodule specifications and are not approved architecture decisions.
 
 ## Unresolved decisions
 
 - Whether a business is always a legal entity remains unconfirmed.
-- Cross-business task assignment requires an explicit grant; the grant model is not approved architecture.
 - Shared versus business-specific master data remains subject to MBD-005.
+- Cross-business grants are specified as explicit permissions. The grant model is not approved architecture.
+- All 26 research gaps remain open.

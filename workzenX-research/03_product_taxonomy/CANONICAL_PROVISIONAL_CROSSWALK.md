@@ -351,3 +351,7 @@ Historical R3 identifiers are preserved.
 | R3F-0196 | FEAT-00193 | feature | approved_functional_baseline |
 | R3F-0197 | FEAT-00194 | feature | approved_functional_baseline |
 | R3F-0198 | FEAT-00195 | feature | approved_functional_baseline |
+
+## Controlled specification changes without an R3 predecessor
+
+FEAT-00196 through FEAT-00237 were added after baseline approval. They have canonical identifiers and no provisional R3 identifier. Historical R3 rows remain unchanged.

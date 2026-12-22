@@ -2,6 +2,90 @@
 
 Status: Draft for the priority tranche.
 
-The canonical business-rule records are in `data/business_rules.csv`. Rules cover tenant context, business isolation, module activation, attendance exceptions, workflow multiplicity, and task authorization.
-
 One-workflow-per-tenant is not a permitted rule.
+
+- BR-00001 | SUB-0081 | VERIFIED | The system shall allow an authorized administrator to configure screens and property controls for the business that owns those controls.
+- BR-00002 | SUB-0073 | VERIFIED | The system shall allow an authorized administrator to configure roles and the permissions attached to those roles.
+- BR-00003 | SUB-0046 | VERIFIED | The system shall allow an employee to clock in and clock out for the business in which the attendance is attributed.
+- BR-00004 | SUB-0046 | VERIFIED | The system shall apply the configured location control before accepting a clock event that is subject to that control.
+- BR-00005 | SUB-0032 | VERIFIED | The system shall allow an authorized user to create and update a work item in the permitted business.
+- BR-00006 | SUB-0032 | VERIFIED | The system shall allow an authorized user to break a work item into subtasks.
+- BR-00007 | SUB-0036 | VERIFIED | The system shall start or advance an automated workflow when its configured trigger occurs.
+- BR-00008 | SUB-0032 | VERIFIED | The system shall allow an authorized administrator to configure custom fields and task types for a business.
+- BR-00009 | SUB-0033 | VERIFIED | The system shall create recurring work from a configured recurrence rule.
+- BR-00010 | SUB-0032 | VERIFIED | The system shall allow an authorized user to share a work item with another permitted participant.
+- BR-00011 | SUB-0032 | VERIFIED | The system shall allow permitted participants to send an internal team message about work.
+- BR-00012 | SUB-0047 | VERIFIED | The system shall allow an authorized reviewer to review a time card for a permitted business.
+- BR-00013 | SUB-0032 | VERIFIED | The system shall allow an authorized user to attach a file or comment to a work item.
+- BR-00014 | SUB-0032 | VERIFIED | The system shall allow a permitted user to follow a work item and receive its updates.
+- BR-00015 | SUB-0033 | VERIFIED | The system shall allow an authorized user to save a task template and apply it to create a task.
+- BR-00016 | SUB-0032 | VERIFIED | The system shall allow an authorized user to import work items from a spreadsheet into the permitted business.
+- BR-00017 | SUB-0073 | VERIFIED | The system shall restrict custom-field configuration to users who hold that permission.
+- BR-00018 | SUB-0081 | VERIFIED | The system shall recalculate synchronized operational data when an authorized configuration change requires recalculation.
+- BR-00019 | SUB-0032 | VERIFIED | The system shall allow an authorized user to assign a shift task list to the employees covered by that shift.
+- BR-00020 | SUB-0044 | VERIFIED | The system shall allow an authorized HR user to send a team announcement to the intended audience.
+- BR-00021 | SUB-0032 | VERIFIED | The system shall allow a permitted user to track time against a work item.
+- BR-00022 | SUB-0072 | PARTIALLY VERIFIED | The system shall require a user to sign in through the shared access service before business data is shown.
+- BR-00023 | SUB-0036 | VERIFIED | The system shall run a workflow instance for an authorized business operation.
+- BR-00024 | SUB-0037 | VERIFIED | The system shall allow a workflow definition to include an approval step.
+- BR-00025 | SUB-0036 | VERIFIED | The system shall evaluate configured conditional workflow logic when an instance reaches that decision.
+- BR-00026 | SUB-0074 | VERIFIED | The system shall allow an authorized user to switch between organizational accounts they are permitted to use, and shall separate data that belongs to another account.
+- BR-00027 | SUB-0074 | VERIFIED | The system shall allow an authorized administrator to record a legal entity and an organization hierarchy where the customer uses that structure.
+- BR-00028 | SUB-0044 | VERIFIED | The system shall allow an authorized administrator to configure an HR approval process.
+- BR-00029 | SUB-0047 | VERIFIED | The system shall allow an authorized approver to approve or reject a timesheet.
+- BR-00030 | SUB-0072 | VERIFIED | The system shall allow an authorized administrator to assign an application and create an access realm for the tenant.
+- BR-00031 | SUB-0074 | VERIFIED | The system shall allow organization structure to be enabled inside one account without requiring a separate account for each unit.
+- BR-00032 | SUB-0037 | VERIFIED | The system shall retain workflow versions and identify which version an instance is running.
+- BR-00033 | SUB-0043 | VERIFIED | The system shall allow an authorized administrator to configure location and workforce settings for the business.
+- BR-00034 | SUB-0074 | PROPOSED | The system shall allow one tenant to operate more than one business, including businesses of different types.
+- BR-00035 | SUB-0075 | PROPOSED | The system shall allow a business module to start and advance a workflow instance through the shared workflow runtime.
+- BR-00036 | SUB-0032 | VERIFIED | The system shall allow an authorized administrator to define custom task types for a business.
+- BR-00037 | SUB-0032 | VERIFIED | The system shall allow an authorized user to add and complete checklist items on a task.
+- BR-00038 | SUB-0032 | VERIFIED | The system shall allow a permitted participant to comment on a work item.
+- BR-00039 | SUB-0044 | VERIFIED | The system shall allow an authorized administrator to automate a configured HR workflow.
+- BR-00040 | SUB-0074 | VERIFIED | The system shall allow an authorized administrator to add another business to an existing account.
+- BR-00041 | SUB-0032 | VERIFIED | The system shall allow an authorized user to assign a work item to one or more people.
+- BR-00042 | SUB-0074 | VERIFIED | The system shall allow an authorized administrator to share a record with another company or restrict that record to the owning company.
+- BR-00043 | SUB-0074 | VERIFIED | The system shall allow an authorized administrator to configure an inter-company transaction rule. This requirement does not approve accounting architecture.
+- BR-00044 | SUB-0046 | PROPOSED | The system shall allow an attendance subscriber to register or import the minimum employee data required to operate attendance when the full HRM module is not purchased.
+- BR-00045 | SUB-0046 | PROPOSED | The system shall allow an authorized administrator to configure attendance policies for a business.
+- BR-00046 | SUB-0046 | PROPOSED | The system shall allow an employee to record attendance from a mobile channel when mobile attendance is enabled.
+- BR-00047 | SUB-0047 | PROPOSED | The system shall identify late arrival and early departure against the applicable attendance policy or shift.
+- BR-00048 | SUB-0047 | PROPOSED | The system shall identify a missing attendance entry and place it in a reviewable exception state.
+- BR-00049 | SUB-0047 | PROPOSED | The system shall allow an attendance correction to be submitted and then approved or rejected.
+- BR-00050 | SUB-0047 | PROPOSED | The system shall produce attendance reports for the business context the requester is permitted to see.
+- BR-00051 | SUB-0047 | PROPOSED | The system shall export approved time only when optional payroll integration is enabled, and attendance shall remain operable when that integration is absent.
+- BR-00052 | SUB-0032 | PROPOSED | The system shall allow an authorized user to set a task priority and deadline.
+- BR-00053 | SUB-0032 | PROPOSED | The system shall allow an authorized approver to approve or reject a task when approval is required.
+- BR-00054 | SUB-0032 | PROPOSED | The system shall allow an authorized user to reassign a task and shall record the previous and new assignees.
+- BR-00055 | SUB-0032 | PROPOSED | The system shall escalate a task when its deadline passes without the required completion or approval.
+- BR-00056 | SUB-0032 | PROPOSED | The system shall allow an authorized user to complete a task and, where permitted, reopen a completed task.
+- BR-00057 | SUB-0032 | PROPOSED | The system shall allow a task to be assigned across businesses only when an explicit cross-business grant exists.
+- BR-00058 | SUB-0036 | PROPOSED | The system shall allow a workflow designer to define stages, statuses, and transition rules.
+- BR-00059 | SUB-0036 | PROPOSED | The system shall require a workflow definition to be published before a new instance can use it.
+- BR-00060 | SUB-0036 | PROPOSED | The system shall allow an authorized user to deactivate a workflow definition so that new instances cannot start from it.
+- BR-00061 | SUB-0036 | PROPOSED | The system shall allow one business, and one tenant, to run more than one workflow definition at the same time.
+- BR-00062 | SUB-0037 | PROPOSED | The system shall escalate a workflow step when its deadline passes.
+- BR-00063 | SUB-0037 | PROPOSED | The system shall restrict workflow design, publication, and approval to the roles granted those actions.
+- BR-00064 | SUB-0074 | PROPOSED | The system shall allow an authorized operator to onboard a tenant and record its initial administrator.
+- BR-00065 | SUB-0074 | PROPOSED | The system shall allow an authorized tenant administrator to create a business inside an existing tenant.
+- BR-00066 | SUB-0074 | PROPOSED | The system shall allow an authorized administrator to invite a user into a tenant and into one or more businesses.
+- BR-00067 | SUB-0081 | PROPOSED | The system shall record which modules the customer is entitled to use. Entitlement is not commercial pricing approval.
+- BR-00068 | SUB-0081 | PROPOSED | The system shall allow an entitled module to be activated or deactivated for one business, and deactivation shall refuse that module's operations in that business.
+- BR-00069 | SUB-0072 | PROPOSED | The system shall provision a user account for an invited person and shall deny access while the account is inactive.
+- BR-00070 | SUB-0073 | PROPOSED | The system shall allow a role assignment to be scoped to one business, and one user may hold different roles in different businesses.
+- BR-00071 | SUB-0073 | PROPOSED | The system shall enforce tenant-level and business-level authorization on each protected action.
+- BR-00072 | SUB-0043 | PROPOSED | The system shall allow an authorized administrator to create and maintain an employee record with the identity data required for workforce operations.
+- BR-00073 | SUB-0043 | PROPOSED | The system shall allow an employee to be assigned to one or more businesses inside the same tenant.
+- BR-00074 | SUB-0043 | PROPOSED | The system shall allow an authorized administrator to onboard an employee and later offboard that employee, ending active access while retaining the required history.
+- BR-00075 | SUB-0046 | PROPOSED | The system shall evaluate attendance against a shift when a shift definition is available, and attendance shall not require purchase of the workforce scheduling module.
+- BR-00076 | SUB-0047 | PROPOSED | The system shall record overtime against attendance when the business policy requires overtime to be identified.
+- BR-00077 | SUB-0074 | PROPOSED | The system shall allow an authorized operator to move a tenant through its lifecycle states, including suspension, and a suspended tenant shall not perform ordinary business operations.
+- BR-00078 | SUB-0074 | PROPOSED | The system shall allow one user to hold membership in more than one business inside the same tenant.
+- BR-00079 | SUB-0074 | PROPOSED | The system shall allow an authorized administrator to manage business units and locations under a business.
+- BR-00080 | SUB-0081 | PROPOSED | The system shall allow master data to be classified as tenant-shared or business-specific. The default classification remains an unresolved stakeholder decision.
+- BR-00081 | SUB-0036 | PROPOSED | The system shall allow a workflow designer to create a workflow template and customize it for a business.
+- BR-00082 | SUB-0032 | PROPOSED | The system shall allow an authorized user to record that one task depends on another task.
+- BR-00083 | SUB-0072 | PROPOSED | The system shall require a user who belongs to more than one business to select an authorized business context before business-scoped actions are accepted.
+- BR-00084 | SUB-0046 | PROPOSED | The system shall allow an employee to record attendance from the web channel when web attendance is enabled.
+- BR-00085 | SUB-0032 | PROPOSED | The system shall produce task reports for the business context the requester is permitted to see, and consolidated task reports only when a parent-level grant exists.

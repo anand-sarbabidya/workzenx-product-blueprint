@@ -222,3 +222,17 @@ FEAT-00220,SUB-0081,Activate or deactivate a module for a business,MOD-057,PROPO
 FEAT-00221,SUB-0072,Provision a user account for an invited person,MOD-048,PROPOSED,,Controlled specification change. Stakeholder-requested or proposed. Priority identity scenario. Not verified competitor behavior.
 FEAT-00222,SUB-0073,Assign a business-specific role,MOD-049,PROPOSED,,Controlled specification change. Stakeholder-requested or proposed. Priority role scenario. MBD-004 remains proposed. Not verified competitor behavior.
 FEAT-00223,SUB-0073,Enforce tenant-level and business-level authorization,MOD-049,PROPOSED,,Controlled specification change. Stakeholder-requested or proposed. Priority authorization scenario. Not verified competitor behavior.
+FEAT-00224,SUB-0043,Create and maintain an employee record,MOD-029,PROPOSED,,Controlled specification change. Required for HR employee management. Not the same as FEAT-00148 location and workforce settings.
+FEAT-00225,SUB-0043,Assign an employee to one or more businesses,MOD-029,PROPOSED,,Controlled specification change. Supports users and employees who work across businesses.
+FEAT-00226,SUB-0043,Onboard and offboard an employee,MOD-029,PROPOSED,,Stakeholder-requested. FSEED-041 remains unresolved for competitor evidence.
+FEAT-00227,SUB-0046,Apply shift rules to attendance without requiring workforce scheduling,MOD-031,PROPOSED,,Shift-based attendance is required. Purchase of MOD-033 is not required if a minimum shift definition is available.
+FEAT-00228,SUB-0047,Record overtime against attendance,MOD-031,PROPOSED,,Stakeholder-requested. FSEED-046 remains unresolved for competitor evidence.
+FEAT-00229,SUB-0074,Manage tenant lifecycle states,MOD-050,PROPOSED,,Tenant creation and lifecycle are required specification topics. MBD-001 remains proposed.
+FEAT-00230,SUB-0074,Grant a user membership in more than one business,MOD-050,PROPOSED,,Confirmed need: one user may belong to multiple businesses.
+FEAT-00231,SUB-0074,Manage business units and locations,MOD-050,PROPOSED,,Organization hierarchy must include units and locations. Whether a business is always a legal entity remains unresolved.
+FEAT-00232,SUB-0081,Classify master data as tenant-shared or business-specific,MOD-057,PROPOSED,,"MBD-005 remains proposed. Specification records alternatives, not an approved architecture."
+FEAT-00233,SUB-0036,Create and customize a workflow template,MOD-025,PROPOSED,,Priority workflow scenario. Template customization is distinct from trigger automation.
+FEAT-00234,SUB-0032,Record a task dependency,MOD-023,PROPOSED,,Priority task scenario. Not separately evidenced as its own discovered capability.
+FEAT-00235,SUB-0072,Select an authorized business context after sign-in,MOD-048,PROPOSED,,A user in multiple businesses must act inside one selected authorized context.
+FEAT-00236,SUB-0046,Record web attendance,MOD-031,PROPOSED,,Priority attendance scenario requires web attendance in addition to evidenced clock events.
+FEAT-00237,SUB-0032,Produce task reports,MOD-023,PROPOSED,,Priority task scenario. Business-level and authorized consolidated reporting remain distinct.

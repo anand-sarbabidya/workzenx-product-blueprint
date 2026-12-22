@@ -6,8 +6,8 @@ The priority tranche does not specify all 47 modules.
 
 - FSEED-020 Laundry and Linen Management: No discovered capability specifically documents laundry or linen control. The seed is retained under housekeeping pending evidence.
 - FSEED-036 Transportation Management: No discovered capability documents transportation dispatch. The seed is retained with guest services pending evidence.
-- FSEED-041 Employee Onboarding and Offboarding: No discovered capability documents onboarding or offboarding. The seed remains under HR pending evidence.
-- FSEED-046 Overtime Management: No discovered capability specifically documents overtime rules. The seed remains under attendance pending evidence.
+- FSEED-041 Employee Onboarding and Offboarding: No discovered capability documents onboarding or offboarding. The seed remains under HR pending evidence. The priority tranche specifies onboarding and offboarding as a stakeholder-requested requirement and does not close the seed.
+- FSEED-046 Overtime Management: No discovered capability specifically documents overtime rules. The seed remains under attendance pending evidence. The priority tranche specifies overtime identification as a stakeholder-requested requirement and does not close the seed.
 - FSEED-048 Compensation and Benefits: No discovered capability documents benefits administration. The seed remains under payroll pending evidence.
 - FSEED-049 Performance Management: No discovered capability documents performance reviews. The seed remains under HR pending evidence.
 - FSEED-057 Accounts Payable: No discovered capability documents accounts payable. The seed remains under accounting pending evidence.
