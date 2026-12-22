@@ -1,6 +1,8 @@
 # Executive presentation summary
 
-workzenX is presented here as a multi-business operating system of independent business modules and mandatory shared platform services.
+workzenX starts at customer onboarding and tenant creation. Each operating cycle ends at reporting, analytics, and audit, then continues with the next cycle for the modules that customer activated.
+
+workzenX is presented here as a multi-business operating system of independent business modules and mandatory shared platform services. A customer does not purchase or execute all 59 modules.
 
 A customer may operate several businesses in one tenant. A hotel and a software company can run different task workflows at the same time. An employee can belong to more than one business with a different role in each.
 

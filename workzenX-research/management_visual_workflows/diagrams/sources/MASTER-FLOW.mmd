@@ -1,0 +1,15 @@
+flowchart TD
+  Start[Customer onboarding]
+  Tenant[Tenant creation]
+  Biz[Multiple business creation]
+  Ent[Module entitlement and activation]
+  Rbac[RBAC configuration]
+  Master[Master data and employee onboarding]
+  Conf[Business-specific workflow configuration]
+  Ops[Operational execution]
+  Appr[Approvals and exception handling]
+  Done[Transaction and task completion]
+  Rep[Reporting, analytics and audit]
+  Next[Next operational cycle]
+  Start --> Tenant --> Biz --> Ent --> Rbac --> Master --> Conf --> Ops --> Appr --> Done --> Rep --> Next
+  Next --> Ops

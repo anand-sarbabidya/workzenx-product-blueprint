@@ -1,0 +1,15 @@
+flowchart TD
+  Start[Customer onboarding and tenant creation]
+  Biz[Create each operating business]
+  Act[Activate the entitled modules for each business]
+  Ready[Configure roles, master data, and business workflows]
+  Ops[Run the activated operations]
+  Link{Is an optional integration active on both sides?}
+  Join[Use the optional integration]
+  Own[Keep each record with its owning module]
+  End[Report permitted businesses and audit]
+  Next[Next operational cycle]
+  Start --> Biz --> Act --> Ready --> Ops --> Link
+  Link -->|Yes| Join --> End
+  Link -->|No| Own --> End
+  End --> Next --> Ops

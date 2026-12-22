@@ -1,20 +1,28 @@
 flowchart LR
   subgraph Lane0[Coordinator]
-    S1[Create ticket]
-    S2[Assign department]
-    S3[Transfer if needed]
-    S4[Complete ticket]
+    S1[Create the request ticket]
+    S2[Assign the department]
+    S3[Transfer the request and keep its identity]
+    E[Escalate and keep the request open]
+  end
+  subgraph Lane1[Assignee]
+    S4[Complete the request]
   end
   subgraph Lane2[Decision and outcome]
-    Start[Start in authorized property]
-    D{Has the deadline passed?}
+    Start[Record the request in the authorized property]
+    D1{Is a department transfer needed?}
+    D2{Has the deadline passed without completion?}
     X[Refuse and audit]
-    End[Record result and audit]
+    End[Record the outcome and audit]
   end
   Start --> S1
   S1 --> S2
-  S2 --> D
-  D -->|Yes| S3
-  S3 --> S4
+  S2 --> D1
+  D1 -->|Yes| S3
+  D1 -->|No| D2
+  S3 --> D2
+  D2 -->|No| S4
+  D2 -->|Yes| E
+  E --> S4
   S4 --> End
-  D -->|No| X
+  Start -->|Wrong property, missing permission, or failed validation| X

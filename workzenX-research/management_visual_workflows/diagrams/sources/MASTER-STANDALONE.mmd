@@ -1,0 +1,9 @@
+flowchart TD
+  Start[Customer onboarding and tenant creation]
+  Biz[Create the business]
+  Act[Activate the chosen module only]
+  Ready[Configure roles and minimum master data]
+  Ops[Run that module default workflow]
+  End[Complete, report, and audit that scope]
+  Next[Next cycle in the same module]
+  Start --> Biz --> Act --> Ready --> Ops --> End --> Next --> Ops

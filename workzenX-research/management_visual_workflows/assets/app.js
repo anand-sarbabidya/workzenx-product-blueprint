@@ -22,7 +22,8 @@
 
   function renderTree() {
     const parts = [
-      '<button class="navitem" data-hash="#/">Overview</button>',
+      '<button class="navitem" data-hash="#/">Master end-to-end business flow</button>',
+      '<button class="navitem" data-hash="#/overview">Overview</button>',
       '<button class="navitem" data-hash="#/model">Multi-business operating model</button>',
       '<button class="navitem" data-hash="#/engine">Shared workflow engine</button>',
       '<button class="navitem" data-hash="#/scenarios">Priority scenarios</button>',
@@ -84,6 +85,86 @@
         if (frame.requestFullscreen) frame.requestFullscreen();
       });
     });
+  }
+
+  function links(kind, ids) {
+    return ids.map(function (id) {
+      if (kind === "module") return link("#/module/" + id, id);
+      if (kind === "workflow") return link("#/workflow/" + id, id);
+      if (kind === "scenario") return link("#/scenario/" + id, "Scenario " + id);
+      return esc(id);
+    }).join(", ");
+  }
+
+  function pathCard(path) {
+    let html = '<article class="card"><h2>' + esc(path.title) + "</h2><p>" + esc(path.summary) + "</p><ol>";
+    path.steps.forEach(function (step) { html += "<li>" + esc(step) + "</li>"; });
+    html += "</ol><p><strong>Modules.</strong> " + links("module", path.modules) + "</p>";
+    html += "<p><strong>Workflows.</strong> " + links("workflow", path.workflows) + "</p>";
+    html += "<p><strong>Priority scenarios.</strong> " + links("scenario", path.scenarios) + "</p></article>";
+    return html;
+  }
+
+  function masterFlow() {
+    const flow = data.master_flow;
+    let html = "<h1>" + esc(flow.title) + "</h1>";
+    html += '<p class="lede"><span class="pill">' + esc(flow.level) + "</span> " + esc(flow.start) + "</p>";
+    html += "<p>" + esc(flow.end) + "</p>";
+    html += "<p>" + esc(flow.scope) + "</p>";
+    html += diagramBlock("MASTER-FLOW", "Level 0 business flow");
+    html += '<ol class="flow">';
+    flow.stages.forEach(function (stage, index) {
+      html += '<li class="card" id="stage-' + esc(stage.id) + '">';
+      html += "<h2>" + link("#/stage/" + stage.id, (index + 1) + ". " + stage.name) + "</h2>";
+      html += "<p>" + esc(stage.summary) + "</p>";
+      html += "<p><strong>Module specifications.</strong> " + links("module", stage.modules) + "</p>";
+      html += "<p><strong>Workflows.</strong> " + links("workflow", stage.workflows) + "</p>";
+      html += "<p><strong>Priority scenarios.</strong> " + links("scenario", stage.scenarios) + "</p>";
+      html += "</li>";
+    });
+    html += "</ol>";
+    html += "<h2>Customer paths</h2>";
+    html += '<p class="lede">Both paths start at onboarding and end each cycle at reporting and audit. They differ in how many business modules the customer activates.</p>';
+    html += '<div class="two">' + pathCard(flow.standalone) + pathCard(flow.integrated) + "</div>";
+    html += diagramBlock("MASTER-STANDALONE", "Standalone module customer");
+    html += diagramBlock("MASTER-INTEGRATED", "Integrated-suite customer");
+    return html;
+  }
+
+  function stagePage(id) {
+    const stage = data.master_flow.stages.find(function (item) { return item.id === id; });
+    if (!stage) return missing(id);
+    const index = data.master_flow.stages.findIndex(function (item) { return item.id === id; });
+    const prev = data.master_flow.stages[index - 1];
+    const next = data.master_flow.stages[index + 1];
+    let html = '<p><a href="#/">Master End-to-End Business Flow</a></p>';
+    html += "<h1>" + esc((index + 1) + ". " + stage.name) + "</h1>";
+    html += "<p>" + esc(stage.summary) + "</p>";
+    html += "<h2>Module specifications</h2><ul class=\"clean\">";
+    stage.modules.forEach(function (moduleId) {
+      const mod = byId(data.modules, "module_id", moduleId);
+      html += "<li>" + link("#/module/" + moduleId, moduleId + (mod ? " " + mod.module_name : "")) + "</li>";
+    });
+    html += "</ul><h2>Workflows</h2><ul class=\"clean\">";
+    stage.workflows.forEach(function (workflowId) {
+      const wf = byId(data.workflows, "workflow_id", workflowId);
+      html += "<li>" + link("#/workflow/" + workflowId, workflowId + (wf ? " " + wf.workflow_name : "")) + "</li>";
+    });
+    html += "</ul><h2>Priority scenarios</h2><ul class=\"clean\">";
+    stage.scenarios.forEach(function (scenarioId) {
+      const scenario = data.scenarios.find(function (item) { return item.id === scenarioId; });
+      html += "<li>" + link("#/scenario/" + scenarioId, "Scenario " + scenarioId + (scenario ? ". " + scenario.title : "")) + "</li>";
+    });
+    html += "</ul><div class=\"pager\">";
+    html += prev ? link("#/stage/" + prev.id, "Previous: " + prev.name) : "<span></span>";
+    html += next ? link("#/stage/" + next.id, "Next: " + next.name) : link("#/", "Back to the master flow");
+    html += "</div>";
+    return html;
+  }
+
+  function listOrNote(items, empty) {
+    if (!items || !items.length) return "<p>" + esc(empty) + "</p>";
+    return "<ul class=\"clean\">" + items.map(function (item) { return "<li>" + esc(item) + "</li>"; }).join("") + "</ul>";
   }
 
   function home() {
@@ -257,7 +338,25 @@
     html += "<h1>" + esc(wf.workflow_id + " " + wf.workflow_name) + "</h1>";
     html += '<p><span class="pill warn">Draft</span><span class="pill">' + esc(wf.workflow_type) + "</span></p>";
     html += "<p>" + esc(wf.objective) + "</p>";
-    html += "<p><strong>Actors.</strong> " + esc(wf.actors) + "</p>";
+    html += "<h2>Workflow contract</h2>";
+    html += "<p><strong>Start event.</strong> " + esc(wf.start_event || "No start event is named in this draft.") + "</p>";
+    html += "<p><strong>Preconditions.</strong> " + esc(wf.preconditions || "No precondition is named in this draft.") + "</p>";
+    html += "<p><strong>Actors.</strong> " + esc(wf.actors || "No actor is named in this draft.") + "</p>";
+    html += "<h3>Operational steps</h3>" + listOrNote(wf.operational_steps, "No operational step is named in this draft.");
+    html += "<p><strong>Decisions.</strong> " + esc(wf.decisions || "No decision is named in this draft.") + "</p>";
+    html += "<p><strong>Successful end condition.</strong> " + esc(wf.successful_end || "No successful end condition is named in this draft.") + "</p>";
+    html += "<p><strong>Alternative end conditions.</strong> " + esc(wf.alternative_ends || "No alternative end condition is named in this draft.") + "</p>";
+    html += "<p><strong>Output.</strong> " + esc(wf.output || "No output is named in this draft.") + "</p>";
+    html += "<p><strong>Next connected workflow.</strong> ";
+    if (wf.next_workflows && wf.next_workflows.length) {
+      html += wf.next_workflows.map(function (workflowId) {
+        const nextWf = byId(data.workflows, "workflow_id", workflowId);
+        return link("#/workflow/" + workflowId, workflowId + (nextWf ? " " + nextWf.workflow_name : ""));
+      }).join(", ");
+    } else {
+      html += "No next workflow is named in this draft.";
+    }
+    html += "</p>";
     html += "<p>Module " + link("#/module/" + wf.module_id, wf.module_id);
     if (wf.submodule_id) html += " · Submodule " + link("#/submodule/" + wf.submodule_id, wf.submodule_id);
     html += "</p>";
@@ -406,7 +505,9 @@
     const hash = location.hash || "#/";
     const parts = hash.replace(/^#\//, "").split("/");
     let html = "";
-    if (hash === "#/" || hash === "#") html = home();
+    if (hash === "#/" || hash === "#") html = masterFlow();
+    else if (parts[0] === "overview") html = home();
+    else if (parts[0] === "stage") html = stagePage(parts[1]);
     else if (parts[0] === "ecosystem") html = ecosystem();
     else if (parts[0] === "domain") html = domainPage(parts[1]);
     else if (parts[0] === "module") html = modulePage(parts[1]);

@@ -86,13 +86,14 @@ h1 { margin-top: 0; font-size: 28px; }
 .pill.ok { background: #deefe6; color: var(--ok); }
 .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 16px; }
 .filters select, .filters input { padding: 6px 8px; border: 1px solid var(--line); background: white; }
-.diagram-toolbar { display: flex; gap: 8px; margin: 8px 0; }
+.diagram-toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
 .diagram-toolbar button, .pager button, .tabs button {
   border: 1px solid var(--line);
   background: white;
   padding: 6px 10px;
   cursor: pointer;
   border-radius: 4px;
+  white-space: nowrap;
 }
 .diagram-frame {
   border: 1px solid var(--line);
@@ -109,6 +110,10 @@ table { border-collapse: collapse; width: 100%; background: white; }
 th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
 th { background: #eef3f5; }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+ol.flow { list-style: none; padding: 0; display: grid; gap: 12px; }
+ol.flow h2 { margin: 0 0 6px; font-size: 18px; }
+ol.flow a { text-decoration: none; }
+ol.flow a:hover { text-decoration: underline; }
 ul.clean { padding-left: 18px; }
 .pager { display: flex; justify-content: space-between; margin: 16px 0; }
 .source {

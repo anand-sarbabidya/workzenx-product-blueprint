@@ -33,6 +33,174 @@ def bullet(text: str, label: str) -> str:
     return match.group(1).strip() if match else ""
 
 
+def line_field(text: str, label: str) -> str:
+    match = re.search(rf"^{re.escape(label)}:\s*(.+)$", text, re.M)
+    return match.group(1).strip() if match else ""
+
+
+def bullets(block: str) -> list[str]:
+    items = []
+    for line in block.splitlines():
+        stripped = line.strip()
+        if stripped.startswith("- "):
+            items.append(stripped[2:].strip())
+        elif re.match(r"\d+\.\s+", stripped):
+            items.append(re.sub(r"^\d+\.\s+", "", stripped))
+    if items:
+        return items
+    text = prose(block)
+    return [text] if text else []
+
+
+def prose(block: str) -> str:
+    lines = []
+    for line in block.splitlines():
+        stripped = line.strip()
+        if not stripped or stripped.startswith("```"):
+            continue
+        lines.append(stripped[2:].strip() if stripped.startswith("- ") else stripped)
+    return " ".join(lines)
+
+
+MASTER_FLOW = {
+    "title": "Master End-to-End Business Flow",
+    "level": "Level 0",
+    "start": "workzenX starts when a customer is onboarded and a tenant is created. No business module runs before that tenant and business context exist.",
+    "end": "workzenX ends each operating cycle at reporting, analytics, and audit. The next operational cycle then starts again inside the same tenant, for the modules that customer has activated.",
+    "scope": "The catalog contains 59 modules. A customer activates only the business modules that customer needs, plus the shared platform services those modules require. Hotel PMS and the other industry modules are not required for every customer.",
+    "stages": [
+        {
+            "id": "onboarding",
+            "name": "Customer onboarding",
+            "summary": "An authorized operator records the customer and the initial administrator.",
+            "modules": ["MOD-050", "MOD-048"],
+            "workflows": ["WF-00001", "WF-00002", "WF-00003"],
+            "scenarios": ["A"],
+        },
+        {
+            "id": "tenant",
+            "name": "Tenant creation",
+            "summary": "The tenant becomes the boundary for the customer organization. MBD-001 on the exact meaning of tenant remains proposed.",
+            "modules": ["MOD-050"],
+            "workflows": ["WF-00001", "WF-00002"],
+            "scenarios": ["A"],
+        },
+        {
+            "id": "businesses",
+            "name": "Multiple business creation",
+            "summary": "One tenant may create more than one business, including businesses of different types. A customer may also operate a single business.",
+            "modules": ["MOD-050"],
+            "workflows": ["WF-00001", "XWF-0004", "WF-00152"],
+            "scenarios": ["A", "B"],
+        },
+        {
+            "id": "entitlement",
+            "name": "Module entitlement and activation",
+            "summary": "The customer activates the entitled modules for a business. Modules that are not activated are outside that customer's operating path.",
+            "modules": ["MOD-050"],
+            "workflows": ["WF-00001", "WF-00012", "WF-00018"],
+            "scenarios": ["A", "D", "E"],
+        },
+        {
+            "id": "rbac",
+            "name": "RBAC configuration",
+            "summary": "Identity, roles, and permissions are set for the selected business. An employee in more than one business uses the role of the selected business.",
+            "modules": ["MOD-048", "MOD-049"],
+            "workflows": ["WF-00003", "WF-00004", "WF-00005", "WF-00006", "XWF-0002"],
+            "scenarios": ["C"],
+        },
+        {
+            "id": "master-data",
+            "name": "Master data and employee onboarding",
+            "summary": "The business loads the master data its activated modules need and onboards employees. Minimum person records are used when Human Resource Management is not purchased.",
+            "modules": ["MOD-057", "MOD-029"],
+            "workflows": ["WF-00007", "WF-00008", "WF-00009", "WF-00010", "XWF-0001"],
+            "scenarios": ["C", "D", "J"],
+        },
+        {
+            "id": "workflow-config",
+            "name": "Business-specific workflow configuration",
+            "summary": "Each business configures its own task types, statuses, and approval rules. Configurable Workflow Management is optional. Task Management keeps its default path when that product is absent.",
+            "modules": ["MOD-023", "MOD-025", "MOD-051"],
+            "workflows": ["WF-00018", "WF-00015", "WF-00016", "WF-00021", "XWF-0003"],
+            "scenarios": ["B", "E", "F"],
+        },
+        {
+            "id": "operations",
+            "name": "Operational execution",
+            "summary": "Staff execute only the operations of the activated modules. A hotel stay, a restaurant check, attendance, or a software task are examples, not a required set.",
+            "modules": ["MOD-023", "MOD-031", "MOD-003", "MOD-017", "MOD-026"],
+            "workflows": ["WF-00018", "WF-00012", "WF-00069", "WF-00070"],
+            "scenarios": ["D", "E", "G", "H", "I", "K", "M"],
+        },
+        {
+            "id": "approvals",
+            "name": "Approvals and exception handling",
+            "summary": "Approval runs only where the activated workflow names an approval. Exceptions are refused or escalated as that workflow specifies. A deadline that has not passed does not refuse a guest request.",
+            "modules": ["MOD-023", "MOD-025", "MOD-026", "MOD-051"],
+            "workflows": ["WF-00017", "WF-00019", "WF-00070", "WF-00157", "XWF-0010"],
+            "scenarios": ["E", "F", "I"],
+        },
+        {
+            "id": "completion",
+            "name": "Transaction and task completion",
+            "summary": "The activated module records completion of its own transaction or task. A linked task does not replace the owning module's completion record.",
+            "modules": ["MOD-023", "MOD-026", "MOD-039", "MOD-005"],
+            "workflows": ["WF-00018", "WF-00019", "WF-00070", "XWF-0010"],
+            "scenarios": ["E", "G", "I", "L", "M"],
+        },
+        {
+            "id": "reporting",
+            "name": "Reporting, analytics and audit",
+            "summary": "Reports stay inside the permitted business unless the requester holds a consolidated grant. Audit records the permitted action or the refusal.",
+            "modules": ["MOD-056", "MOD-040", "MOD-053"],
+            "workflows": ["WF-00042", "WF-00100", "WF-00139", "WF-00153", "WF-00040"],
+            "scenarios": ["N"],
+        },
+        {
+            "id": "next-cycle",
+            "name": "Next operational cycle",
+            "summary": "The tenant, businesses, entitlements, and roles remain. The next cycle returns to operational execution for the modules already activated. Onboarding starts again only for a new customer.",
+            "modules": ["MOD-050", "MOD-023", "MOD-031"],
+            "workflows": ["WF-00001", "WF-00018", "WF-00012"],
+            "scenarios": ["B", "D", "E"],
+        },
+    ],
+    "standalone": {
+        "title": "Standalone module customer",
+        "summary": "The customer uses the shared platform services and one activated business module, or a small set of modules. The customer does not execute the other modules in the catalog.",
+        "steps": [
+            "Onboard the customer and create the tenant.",
+            "Create the business that will use the purchased module.",
+            "Activate only that module and the shared services it requires.",
+            "Configure roles, permissions, and the minimum master data for that module.",
+            "Use the module's own default workflow. Configurable Workflow Management is not required.",
+            "Execute, approve or refuse, and complete work inside that module.",
+            "Report and audit only that business scope, then start the next cycle in the same module.",
+        ],
+        "modules": ["MOD-031", "MOD-023", "MOD-018", "MOD-036"],
+        "scenarios": ["D", "E", "M"],
+        "workflows": ["WF-00012", "WF-00018", "WF-00149", "WF-00150", "WF-00151"],
+    },
+    "integrated": {
+        "title": "Integrated-suite customer",
+        "summary": "The customer activates several modules and uses an optional integration only when both sides are active. An integrated suite is still not a purchase of all 59 modules.",
+        "steps": [
+            "Onboard the customer, create the tenant, and create each business that will operate.",
+            "Activate the entitled modules for each business. A hotel business and a restaurant business may activate different sets.",
+            "Configure business-specific roles and workflows. One business may run several workflow definitions.",
+            "Execute the activated operations, and connect modules only where the dependency is required or the customer turns the optional integration on.",
+            "Keep hotel requests, restaurant settlement, and generic tasks under their owning modules.",
+            "Report inside each permitted business. Consolidated reporting requires the grant.",
+            "Start the next operational cycle for the modules that remain active.",
+        ],
+        "modules": ["MOD-050", "MOD-001", "MOD-017", "MOD-023", "MOD-041", "MOD-040"],
+        "scenarios": ["A", "B", "G", "H", "L", "M", "N"],
+        "workflows": ["WF-00001", "WF-00152", "WF-00153", "XWF-0004"],
+    },
+}
+
+
 def write(path: Path, content: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(content if content.endswith("\n") else content + "\n")
@@ -421,10 +589,22 @@ def main() -> None:
         unresolved = ""
         if "unresolved" in text.lower() or "MBD-" in text or "FSEED" in text:
             unresolved = "This workflow retains unresolved policy or proposed decisions from the source specification."
+        mentioned = [
+            item for item in dict.fromkeys(re.findall(r"(?:WF-\d{5}|XWF-\d{4})", text))
+            if item != workflow["workflow_id"]
+        ]
         workflow_rows.append({
             **workflow,
             "objective": objective or workflow["workflow_name"],
             "actors": actors_match.group(1).strip() if actors_match else "",
+            "start_event": line_field(text, "Trigger"),
+            "preconditions": line_field(text, "Preconditions"),
+            "operational_steps": bullets(section(text, "## Normal flow")),
+            "decisions": prose(section(text, "## Decision and conditional path")),
+            "successful_end": section(text, "## Expected outcome").replace("\n", " ").strip(),
+            "alternative_ends": prose(section(text, "## Alternative flow") + "\n" + section(text, "## Exception flow")),
+            "output": section(text, "## Postconditions").replace("\n", " ").strip(),
+            "next_workflows": mentioned,
             "requirements": list(dict.fromkeys(reqs)),
             "use_cases": related_ucs,
             "traces": [row["trace_id"] for row in trace_rows],
@@ -588,6 +768,48 @@ def main() -> None:
     source("STANDALONE", "\n".join(stand_lines))
     for scenario in SCENARIOS:
         source("SCENARIO-" + scenario["id"], scenario["diagram"])
+    source("MASTER-FLOW", """flowchart TD
+  Start[Customer onboarding]
+  Tenant[Tenant creation]
+  Biz[Multiple business creation]
+  Ent[Module entitlement and activation]
+  Rbac[RBAC configuration]
+  Master[Master data and employee onboarding]
+  Conf[Business-specific workflow configuration]
+  Ops[Operational execution]
+  Appr[Approvals and exception handling]
+  Done[Transaction and task completion]
+  Rep[Reporting, analytics and audit]
+  Next[Next operational cycle]
+  Start --> Tenant --> Biz --> Ent --> Rbac --> Master --> Conf --> Ops --> Appr --> Done --> Rep --> Next
+  Next --> Ops
+""")
+    source("MASTER-STANDALONE", """flowchart TD
+  Start[Customer onboarding and tenant creation]
+  Biz[Create the business]
+  Act[Activate the chosen module only]
+  Ready[Configure roles and minimum master data]
+  Ops[Run that module default workflow]
+  End[Complete, report, and audit that scope]
+  Next[Next cycle in the same module]
+  Start --> Biz --> Act --> Ready --> Ops --> End --> Next --> Ops
+""")
+    source("MASTER-INTEGRATED", """flowchart TD
+  Start[Customer onboarding and tenant creation]
+  Biz[Create each operating business]
+  Act[Activate the entitled modules for each business]
+  Ready[Configure roles, master data, and business workflows]
+  Ops[Run the activated operations]
+  Link{Is an optional integration active on both sides?}
+  Join[Use the optional integration]
+  Own[Keep each record with its owning module]
+  End[Report permitted businesses and audit]
+  Next[Next operational cycle]
+  Start --> Biz --> Act --> Ready --> Ops --> Link
+  Link -->|Yes| Join --> End
+  Link -->|No| Own --> End
+  End --> Next --> Ops
+""")
 
     payload = {
         "counts": {
@@ -623,6 +845,7 @@ def main() -> None:
             "Task Management remains operational on its default path when Configurable Workflow Management is not activated.",
         ],
         "scenarios": [{k: v for k, v in scenario.items() if k != "diagram"} for scenario in SCENARIOS],
+        "master_flow": MASTER_FLOW,
     }
     write(OUT / "assets" / "data.js", "window.WZ = " + json.dumps(payload, ensure_ascii=False) + ";\n")
 
@@ -715,7 +938,9 @@ def write_docs(payload: dict) -> None:
     write(OUT / "EXECUTIVE_PRESENTATION_SUMMARY.md", "\n".join([
         "# Executive presentation summary",
         "",
-        "workzenX is presented here as a multi-business operating system of independent business modules and mandatory shared platform services.",
+        "workzenX starts at customer onboarding and tenant creation. Each operating cycle ends at reporting, analytics, and audit, then continues with the next cycle for the modules that customer activated.",
+        "",
+        "workzenX is presented here as a multi-business operating system of independent business modules and mandatory shared platform services. A customer does not purchase or execute all 59 modules.",
         "",
         "A customer may operate several businesses in one tenant. A hotel and a software company can run different task workflows at the same time. An employee can belong to more than one business with a different role in each.",
         "",
@@ -731,6 +956,7 @@ def write_docs(payload: dict) -> None:
         "",
         "Open `index.html` in a browser from this folder. No server and no internet connection are required.",
         "",
+        "The first page is Master End-to-End Business Flow. It shows where workzenX starts, where an operating cycle ends, and the separate paths for a standalone module customer and an integrated-suite customer.",
         "Use the left tree to expand a domain, then a module, then a submodule.",
         "Search by name or canonical identifier such as `MOD-023`, `WF-00171`, or `FR-000355`.",
         "Open Workflows to filter by workflow type, industry grouping, or standalone candidate.",

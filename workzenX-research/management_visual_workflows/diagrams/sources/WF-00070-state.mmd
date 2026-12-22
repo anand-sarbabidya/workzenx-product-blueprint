@@ -1,4 +1,8 @@
 stateDiagram-v2
   [*] --> TicketOpen
-  TicketOpen --> TicketCompleted: normal completion
-  TicketOpen --> TicketEscalated: refused or exception
+  TicketOpen --> TicketOpen: transfer keeps the request open
+  TicketOpen --> TicketEscalated: deadline passed without completion
+  TicketOpen --> TicketCompleted: completed before the deadline
+  TicketEscalated --> TicketCompleted: completion recorded
+  TicketOpen --> TicketRefused: unauthorized or invalid request
+  TicketEscalated --> TicketRefused: unauthorized or invalid request
