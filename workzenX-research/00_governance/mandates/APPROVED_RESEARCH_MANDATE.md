@@ -45,6 +45,10 @@ DEC-001 through DEC-029 as recorded in [../DECISION_LOG.md](../DECISION_LOG.md).
 - Methodology: `../../RESEARCH_METHODOLOGY.md`
 - Plan and gates: `../../RESEARCH_PLAN.md`
 
+## D1. Later stakeholder addendum
+
+On 2026-12-22 the sponsor recorded a stakeholder requirement that one tenant must support multiple distinct business-specific workflows. The addendum is [STAKEHOLDER_REQUIREMENT_ADDENDUM_MULTI_BUSINESS.md](STAKEHOLDER_REQUIREMENT_ADDENDUM_MULTI_BUSINESS.md). Unresolved hierarchy and isolation questions are in [MULTI_BUSINESS_UNRESOLVED_DECISIONS.md](MULTI_BUSINESS_UNRESOLVED_DECISIONS.md). The original mandate file remains unchanged.
+
 ## E. Authorization boundary
 
 This approved mandate authorizes Phase 0 remediation completion and readiness reporting only.

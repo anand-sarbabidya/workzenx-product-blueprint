@@ -39,6 +39,7 @@ Historical wording is preserved. Current approved text is labeled **Approved**.
 | DEC-027 | Approved | Explicit phase and batch authorization gates |
 | DEC-028 | Approved | Separate source documents from evidence claims |
 | DEC-029 | Approved | Extend identifier scheme for discovered capabilities and related entities |
+| DEC-030 | Approved | Multi-business workflow addendum and tiered Phase 2 coverage |
 
 ## Historical and approved wording
 
@@ -171,3 +172,7 @@ Separate source documents from individual evidence claims. A source may support 
 ### DEC-029 — Approved
 
 Extend the identifier scheme and schemas to cover discovered capabilities and the additional research entities required by DEC-011, DEC-020, DEC-021, and DEC-022.
+
+### DEC-030 — Approved
+
+Record the stakeholder requirement that one tenant must support multiple distinct business-specific workflows, preserving the immutable original mandate. Adopt a tiered Phase 2 investigation model for representative domain coverage. Unresolved tenant, business-unit, and isolation questions remain open. This decision does not authorize final taxonomy, architecture, or implementation.

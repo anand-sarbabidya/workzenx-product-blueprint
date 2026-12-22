@@ -1,6 +1,6 @@
 # Batch register and phase gates
 
-Status: Updated 2026-12-21 after B-2.B1.2 partial investigations
+Status: Updated 2026-12-22 after B-2.XD partial investigations
 Phase 0: Approved and closed
 
 ## Authorization rules
@@ -33,7 +33,8 @@ Phase 0: Approved and closed
 | B-2.P1 deepening | 2 | Corrected methodology applied to the four pilot products | Complete, partial coverage | Authorized corrective deepening only |
 | B-2.B1.1 | 2 | Controlled tranche for PR-0011, PR-0013, and PR-0014 | Complete, partial coverage | Authorized only after corrective validation gates passed |
 | B-2.B1.2 | 2 | Controlled tranche for PR-0019, PR-0020, PR-0022, PR-0027, PR-0028, PR-0051, PR-0054, PR-0061, PR-0062, and PR-0065 | Complete, partial coverage | Authorized after the capability-detail correction gate |
-| Remaining B-2.B1 and B-2.B2 to B-2.B4 | 2 | Planned category research batches | Not started | Not authorized |
+| B-2.XD | 2 | Controlled cross-domain tranche for 24 representative products | Complete, partial coverage | Authorized by the sponsor Phase 2 strategy revision. Canonical batch assignments unchanged. |
+| Remaining products in B-2.B1 through B-2.B4 | 2 | Planned category research batches | Not started | Not authorized as consecutive category batches |
 | B-3.1 to B-3.4 | 3 | Taxonomy and capability mapping | Not started | Not authorized |
 | B-4.x | 4 | Module specification batches | Not started | Not authorized |
 | B-5.x | 5 | Workflow and use-case batches | Not started | Not authorized |

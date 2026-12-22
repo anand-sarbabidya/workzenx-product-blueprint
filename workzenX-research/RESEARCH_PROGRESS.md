@@ -1,9 +1,9 @@
 # Research progress
 
-Last updated: 2026-12-21
-Current phase: Phase 1 Complete with sponsor-accepted limitations; capability-detail correction complete; B-2.B1.2 complete with partial product coverage
-Phase gate: Phase 0 closed. Phase 1 discovery is Complete with sponsor-accepted limitations. The sponsor conditionally accepted the Phase 2 methodology and B-2.B1.1. The pre-tranche correction gate passed. B-2.B1.2 is complete. Remaining B-2.B1 products are not authorized.
-Clarification status: Amendments approved and applied; Phase 0 not reopened
+Last updated: 2026-12-22
+Current phase: Phase 1 Complete with sponsor-accepted limitations; capability-detail correction complete; B-2.B1.2 accepted with limitations; B-2.XD complete with partial product coverage
+Phase gate: Phase 0 closed. Phase 1 discovery is Complete with sponsor-accepted limitations. B-2.B1.2 is accepted with its reported limitations. The sponsor revised Phase 2 toward domain coverage and authorized B-2.XD. Remaining consecutive category batches are not authorized.
+Clarification status: Amendments approved and applied; Phase 0 not reopened. The original mandate remains unchanged. The multi-business requirement is recorded as an addendum.
 
 ## Completed
 
@@ -24,18 +24,21 @@ Clarification status: Amendments approved and applied; Phase 0 not reopened
 | Phase 2 pilot correction and deepening | Complete, partial product coverage |
 | Phase 2 Batch B-2.B1.1 controlled tranche | Complete, partial product coverage |
 | Capability-detail correction gate | Complete |
-| Phase 2 Batch B-2.B1.2 controlled tranche | Complete, partial product coverage |
+| Phase 2 Batch B-2.B1.2 controlled tranche | Accepted with reported limitations; partial product coverage |
+| Stakeholder addendum and tiered investigation register | Recorded |
+| Phase 2 Batch B-2.XD controlled cross-domain tranche | Complete, partial product coverage |
 
 ## Ongoing
 
-B-2.B1.2 investigation of the ten authorized products is complete. All ten remain partial investigations. Remaining B-2.B1 products are not authorized.
+B-2.XD investigation of the 24 authorized products is complete. All 24 remain partial investigations. Phase 3 has not started.
 
 ## Pending
 
 | Task | Blocked by |
 | --- | --- |
-| Remaining B-2.B1 products and later Phase 2 batches | Not authorized |
-| B-2.B1.2 documentation retry | Access limits recorded in GAP-0024; not authorized as a new batch |
+| Targeted investigation of categories listed in the B-2.XD end-of-batch report | Not authorized in this tranche |
+| Remaining consecutive B-2.B1 through B-2.B4 products | Not authorized |
+| B-2.XD documentation retry | Access limits recorded in GAP-0025; not authorized as a new batch |
 | Taxonomy, specifications, and implementation | Later-phase authorization |
 
 ## Blocked / limited
@@ -51,6 +54,7 @@ B-2.B1.2 investigation of the ten authorized products is complete. All ten remai
 | Specialist legal verification | Required before any compliance claim | GAP-0022 open; not sponsor-accepted |
 | Ultimate corporate ownership | 127 company records unresolved | GAP-0023 open; unresolved ownership is not independence |
 | B-2.B1.2 documentation access and identity | Help login, unresolved hosts, missing manuals, and unresolved product identity | GAP-0024 open; inaccessible documentation is not evidence of absence |
+| B-2.XD documentation access, identity, and partial depth | Help shells, HTTP 403, dated payroll help, and unresolved product titles | GAP-0025 open; inaccessible documentation is not evidence of absence |
 | Partial category evidence | Club/expense/IAM/iPaaS | GAP-0008 open |
 | Software purchasing and some operating practices | Buyer and centralization evidence incomplete | GAP-0009–GAP-0012 open |
 
@@ -74,20 +78,20 @@ B-2.B1.2 investigation of the ten authorized products is complete. All ten remai
 | Identified modules | 0 |
 | Identified submodules | 0 |
 | Identified features | 0 |
-| Discovered capabilities | 200 |
-| Evidence claims | 420 |
+| Discovered capabilities | 238 |
+| Evidence claims | 464 |
 | Documented functional requirements | 0 |
 | Documented workflows | 0 |
 | Documented use cases | 0 |
 | Acceptance criteria | 0 |
 | Documented business rules | 0 |
-| Research sources | 475 |
+| Research sources | 517 |
 | Tool-assessment sources | 8 |
-| Total sources | 483 |
+| Total sources | 525 |
 | Standards requirements rows | 6 |
 | Saturation passes recorded | 16 |
-| Open research gaps | 24 |
-| Approved decisions | 29 |
+| Open research gaps | 25 |
+| Approved decisions | 30 |
 | Mandate coverage rows | 59 |
 | Final deliverables tracked | 33 |
 
@@ -105,13 +109,14 @@ VALIDATION PASSED (pre_phase2)
 FIXTURE TESTS PASSED
 ```
 
-All three commands exited 0 on 2026-12-21 after B-2.B1.2 population. Details: [reports/B2_B1_2_END_OF_BATCH_REPORT.md](reports/B2_B1_2_END_OF_BATCH_REPORT.md).
+All three commands exited 0 on 2026-12-22 after B-2.XD population. Details: [reports/B2_XD_END_OF_BATCH_REPORT.md](reports/B2_XD_END_OF_BATCH_REPORT.md).
 
-The dashboard researched-company count remains 4 under the existing definition used for the pilot companies. Seventeen products now have partial investigations. That product count is recorded in the competitor research index and is not a completed-investigation count.
+The dashboard researched-company count remains 4 under the existing definition used for the pilot companies. Forty-one products now have partial investigations. That product count is recorded in the competitor research index and is not a completed-investigation count.
 
 ## Next task required to resume
 
-Stop. B-2.B1.2 is complete. Do not begin the remaining B-2.B1 products, or later Phase 2 batches.
+Stop. B-2.XD is complete. Do not begin remaining consecutive category batches.
+Do not start provisional Phase 3 until the domains listed in [reports/B2_XD_END_OF_BATCH_REPORT.md](reports/B2_XD_END_OF_BATCH_REPORT.md) have been addressed or the sponsor accepts that limitation.
 Do not finalize the workzenX taxonomy.
 Do not assign canonical workzenX feature IDs.
 Do not implement software.

@@ -2,6 +2,15 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-22 — Batch B-2.XD
+
+- Recorded the multi-business workflow stakeholder addendum without changing the original mandate. Unresolved hierarchy questions remain in MBD-001 through MBD-010.
+- Classified registered products into investigation tiers and retained every canonical assignment.
+- Investigated 24 products as partial B-2.XD investigations. Named candidates were retained. PR-0018 and PR-0242 were added for payments and integration coverage.
+- Added DCAP-000201 through DCAP-000238. Overview-only records were not treated as verified workflows. The ADP payroll procedure remains partially verified because the examined page is dated 2014.
+- Added GAP-0025. All 25 gaps remain open. No canonical feature IDs were assigned.
+- Phase 3 was not started. Categories that still require investigation are listed in the end-of-batch report.
+
 ## 2026-12-21 — Batch B-2.B1.2
 
 - Investigated only PR-0019, PR-0020, PR-0022, PR-0027, PR-0028, PR-0051, PR-0054, PR-0061, PR-0062, and PR-0065 after the correction gate passed.

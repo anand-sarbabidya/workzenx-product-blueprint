@@ -23,6 +23,7 @@ Canonical source rows live in [data/sources.csv](../data/sources.csv).
 | SRC-000361 to SRC-000376 | B-2.P1 | Pilot product documentation sources |
 | SRC-000377 to SRC-000429, excluding unused IDs SRC-000394 and SRC-000399 | Pilot deepening and B-2.B1.1 | Official documentation examined for the seven earlier partial investigations |
 | SRC-000430 to SRC-000488 | B-2.B1.2 | Official pages and help articles examined for the ten authorized products. Failed or login-limited retrievals are recorded and were not treated as verified procedure evidence. |
+| SRC-000489 to SRC-000530 | B-2.XD | Official pages and help articles examined for the 24-product cross-domain tranche. Failed or shell retrievals are recorded and were not treated as verified procedure evidence. |
 
 Source notes: [notes/](notes/).
 
