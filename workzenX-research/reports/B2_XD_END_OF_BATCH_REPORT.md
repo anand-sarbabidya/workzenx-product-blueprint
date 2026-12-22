@@ -24,13 +24,13 @@ PR-0112 was not substituted for PR-0113. PR-0153 Business Central was not merged
 
 | Item | Range or count |
 | --- | --- |
-| New discovered capabilities | DCAP-000201 through DCAP-000238, 38 records |
-| New evidence claims | CLM-000421 through CLM-000464, 44 claims |
-| New sources | SRC-000489 through SRC-000530, 42 sources |
-| New documentation coverage units | DCV-000191 through DCV-000256, 66 units |
-| Current totals | 238 capabilities, 464 claims, 517 research sources, 525 total sources |
+| New discovered capabilities | DCAP-000201 through DCAP-000250, 50 records |
+| New evidence claims | CLM-000421 through CLM-000476, 56 claims |
+| New sources | SRC-000489 through SRC-000542, 54 sources |
+| New documentation coverage units | DCV-000191 through DCV-000268, 78 units |
+| Current totals | 250 capabilities, 476 claims, 529 research sources, 537 total sources |
 
-Of the 38 new records, 25 have an operational sequence documented, 6 have a partial sequence, and 7 are overview-only. Overview-only records are not treated as verified workflows. The ADP payroll sequence is partially verified because the examined page is dated 2014.
+The first pass recorded 38 capabilities. A later independent retrieval added 12 correction records after public procedures were confirmed for Eatec, SiteMinder, Zoho People, Transcendent, Deputy, Okta, and Flexkeeping. Overview-only records are not treated as verified workflows. The ADP payroll sequence is partially verified because the examined page is dated 2014. The Flexkeeping assignment sequence is partially verified because the examined page is a 2020 product-news article.
 
 No canonical feature IDs were assigned. The competitor feature matrix remains empty.
 
@@ -41,7 +41,7 @@ No canonical feature IDs were assigned. The competitor feature matrix remains em
 - PR-0208: the examined developer page identifies Aven Hospitality SynXis Central Reservation System. A later request returned HTTP 403.
 - PR-0089: Actabl presents Transcendent and names Alice separately.
 - PR-0152: the examined procedure is Dynamics 365 Finance and Operations. Business Central remains a separate product record.
-- PR-0052: help.siteminder.com returned a loading shell. The examined inventory article is on a Siteminder Helpdesk Zendesk host.
+- PR-0052: help.siteminder.com returned a loading shell. A later examination retrieved official procedures from help-platform.siteminder.com. The earlier Zendesk article remains partially verified.
 
 Unresolved identity is not a completed product boundary.
 
@@ -77,7 +77,6 @@ Provisional Phase 3 was not started. The following categories still require targ
 - CAT-038 Horizontal CRM Platforms
 - CAT-045 Expense Management Software
 - CAT-046 Enterprise Asset Management and Horizontal CMMS
-- CAT-047 Supply Chain Inventory and Warehouse Software, because the examined Eatec evidence is overview-only
 - CAT-050 Learning Management Systems
 - CAT-051 Hotel Website CMS and Direct-Booking Web Platforms
 - CAT-052 Metasearch and Hotel Advertising Technology
@@ -88,7 +87,7 @@ Provisional Phase 3 was not started. The following categories still require targ
 
 Categories with provisional input still have incomplete documentation coverage. PMS depth does not replace those missing domains.
 
-Multi-business gaps that remain before a later taxonomy decision include employees in multiple business units, cross-business task assignment, workflow dependencies, escalations and SLA management, workflow versioning, and business-specific module activation.
+Multi-business gaps that remain before a later taxonomy decision include cross-business task assignment, workflow dependencies, escalations and SLA management, workflow versioning, and business-specific module activation. Zoho People now supplies examined evidence that an employee can be tagged to entities inside one account and can hold accounts in separate organizations. That evidence does not decide the workzenX assignment rule.
 
 ## Validation
 

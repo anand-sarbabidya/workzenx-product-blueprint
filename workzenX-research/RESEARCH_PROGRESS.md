@@ -78,16 +78,16 @@ B-2.XD investigation of the 24 authorized products is complete. All 24 remain pa
 | Identified modules | 0 |
 | Identified submodules | 0 |
 | Identified features | 0 |
-| Discovered capabilities | 238 |
-| Evidence claims | 464 |
+| Discovered capabilities | 250 |
+| Evidence claims | 476 |
 | Documented functional requirements | 0 |
 | Documented workflows | 0 |
 | Documented use cases | 0 |
 | Acceptance criteria | 0 |
 | Documented business rules | 0 |
-| Research sources | 517 |
+| Research sources | 529 |
 | Tool-assessment sources | 8 |
-| Total sources | 525 |
+| Total sources | 537 |
 | Standards requirements rows | 6 |
 | Saturation passes recorded | 16 |
 | Open research gaps | 25 |
@@ -109,7 +109,7 @@ VALIDATION PASSED (pre_phase2)
 FIXTURE TESTS PASSED
 ```
 
-All three commands exited 0 on 2026-12-22 after B-2.XD population. Details: [reports/B2_XD_END_OF_BATCH_REPORT.md](reports/B2_XD_END_OF_BATCH_REPORT.md).
+All three commands exited 0 on 2026-12-22 after B-2.XD population and the later documentation correction. Details: [reports/B2_XD_END_OF_BATCH_REPORT.md](reports/B2_XD_END_OF_BATCH_REPORT.md).
 
 The dashboard researched-company count remains 4 under the existing definition used for the pilot companies. Forty-one products now have partial investigations. That product count is recorded in the competitor research index and is not a completed-investigation count.
 

@@ -30,8 +30,8 @@ The examined products use these terms differently. This research keeps them sepa
 | --- | --- | --- |
 | Multi-tenant and multi-business management | Process Street documents switching organizations. Odoo documents multiple companies in one database. Dynamics 365 documents legal entities. | These are separate product models. None is adopted as the workzenX model. |
 | Parent companies and business units | Dynamics 365 overview defines organization types and hierarchy purposes. | The hierarchy-creation click path was not retrieved. Overview only. |
-| Legal entities, branches, and departments | Dynamics 365 documents creating a legal entity. BirchStreet requisitions record a department. | Branch and department administration was not fully examined. |
-| Employees in multiple business units | Not established in the examined tranche pages. | Absence from examined pages is not evidence that competitors lack the capability. |
+| Legal entities, branches, and departments | Dynamics 365 documents creating a legal entity. Zoho People documents legal entities, business units, and divisions. Eatec documents sites that keep separate data and share one database. BirchStreet requisitions record a department. | Branch administration was not fully examined. These competitor objects are not a workzenX hierarchy decision. |
+| Employees in multiple business units | Zoho People documents tagging an employee to a legal entity, business unit, and division, and states that an employee in one entity can report to a manager in another. The same help also states that one employee can have active accounts in more than one separate organization. | The workzenX assignment rule remains undecided. See MBD-004. |
 | Business-unit role-based access | Odoo documentation states that users are granted access to one or more companies. Dynamics overview states that a company is a data-security boundary. | Full role matrices were not examined. |
 | Multiple workflows in one business unit | Jira workflow schemes associate workflows with work types. Process Street runs many workflows and many runs. | Product workspace and project models are not the same as a business unit. |
 | Configurable workflow templates | Jira documentation states that built-in workflows cannot be edited and can be copied. | Template libraries were not fully examined. |
@@ -47,11 +47,11 @@ The examined products use these terms differently. This research keeps them sepa
 | Business-specific module activation | Okta documents assigning applications to a user. | Business-level module activation was not established. See MBD-009. |
 | Shared organizational master data | Dynamics 365 overview states that products and address books apply to the whole organization. Odoo documents leaving the Company field blank to share a record. | The shared-versus-isolated boundary for workzenX is undecided. See MBD-005. |
 | Consolidated reporting | Odoo multi-company documentation states that aggregated reports can be generated without switching interfaces. Dynamics legal-entity procedure mentions a consolidation company. | Reporting access rules across isolated businesses were not examined. See MBD-008. |
-| Business-level and tenant-level isolation | Odoo documents restricting a record to selected companies. Dynamics overview treats the legal entity as a security boundary. Revinate product copy mentions an isolated tenant. | Revinate statement is marketing overview, not a verified isolation procedure. |
+| Business-level and tenant-level isolation | Odoo documents restricting a record to selected companies. Dynamics overview treats the legal entity as a security boundary. Zoho People documents separate organizations with separate data, URLs, and subscriptions, and no cross-organization reporting. Revinate product copy mentions an isolated tenant. | Revinate statement is marketing overview, not a verified isolation procedure. |
 
 ## Products examined for this requirement
 
-Primary multi-business or workflow evidence came from Process Street, Jira, monday.com, Microsoft Dynamics 365, Odoo, Zoho People, Okta, BirchStreet, and the Revinate product page.
+Primary multi-business or workflow evidence came from Process Street, Jira, monday.com, Microsoft Dynamics 365, Odoo, Zoho People, Okta, BirchStreet, SiteMinder multi-property rate plans, Deputy additional businesses, Eatec sites, and the Revinate product page.
 
 Distribution, workforce, payments, and guest products contributed narrower findings: SiteMinder channel inventory can be overridden by a connected PMS, CRS, or RMS; Deputy location settings are location-specific; SynXis reservation creation requires chain and hotel identifiers; Canary check-in depends on PMS synchronization.
 

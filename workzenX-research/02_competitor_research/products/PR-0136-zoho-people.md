@@ -7,7 +7,7 @@
 - Researcher batch: B-2.XD
 - Canonical assignment batch: B-2.B4
 - Category: CAT-039
-- Investigation scope: Selected official pages or help articles examined for this controlled tranche. This is not a completed product investigation.
+- Investigation scope: Selected official pages, help articles, or user-guide pages examined for this controlled tranche. This is not a completed product investigation.
 
 ## Product identity
 
@@ -19,7 +19,7 @@ Discovery identity remains subject to the limitations already recorded on the pr
 
 ## Discovered capabilities
 
-DCAP-000214, DCAP-000215.
+DCAP-000214, DCAP-000215, DCAP-000245, DCAP-000246.
 
 ## Capability inventory by claim type
 
@@ -27,14 +27,12 @@ DCAP-000214, DCAP-000215.
 | --- | --- | --- | --- | --- | --- |
 | DCAP-000214 Configure an approval process | operational_sequence_documented | independent_capability | no | CLM-000434 | VERIFIED |
 | DCAP-000215 Create a workflow automation | operational_sequence_documented | independent_capability | no | CLM-000435 | VERIFIED |
+| DCAP-000245 Enable organization structure | operational_sequence_documented | independent_capability | no | CLM-000471 | VERIFIED |
+| DCAP-000246 Add a separate organization | operational_sequence_documented | independent_capability | no | CLM-000472 | VERIFIED |
 
 ## Operational behavior
 
 Structured detail records capture actors, inputs, outputs, preconditions, workflow steps, dependencies, and workflow completeness where the examined source supported them. Documentation locators remain in evidence fields and are not used as workflow steps. Overview-only records are not treated as verified workflows. Commercial standalone availability is insufficient evidence for every new record. Native operation is not treated as functional independence or as a sellable standalone product.
-
-## Identity claim
-
-No new identity claim was required beyond the partial investigation notes. Discovery identity limitations remain.
 
 ## Limitations
 
@@ -42,4 +40,4 @@ Remaining official documentation was not fully examined. Inaccessible documentat
 
 ## Source references
 
-SRC-000190 SRC-000502 SRC-000503
+SRC-000190 SRC-000502 SRC-000503 SRC-000537 SRC-000538

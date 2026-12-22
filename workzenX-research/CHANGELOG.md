@@ -2,6 +2,13 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-22 — B-2.XD documentation correction
+
+- Rechecked official pages that the first tranche pass had treated as overview-only or unavailable.
+- Added DCAP-000239 through DCAP-000250 after retrieving the Eatec user guide, SiteMinder help-platform articles, Zoho People organization pages, Transcendent scheduled-work help, Deputy multi-business help, Okta realm help, and a dated Flexkeeping scheduling article.
+- Left Xero Central unresolved because an independent retry still did not return readable procedure text.
+- Updated CAT-047 readiness because Eatec now has operational sequences. The category remains incompletely covered.
+
 ## 2026-12-22 — Batch B-2.XD
 
 - Recorded the multi-business workflow stakeholder addendum without changing the original mandate. Unresolved hierarchy questions remain in MBD-001 through MBD-010.

@@ -201,23 +201,23 @@ Declared scope: selected official pages and help articles examined for the 24 au
 | PR-0126 monday.com | Two capability units extracted. Remaining help pending. |
 | PR-0152 Microsoft Dynamics 365 | Two units extracted. Hierarchy unit is overview only. Remaining documentation pending. |
 | PR-0139 Odoo | Multi-company documentation extracted. Remaining documentation pending. |
-| PR-0136 Zoho People | Two capability units extracted. Remaining help pending. |
+| PR-0136 Zoho People | Approval and workflow units extracted. Organization-structure and multi-organization articles were later extracted. Remaining help pending. |
 | PR-0138 Jibble | Two capability units extracted. Remaining help pending. |
 | PR-0128 ADP | Dated payroll help extracted and partially verified. Homepage reviewed for identity. Current payroll screens pending. |
-| PR-0090 Deputy | Location-manager help extracted. Remaining help pending. |
-| PR-0052 SiteMinder | help.siteminder.com unavailable. Zendesk inventory article extracted and partially verified. Remaining help pending. |
+| PR-0090 Deputy | Location-manager help extracted. Add-another-business article was later extracted. Remaining help pending. |
+| PR-0052 SiteMinder | help.siteminder.com unavailable. Zendesk inventory article extracted and partially verified. Official help-platform inventory and multi-property rate-plan articles were later extracted. Remaining help pending. |
 | PR-0208 SynXis CRS | Developer reservation page extracted from an earlier capture and partially verified. Remaining documentation pending. |
 | PR-0113 STAAH Booking Engine | Help center reviewed. Widget article extracted and partially verified because the title uses Access Evo. Remaining help pending. |
 | PR-0092 IDeaS RMS | Product page extracted as overview. Help unavailable. Remaining documentation pending. |
 | PR-0115 Revinate | Product page extracted as overview. Remaining documentation pending. |
 | PR-0117 Canary Technologies | Check-in guide extracted as a partial sequence. Remaining documentation pending. |
-| PR-0094 Flexkeeping | Product page extracted as overview. Mews identity page reviewed. Mews help article unavailable. Remaining documentation pending. |
-| PR-0089 Transcendent | Product page extracted as overview. Remaining documentation pending. |
+| PR-0094 Flexkeeping | Product page extracted as overview. A 2020 scheduling article was later extracted as a partial sequence. Mews identity page reviewed. Mews help article unavailable. Remaining documentation pending. |
+| PR-0089 Transcendent | Product page extracted as overview. Scheduled-work help was later extracted. CapEx procedures remain pending. |
 | PR-0118 Toast | Two help articles extracted. Remaining help pending. |
 | PR-0129 Xero | Product FAQ extracted as a partial sequence. Xero Central unavailable. Remaining documentation pending. |
 | PR-0229 BirchStreet | Inventory user guide extracted. Remaining guides pending. |
-| PR-0016 Eatec | Product page extracted as overview. Remaining documentation pending. |
-| PR-0220 Okta | Application-assignment help extracted. Remaining help pending. |
+| PR-0016 Eatec | Product page extracted as overview. The public user guide was later retrieved for requisitions, purchase orders, sites, and document approvals. Remaining guide topics pending. |
+| PR-0220 Okta | Application-assignment help extracted. Realm-creation help was later extracted. Remaining help pending. |
 | PR-0018 Agilysys Pay | Product page extracted as overview. Remaining documentation pending. |
 | PR-0242 Boomi | Process-building help extracted. Remaining help pending. |
 
