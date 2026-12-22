@@ -48,6 +48,7 @@ Canonical map of the workzenX research workspace. Update this file when a new ca
 | [02_competitor_research/](02_competitor_research/README.md) | Partial pilot, B-2.B1.1, B-2.B1.2, B-2.XD, and B-2.XG profiles; remaining competitor research is not complete |
 | [03_product_taxonomy/](03_product_taxonomy/README.md) | Approved functional baseline with canonical crosswalk; historical drafts preserved |
 | [WORKZENX_MASTER_MODULE_OVERVIEW.md](../WORKZENX_MASTER_MODULE_OVERVIEW.md) | Revised master module overview retained as the approved review hierarchy |
+| [04_module_specifications/WORKZENX_PRIORITY_TRANCHE_OVERVIEW.md](04_module_specifications/WORKZENX_PRIORITY_TRANCHE_OVERVIEW.md) | Priority tranche overview and module-status reconciliation |
 | [04_module_specifications/](04_module_specifications/README.md) | Priority-tranche draft specifications; remaining modules not specified |
 | [05_workflows/](05_workflows/README.md) | Draft Phase 5 workflows for the priority tranche |
 | [06_use_cases/](06_use_cases/README.md) | Draft Phase 5 use cases for the priority tranche |

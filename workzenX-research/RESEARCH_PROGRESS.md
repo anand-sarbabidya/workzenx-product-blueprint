@@ -32,6 +32,7 @@ Clarification status: Amendments approved and applied; Phase 0 not reopened. The
 | Phase 3 revised review package | Prepared from the revised datasets; taxonomy unchanged |
 | Phase 3 functional baseline | Approved and promoted to canonical identifiers |
 | Phase 4 and Phase 5 priority tranche | Draft specifications, workflows, and use cases prepared; not implementation approval |
+| Phase 4 and Phase 5 tranche 1 review package | Prepared for sponsor review; remaining modules 50; no module fully specified |
 
 ## Ongoing
 
@@ -128,7 +129,7 @@ The dashboard researched-company count remains 4 under the existing definition u
 
 ## Next task required to resume
 
-Stop. The priority Phase 4 specifications and draft Phase 5 workflows and use cases are ready for sponsor review.
+Stop. The Phase 4 and Phase 5 tranche 1 review package is ready for sponsor review.
 Do not claim that all 47 modules are fully specified.
 Do not begin remaining module specification tranches.
 Do not select a database architecture or technical stack.
