@@ -52,9 +52,9 @@ Canonical map of the workzenX research workspace. Update this file when a new ca
 | [WORKZENX_TRANCHE1_DEVELOPMENT_HANDOVER.md](WORKZENX_TRANCHE1_DEVELOPMENT_HANDOVER.md) | Tranche 1 handover for developer discussion; not implementation approval |
 | [reports/PHASE4_PHASE5_TRANCHE2_STATUS.md](reports/PHASE4_PHASE5_TRANCHE2_STATUS.md) | Tranche 1 correction and Tranche 2 coverage status |
 | [reports/PHASE4_PHASE5_TRANCHE3_REVIEW.md](reports/PHASE4_PHASE5_TRANCHE3_REVIEW.md) | Tranche 3 lodging draft review report |
-| [04_module_specifications/](04_module_specifications/README.md) | Draft specifications for Tranche 1 and Tranche 2; remaining modules not specified |
-| [05_workflows/](05_workflows/README.md) | Draft Phase 5 workflows for Tranche 1 and Tranche 2 |
-| [06_use_cases/](06_use_cases/README.md) | Draft Phase 5 use cases for Tranche 1 and Tranche 2 |
+| [04_module_specifications/](04_module_specifications/README.md) | Draft specifications for all 59 modules and 86 submodules |
+| [05_workflows/](05_workflows/README.md) | Draft Phase 5 workflows for the specification baseline, including external-audit corrections |
+| [06_use_cases/](06_use_cases/README.md) | Draft Phase 5 use cases for the specification baseline |
 | [07_business_rules/](07_business_rules/README.md) | Draft rules for the priority specification tranche |
 | [08_roles_and_permissions/](08_roles_and_permissions/README.md) | Draft roles and permissions for the priority specification tranche |
 | [09_data_and_integrations/](09_data_and_integrations/README.md) | Not started |

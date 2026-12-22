@@ -44,3 +44,7 @@ Reservation Management is a viable standalone candidate when it holds its own av
 ## Unresolved decisions
 
 MBD-001 through MBD-010, privacy, retention, identity-document rules, tax, and fiscal compliance remain unresolved. This draft is not implementation approval.
+
+## Entity states
+
+A group block is draft, held, released, or cancelled. Pickup reduces the held quantity. A sell-limit refusal leaves the block unchanged.

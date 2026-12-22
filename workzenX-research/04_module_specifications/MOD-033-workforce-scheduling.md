@@ -28,6 +28,7 @@ Draft workflow: WF-00033.
 - Reporting is required for operational review inside the permitted business.
 - Hotel PMS is not required.
 - Purchase of another business module is not required merely because a minimum person record is needed.
+- Standalone clarification: Scheduling can draft, publish, and assign shifts without attendance, payroll, or Hotel PMS. Leave display is optional when leave is entitled. This draft does not prove commercial standalone viability.
 - MBD-001 through MBD-010 remain proposed.
 
 ## Unresolved decisions

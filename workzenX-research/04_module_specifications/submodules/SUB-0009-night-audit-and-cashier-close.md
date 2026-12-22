@@ -72,3 +72,7 @@ Front desk and night audit depend on reservation and room context. Night audit i
 ## Unresolved decisions
 
 MBD-001 through MBD-010, privacy, retention, identity-document rules, tax, and fiscal compliance remain unresolved. This draft is not implementation approval.
+
+## Entity states
+
+A cashier shift is open, handed over, or closed. The property business date is open, under night-audit check, or closed. A failed check records an exception and does not advance the business date.

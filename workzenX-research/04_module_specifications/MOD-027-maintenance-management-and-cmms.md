@@ -21,7 +21,7 @@ Optional links to housekeeping, rooms, assets, and inventory. Identity, roles, n
 
 ## Standalone operation
 
-Can operate without Hotel PMS. Minimum master data is business, location, and technician. Unrelated products are not required.
+Can operate without Hotel PMS. Minimum master data is business, location, and technician. Unrelated products are not required. Work-order completion requires a prior start. Inventory reduction occurs only when inventory is active. Housekeeping and room modules are optional integrations, not mandatory purchases. This draft does not prove commercial standalone viability.
 
 ## Unresolved decisions
 

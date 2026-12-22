@@ -84,3 +84,7 @@ Guest folio depends on a stay context. It records payments and refunds. Accounti
 ## Unresolved decisions
 
 MBD-001 through MBD-010, privacy, retention, identity-document rules, tax, and fiscal compliance remain unresolved. This draft is not implementation approval.
+
+## Entity states
+
+A folio is open, settled, or closed. A charge is posted, adjusted, transferred, or reversed. Settlement is a folio outcome and is not a room-assignment state.

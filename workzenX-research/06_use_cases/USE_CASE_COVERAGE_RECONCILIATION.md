@@ -4,11 +4,11 @@ Status: Tranche 1 correction and Tranche 2 mapping. A dedicated use case is not 
 
 ## Justified supporting features
 
-- FEAT-00012 | FR-000001 | WF-00008 | Screen and property control is supporting configuration. UC-00004 covers module activation, and no separate user journey is required.
-- FEAT-00034 | FR-000008 | WF-00019 | Custom-field configuration is supporting administration for task creation already covered by UC-00008.
+- FEAT-00012 | FR-000001 | WF-00008 | Screen and property control is now named in UC-00004 as supporting configuration for module activation.
+- FEAT-00034 | FR-000008 | WF-00019 | Custom-field and task-type configuration is now named in UC-00008.
 - FEAT-00077 | FR-000018 | WF-00008 | Recalculation is a system consequence of an authorized configuration change, not a separate user journey.
 - FEAT-00115 | FR-000030 | WF-00003 | Access-realm setup is an identity administration step inside tenant onboarding and sign-in.
-- FEAT-00183 | FR-000039 | WF-00011 | HR workflow automation is the execution of the approval process configured in UC-00022.
+- FEAT-00183 | FR-000039 | WF-00011 | HR workflow automation is now named in UC-00022.
 - FEAT-00187 | FR-000043 | WF-00002 | Inter-company transaction configuration is recorded as a requirement, but accounting execution is outside this tranche and remains unresolved.
 
 ## Named coverage

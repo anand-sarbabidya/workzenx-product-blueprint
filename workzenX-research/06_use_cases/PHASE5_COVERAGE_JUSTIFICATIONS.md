@@ -1,6 +1,6 @@
 # Phase 5 requirement coverage justifications
 
-Status: Draft. These requirements have workflow coverage. A dedicated use case is not added because the earlier reconciliation already records why a separate user journey is not required.
+Status: Draft. These 108 requirements have workflow coverage. They were rechecked during external-audit remediation. A dedicated use case is retained only where a meaningful user journey was missing. The rows below remain justified supporting features.
 
 - FR-000018 FEAT-00077 workflow WF-00008: FEAT-00077 covered by justification
 - FR-000030 FEAT-00115 workflow WF-00003: FEAT-00115 covered by justification

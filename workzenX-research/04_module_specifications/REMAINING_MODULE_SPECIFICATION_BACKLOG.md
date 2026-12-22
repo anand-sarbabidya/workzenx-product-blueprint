@@ -1,6 +1,6 @@
 # Remaining module specification backlog
 
-Tranche 1 through Tranche 4 drafts do not yet specify every business module. Drafts are not stakeholder approval and are not implementation-ready.
+All 59 modules now have draft specifications. Unresolved mandate seeds listed below remain open. Drafts are not stakeholder approval and are not implementation-ready.
 
 ## Unresolved mandate seed items retained
 

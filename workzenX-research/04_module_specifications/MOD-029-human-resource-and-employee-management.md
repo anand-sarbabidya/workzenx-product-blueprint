@@ -28,6 +28,7 @@ Feature count in this draft: 7.
 - Required master data: Employee, business membership, location, and workforce settings.
 - Necessary internal dependencies: Hotel PMS is not required. Payroll is not required to maintain an employee record.
 - Optional integrations: Attendance, tasks, and payroll may consume the employee record.
+- Standalone clarification: HR can maintain employee records without Hotel PMS, attendance, or payroll. Other modules may use a minimum person record when HR is not purchased. Configurable Workflow Management is optional for HR approval. This draft does not prove commercial standalone viability.
 - Operation without Hotel PMS: permitted. Examples in this specification include hospitality and software operations.
 - Operation without unrelated workzenX modules: permitted when this module is entitled and activated, subject to the fallbacks above.
 - Data import and export: Employee import and export are required for standalone HR administration.

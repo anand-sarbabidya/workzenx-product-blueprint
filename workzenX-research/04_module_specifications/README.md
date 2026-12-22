@@ -1,6 +1,6 @@
 # 04_module_specifications
 
-Draft functional specifications for Tranche 1 and Tranche 2. Not implementation-ready.
+Draft functional specifications for all 59 modules and 86 submodules. Not implementation-ready. External-audit remediation clarified workflow-affecting rules without increasing the feature count.
 
 Specified as drafts:
 

@@ -20,7 +20,7 @@ Draft workflow: WF-00050.
 
 ## Dependencies and standalone operation
 
-Room Management may operate with minimum property and room master data. Reservation, housekeeping, and maintenance integrations are optional. Commercial standalone viability still requires additional evidence.
+Room Management may operate with minimum property and room master data. Reservation, housekeeping, and maintenance integrations are optional. Commercial standalone viability still requires additional evidence. Room release after housekeeping still depends on inspection and any active maintenance restriction when those modules are used. Shared identity, roles, business context, audit, and reporting remain necessary platform services.
 
 Minimum shared services: identity, roles, tenant and business context, notifications, audit, and reporting. Import and export are used where records must be loaded or returned.
 

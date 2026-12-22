@@ -1516,7 +1516,7 @@ class Validator:
 
     def run_specs(self) -> None:
         self.run_taxonomy()
-        # Placeholder for future template/mermaid checks; no false failures on empty later-phase dirs.
+        # Structural mermaid presence is necessary and not sufficient for semantic correctness.
         workflow_dir = ROOT / "05_workflows"
         if any(workflow_dir.rglob("WF-*.md")):
             for path in workflow_dir.rglob("*.md"):
@@ -1524,6 +1524,148 @@ class Validator:
                 if path.name.startswith("WF-") or path.name.startswith("XWF-"):
                     if "```mermaid" not in text:
                         self.fail(f"{path.relative_to(ROOT)} missing mermaid diagram")
+        if self.is_production:
+            self.check_workflow_semantics()
+            self.check_role_assignments()
+            self.check_trace_use_case_features()
+            self.check_workflow_trace_coverage()
+            self.check_use_case_journeys()
+            self.check_workflow_coverage_metadata()
+
+    def check_workflow_semantics(self) -> None:
+        workflow_dir = ROOT / "05_workflows"
+        blank_labels = (
+            "Primary and supporting actors:",
+            "Actors:",
+        )
+        for path in workflow_dir.rglob("*.md"):
+            if not (path.name.startswith("WF-") or path.name.startswith("XWF-")):
+                continue
+            text = path.read_text()
+            rel = path.relative_to(ROOT)
+            if "D{Step}" in text or "subgraph Actor[Step]" in text:
+                self.fail(f"{rel} contains a placeholder decision")
+            if "Open -> Completed" in text:
+                self.fail(f"{rel} uses a generic Open to Completed state")
+            if "InProgress --> Completed" in text:
+                self.fail(f"{rel} uses a generic in-progress to completed state")
+            if "permitted branch" in text and "## Swimlane" in text:
+                swim = re.search(r"## Swimlane\n\n```mermaid\n(.*?)```", text, re.S)
+                if swim and "permitted branch" in swim.group(1):
+                    self.fail(f"{rel} swimlane hides the operational branches")
+            if re.search(r"Primary and supporting actors:\s*$", text, re.M):
+                self.fail(f"{rel} has blank primary and supporting actors")
+            if "D{Step}" in text or "Follow-on rule after a permitted result" in text:
+                self.fail(f"{rel} still contains a placeholder or mismatched decision")
+            if re.search(r"Store success or failure[\s\S]{0,180}D\{Did the", text):
+                self.fail(f"{rel} decides the outcome after the outcome has already been stored")
+            if "Succeeded --> Failed" in text:
+                self.fail(f"{rel} concatenates success and failure as one state path")
+            if "## Swimlane" in text and "subgraph" not in text.split("## Swimlane", 1)[1][:800]:
+                self.fail(f"{rel} swimlane does not name a responsible actor or system")
+            if "Primary and supporting actors:" not in text and "Actors:" not in text:
+                self.fail(f"{rel} does not name actors")
+            for label in blank_labels:
+                match = re.search(rf"^{re.escape(label)}\s*$", text, re.M)
+                if match:
+                    self.fail(f"{rel} has blank {label[:-1]}")
+            if re.search(r"## Exception flow\s*\n\s*\n## ", text):
+                self.fail(f"{rel} has a blank exception flow")
+            if re.search(r"## Approval and rejection\s*\n\s*\n## ", text):
+                self.fail(f"{rel} has a blank approval section")
+            if re.search(r"After the opening step, the system checks:\s*$", text, re.M):
+                self.fail(f"{rel} has a blank decision condition")
+            diagrams = re.findall(r"```mermaid\n(.*?)```", text, re.S)
+            if len(diagrams) < 3:
+                self.fail(f"{rel} is missing a flowchart, swimlane, or state diagram")
+            joined = "\n".join(diagrams)
+            if "flowchart TD" in text and "-->|" not in joined and "-->|" not in text:
+                # A decision branch should be visible in the flowchart.
+                if "D{" in text and "-->|" not in text:
+                    self.fail(f"{rel} decision has no labeled branches")
+            for diagram in diagrams:
+                if "stateDiagram" not in diagram:
+                    continue
+                names = re.findall(r"(?:-->|\s)([A-Za-z][A-Za-z0-9]{22,})", diagram)
+                for name in names:
+                    if re.search(r"[a-z][A-Z].*[a-z][A-Z]", name):
+                        self.fail(f"{rel} has a malformed concatenated state {name}")
+
+    def check_role_assignments(self) -> None:
+        assigned = {row.get("role_id", "") for row in self.tables.get("role_permission_assignments.csv", [])}
+        for index, row in enumerate(self.tables.get("roles.csv", []), start=2):
+            role_id = row.get("role_id", "")
+            if role_id and role_id not in assigned:
+                self.fail(f"roles.csv:{index} {role_id} has no role-permission assignment")
+
+    def check_trace_use_case_features(self) -> None:
+        use_cases = {row["use_case_id"]: row for row in self.tables.get("use_cases.csv", [])}
+        for index, row in enumerate(self.tables.get("requirements_traceability.csv", []), start=2):
+            use_case_id = row.get("use_case_id", "")
+            feature_id = row.get("feature_id", "")
+            if not use_case_id or not feature_id:
+                continue
+            use_case = use_cases.get(use_case_id)
+            if not use_case:
+                self.fail(f"requirements_traceability.csv:{index} unknown use_case_id {use_case_id}")
+                continue
+            named = set(use_case.get("feature_ids", "").split())
+            if feature_id not in named:
+                self.fail(
+                    f"requirements_traceability.csv:{index} {feature_id} is not named in {use_case_id}"
+                )
+
+    def check_workflow_trace_coverage(self) -> None:
+        referenced = {
+            row.get("workflow_id", "")
+            for row in self.tables.get("requirements_traceability.csv", [])
+            if row.get("workflow_id")
+        }
+        workflow_ids = {row.get("workflow_id", "") for row in self.tables.get("workflows.csv", [])}
+        for workflow_id in sorted(workflow_ids):
+            if workflow_id and workflow_id not in referenced:
+                self.fail(f"{workflow_id} has no requirement traceability reference")
+        docs = set()
+        for path in (ROOT / "05_workflows").rglob("*.md"):
+            match = re.match(r"((?:WF|XWF)-\d+)", path.name)
+            if match:
+                docs.add(match.group(1))
+        for workflow_id in sorted(workflow_ids):
+            if workflow_id not in docs:
+                self.fail(f"{workflow_id} is missing a workflow document")
+        catalog = (ROOT / "05_workflows" / "PHASE5_WORKFLOW_CATALOG.md").read_text()
+        expected = f"Workflows: {len(workflow_ids)}"
+        if expected not in catalog:
+            self.fail(f"PHASE5_WORKFLOW_CATALOG.md does not record {expected}")
+
+    def check_use_case_journeys(self) -> None:
+        required = (
+            "Primary actor:",
+            "Trigger:",
+            "Normal flow:",
+            "Alternative flows:",
+            "Exception flows:",
+            "Postconditions:",
+        )
+        for path in (ROOT / "06_use_cases").rglob("UC-*.md"):
+            text = path.read_text()
+            rel = path.relative_to(ROOT)
+            for label in required:
+                if label not in text:
+                    self.fail(f"{rel} is missing {label[:-1]}")
+            if "Follow the related Phase 5 workflow" in text or "The actor starts the named operation" in text:
+                self.fail(f"{rel} uses a generic use-case journey")
+            if "WF-" not in text and "XWF-" not in text:
+                self.fail(f"{rel} does not name a related workflow")
+
+    def check_workflow_coverage_metadata(self) -> None:
+        workflows = {row["workflow_id"]: row for row in self.tables.get("workflows.csv", [])}
+        catalog = (ROOT / "05_workflows" / "PHASE5_WORKFLOW_CATALOG.md").read_text()
+        for workflow_id, row in workflows.items():
+            if workflow_id not in catalog:
+                self.fail(f"{workflow_id} is missing from PHASE5_WORKFLOW_CATALOG.md")
+            if not row.get("workflow_name"):
+                self.fail(f"{workflow_id} has a blank workflow name")
 
     def run(self) -> list[str]:
         if self.phase == "immediate":

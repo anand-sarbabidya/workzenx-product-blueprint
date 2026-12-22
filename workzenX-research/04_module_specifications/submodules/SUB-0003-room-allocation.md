@@ -64,3 +64,7 @@ Room Management may operate with minimum property and room master data. Reservat
 ## Unresolved decisions
 
 MBD-001 through MBD-010, privacy, retention, identity-document rules, tax, and fiscal compliance remain unresolved. This draft is not implementation approval.
+
+## Entity states
+
+A room assignment is unassigned, held, assigned, or changed. An in-house move ends the previous assignment and creates the new assignment. A refused assignment leaves the reservation unassigned.

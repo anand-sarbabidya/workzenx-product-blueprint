@@ -33,7 +33,7 @@ Inputs are document, decision, and rejection reason. Outputs are approved or rej
 
 ## Business processing logic
 
-Approval allows the document to proceed. Rejection requires a reason and returns the document.
+Approval allows the document to proceed. Rejection requires a reason and returns the document. Approval and rejection are alternative outcomes of one decision. Rejection is not performed after approval.
 
 ## Validation requirements
 

@@ -2,6 +2,10 @@
 
 Status: Draft Phase 5 demonstrations. Stakeholder assumptions remain unresolved.
 
+Presentation priority: one tenant may operate multiple business types; each business may run multiple workflow definitions and instances; stages, task types, responsibilities, permissions, and approval policies are business-specific; tenant commercial entitlement is distinct from business module activation; employees may belong to multiple businesses with scoped roles; cross-business access requires an explicit grant; shared and business-specific master data remain subject to proposed MBD-005; consolidated reporting requires authorization; workflow templates are published and versioned separately from running instances.
+
+MBD-001 through MBD-010 remain proposed stakeholder decisions. Scenario diagrams WF-00152 and WF-00153 follow this demonstration text. Scenario E returns consolidated results only when the proposed consolidated grant is present, and refuses unauthorized consolidation.
+
 ## Scenario A hotel and software company task differences
 
 Show one tenant running Task Management for a hotel and a software company with different rules.

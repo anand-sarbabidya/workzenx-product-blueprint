@@ -64,3 +64,7 @@ Housekeeping can operate standalone with minimum room, person, and task records.
 ## Unresolved decisions
 
 MBD-001 through MBD-010, privacy, retention, identity-document rules, tax, and fiscal compliance remain unresolved. This draft is not implementation approval.
+
+## Entity states
+
+An inspection is pending, passed, or failed. A failed inspection opens rework. A maintenance finding may create a restriction. The inspection state is separate from the cleaning-task state and from the maintenance work-order state.

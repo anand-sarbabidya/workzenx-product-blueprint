@@ -48,3 +48,7 @@ Reservation Management is a viable standalone candidate when it holds its own av
 ## Unresolved decisions
 
 MBD-001 through MBD-010, privacy, retention, identity-document rules, tax, and fiscal compliance remain unresolved. This draft is not implementation approval.
+
+## Entity states
+
+A rate plan is draft, active, or inactive. A package attachment belongs to an active rate plan. Deactivating a rate plan does not rewrite historical reservations.

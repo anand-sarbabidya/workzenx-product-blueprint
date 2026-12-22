@@ -21,7 +21,7 @@ Optional procurement receipt and maintenance issue. Hotel PMS is not required.
 
 ## Standalone operation
 
-Can operate without Hotel PMS. Minimum master data is business, storeroom, and item.
+Can operate without Hotel PMS and without procurement. Minimum master data is business, storeroom, and item. Procurement receipt may increase stock when procurement is active. Stock issue, transfer, and count are separate operations from storeroom creation. This draft does not prove commercial standalone viability.
 
 ## Unresolved decisions
 

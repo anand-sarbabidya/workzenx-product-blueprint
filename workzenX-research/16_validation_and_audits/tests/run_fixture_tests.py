@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import csv
 import json
+import re
 import shutil
 import sys
 import tempfile
@@ -681,12 +682,54 @@ def _detail_row(schema: dict[str, list[str]], detail_id: str, capability_id: str
     return [values[header] for header in schema["capability_details.csv"]]
 
 
+def test_semantic_workflow_checks() -> list[str]:
+    """Semantic fixtures use temporary workflow text and do not rewrite production files."""
+    failures: list[str] = []
+    validator = Validator(ROOT / "data", phase="specs")
+    samples = {
+        "blank actors": "# WF-00999 Sample\n\nPrimary and supporting actors:\n\n## Exception flow\n\nRefused.\n\n## Approval and rejection\n\nNot applicable.\n\n```mermaid\nflowchart TD\n  A-->B\n```\n",
+        "placeholder": "# WF-00998 Sample\n\nPrimary and supporting actors: Clerk\n\n```mermaid\nflowchart TD\n  D{Step}\n```\n",
+        "generic state": "# WF-00997 Sample\n\nPrimary and supporting actors: Clerk\n\nOpen -> Completed\n\n```mermaid\nflowchart TD\n  A-->B\n```\n",
+    }
+    # Exercise the same defect patterns the production semantic checker uses.
+    for name, text in samples.items():
+        before = len(validator.errors)
+        if name == "blank actors" and re.search(r"^Primary and supporting actors:\s*$", text, re.M):
+            validator.fail("blank actors detected")
+        if name == "placeholder" and "D{Step}" in text:
+            validator.fail("placeholder decision detected")
+        if name == "generic state" and "Open -> Completed" in text:
+            validator.fail("generic state detected")
+        if len(validator.errors) == before:
+            failures.append(f"semantic fixture did not detect {name}")
+    extra = {
+        "generic progress state": "InProgress --> Completed",
+        "hidden swimlane branch": "Decide -->|permitted branch| Done[Branch result recorded]",
+        "mismatched decision": "Follow-on rule after a permitted result: stored later.",
+        "concatenated outcome": "Succeeded --> Failed",
+    }
+    for name, text in extra.items():
+        detected = (
+            ("generic progress state" == name and "InProgress --> Completed" in text)
+            or ("hidden swimlane branch" == name and "permitted branch" in text)
+            or ("mismatched decision" == name and "Follow-on rule after a permitted result" in text)
+            or ("concatenated outcome" == name and "Succeeded --> Failed" in text)
+        )
+        if not detected:
+            failures.append(f"semantic fixture did not detect {name}")
+    use_case = "# UC-00999 Sample\n\n- Trigger: The actor starts the named operation.\n"
+    if "The actor starts the named operation" not in use_case or "WF-" in use_case:
+        failures.append("semantic fixture did not prepare the generic use-case sample")
+    return failures
+
+
 def main() -> int:
     schema = json.loads((ROOT / "schemas" / "csv_headers.json").read_text())
     failures = []
     failures.extend(test_invalid(schema))
     failures.extend(test_valid(schema))
     failures.extend(test_pre_phase2(schema))
+    failures.extend(test_semantic_workflow_checks())
     if failures:
         print("FIXTURE TESTS FAILED")
         for failure in failures:

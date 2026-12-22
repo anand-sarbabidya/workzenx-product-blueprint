@@ -28,6 +28,7 @@ Feature count in this draft: 12.
 - Required master data: Workflow template, definition, version, stage, status, and role access.
 - Necessary internal dependencies: Hotel PMS and payroll are not required. The shared workflow runtime is required to execute a published workflow.
 - Optional integrations: Task management and HR may consume published workflows.
+- Commercial distinction: Configurable Workflow Management is a separately activated module. Task Management uses its own default task path when this module is absent. Shared workflow runtime services used after this module is activated are not a reason to require its purchase for ordinary task completion.
 - Operation without Hotel PMS: permitted. Examples in this specification include hospitality and software operations.
 - Operation without unrelated workzenX modules: permitted when this module is entitled and activated, subject to the fallbacks above.
 - Data import and export: Template export and import are required so a business can reuse a customized template.

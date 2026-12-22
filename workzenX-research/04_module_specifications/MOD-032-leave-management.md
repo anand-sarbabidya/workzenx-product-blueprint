@@ -28,6 +28,7 @@ Draft workflow: WF-00030.
 - Reporting is required for operational review inside the permitted business.
 - Hotel PMS is not required.
 - Purchase of another business module is not required merely because a minimum person record is needed.
+- Standalone clarification: Leave can be requested, approved or declined, and cancelled without payroll or Hotel PMS. Approval and decline are alternative outcomes. This draft does not prove commercial standalone viability and does not invent statutory leave rules.
 - MBD-001 through MBD-010 remain proposed.
 
 ## Unresolved decisions

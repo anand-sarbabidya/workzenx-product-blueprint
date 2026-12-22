@@ -21,6 +21,8 @@ Draft workflow: WF-00066.
 
 Housekeeping can operate standalone with minimum room, person, and task records. PMS synchronization is optional.
 
+Room release follows cleaning and, when required, inspection. Inspection is decided after cleaning. Failed inspection opens rework. An active maintenance restriction blocks release until an authorized release. These workflow rules do not prove commercial standalone viability.
+
 Minimum shared services: identity, roles, tenant and business context, notifications, audit, and reporting. Import and export are used where records must be loaded or returned.
 
 ## Unresolved decisions

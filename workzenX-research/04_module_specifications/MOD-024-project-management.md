@@ -13,6 +13,7 @@ Canonical identifier establishes traceability only.
 - Out-of-scope items: Hotel operations, payroll, and software-delivery methods that the business has not configured. Technical architecture, pricing, and implementation are also out of scope.
 - Standalone product applicability: Standalone candidate. Hotel PMS is not required.
 - Integrated ecosystem applicability: May use tasks when task management is entitled. Otherwise the project holds its own work records.
+- Standalone clarification: Project management can operate without Hotel PMS, attendance, or Configurable Workflow Management. Shared identity, roles, business context, audit, and reporting remain necessary. This draft does not prove commercial standalone viability.
 
 ## Submodule inventory
 

@@ -28,6 +28,8 @@ Feature count in this draft: 24.
 - Required master data: Task type, task, assignee identity, template, and business context.
 - Necessary internal dependencies: Attendance and Hotel PMS are not required. HRM is optional; a minimum person record is enough to assign work.
 - Optional integrations: Configurable workflow, HR employee records, and time tracking against work items.
+- Default workflow behaviour when Configurable Workflow Management is absent: Task Management uses its own business task types, statuses, assignment, and the task-type approval flag. Completion waits for approval or rejection only when that task type requires approval. Purchase or activation of Configurable Workflow Management is not required for this default path. When Configurable Workflow Management is activated, a published workflow may replace the default path for the configured task type.
+- Shared platform services required for standalone task operation are identity, roles, tenant and business context, module activation, notifications, audit, and reporting. Those services are not the separately sold Configurable Workflow Management product.
 - Operation without Hotel PMS: permitted. Examples in this specification include hospitality and software operations.
 - Operation without unrelated workzenX modules: permitted when this module is entitled and activated, subject to the fallbacks above.
 - Data import and export: Spreadsheet import of work items is required. Task export and report export are required.

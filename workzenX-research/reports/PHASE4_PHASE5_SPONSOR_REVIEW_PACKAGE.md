@@ -35,7 +35,7 @@ Phase 4 draft specifications now cover all 59 canonical modules. Phase 5 draft w
 | Functional requirements | 443 |
 | Business rules | 448 |
 | Acceptance criteria | 453 |
-| Workflows | 186 |
+| Workflows | 186 at the time of this historical review; the current dataset contains 197 |
 | Use cases | 99 |
 | Open research gaps | 26 |
 | Approved decisions | 34 |

@@ -28,6 +28,7 @@ Feature count in this draft: 15.
 - Required master data: Minimum employee record, attendance policy, location, shift definition when used, and clock events.
 - Necessary internal dependencies: HRM is optional. If absent, attendance uses the minimum employee record. Tasks and Hotel PMS are not required.
 - Optional integrations: Payroll export, workforce scheduling, and workflow approval.
+- Standalone clarification: Attendance can clock, correct, and report time without Hotel PMS, payroll, tasks, or Configurable Workflow Management. A minimum employee record is required when HRM is not purchased. Shared identity, roles, business context, notifications, audit, and reporting remain necessary platform services. This draft does not prove commercial standalone viability.
 - Operation without Hotel PMS: permitted. Examples in this specification include hospitality and software operations.
 - Operation without unrelated workzenX modules: permitted when this module is entitled and activated, subject to the fallbacks above.
 - Data import and export: Employee import is required when HRM is absent. Attendance and timesheet export are required.

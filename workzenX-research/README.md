@@ -6,11 +6,12 @@ Canonical knowledge base for the workzenX hospitality software research initiati
 
 | Item | Status |
 | --- | --- |
-| Phase | Phase 1 closed for discovery; B-2.B1.2 partial investigations complete |
-| Decisions DEC-001 to DEC-029 | Approved and recorded |
-| Phase 1 | Complete with sponsor-accepted limitations; gaps remain open |
-| Competitor profiles | Partial investigations only; remaining B-2.B1 products not authorized |
-| Final module catalog | Not started |
+| Phase | Phase 4 and Phase 5 draft documentation; external-audit remediation in the corrected package |
+| Decisions | Approved decisions remain recorded. MBD-001 through MBD-010 remain proposed |
+| Phase 1 | Complete with sponsor-accepted limitations; 26 gaps remain open |
+| Competitor profiles | Partial investigations only; planned Phase 2 assignments remain unauthorized |
+| Functional baseline | 59 modules, 86 submodules, 443 features |
+| Workflows and use cases | 197 draft workflows and 99 draft use cases |
 | Application implementation | Out of scope |
 
 ## Read first

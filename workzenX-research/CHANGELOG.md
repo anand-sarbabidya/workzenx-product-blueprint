@@ -2,6 +2,23 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-22 — Phase 4 and Phase 5 corrected audit package
+
+- Completed semantic correction of the reviewed workflows, including decision order, alternative approval and rejection outcomes, actor swimlanes, and separate entity lifecycles.
+- Repaired use-case journeys that sequenced independent operations or used generic triggers.
+- Added entity-state notes to submodule specifications that omitted them, and recorded that Configurable Workflow Management is separately activated from the default task path.
+- Strengthened semantic validation and produced the corrected audit reports, correction register, and archive.
+- Did not start visual workflow design, commercial packaging, Phases 6 through 8, architecture, database design, or implementation.
+
+## 2026-12-22 — Phase 4 and Phase 5 external audit remediation
+
+- Corrected semantically defective workflows, including blank module workflows, approval and rejection order, independent process splits, housekeeping inspection order, multi-business configuration distinctions, and consolidated reporting outcomes.
+- Added WF-00167 through WF-00177 for independent processes split from historical workflow identifiers.
+- Repaired use-case feature links, ROLE-051 permission assignment, evidence-claim trace fields, and workflow trace coverage.
+- Reconciled 36 products that have capability records while their Phase 2 assignments remain planned and unauthorized.
+- Added semantic workflow validation. Structural validation success is not treated as semantic approval.
+- Did not start visual workflow design, commercial packaging, Phases 6 through 8, architecture, database design, or implementation.
+
 ## 2026-12-22 — Phase 0 to Phase 5 external audit package
 
 - Added `EXTERNAL_AUDIT_README.md`, `AUDIT_FILE_MANIFEST.csv`, and `VALIDATION_RESULTS_PHASE0_TO_PHASE5_AUDIT.txt`.

@@ -1,7 +1,7 @@
 # Research progress
 
 Last updated: 2026-12-22
-Current phase: Phase 4 and Phase 5 documentation drafts complete; stopped for sponsor review
+Current phase: Phase 4 and Phase 5 external-audit remediation complete; stopped after the corrected audit package
 Phase gate: Phase 0 closed. Phase 1 discovery is Complete with sponsor-accepted limitations. The revised Phase 3 taxonomy remains the functional scope baseline. Phase 2 competitor research is not complete. Tranche 1, Tranche 2, and Tranche 3 drafts are not approved for implementation.
 Clarification status: Amendments approved and applied; Phase 0 not reopened. The original mandate remains unchanged. The multi-business requirement is recorded as an addendum.
 
@@ -99,7 +99,7 @@ B-2.XG recorded partial investigations for the priority domains. Remaining compe
 | Discovered capabilities | 291 |
 | Evidence claims | 517 |
 | Documented functional requirements | 443 |
-| Documented workflows | 186 |
+| Documented workflows | 197 |
 | Documented use cases | 99 |
 | Acceptance criteria | 453 |
 | Documented business rules | 448 |
@@ -131,7 +131,7 @@ VALIDATION PASSED (specs)
 FIXTURE TESTS PASSED
 ```
 
-The validation commands exited 0 on 2026-12-22 after the Phase 4 and Phase 5 documentation drafts. Details of the preceding B-2.XG batch remain in [reports/B2_XG_END_OF_BATCH_REPORT.md](reports/B2_XG_END_OF_BATCH_REPORT.md). The sponsor review package is [reports/PHASE4_PHASE5_SPONSOR_REVIEW_PACKAGE.md](reports/PHASE4_PHASE5_SPONSOR_REVIEW_PACKAGE.md).
+The validation commands exited 0 on 2026-12-22 after the Phase 4 and Phase 5 external-audit remediation. Structural validation success is not treated as semantic approval. Details of the preceding B-2.XG batch remain in [reports/B2_XG_END_OF_BATCH_REPORT.md](reports/B2_XG_END_OF_BATCH_REPORT.md). The sponsor review package is [reports/PHASE4_PHASE5_SPONSOR_REVIEW_PACKAGE.md](reports/PHASE4_PHASE5_SPONSOR_REVIEW_PACKAGE.md).
 
 The dashboard researched-company count remains 4 under the existing definition used for the pilot companies. Partial investigations are not completed-investigation counts.
 

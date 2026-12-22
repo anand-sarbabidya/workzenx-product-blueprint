@@ -14,6 +14,7 @@ Canonical identifier establishes traceability only.
 - Out-of-scope items: Pricing, package design, and final master-data architecture.
 - Standalone product applicability: Required platform service for module activation. Not a commercial catalog.
 - Integrated ecosystem applicability: Attendance, tasks, workflow, and HR start only after entitlement and activation.
+- Operating distinctions: Tenant commercial entitlement records what the tenant may use. Business module activation decides whether an entitled module runs in one business. Business configuration stores that business's settings. Business context is the business selected for the current action. Authorization decides whether the actor's role in that business permits the action. These checks are separate. Shared versus business-specific master data remains subject to proposed MBD-005.
 
 ## Submodule inventory
 

@@ -6,4 +6,4 @@ The current work is research and requirements planning. It does not include appl
 
 Start with [workzenX-research/README.md](workzenX-research/README.md).
 
-Phase 1 discovery is Complete with sponsor-accepted limitations. The independent review snapshot is `workzenX_Phase1_Review.zip`. The four-product Phase 2 pilot is complete and awaits sponsor review. Large-scale Phase 2 is not authorized.
+Phase 4 and Phase 5 documentation drafts cover the approved baseline. The corrected external-audit package is `workzenX_Phase0_to_Phase5_Corrected_Audit_Package.zip`. The drafts are not implementation approval. Large-scale Phase 2 remains incomplete.

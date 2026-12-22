@@ -22,6 +22,8 @@ Optional revenue and channel prices. Observations can be recorded without those 
 
 Can operate without Hotel PMS. Minimum master data is business, compared product, date, and observed rate.
 
+Observation, parity review, and metasearch bid or match recording are separate processes. A missing own rate is comparison unavailable, not a match and not an authorization refusal. A metasearch action does not itself change the stored rate. Closing a parity review may require analyst authority.
+
 ## Unresolved decisions
 
 Parity contract rules and bid strategy are not invented.

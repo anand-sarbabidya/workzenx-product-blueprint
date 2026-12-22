@@ -97,6 +97,8 @@ Task managers manage tasks in their business. Employees update assigned tasks. C
 
 When approval is required, completion waits for approval or rejection. Rejection records a reason and returns the task.
 
+When Configurable Workflow Management is not activated for the business, this default task behaviour applies. The task type decides whether approval is required. A published configurable workflow is used only when that separately sold module is activated. Absence of Configurable Workflow Management does not block task creation, assignment, completion, or the default approval flag.
+
 ## Notifications
 
 Notify assignees, approvers, and escalation recipients.

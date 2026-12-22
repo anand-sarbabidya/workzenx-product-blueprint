@@ -85,3 +85,4 @@ RPA-0083,ROLE-059,PERM-0076,MOD-044,Parking tickets for authorized locations,May
 RPA-0084,ROLE-060,PERM-0077,MOD-045,"Credentials and Wi-Fi grants for authorized businesses, excluding secrets",May revoke staff access when acting as supervisor,Tranche 7 draft assignment.
 RPA-0085,ROLE-061,PERM-0078,MOD-046,Energy states and readings for authorized businesses,May record an energy override,Tranche 7 draft assignment.
 RPA-0086,ROLE-062,PERM-0079,MOD-047,Guest match and exchange records for authorized businesses,May confirm a disputed match when acting as supervisor,Tranche 7 draft assignment.
+RPA-0087,ROLE-051,PERM-0068,MOD-017,Restaurant tables and kitchen tickets for authorized outlets,No ticket-void authority,External audit remediation. Restaurant server may seat tables and send kitchen tickets. Void remains manager authority.

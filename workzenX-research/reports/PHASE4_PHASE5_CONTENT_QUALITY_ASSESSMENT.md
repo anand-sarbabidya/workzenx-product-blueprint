@@ -5,7 +5,7 @@ Status: Draft assessment. Structural validation passed. That result is not treat
 
 ## What was reviewed
 
-The review covered the 59 module specifications, 86 submodule specifications, 443 requirements, 448 business rules, 453 acceptance criteria, 186 workflows, and 99 use cases. Historical research counts, canonical identifiers, 26 open gaps, and the unresolved mandate-seed list were checked for loss.
+This historical review covered the 59 module specifications, 86 submodule specifications, 443 requirements, 448 business rules, 453 acceptance criteria, 186 workflows, and 99 use cases. The current workflow dataset contains 197 workflows after external-audit splits. Historical research counts, canonical identifiers, 26 open gaps, and the unresolved mandate-seed list were checked for loss.
 
 ## Findings
 

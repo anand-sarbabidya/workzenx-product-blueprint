@@ -84,3 +84,7 @@ Hotel Property Management is an industry solution bundle. It coordinates activat
 ## Unresolved decisions
 
 MBD-001 through MBD-010, privacy, retention, identity-document rules, tax, and fiscal compliance remain unresolved. This draft is not implementation approval.
+
+## Entity states
+
+Property configuration is draft or active. The property business date is open until a successful close advances it. Stay coordination uses the stay states owned by reservation and front desk. This submodule does not concatenate those lodging states into one lifecycle.

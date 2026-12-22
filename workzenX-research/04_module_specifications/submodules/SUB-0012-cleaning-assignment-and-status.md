@@ -88,3 +88,7 @@ Housekeeping can operate standalone with minimum room, person, and task records.
 ## Unresolved decisions
 
 MBD-001 through MBD-010, privacy, retention, identity-document rules, tax, and fiscal compliance remain unresolved. This draft is not implementation approval.
+
+## Entity states
+
+A cleaning task is generated, assigned, in progress, cleaned, or released. Failed inspection returns the task to rework. Release does not occur before the required cleaning and inspection.
