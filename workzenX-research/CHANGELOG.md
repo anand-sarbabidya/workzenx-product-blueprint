@@ -2,6 +2,17 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-22 — Batch B-2.XG and provisional Phase 3 draft
+
+- Accepted B-2.XD limitations were preserved. Historical identifiers were not changed.
+- Investigated priority domains and workflow gaps as partial examinations. Added DCAP-000251 through DCAP-000291.
+- Registered CAT-022 products PR-0250 foreUP and PR-0251 Club Caddie after examining official homepages.
+- Recorded OASIS retrieval as HTTP 403. No casino capability was inferred from the blocked page.
+- Added GAP-0026. All 26 gaps remain open.
+- Readiness gate for a provisional draft was recorded. Remaining competitor research is not complete.
+- Drafted the provisional taxonomy with P3 identifiers. Canonical taxonomy tables remain empty.
+- Stopped at sponsor review. No specification, architecture, or implementation work was started.
+
 ## 2026-12-22 — B-2.XD documentation correction
 
 - Rechecked official pages that the first tranche pass had treated as overview-only or unavailable.

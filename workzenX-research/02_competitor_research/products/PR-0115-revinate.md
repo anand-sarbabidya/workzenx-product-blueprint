@@ -42,3 +42,12 @@ Remaining official documentation was not fully examined. Inaccessible documentat
 ## Source references
 
 SRC-000170 SRC-000516
+
+## B-2.XG examination
+
+This product received additional partial examination in B-2.XG. The earlier profile remains historical. This investigation is not complete.
+
+| Capability | Verification | Workflow completeness |
+| --- | --- | --- |
+| DCAP-000265 Group guest-profile hierarchy | PARTIALLY VERIFIED | overview_only |
+

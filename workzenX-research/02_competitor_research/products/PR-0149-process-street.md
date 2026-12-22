@@ -45,3 +45,12 @@ Remaining official documentation was not fully examined. Inaccessible documentat
 ## Source references
 
 SRC-000201 SRC-000489 SRC-000490 SRC-000491 SRC-000492 SRC-000493
+
+## B-2.XG examination
+
+This product received additional partial examination in B-2.XG. The earlier profile remains historical. This investigation is not complete.
+
+| Capability | Verification | Workflow completeness |
+| --- | --- | --- |
+| DCAP-000263 Enable workflow version control | VERIFIED | partial_sequence_documented |
+

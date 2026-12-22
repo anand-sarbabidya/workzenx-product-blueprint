@@ -1,8 +1,8 @@
 # Research progress
 
 Last updated: 2026-12-22
-Current phase: Phase 1 Complete with sponsor-accepted limitations; capability-detail correction complete; B-2.B1.2 accepted with limitations; B-2.XD complete with partial product coverage
-Phase gate: Phase 0 closed. Phase 1 discovery is Complete with sponsor-accepted limitations. B-2.B1.2 is accepted with its reported limitations. The sponsor revised Phase 2 toward domain coverage and authorized B-2.XD. Remaining consecutive category batches are not authorized.
+Current phase: Phase 2 B-2.XG complete as partial domain research; provisional Phase 3 draft ready for sponsor review
+Phase gate: Phase 0 closed. Phase 1 discovery is Complete with sponsor-accepted limitations. B-2.B1.2 and B-2.XD remain accepted with reported limitations. B-2.XG completed the authorized targeted research and the provisional taxonomy draft. Phase 2 competitor research is not complete.
 Clarification status: Amendments approved and applied; Phase 0 not reopened. The original mandate remains unchanged. The multi-business requirement is recorded as an addendum.
 
 ## Completed
@@ -27,19 +27,22 @@ Clarification status: Amendments approved and applied; Phase 0 not reopened. The
 | Phase 2 Batch B-2.B1.2 controlled tranche | Accepted with reported limitations; partial product coverage |
 | Stakeholder addendum and tiered investigation register | Recorded |
 | Phase 2 Batch B-2.XD controlled cross-domain tranche | Complete, partial product coverage |
+| Phase 2 Batch B-2.XG targeted domain and workflow gap research | Complete, partial product coverage |
+| Provisional Phase 3 taxonomy draft | Ready for sponsor review; not approved |
 
 ## Ongoing
 
-B-2.XD investigation of the 24 authorized products is complete. All 24 remain partial investigations. Phase 3 has not started.
+B-2.XG recorded partial investigations for the priority domains. Remaining competitor research may continue later. The provisional taxonomy is a draft only.
 
 ## Pending
 
 | Task | Blocked by |
 | --- | --- |
-| Targeted investigation of categories listed in the B-2.XD end-of-batch report | Not authorized in this tranche |
-| Remaining consecutive B-2.B1 through B-2.B4 products | Not authorized |
-| B-2.XD documentation retry | Access limits recorded in GAP-0025; not authorized as a new batch |
-| Taxonomy, specifications, and implementation | Later-phase authorization |
+| Sponsor review of the provisional taxonomy | Sponsor decision |
+| Remaining competitor investigations | Not represented as completed; may continue later |
+| Remaining consecutive B-2.B1 through B-2.B4 products | Not authorized as consecutive batches |
+| Documentation retry | Access limits recorded in GAP-0025 and GAP-0026 |
+| Final taxonomy, specifications, and implementation | Not authorized |
 
 ## Blocked / limited
 
@@ -55,6 +58,7 @@ B-2.XD investigation of the 24 authorized products is complete. All 24 remain pa
 | Ultimate corporate ownership | 127 company records unresolved | GAP-0023 open; unresolved ownership is not independence |
 | B-2.B1.2 documentation access and identity | Help login, unresolved hosts, missing manuals, and unresolved product identity | GAP-0024 open; inaccessible documentation is not evidence of absence |
 | B-2.XD documentation access, identity, and partial depth | Help shells, HTTP 403, dated payroll help, and unresolved product titles | GAP-0025 open; inaccessible documentation is not evidence of absence |
+| B-2.XG documentation access and partial depth | IDeaS overview-only, SevenRooms help login, FairPlanner procedures not found, OASIS HTTP 403, overview-only specialist categories | GAP-0026 open; inaccessible documentation is not evidence of absence |
 | Partial category evidence | Club/expense/IAM/iPaaS | GAP-0008 open |
 | Software purchasing and some operating practices | Buyer and centralization evidence incomplete | GAP-0009–GAP-0012 open |
 
@@ -62,7 +66,7 @@ B-2.XD investigation of the 24 authorized products is complete. All 24 remain pa
 
 | Measure | Count |
 | --- | --- |
-| Discovered companies | 145 |
+| Discovered companies | 147 |
 | Researched companies | 4 |
 | Verified products | 110 |
 | Software categories | 56 |
@@ -78,19 +82,20 @@ B-2.XD investigation of the 24 authorized products is complete. All 24 remain pa
 | Identified modules | 0 |
 | Identified submodules | 0 |
 | Identified features | 0 |
-| Discovered capabilities | 250 |
-| Evidence claims | 476 |
+| Provisional taxonomy draft | Ready for sponsor review; canonical tables remain empty |
+| Discovered capabilities | 291 |
+| Evidence claims | 517 |
 | Documented functional requirements | 0 |
 | Documented workflows | 0 |
 | Documented use cases | 0 |
 | Acceptance criteria | 0 |
 | Documented business rules | 0 |
-| Research sources | 529 |
+| Research sources | 574 |
 | Tool-assessment sources | 8 |
-| Total sources | 537 |
+| Total sources | 582 |
 | Standards requirements rows | 6 |
 | Saturation passes recorded | 16 |
-| Open research gaps | 25 |
+| Open research gaps | 26 |
 | Approved decisions | 30 |
 | Mandate coverage rows | 59 |
 | Final deliverables tracked | 33 |
@@ -109,14 +114,16 @@ VALIDATION PASSED (pre_phase2)
 FIXTURE TESTS PASSED
 ```
 
-All three commands exited 0 on 2026-12-22 after B-2.XD population and the later documentation correction. Details: [reports/B2_XD_END_OF_BATCH_REPORT.md](reports/B2_XD_END_OF_BATCH_REPORT.md).
+All three commands exited 0 on 2026-12-22 after B-2.XG population, the provisional taxonomy draft, and the documentation corrections. Details: [reports/B2_XG_END_OF_BATCH_REPORT.md](reports/B2_XG_END_OF_BATCH_REPORT.md).
 
-The dashboard researched-company count remains 4 under the existing definition used for the pilot companies. Forty-one products now have partial investigations. That product count is recorded in the competitor research index and is not a completed-investigation count.
+The dashboard researched-company count remains 4 under the existing definition used for the pilot companies. Partial investigations are not completed-investigation counts.
 
 ## Next task required to resume
 
-Stop. B-2.XD is complete. Do not begin remaining consecutive category batches.
-Do not start provisional Phase 3 until the domains listed in [reports/B2_XD_END_OF_BATCH_REPORT.md](reports/B2_XD_END_OF_BATCH_REPORT.md) have been addressed or the sponsor accepts that limitation.
+Stop. The provisional Phase 3 taxonomy is ready for sponsor review.
 Do not finalize the workzenX taxonomy.
 Do not assign canonical workzenX feature IDs.
+Do not write full functional specifications, final workflows, or use cases.
+Do not select a database architecture.
 Do not implement software.
+Do not represent remaining Phase 2 competitor investigations as completed.

@@ -222,3 +222,58 @@ Declared scope: selected official pages and help articles examined for the 24 au
 | PR-0242 Boomi | Process-building help extracted. Remaining help pending. |
 
 Unavailable units are not evidence that a capability is absent.
+
+## B-2.XG coverage
+
+Date: 2026-12-22
+Canonical units: DCV-000269 onward in [documentation_coverage.csv](../data/documentation_coverage.csv)
+
+Each examined page was reviewed as a partial unit. Selected sections were extracted. No product is publicly documented coverage complete.
+
+| Product | Examined unit | Result |
+| --- | --- | --- |
+| PR-0109 RoomPriceGenie | Base-price and price-upload help | Operational sequences extracted |
+| PR-0092 IDeaS RMS | Product page re-examined | Overview only; procedure manuals not retrieved |
+| PR-0088 ALICE | Ticket help | Operational sequence extracted |
+| PR-0095 Quore | Work-order help | Operational sequence extracted |
+| PR-0063 Apaleo Pay | Folio payment developer guide | Partial API sequence extracted |
+| PR-0157 Sage Intacct Planning | Planning Wizard help | Operational sequence extracted |
+| PR-0240 FairPlanner | Product page | Overview only; click-path help not found |
+| PR-0086 ProfitSword | Accounting-actuals import help | Operational sequence extracted |
+| PR-0008 Oracle Hospitality Integration Platform | API-call documentation | Partial API sequence extracted |
+| PR-0159 HubSpot Smart CRM | Pipeline help | Operational sequence extracted |
+| PR-0158 Sage Expense Management | Expense-report help and rebrand article | Operational sequence extracted; identity confirmed from the rebrand article |
+| PR-0097 MaintainX | Work-order help | Operational sequence extracted |
+| PR-0149 Process Street | Version-control help | Partial sequence extracted |
+| PR-0121 SevenRooms | Official dining training PDF | Partial sequence; current help center required login |
+| PR-0115 Revinate | CDP product page | Overview only |
+| PR-0068 Iceportal | Content product page | Overview only |
+| PR-0230 Leonardo | Registered product URL | Overview only |
+| PR-0050 Lighthouse | Pricing product page | Overview only |
+| PR-0234 Parity+ | Rate-parity product page | Overview only |
+| PR-0210 Aven Retailing | Retailing product page | Overview only |
+| PR-0006 OPERA Cloud Loyalty | Loyalty documentation topic | Configuration topics listed; procedures not examined |
+| PR-0132 TrustYou | Homepage | Overview only |
+| PR-0215 Ambiance Cloud | Access-management product page | Overview only |
+| PR-0233 Alliants Concierge | Product page | Overview only |
+| PR-0017 Book4Time | Product page | Overview only |
+| PR-0123 Tripleseat | Event-creation help dated 2022 | Sequence extracted; partially verified because dated |
+| PR-0216 Clubessential | Homepage | Overview only |
+| PR-0224 Sertifi | Fraud-tools page | Overview only |
+| PR-0239 React Mobile | Homepage | Overview only |
+| PR-0214 Aven Voice Agent | Product page | Overview only |
+| PR-0243 Typsy | Homepage | Overview only |
+| PR-0244 Milestone | Homepage | Overview only |
+| PR-0245 Triptease | Homepage | Overview only |
+| PR-0247 Knowland | Product page | Overview only |
+| PR-0250 foreUP | Homepage | Overview only; product registered in this tranche |
+| PR-0251 Club Caddie | Homepage | Overview only; product registered in this tranche |
+| PR-0217 SKIDATA | Parking page | Overview only |
+| PR-0223 Honeywell INNCOM | Product page | Overview only |
+| PR-0238 Greenview Portal | Product page | Overview only |
+| PR-0219 SONIFI | Product page | Overview only |
+| PR-0218 ElevenOS | Product page | Overview only |
+| PR-0222 OASIS | Product page | Blocked; HTTP 403; no capability extracted |
+
+Unavailable or blocked units are not evidence that a capability is absent.
+

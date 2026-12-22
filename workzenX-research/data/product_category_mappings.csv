@@ -363,3 +363,5 @@ PCT-000361,PR-0227,CAT-042,no,Category assigned from the examined official page 
 PCT-000362,PR-0050,CAT-008,no,Category assigned from the examined official page purpose. Not a finalized module.,VERIFIED,SRC-000326,
 PCT-000363,PR-0117,CAT-034,no,Official Canary page presents hotel fraud and chargeback tools as part of the existing Canary platform.,VERIFIED,SRC-000350,Secondary mapping. Existing product identifier retained.
 PCT-000364,PR-0065,CAT-056,no,"Official Shiji casino page describes Daylight PMS casino integration, gaming blocks, and complimentary accounting.",VERIFIED,SRC-000351,Secondary mapping. Existing product identifier retained.
+PCT-000365,PR-0250,CAT-022,yes,Category assigned from the examined official homepage purpose. Not a finalized module.,PARTIALLY VERIFIED,SRC-000543,Registered because CAT-022 previously had no product.
+PCT-000366,PR-0251,CAT-022,yes,Category assigned from the examined official homepage purpose. Not a finalized module.,PARTIALLY VERIFIED,SRC-000544,Second representative golf product.

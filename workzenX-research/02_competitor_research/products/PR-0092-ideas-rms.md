@@ -42,3 +42,10 @@ Remaining official documentation was not fully examined. Inaccessible documentat
 ## Source references
 
 SRC-000153 SRC-000514 SRC-000515
+
+## B-2.XG examination
+
+This product received additional partial examination in B-2.XG. The earlier profile remains historical. This investigation is not complete.
+
+No new capability was recorded. The re-examination did not retrieve an operator procedure.
+
