@@ -2,6 +2,12 @@
 
 All material research-workspace changes are recorded here. Verified findings are not overwritten without a reason in this file.
 
+## 2026-12-22 — Phase 3 revised review package
+
+- The sponsor acknowledged completion of the revised Phase 3 taxonomy and requested a focused review package.
+- Added `workzenX_Phase3_Revised_Review.zip` from the revised datasets and revised overview. The previous provisional draft was omitted from the package.
+- The taxonomy was not modified. Canonical identifiers were not finalized. Phase 4 was not started.
+
 ## 2026-12-22 — Revised Phase 3 taxonomy draft
 
 - The sponsor accepted the overall direction of the first provisional taxonomy and required a revised taxonomy. Phase 1 was not reopened. Phase 2 was not restarted.

@@ -1,7 +1,7 @@
 # Research progress
 
 Last updated: 2026-12-22
-Current phase: Revised provisional Phase 3 taxonomy ready for sponsor approval
+Current phase: Revised provisional Phase 3 taxonomy review package prepared
 Phase gate: Phase 0 closed. Phase 1 discovery is Complete with sponsor-accepted limitations. B-2.B1.2, B-2.XD, and B-2.XG remain accepted or completed with reported limitations. The sponsor accepted the overall direction of the first provisional taxonomy and required a revised taxonomy. Phase 2 competitor research is not complete.
 Clarification status: Amendments approved and applied; Phase 0 not reopened. The original mandate remains unchanged. The multi-business requirement is recorded as an addendum.
 
@@ -29,6 +29,7 @@ Clarification status: Amendments approved and applied; Phase 0 not reopened. The
 | Phase 2 Batch B-2.XD controlled cross-domain tranche | Complete, partial product coverage |
 | Phase 2 Batch B-2.XG targeted domain and workflow gap research | Complete, partial product coverage |
 | Provisional Phase 3 taxonomy draft | First draft reviewed; revised draft ready for sponsor approval; not approved |
+| Phase 3 revised review package | Prepared from the revised datasets; taxonomy unchanged |
 
 ## Ongoing
 
@@ -120,7 +121,7 @@ The dashboard researched-company count remains 4 under the existing definition u
 
 ## Next task required to resume
 
-Stop. The revised Phase 3 taxonomy is ready for sponsor approval.
+Stop. The revised Phase 3 review package is prepared. The taxonomy remains unapproved.
 Do not finalize the workzenX taxonomy.
 Do not assign canonical workzenX feature IDs.
 Do not write full functional specifications, final workflows, or use cases.
