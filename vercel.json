@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/workzenX-research/management_visual_workflows/",
+      "permanent": false
+    }
+  ]
+}
