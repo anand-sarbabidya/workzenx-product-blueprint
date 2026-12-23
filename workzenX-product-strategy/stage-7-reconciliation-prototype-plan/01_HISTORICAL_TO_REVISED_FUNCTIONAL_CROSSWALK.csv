@@ -1,0 +1,589 @@
+record_type,canonical_id,name,owner_module_id,disposition,clarification,baseline_status,parent_or_submodule
+module,MOD-001,Hotel property management,MOD-001,Retain with clarification,Industry solution bundle. Coordinates activated lodging modules. Not required for non-hotel work.,industry_solution_bundle,business_module
+module,MOD-002,Room management,MOD-002,Retain with clarification,"Owns room inventory states. Checkout is not room release. Sellability, occupancy, cleanliness, and restriction stay distinct.",candidate_requiring_additional_evidence,business_module
+module,MOD-003,Reservation management,MOD-003,Retain with clarification,"Owns the reservation. Arrival readiness is a property policy, not a reservation-state substitute.",viable_standalone_candidate,business_module
+module,MOD-004,Front desk and night audit,MOD-004,Retain with clarification,Owns check-in and checkout. Dependent on reservation and room context.,dependent_component,business_module
+module,MOD-005,Guest folio and billing,MOD-005,Retain with clarification,Owns folio. Room charge needs an eligible in-house stay. No Post blocks the charge.,dependent_component,business_module
+module,MOD-006,Housekeeping management,MOD-006,Retain with clarification,Owns cleaning and inspection. Release requires the property ready state. HRS-DEC-003 remains open.,viable_standalone_candidate,business_module
+module,MOD-007,Channel management,MOD-007,Retain with clarification,Optional channel publication. A local change can remain pending until the external result is recorded.,viable_standalone_candidate,business_module
+module,MOD-008,Direct booking,MOD-008,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,viable_standalone_candidate,business_module
+module,MOD-009,Central reservations,MOD-009,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,viable_standalone_candidate,business_module
+module,MOD-010,Revenue management,MOD-010,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,viable_standalone_candidate,business_module
+module,MOD-011,Hotel content management,MOD-011,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,candidate_requiring_additional_evidence,business_module
+module,MOD-012,Market intelligence and rate parity,MOD-012,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,candidate_requiring_additional_evidence,business_module
+module,MOD-013,Customer relationship management,MOD-013,Retain with clarification,"Independent customer profiles. Not required for first attendance, stay, check, or task operation.",viable_standalone_candidate,business_module
+module,MOD-014,Loyalty and rewards,MOD-014,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,candidate_requiring_additional_evidence,business_module
+module,MOD-015,Guest communication and concierge,MOD-015,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,candidate_requiring_additional_evidence,business_module
+module,MOD-016,Reputation and guest feedback,MOD-016,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,candidate_requiring_additional_evidence,business_module
+module,MOD-017,Restaurant management,MOD-017,Retain with clarification,Restaurant operating module. Not a named solution-bundle module. HRS-DEC-011 remains open.,candidate_requiring_additional_evidence,business_module
+module,MOD-018,Point of sale,MOD-018,Retain with clarification,"Owns outlet check, hold, send, void, refund, and local payment. Independent of hotel modules.",viable_standalone_candidate,business_module
+module,MOD-019,Dining reservations,MOD-019,Retain with clarification,Dining booking can operate without hotel modules. Seating evidence remains partial.,viable_standalone_candidate,business_module
+module,MOD-020,Spa and wellness,MOD-020,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,candidate_requiring_additional_evidence,business_module
+module,MOD-021,Golf and recreation,MOD-021,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,candidate_requiring_additional_evidence,business_module
+module,MOD-022,Sales and event management,MOD-022,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,viable_standalone_candidate,business_module
+module,MOD-023,Task management,MOD-023,Retain with clarification,"Independent task module. Does not take ownership of hotel, restaurant, or workforce records.",viable_standalone_candidate,business_module
+module,MOD-024,Project management,MOD-024,Retain with clarification,Independent project module. A project workspace is not the customer operating workspace.,viable_standalone_candidate,business_module
+module,MOD-025,Configurable workflow management,MOD-025,Extend,"Design, publish, and version workflow definitions. Running instances stay distinct from the definition.",viable_standalone_candidate,business_module
+module,MOD-026,Hotel service requests,MOD-026,Retain with clarification,Hotel request ownership stays with this module even if MOD-023 is used for assignment.,dependent_component,business_module
+module,MOD-027,Maintenance management and CMMS,MOD-027,Retain with clarification,Owns the work order. Completion does not by itself restore hotel room sellability.,viable_standalone_candidate,business_module
+module,MOD-028,Asset management,MOD-028,Defer to a research backlog,Asset register remains a candidate. Work-order creation was examined. Asset lifecycle was not.,candidate_requiring_additional_evidence,business_module
+module,MOD-029,Human resource and employee management,MOD-029,Retain with clarification,Full HR is optional. Minimum employee record remains pending confirmation.,viable_standalone_candidate,business_module
+module,MOD-030,Recruitment,MOD-030,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,candidate_requiring_additional_evidence,business_module
+module,MOD-031,Attendance and time management,MOD-031,Retain with clarification,"Standalone attendance cycle. Does not require hospitality, restaurant, payroll, or project modules.",viable_standalone_candidate,business_module
+module,MOD-032,Leave management,MOD-032,Retain with clarification,Leave can operate without payroll. Leave-to-shift rule remains WFM-DEC-004.,viable_standalone_candidate,business_module
+module,MOD-033,Workforce scheduling,MOD-033,Retain with clarification,"Owns shift planning, publication, and coverage. Shift management is not a new module.",viable_standalone_candidate,business_module
+module,MOD-034,Payroll management,MOD-034,Retain with clarification,Optional. Can run from imported time. Payroll block rule remains WFM-DEC-005.,viable_standalone_candidate,business_module
+module,MOD-035,Learning management,MOD-035,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,candidate_requiring_additional_evidence,business_module
+module,MOD-036,Accounting management,MOD-036,Defer to a research backlog,Standalone accounting boundary is retained. Invoice posting procedure was not re-examined.,viable_standalone_candidate,business_module
+module,MOD-037,Expense management,MOD-037,Retain unchanged,Expense module retained. Not re-examined in the focused cycle.,viable_standalone_candidate,business_module
+module,MOD-038,Budgeting and forecasting,MOD-038,Retain unchanged,Budgeting module retained. Not re-examined in the focused cycle.,viable_standalone_candidate,business_module
+module,MOD-039,Payment management,MOD-039,Retain with clarification,Business payment record. Provider exchange stays in MOD-058.,dependent_component,business_module
+module,MOD-040,Business intelligence,MOD-040,Defer to a research backlog,Business intelligence retained. Consolidated reporting remains MBD-008.,candidate_requiring_additional_evidence,business_module
+module,MOD-041,Procurement management,MOD-041,Retain with clarification,Owns requisition and purchase order. Confirmation is not a stock receipt.,viable_standalone_candidate,business_module
+module,MOD-042,Inventory and warehouse management,MOD-042,Retain with clarification,"Owns stock balance, receipt, issue, transfer, and count. Waste is recorded once.",viable_standalone_candidate,business_module
+module,MOD-043,Membership and club management,MOD-043,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,candidate_requiring_additional_evidence,business_module
+module,MOD-044,Parking and valet,MOD-044,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,candidate_requiring_additional_evidence,business_module
+module,MOD-045,Guest technology and access,MOD-045,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,candidate_requiring_additional_evidence,business_module
+module,MOD-046,Sustainability and energy,MOD-046,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,candidate_requiring_additional_evidence,business_module
+module,MOD-047,Casino hospitality integration,MOD-047,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,candidate_requiring_additional_evidence,business_module
+module,MOD-048,Identity and access,MOD-048,Extend,"Account lifecycle: invited, active, suspended, deactivated, recovery. Separate from entitlement and role.",shared_platform_service,shared_platform_service
+module,MOD-049,Roles and permissions,MOD-049,Extend,Role permission is the fifth access control. Business-scoped roles remain required.,shared_platform_service,shared_platform_service
+module,MOD-050,Tenant and organization structure,MOD-050,Extend,"Must distinguish company, tenant, legal entity, business unit, branch, and workspace. MBD-001 to MBD-003 remain open.",shared_platform_service,shared_platform_service
+module,MOD-051,Shared workflow execution service,MOD-051,Retain with clarification,Shared runtime for published workflows. Not the workflow designer.,shared_platform_service,shared_platform_service
+module,MOD-052,Notifications,MOD-052,Retain with clarification,Invitation and operational notices. Delivery failure does not reverse a completed transaction.,shared_platform_service,shared_platform_service
+module,MOD-053,Audit and change history,MOD-053,Retain with clarification,"Audit of access, entitlement, activation, and operational changes.",shared_platform_service,shared_platform_service
+module,MOD-054,Integration and API gateway,MOD-054,Retain with clarification,External result stays pending until recorded. No live integration in the prototype.,shared_platform_service,shared_platform_service
+module,MOD-055,Data import and export,MOD-055,Retain with clarification,Import and export remain available for standalone attendance and tasks.,shared_platform_service,shared_platform_service
+module,MOD-056,Reporting services,MOD-056,Retain with clarification,Business-scoped reporting by default. Consolidated reporting remains MBD-008.,shared_platform_service,shared_platform_service
+module,MOD-057,Master data and configuration,MOD-057,Extend,"Entitlement, module activation, templates, and master-data classification. Commercial packaging is not decided.",shared_platform_service,shared_platform_service
+module,MOD-058,Payment integration service,MOD-058,Retain with clarification,Payment provider connection. Does not own the business payment.,shared_platform_service,shared_platform_service
+module,MOD-059,Localization and mobile access,MOD-059,Retain unchanged,Localization and mobile access retained. Jurisdiction rules remain open.,shared_platform_service,shared_platform_service
+submodule,SUB-0001,Property operating controls,MOD-001,Retain with clarification,Industry solution bundle. Coordinates activated lodging modules. Not required for non-hotel work.,,
+submodule,SUB-0002,Room inventory and status,MOD-002,Retain with clarification,"Owns room inventory states. Checkout is not room release. Sellability, occupancy, cleanliness, and restriction stay distinct.",,
+submodule,SUB-0003,Room allocation,MOD-002,Retain with clarification,"Owns room inventory states. Checkout is not room release. Sellability, occupancy, cleanliness, and restriction stay distinct.",,
+submodule,SUB-0004,Room availability and restrictions,MOD-002,Retain with clarification,"Owns room inventory states. Checkout is not room release. Sellability, occupancy, cleanliness, and restriction stay distinct.",,
+submodule,SUB-0005,Individual reservations,MOD-003,Retain with clarification,"Owns the reservation. Arrival readiness is a property policy, not a reservation-state substitute.",,
+submodule,SUB-0006,Group and block reservations,MOD-003,Retain with clarification,"Owns the reservation. Arrival readiness is a property policy, not a reservation-state substitute.",,
+submodule,SUB-0007,Rates and packages,MOD-003,Retain with clarification,"Owns the reservation. Arrival readiness is a property policy, not a reservation-state substitute.",,
+submodule,SUB-0008,Check-in and check-out,MOD-004,Retain with clarification,Owns check-in and checkout. Dependent on reservation and room context.,,
+submodule,SUB-0009,Night audit and cashier close,MOD-004,Retain with clarification,Owns check-in and checkout. Dependent on reservation and room context.,,
+submodule,SUB-0010,Folio charges and adjustments,MOD-005,Retain with clarification,Owns folio. Room charge needs an eligible in-house stay. No Post blocks the charge.,,
+submodule,SUB-0011,Folio settlement and invoicing,MOD-005,Retain with clarification,Owns folio. Room charge needs an eligible in-house stay. No Post blocks the charge.,,
+submodule,SUB-0012,Cleaning assignment and status,MOD-006,Retain with clarification,Owns cleaning and inspection. Release requires the property ready state. HRS-DEC-003 remains open.,,
+submodule,SUB-0013,Housekeeping inspection and exceptions,MOD-006,Retain with clarification,Owns cleaning and inspection. Release requires the property ready state. HRS-DEC-003 remains open.,,
+submodule,SUB-0014,Channel inventory publication,MOD-007,Retain with clarification,Optional channel publication. A local change can remain pending until the external result is recorded.,,
+submodule,SUB-0015,Booking engine,MOD-008,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,,
+submodule,SUB-0016,Central reservation intake,MOD-009,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,,
+submodule,SUB-0017,Price controls and upload,MOD-010,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,,
+submodule,SUB-0018,Content and media,MOD-011,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,,
+submodule,SUB-0019,Market comparison and parity,MOD-012,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,,
+submodule,SUB-0020,Customer and account profiles,MOD-013,Retain with clarification,"Independent customer profiles. Not required for first attendance, stay, check, or task operation.",,
+submodule,SUB-0021,"Pipelines, campaigns, and sales activity",MOD-013,Retain with clarification,"Independent customer profiles. Not required for first attendance, stay, check, or task operation.",,
+submodule,SUB-0022,"Tiers, awards, and claims",MOD-014,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,,
+submodule,SUB-0023,Guest messages and concierge,MOD-015,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,,
+submodule,SUB-0024,Reviews and feedback,MOD-016,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,,
+submodule,SUB-0025,Restaurant operations,MOD-017,Retain with clarification,Restaurant operating module. Not a named solution-bundle module. HRS-DEC-011 remains open.,,
+submodule,SUB-0026,Outlet checks and menu,MOD-018,Retain with clarification,"Owns outlet check, hold, send, void, refund, and local payment. Independent of hotel modules.",,
+submodule,SUB-0027,Dining booking,MOD-019,Retain with clarification,Dining booking can operate without hotel modules. Seating evidence remains partial.,,
+submodule,SUB-0028,Spa schedule,MOD-020,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,,
+submodule,SUB-0029,Tee sheet and multi-course operations,MOD-021,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,,
+submodule,SUB-0030,Event booking,MOD-022,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,,
+submodule,SUB-0031,Group opportunity intelligence,MOD-022,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,,
+submodule,SUB-0032,Work items and assignment,MOD-023,Retain with clarification,"Independent task module. Does not take ownership of hotel, restaurant, or workforce records.",,
+submodule,SUB-0033,Task templates and recurring work,MOD-023,Retain with clarification,"Independent task module. Does not take ownership of hotel, restaurant, or workforce records.",,
+submodule,SUB-0034,Projects and workspaces,MOD-024,Retain with clarification,Projects and workspaces. Do not treat this submodule as the customer workspace.,,
+submodule,SUB-0035,"Dependencies, statuses, and delivery",MOD-024,Retain with clarification,Independent project module. A project workspace is not the customer operating workspace.,,
+submodule,SUB-0036,Workflow design and execution,MOD-025,Extend,"Design, publish, and version workflow definitions. Running instances stay distinct from the definition.",,
+submodule,SUB-0037,Workflow versioning and approvals,MOD-025,Extend,Published workflow version and running instance remain distinct.,,
+submodule,SUB-0038,Guest and internal requests,MOD-026,Retain with clarification,Hotel request ownership stays with this module even if MOD-023 is used for assignment.,,
+submodule,SUB-0039,Shift handover and item tracking,MOD-026,Retain with clarification,Hotel request ownership stays with this module even if MOD-023 is used for assignment.,,
+submodule,SUB-0040,Work orders,MOD-027,Retain with clarification,Owns the work order. Completion does not by itself restore hotel room sellability.,,
+submodule,SUB-0041,Preventive maintenance,MOD-027,Retain with clarification,Owns the work order. Completion does not by itself restore hotel room sellability.,,
+submodule,SUB-0042,Asset register,MOD-028,Defer to a research backlog,Asset register remains a candidate. Work-order creation was examined. Asset lifecycle was not.,,
+submodule,SUB-0043,Employee records and organization membership,MOD-029,Retain with clarification,Full HR is optional. Minimum employee record remains pending confirmation.,,
+submodule,SUB-0044,HR approvals and self-service,MOD-029,Retain with clarification,Full HR is optional. Minimum employee record remains pending confirmation.,,
+submodule,SUB-0045,Job posting and hiring intake,MOD-030,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,,
+submodule,SUB-0046,Clock events,MOD-031,Retain with clarification,"Standalone attendance cycle. Does not require hospitality, restaurant, payroll, or project modules.",,
+submodule,SUB-0047,Time-card and timesheet approval,MOD-031,Retain with clarification,Timesheet approval stays inside attendance.,,
+submodule,SUB-0048,Leave requests and balances,MOD-032,Retain with clarification,Leave can operate without payroll. Leave-to-shift rule remains WFM-DEC-004.,,
+submodule,SUB-0049,Leave approval,MOD-032,Retain with clarification,Leave can operate without payroll. Leave-to-shift rule remains WFM-DEC-004.,,
+submodule,SUB-0050,Shift planning and publication,MOD-033,Retain with clarification,Shift coverage stays inside shift planning. No new shift submodule is proposed.,,
+submodule,SUB-0051,Labor forecast,MOD-033,Retain with clarification,"Owns shift planning, publication, and coverage. Shift management is not a new module.",,
+submodule,SUB-0052,Regular and multi-location payroll,MOD-034,Retain with clarification,Optional. Can run from imported time. Payroll block rule remains WFM-DEC-005.,,
+submodule,SUB-0053,Off-cycle payroll,MOD-034,Retain with clarification,Optional. Can run from imported time. Payroll block rule remains WFM-DEC-005.,,
+submodule,SUB-0054,Training assignment,MOD-035,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,,
+submodule,SUB-0055,Invoices and receivables,MOD-036,Defer to a research backlog,Standalone accounting boundary is retained. Invoice posting procedure was not re-examined.,,
+submodule,SUB-0056,Accounting actuals,MOD-036,Defer to a research backlog,Standalone accounting boundary is retained. Invoice posting procedure was not re-examined.,,
+submodule,SUB-0057,Expense reports,MOD-037,Retain unchanged,Expense module retained. Not re-examined in the focused cycle.,,
+submodule,SUB-0058,Budgets and forecasts,MOD-038,Retain unchanged,Budgeting module retained. Not re-examined in the focused cycle.,,
+submodule,SUB-0059,Payment capture and refund,MOD-039,Retain with clarification,Business payment record. Provider exchange stays in MOD-058.,,
+submodule,SUB-0060,Payment fraud review,MOD-039,Retain with clarification,Business payment record. Provider exchange stays in MOD-058.,,
+submodule,SUB-0061,Operational performance reporting,MOD-040,Defer to a research backlog,Business intelligence retained. Consolidated reporting remains MBD-008.,,
+submodule,SUB-0062,Requisitions and purchase orders,MOD-041,Retain with clarification,Owns requisition and purchase order. Confirmation is not a stock receipt.,,
+submodule,SUB-0063,Procurement approval,MOD-041,Retain with clarification,Owns requisition and purchase order. Confirmation is not a stock receipt.,,
+submodule,SUB-0064,Storerooms and sites,MOD-042,Retain with clarification,"Owns stock balance, receipt, issue, transfer, and count. Waste is recorded once.",,
+submodule,SUB-0065,Membership operations,MOD-043,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,,
+submodule,SUB-0066,Parking access,MOD-044,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,,
+submodule,SUB-0067,Digital keys and access,MOD-045,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,,
+submodule,SUB-0068,Guest Wi-Fi and in-room media,MOD-045,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,,
+submodule,SUB-0069,Energy control,MOD-046,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,,
+submodule,SUB-0070,Sustainability records,MOD-046,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,,
+submodule,SUB-0071,Casino and hotel data exchange,MOD-047,Defer to a research backlog,Capability retained. Focused research did not complete this module. Incomplete research does not remove it.,,
+submodule,SUB-0072,Identity and access operations,MOD-048,Extend,Identity operations must carry invitation and account lifecycle states.,,
+submodule,SUB-0073,Roles and permissions operations,MOD-049,Extend,Role permission is the fifth access control. Business-scoped roles remain required.,,
+submodule,SUB-0074,Tenant and organization structure operations,MOD-050,Extend,"Organization structure must keep company, tenant, legal entity, business unit, branch, and workspace distinct.",,
+submodule,SUB-0075,Shared workflow execution service operations,MOD-051,Retain with clarification,Shared runtime for published workflows. Not the workflow designer.,,
+submodule,SUB-0076,Notifications operations,MOD-052,Retain with clarification,Invitation and operational notices. Delivery failure does not reverse a completed transaction.,,
+submodule,SUB-0077,Audit and change history operations,MOD-053,Retain with clarification,"Audit of access, entitlement, activation, and operational changes.",,
+submodule,SUB-0078,Integration and API gateway operations,MOD-054,Retain with clarification,External result stays pending until recorded. No live integration in the prototype.,,
+submodule,SUB-0079,Data import and export operations,MOD-055,Retain with clarification,Import and export remain available for standalone attendance and tasks.,,
+submodule,SUB-0080,Reporting services operations,MOD-056,Retain with clarification,Business-scoped reporting by default. Consolidated reporting remains MBD-008.,,
+submodule,SUB-0081,Master data and configuration operations,MOD-057,Extend,"Configuration must separate entitlement, activation, templates, and master-data classification.",,
+submodule,SUB-0082,Payment integration service operations,MOD-058,Retain with clarification,Payment provider connection. Does not own the business payment.,,
+submodule,SUB-0083,Localization and mobile access operations,MOD-059,Retain unchanged,Localization and mobile access retained. Jurisdiction rules remain open.,,
+submodule,SUB-0084,Stock movements and counts,MOD-042,Retain with clarification,"Owns stock balance, receipt, issue, transfer, and count. Waste is recorded once.",,
+submodule,SUB-0085,"Journals, payables, and cash",MOD-036,Defer to a research backlog,Standalone accounting boundary is retained. Invoice posting procedure was not re-examined.,,
+submodule,SUB-0086,"Recipes, food cost, and outlet exceptions",MOD-017,Retain with clarification,Restaurant operating module. Not a named solution-bundle module. HRS-DEC-011 remains open.,,
+feature,FEAT-00001,Create and maintain a customer profile,MOD-013,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0020
+feature,FEAT-00002,Search availability and create a reservation,MOD-003,Retain with clarification,Feature retained under the clarified parent module.,PARTIALLY VERIFIED,SUB-0005
+feature,FEAT-00003,Cancel or reinstate a reservation,MOD-003,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0005
+feature,FEAT-00004,Create and manage group blocks,MOD-003,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0006
+feature,FEAT-00005,View the room diary and assign rooms,MOD-002,Retain with clarification,Feature retained under the clarified parent module.,PARTIALLY VERIFIED,SUB-0003
+feature,FEAT-00006,Check a guest in,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,PARTIALLY VERIFIED,SUB-0008
+feature,FEAT-00007,Queue an arrival,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0008
+feature,FEAT-00008,Review and update room status,MOD-002,Retain with clarification,Feature retained under the clarified parent module.,PARTIALLY VERIFIED,SUB-0002
+feature,FEAT-00009,Generate and assign housekeeping tasks,MOD-006,Retain with clarification,Feature retained under the clarified parent module.,PARTIALLY VERIFIED,SUB-0012
+feature,FEAT-00010,Open and manage a guest folio,MOD-005,Retain with clarification,Feature retained under the clarified parent module.,PARTIALLY VERIFIED,SUB-0010
+feature,FEAT-00011,Close the business date,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,PARTIALLY VERIFIED,SUB-0009
+feature,FEAT-00012,Configure screens and property controls,MOD-057,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,VERIFIED,SUB-0081
+feature,FEAT-00013,Configure roles and permissions,MOD-049,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,VERIFIED,SUB-0073
+feature,FEAT-00014,Exchange data with external systems,MOD-054,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0078
+feature,FEAT-00015,Run operational reports,MOD-040,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0061
+feature,FEAT-00016,"Manage loyalty claims, tiers, and awards",MOD-014,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0022
+feature,FEAT-00017,Assign cleaning jobs and show the housekeeping timeline,MOD-006,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0012
+feature,FEAT-00018,Use housekeeping checklists and inspections,MOD-006,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0013
+feature,FEAT-00019,Create a maintenance request from housekeeping,MOD-027,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0040
+feature,FEAT-00020,Synchronize housekeeping with the property system,MOD-006,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0012
+feature,FEAT-00021,Plan and schedule preventive maintenance,MOD-027,Retain with clarification,Feature retained under the clarified parent module.,PARTIALLY VERIFIED,SUB-0041
+feature,FEAT-00022,Use the product in more than one language,MOD-059,Retain unchanged,Feature retained unchanged.,VERIFIED,SUB-0083
+feature,FEAT-00023,Clock in and clock out,MOD-031,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0046
+feature,FEAT-00024,Apply location controls to clock events,MOD-031,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0046
+feature,FEAT-00025,Create and publish shifts,MOD-033,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0050
+feature,FEAT-00026,Record time off on the schedule,MOD-032,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0048
+feature,FEAT-00027,Forecast labor for a schedule,MOD-033,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0051
+feature,FEAT-00028,Generate a draft or recommended schedule,MOD-033,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0050
+feature,FEAT-00029,Run payroll across locations,MOD-034,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0052
+feature,FEAT-00030,Create and update a work item,MOD-023,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0032
+feature,FEAT-00031,Break work into subtasks and checklists,MOD-023,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0032
+feature,FEAT-00032,"View work in list, board, and timeline forms",MOD-024,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0034
+feature,FEAT-00033,Automate a workflow from a trigger,MOD-025,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,VERIFIED,SUB-0036
+feature,FEAT-00034,Configure custom fields and task types,MOD-023,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0032
+feature,FEAT-00035,Create recurring work,MOD-023,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0033
+feature,FEAT-00036,Share a work item,MOD-023,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0032
+feature,FEAT-00037,Book a member rate or multi-leg stay,MOD-003,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0005
+feature,FEAT-00038,Post a reservation charge,MOD-005,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0010
+feature,FEAT-00039,Adjust a reservation charge,MOD-005,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0010
+feature,FEAT-00040,Transfer reservation charges,MOD-005,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0010
+feature,FEAT-00041,Post a folio payment,MOD-005,Retain with clarification,Feature retained under the clarified parent module.,PARTIALLY VERIFIED,SUB-0011
+feature,FEAT-00042,Generate a folio or invoice,MOD-005,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0011
+feature,FEAT-00043,Check a guest out,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,PARTIALLY VERIFIED,SUB-0008
+feature,FEAT-00044,Take a room out of order or out of service,MOD-002,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0002
+feature,FEAT-00045,Close a cashier shift,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0009
+feature,FEAT-00046,Predict or record cleaning duration,MOD-006,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0012
+feature,FEAT-00047,View housekeeping work above one property,MOD-006,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0012
+feature,FEAT-00048,Track hotel service jobs,MOD-026,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0038
+feature,FEAT-00049,Send internal team messages,MOD-023,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0032
+feature,FEAT-00050,Control a preventive-maintenance cycle,MOD-027,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0041
+feature,FEAT-00051,Prioritize maintenance by room occupancy,MOD-027,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0040
+feature,FEAT-00052,Register assets for maintenance,MOD-028,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,VERIFIED,SUB-0042
+feature,FEAT-00053,Request time off,MOD-032,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0048
+feature,FEAT-00054,Approve or decline time off,MOD-032,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0049
+feature,FEAT-00055,Maintain leave balances and policies,MOD-032,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0048
+feature,FEAT-00056,Review a time card,MOD-031,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0047
+feature,FEAT-00057,Define task dependencies,MOD-024,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0035
+feature,FEAT-00058,Attach files and comments to a work item,MOD-023,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0032
+feature,FEAT-00059,Follow a work item,MOD-023,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0032
+feature,FEAT-00060,Save and apply a task template,MOD-023,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0033
+feature,FEAT-00061,Import work items from a spreadsheet,MOD-023,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0032
+feature,FEAT-00062,Restrict who can configure custom fields,MOD-049,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,VERIFIED,SUB-0073
+feature,FEAT-00063,Create a walk-in reservation,MOD-003,Retain with clarification,Feature retained under the clarified parent module.,PARTIALLY VERIFIED,SUB-0005
+feature,FEAT-00064,Keep a folio open after departure,MOD-005,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0011
+feature,FEAT-00065,Send a guest message or set a wake-up call,MOD-015,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,VERIFIED,SUB-0023
+feature,FEAT-00066,"Set availability, restrictions, and sell limits",MOD-002,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0004
+feature,FEAT-00067,Record housekeeping discrepancies and room conditions,MOD-006,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0013
+feature,FEAT-00068,Encode or issue a room key,MOD-045,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0067
+feature,FEAT-00069,"Record a guest request, complaint, or incident",MOD-026,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0038
+feature,FEAT-00070,Review an operational change log,MOD-053,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0077
+feature,FEAT-00071,Record a shift handover,MOD-026,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0039
+feature,FEAT-00072,"Track parcels, valet, baggage, or lost items",MOD-026,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0039
+feature,FEAT-00073,Create and schedule a data export,MOD-055,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0079
+feature,FEAT-00074,Export folio or fiscal supporting documents,MOD-005,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0011
+feature,FEAT-00075,Monitor asynchronous integration requests,MOD-054,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0078
+feature,FEAT-00076,Manage accounts receivable,MOD-036,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,VERIFIED,SUB-0055
+feature,FEAT-00077,Recalculate synchronized operational data,MOD-057,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,VERIFIED,SUB-0081
+feature,FEAT-00078,Record housekeeping exceptions,MOD-006,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0013
+feature,FEAT-00079,Assign a shift task list,MOD-023,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0032
+feature,FEAT-00080,Run a regular payroll from time records,MOD-034,Retain with clarification,Feature retained under the clarified parent module.,PARTIALLY VERIFIED,SUB-0052
+feature,FEAT-00081,Run an off-cycle payroll,MOD-034,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0053
+feature,FEAT-00082,Send a team announcement,MOD-029,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0044
+feature,FEAT-00083,Post a job and collect hiring intake,MOD-030,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,VERIFIED,SUB-0045
+feature,FEAT-00084,Create project documents and dashboards,MOD-024,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0034
+feature,FEAT-00085,Track time against work items,MOD-023,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0032
+feature,FEAT-00086,Use task management on a mobile device,MOD-059,Retain unchanged,Feature retained unchanged.,VERIFIED,SUB-0083
+feature,FEAT-00087,Check out from a departure list or report,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0008
+feature,FEAT-00088,"Publish channel rates, availability, and restrictions",MOD-007,Retain with clarification,Feature retained under the clarified parent module.,PARTIALLY VERIFIED,SUB-0014
+feature,FEAT-00089,Split a bill and adjust folio lines,MOD-005,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0010
+feature,FEAT-00090,Refund a folio payment,MOD-005,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0011
+feature,FEAT-00091,Create a split-stay reservation,MOD-003,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0005
+feature,FEAT-00092,Create a rate plan,MOD-003,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0007
+feature,FEAT-00093,Issue a booking confirmation,MOD-003,Retain with clarification,Feature retained under the clarified parent module.,PARTIALLY VERIFIED,SUB-0005
+feature,FEAT-00094,Add an accompanying guest,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,PARTIALLY VERIFIED,SUB-0008
+feature,FEAT-00095,Configure housekeeping status codes and cleaning schedules,MOD-006,Retain with clarification,Feature retained under the clarified parent module.,PARTIALLY VERIFIED,SUB-0012
+feature,FEAT-00096,Sign in through the shared access service,MOD-048,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,PARTIALLY VERIFIED,SUB-0072
+feature,FEAT-00097,Run a workflow instance,MOD-025,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,VERIFIED,SUB-0036
+feature,FEAT-00098,Add an approval step to a workflow,MOD-025,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,VERIFIED,SUB-0037
+feature,FEAT-00099,Configure conditional workflow logic,MOD-025,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,VERIFIED,SUB-0036
+feature,FEAT-00100,Switch or separate organizational accounts,MOD-050,Retain with clarification,Account switching is not multi-business operation inside one tenant.,VERIFIED,SUB-0074
+feature,FEAT-00101,Configure statuses and workflow transitions,MOD-024,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0035
+feature,FEAT-00102,Create a project workspace,MOD-024,Retain with clarification,Project workspace is not the customer operating workspace.,VERIFIED,SUB-0034
+feature,FEAT-00103,Create a legal entity and organization hierarchy,MOD-050,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,VERIFIED,SUB-0074
+feature,FEAT-00104,Configure an HR approval process,MOD-029,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0044
+feature,FEAT-00105,Approve a timesheet,MOD-031,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0047
+feature,FEAT-00106,Create a central reservation,MOD-009,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0016
+feature,FEAT-00107,Create a direct-booking widget,MOD-008,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0015
+feature,FEAT-00108,Set a base price and upload prices,MOD-010,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0017
+feature,FEAT-00109,Unify guest profiles across outlets,MOD-013,Retain with clarification,Feature retained under the clarified parent module.,PARTIALLY VERIFIED,SUB-0020
+feature,FEAT-00110,Complete mobile or guest self check-in,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,PARTIALLY VERIFIED,SUB-0008
+feature,FEAT-00111,Take an outlet payment and maintain menu items,MOD-018,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0026
+feature,FEAT-00112,Create and send an accounting invoice,MOD-036,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0055
+feature,FEAT-00113,Create a storeroom or inventory site,MOD-042,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0064
+feature,FEAT-00114,Create a requisition or purchase order,MOD-041,Retain with clarification,Feature retained under the clarified parent module.,PARTIALLY VERIFIED,SUB-0062
+feature,FEAT-00115,Assign an application and create an access realm,MOD-048,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,VERIFIED,SUB-0072
+feature,FEAT-00116,Take a hospitality payment,MOD-039,Retain with clarification,Feature retained under the clarified parent module.,PARTIALLY VERIFIED,SUB-0059
+feature,FEAT-00117,Create an integration process and call hospitality APIs,MOD-054,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0078
+feature,FEAT-00118,Approve a procurement document,MOD-041,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0063
+feature,FEAT-00119,Enable organization structure inside one account,MOD-050,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,VERIFIED,SUB-0074
+feature,FEAT-00120,"Create, start, and complete a work order",MOD-027,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0040
+feature,FEAT-00121,Create and customize a CRM pipeline,MOD-013,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0021
+feature,FEAT-00122,Create and submit an expense report,MOD-037,Retain unchanged,Feature retained unchanged.,VERIFIED,SUB-0057
+feature,FEAT-00123,Enable workflow version control,MOD-025,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,VERIFIED,SUB-0037
+feature,FEAT-00124,Book a dining reservation,MOD-019,Retain with clarification,Feature retained under the clarified parent module.,PARTIALLY VERIFIED,SUB-0027
+feature,FEAT-00125,Apply a group guest-profile hierarchy,MOD-013,Retain with clarification,Feature retained under the clarified parent module.,PARTIALLY VERIFIED,SUB-0020
+feature,FEAT-00126,Manage and distribute hotel content,MOD-011,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0018
+feature,FEAT-00127,Review market rates and parity violations,MOD-012,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0019
+feature,FEAT-00128,Sell ancillary offers and guide a call-center booking,MOD-015,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0023
+feature,FEAT-00129,Collect reviews and guest feedback,MOD-016,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0024
+feature,FEAT-00130,Manage guest and staff access,MOD-045,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0067
+feature,FEAT-00131,Build a shared guest itinerary,MOD-015,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0023
+feature,FEAT-00132,Schedule spa services,MOD-020,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0028
+feature,FEAT-00133,Create an event,MOD-022,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0030
+feature,FEAT-00134,Manage club membership operations,MOD-043,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0065
+feature,FEAT-00135,Score card-authorization fraud risk,MOD-039,Retain with clarification,Feature retained under the clarified parent module.,PARTIALLY VERIFIED,SUB-0060
+feature,FEAT-00136,Raise a staff safety alert,MOD-026,Retain with clarification,Feature retained under the clarified parent module.,PARTIALLY VERIFIED,SUB-0038
+feature,FEAT-00137,Assign hospitality training,MOD-035,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0054
+feature,FEAT-00138,Publish a hospitality website,MOD-008,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0015
+feature,FEAT-00139,Bid and match metasearch prices,MOD-012,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0019
+feature,FEAT-00140,Identify group meeting opportunities,MOD-022,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0031
+feature,FEAT-00141,Operate a golf tee sheet and multi-course operation,MOD-021,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0029
+feature,FEAT-00142,Control parking access and payment,MOD-044,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0066
+feature,FEAT-00143,Control guestroom energy use,MOD-046,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0069
+feature,FEAT-00144,Collect hotel sustainability data,MOD-046,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0070
+feature,FEAT-00145,Present in-room media and manage guest Wi-Fi,MOD-045,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0068
+feature,FEAT-00146,Create a budget and rolling forecast,MOD-038,Retain unchanged,Feature retained unchanged.,PARTIALLY VERIFIED,SUB-0058
+feature,FEAT-00147,Import accounting actuals,MOD-036,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,VERIFIED,SUB-0056
+feature,FEAT-00148,Configure location and workforce settings,MOD-029,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0043
+feature,FEAT-00149,Represent restaurant management beyond the register,MOD-017,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0025
+feature,FEAT-00150,Support software delivery and testing statuses,MOD-024,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0035
+feature,FEAT-00151,Exchange casino and hotel guest data,MOD-047,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0071
+feature,FEAT-00152,Operate multiple businesses inside one tenant,MOD-050,Requires stakeholder decision,Multi-business operation depends on MBD-001 through MBD-010.,PROPOSED,SUB-0074
+feature,FEAT-00153,Use a shared workflow runtime inside business modules,MOD-051,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0075
+feature,FEAT-00154,Separate business payment management from payment integration,MOD-039,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0059
+feature,FEAT-00155,Define custom task types,MOD-023,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0032
+feature,FEAT-00156,Use a task checklist,MOD-023,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0032
+feature,FEAT-00157,Comment on a work item,MOD-023,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0032
+feature,FEAT-00158,Schedule a wake-up call,MOD-015,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,VERIFIED,SUB-0023
+feature,FEAT-00159,Take a room out of service,MOD-002,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0002
+feature,FEAT-00160,Flag an arrival for advance check-in,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0008
+feature,FEAT-00161,Check in multiple arrivals together,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0008
+feature,FEAT-00162,Reverse a same-day check-in,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0008
+feature,FEAT-00163,Reinstate a checked-out reservation,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0008
+feature,FEAT-00164,Place a room on hold,MOD-002,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0003
+feature,FEAT-00165,Swap or shift assigned rooms,MOD-002,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0003
+feature,FEAT-00166,Move an in-house guest to another room,MOD-002,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0003
+feature,FEAT-00167,Batch-assign rooms to arrivals,MOD-002,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0003
+feature,FEAT-00168,Add or archive a menu item,MOD-018,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0026
+feature,FEAT-00169,Manage guest Wi-Fi access,MOD-045,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0068
+feature,FEAT-00170,Set channel sell limits,MOD-007,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0014
+feature,FEAT-00171,Bulk-update channel inventory,MOD-007,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0014
+feature,FEAT-00172,Distribute a multi-property rate plan,MOD-007,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0014
+feature,FEAT-00173,Create and post a purchase order,MOD-041,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0062
+feature,FEAT-00174,Guide a call-center reservation,MOD-009,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PARTIALLY VERIFIED,SUB-0016
+feature,FEAT-00175,Create a project dashboard,MOD-024,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0034
+feature,FEAT-00176,Book a multi-leg stay,MOD-003,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0005
+feature,FEAT-00177,Review property availability,MOD-002,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0004
+feature,FEAT-00178,Schedule a data export,MOD-055,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0079
+feature,FEAT-00179,Maintain fiscal supporting documents,MOD-005,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0011
+feature,FEAT-00180,Use the housekeeping board,MOD-006,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0012
+feature,FEAT-00181,Track housekeeping attendant progress,MOD-006,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0012
+feature,FEAT-00182,Create and manage a hotel request ticket,MOD-026,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0038
+feature,FEAT-00183,Automate an HR workflow,MOD-029,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0044
+feature,FEAT-00184,Add another business to an account,MOD-050,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,VERIFIED,SUB-0074
+feature,FEAT-00185,Assign a work item to one or more people,MOD-023,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0032
+feature,FEAT-00186,Share or restrict a record by company,MOD-050,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,VERIFIED,SUB-0074
+feature,FEAT-00187,Configure inter-company transactions,MOD-050,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,VERIFIED,SUB-0074
+feature,FEAT-00188,Manage hotel service orders,MOD-026,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0038
+feature,FEAT-00189,Generate a recommended weekly schedule,MOD-033,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0050
+feature,FEAT-00190,Maintain sell limits,MOD-002,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0004
+feature,FEAT-00191,Apply a temporary room condition,MOD-002,Retain with clarification,Feature retained under the clarified parent module.,VERIFIED,SUB-0004
+feature,FEAT-00192,Coordinate property stay operations,MOD-001,Retain with clarification,Feature retained under the clarified parent module.,PARTIALLY VERIFIED,SUB-0001
+feature,FEAT-00193,Deliver operational notifications,MOD-052,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0076
+feature,FEAT-00194,Produce operational and consolidated reports,MOD-056,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0080
+feature,FEAT-00195,Connect a payment provider,MOD-058,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0082
+feature,FEAT-00196,Register or import the minimum employee data required for attendance,MOD-031,Requires stakeholder decision,Minimum employee record remains unconfirmed. WFM-DEC-002.,PROPOSED,SUB-0046
+feature,FEAT-00197,Configure attendance policies,MOD-031,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0046
+feature,FEAT-00198,Record mobile attendance,MOD-031,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0046
+feature,FEAT-00199,Record late arrival and early departure,MOD-031,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0047
+feature,FEAT-00200,Resolve missing attendance entries,MOD-031,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0047
+feature,FEAT-00201,Correct attendance with approval,MOD-031,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0047
+feature,FEAT-00202,Produce attendance reports,MOD-031,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0047
+feature,FEAT-00203,Export approved time for optional payroll integration,MOD-031,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0047
+feature,FEAT-00204,Set task priority and deadline,MOD-023,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0032
+feature,FEAT-00205,Approve or reject a task,MOD-023,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0032
+feature,FEAT-00206,Reassign a task,MOD-023,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0032
+feature,FEAT-00207,Escalate an overdue task,MOD-023,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0032
+feature,FEAT-00208,Complete and reopen a task,MOD-023,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0032
+feature,FEAT-00209,Assign a task across authorized businesses,MOD-023,Requires stakeholder decision,Cross-business assignment depends on MBD-004.,PROPOSED,SUB-0032
+feature,FEAT-00210,"Define workflow stages, statuses, and transitions",MOD-025,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,PROPOSED,SUB-0036
+feature,FEAT-00211,Publish a workflow definition,MOD-025,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,PROPOSED,SUB-0036
+feature,FEAT-00212,Deactivate a workflow definition,MOD-025,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,PROPOSED,SUB-0036
+feature,FEAT-00213,Run different workflows in the same business,MOD-025,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,PROPOSED,SUB-0036
+feature,FEAT-00214,Escalate a workflow step when a deadline passes,MOD-025,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,PROPOSED,SUB-0037
+feature,FEAT-00215,Restrict workflow access by role,MOD-025,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,PROPOSED,SUB-0037
+feature,FEAT-00216,Onboard a tenant,MOD-050,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,PROPOSED,SUB-0074
+feature,FEAT-00217,Create a business inside an existing tenant,MOD-050,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,PROPOSED,SUB-0074
+feature,FEAT-00218,Invite a user into a tenant and business,MOD-050,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,PROPOSED,SUB-0074
+feature,FEAT-00219,Record customer module entitlement,MOD-057,Requires stakeholder decision,Entitlement scope depends on MBD-009. Packaging is not approved.,PROPOSED,SUB-0081
+feature,FEAT-00220,Activate or deactivate a module for a business,MOD-057,Retain with clarification,Activation is separate from entitlement. Deactivation must restrict new use and retain records.,PROPOSED,SUB-0081
+feature,FEAT-00221,Provision a user account for an invited person,MOD-048,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,PROPOSED,SUB-0072
+feature,FEAT-00222,Assign a business-specific role,MOD-049,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,PROPOSED,SUB-0073
+feature,FEAT-00223,Enforce tenant-level and business-level authorization,MOD-049,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,PROPOSED,SUB-0073
+feature,FEAT-00224,Create and maintain an employee record,MOD-029,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0043
+feature,FEAT-00225,Assign an employee to one or more businesses,MOD-029,Requires stakeholder decision,Membership in more than one business depends on MBD-004.,PROPOSED,SUB-0043
+feature,FEAT-00226,Onboard and offboard an employee,MOD-029,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0043
+feature,FEAT-00227,Apply shift rules to attendance without requiring workforce scheduling,MOD-031,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0046
+feature,FEAT-00228,Record overtime against attendance,MOD-031,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0047
+feature,FEAT-00229,Manage tenant lifecycle states,MOD-050,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,PROPOSED,SUB-0074
+feature,FEAT-00230,Grant a user membership in more than one business,MOD-050,Requires stakeholder decision,Membership in more than one business depends on MBD-004.,PROPOSED,SUB-0074
+feature,FEAT-00231,Manage business units and locations,MOD-050,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,PROPOSED,SUB-0074
+feature,FEAT-00232,Classify master data as tenant-shared or business-specific,MOD-057,Requires stakeholder decision,Shared versus business-specific master data depends on MBD-005.,PROPOSED,SUB-0081
+feature,FEAT-00233,Create and customize a workflow template,MOD-025,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,PROPOSED,SUB-0036
+feature,FEAT-00234,Record a task dependency,MOD-023,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0032
+feature,FEAT-00235,Select an authorized business context after sign-in,MOD-048,Retain with clarification,Feature retained. Parent module clarification or extension does not replace this identifier.,PROPOSED,SUB-0072
+feature,FEAT-00236,Record web attendance,MOD-031,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0046
+feature,FEAT-00237,Produce task reports,MOD-023,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0032
+feature,FEAT-00238,Create and update a project,MOD-024,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0034
+feature,FEAT-00239,Assign project members,MOD-024,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0034
+feature,FEAT-00240,Close and reopen a project,MOD-024,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0035
+feature,FEAT-00241,Record a candidate application,MOD-030,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0045
+feature,FEAT-00242,Move an application through hiring statuses,MOD-030,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0045
+feature,FEAT-00243,Record an interview outcome,MOD-030,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0045
+feature,FEAT-00244,Record a hiring decision,MOD-030,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0045
+feature,FEAT-00245,Cancel a leave request,MOD-032,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0048
+feature,FEAT-00246,Operate leave without payroll,MOD-032,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0048
+feature,FEAT-00247,Configure a business-specific shift policy,MOD-033,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0050
+feature,FEAT-00248,Assign an employee to a shift,MOD-033,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0050
+feature,FEAT-00249,Configure payroll calculation inputs,MOD-034,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0052
+feature,FEAT-00250,Record unresolved jurisdiction payroll obligations,MOD-034,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0052
+feature,FEAT-00251,Run payroll from imported time without leave management,MOD-034,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0052
+feature,FEAT-00252,Configure a hotel property,MOD-001,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0001
+feature,FEAT-00253,Manage multiple properties in one tenant,MOD-001,Requires stakeholder decision,Multi-property nesting depends on MBD-002 and MBD-003.,PROPOSED,SUB-0001
+feature,FEAT-00254,Maintain property operational settings and policies,MOD-001,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0001
+feature,FEAT-00255,Maintain the property business date,MOD-001,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0001
+feature,FEAT-00256,Define accommodation types,MOD-001,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0001
+feature,FEAT-00257,Show a property operational dashboard,MOD-001,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0001
+feature,FEAT-00258,Coordinate activated lodging modules,MOD-001,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0001
+feature,FEAT-00259,Control multi-property and multi-business access,MOD-001,Requires stakeholder decision,Multi-property and multi-business access depends on open MBD decisions.,PROPOSED,SUB-0001
+feature,FEAT-00260,Produce property operational reports,MOD-001,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0001
+feature,FEAT-00261,Synchronize cross-module stay status,MOD-001,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0001
+feature,FEAT-00262,Record property configuration exceptions,MOD-001,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0001
+feature,FEAT-00263,Define room types and categories,MOD-002,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0002
+feature,FEAT-00264,Maintain physical room inventory,MOD-002,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0002
+feature,FEAT-00265,Configure room amenities,MOD-002,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0002
+feature,FEAT-00266,Set room occupancy capacity,MOD-002,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0002
+feature,FEAT-00267,Reconcile room occupancy,MOD-002,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0002
+feature,FEAT-00268,Record housekeeping status on a room,MOD-002,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0002
+feature,FEAT-00269,Record a room inspection result,MOD-002,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0002
+feature,FEAT-00270,Apply a maintenance restriction to a room,MOD-002,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0002
+feature,FEAT-00271,Allocate a room type to a reservation,MOD-002,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0003
+feature,FEAT-00272,Change an assigned room,MOD-002,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0003
+feature,FEAT-00273,Report room availability,MOD-002,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0004
+feature,FEAT-00274,Distinguish sellable availability from physical inventory,MOD-002,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0004
+feature,FEAT-00275,Create a corporate reservation,MOD-003,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0005
+feature,FEAT-00276,Modify a reservation,MOD-003,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0005
+feature,FEAT-00277,Record a reservation deposit or guarantee,MOD-003,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0005
+feature,FEAT-00278,Process a no-show,MOD-003,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0005
+feature,FEAT-00279,Place a reservation on a waiting list,MOD-003,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0005
+feature,FEAT-00280,Schedule arrival and departure,MOD-003,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0005
+feature,FEAT-00281,Record booking source and guest details,MOD-003,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0005
+feature,FEAT-00282,Select a room type during booking,MOD-003,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0005
+feature,FEAT-00283,Apply group overbooking and sell-limit policy,MOD-003,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0006
+feature,FEAT-00284,Attach a package to a rate plan,MOD-003,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0007
+feature,FEAT-00285,Produce reservation reports,MOD-003,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0007
+feature,FEAT-00286,Register a guest at arrival,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0008
+feature,FEAT-00287,Record identity verification status,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0008
+feature,FEAT-00288,Perform early check-in,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0008
+feature,FEAT-00289,Check in a walk-in guest,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0008
+feature,FEAT-00290,Operate an in-house stay,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0008
+feature,FEAT-00291,Perform late check-out,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0008
+feature,FEAT-00292,Perform express checkout,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0008
+feature,FEAT-00293,Handle a check-out exception,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0008
+feature,FEAT-00294,Change a room during the stay,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0008
+feature,FEAT-00295,Open a cashier shift,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0009
+feature,FEAT-00296,Hand over a front-desk shift,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0009
+feature,FEAT-00297,Reconcile reservations and occupancy,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0009
+feature,FEAT-00298,Run night audit checks,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0009
+feature,FEAT-00299,Advance the business date,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0009
+feature,FEAT-00300,Record a night-audit exception,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0009
+feature,FEAT-00301,Produce front-desk operational reports,MOD-004,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0009
+feature,FEAT-00302,Create multiple folio windows,MOD-005,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0010
+feature,FEAT-00303,Configure charge types,MOD-005,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0010
+feature,FEAT-00304,Post a room charge,MOD-005,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0010
+feature,FEAT-00305,Post an ancillary charge,MOD-005,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0010
+feature,FEAT-00306,Apply a folio discount,MOD-005,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0010
+feature,FEAT-00307,Post a deposit to a folio,MOD-005,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0010
+feature,FEAT-00308,Route charges to corporate billing,MOD-005,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0010
+feature,FEAT-00309,Request and approve a refund,MOD-005,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0011
+feature,FEAT-00310,Settle a folio,MOD-005,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0011
+feature,FEAT-00311,Configure tax and service charge display,MOD-005,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0011
+feature,FEAT-00312,Reconcile folio postings,MOD-005,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0011
+feature,FEAT-00313,Retain folio history,MOD-005,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0011
+feature,FEAT-00314,Maintain housekeeping personnel assignments,MOD-006,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0012
+feature,FEAT-00315,Assign cleaning manually or automatically,MOD-006,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0012
+feature,FEAT-00316,Set cleaning priority,MOD-006,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0012
+feature,FEAT-00317,Release a room after cleaning,MOD-006,Retain with clarification,Cleaning completion is not room release unless the property ready-state rule is met.,PROPOSED,SUB-0012
+feature,FEAT-00318,Report housekeeping productivity,MOD-006,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0012
+feature,FEAT-00319,Return a failed inspection to cleaning rework,MOD-006,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0013
+feature,FEAT-00320,Escalate a housekeeping finding to maintenance,MOD-006,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0013
+feature,FEAT-00321,Record linen and laundry as unresolved scope,MOD-006,Defer to a research backlog,Linen and laundry remain unresolved scope. The feature is retained.,PROPOSED,SUB-0013
+feature,FEAT-00322,Record a housekeeping lost-and-found item,MOD-006,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0013
+feature,FEAT-00323,Classify a hotel service request,MOD-026,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0038
+feature,FEAT-00324,Assign a hotel service request,MOD-026,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0038
+feature,FEAT-00325,Set request priority and deadline,MOD-026,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0038
+feature,FEAT-00326,Escalate an overdue service request,MOD-026,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0038
+feature,FEAT-00327,Transfer a request between departments,MOD-026,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0038
+feature,FEAT-00328,Complete a hotel service request,MOD-026,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0038
+feature,FEAT-00329,Record guest feedback on a request,MOD-026,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0038
+feature,FEAT-00330,Refer a service request to maintenance,MOD-026,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0038
+feature,FEAT-00331,Report hotel service requests,MOD-026,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0039
+feature,FEAT-00332,Assign a work order to a technician,MOD-027,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0040
+feature,FEAT-00333,Record work-order labor and parts,MOD-027,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0040
+feature,FEAT-00334,Restrict a room from a maintenance work order,MOD-027,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0040
+feature,FEAT-00335,Generate due preventive work,MOD-027,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0041
+feature,FEAT-00336,Defer preventive maintenance,MOD-027,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0041
+feature,FEAT-00337,Record asset location and condition,MOD-028,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0042
+feature,FEAT-00338,Link an asset to a work order,MOD-028,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0042
+feature,FEAT-00339,Retire an asset,MOD-028,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0042
+feature,FEAT-00340,Maintain a supplier record,MOD-041,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0062
+feature,FEAT-00341,Receive goods against a purchase order,MOD-041,Retain with clarification,Goods receipt is the inventory handoff. Purchase-order confirmation does not increase stock.,PROPOSED,SUB-0062
+feature,FEAT-00342,Reject a procurement document,MOD-041,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0063
+feature,FEAT-00343,Record stock on hand,MOD-042,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0084
+feature,FEAT-00344,Issue stock from a storeroom,MOD-042,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0084
+feature,FEAT-00345,Transfer stock between storerooms,MOD-042,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0084
+feature,FEAT-00346,Count stock and record a variance,MOD-042,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0084
+feature,FEAT-00347,Configure an integration endpoint,MOD-054,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0078
+feature,FEAT-00348,Retry a failed integration request,MOD-054,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0078
+feature,FEAT-00349,Map integration fields,MOD-054,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0078
+feature,FEAT-00350,Maintain a billing account,MOD-036,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0055
+feature,FEAT-00351,Allocate a receipt to a receivable,MOD-036,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0055
+feature,FEAT-00352,Issue a credit note,MOD-036,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0055
+feature,FEAT-00353,Maintain a chart of accounts,MOD-036,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0085
+feature,FEAT-00354,Post a balanced journal,MOD-036,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0085
+feature,FEAT-00355,Record a supplier payable,MOD-036,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0085
+feature,FEAT-00356,Record a cash or bank movement,MOD-036,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0085
+feature,FEAT-00357,Record a reconciliation difference,MOD-036,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0085
+feature,FEAT-00358,Classify a posting by cost center,MOD-036,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0085
+feature,FEAT-00359,Close an accounting period,MOD-036,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0085
+feature,FEAT-00360,Add an expense line,MOD-037,Retain unchanged,Feature retained unchanged.,PROPOSED,SUB-0057
+feature,FEAT-00361,Record an expense receipt reference,MOD-037,Retain unchanged,Feature retained unchanged.,PROPOSED,SUB-0057
+feature,FEAT-00362,Approve or reject an expense report,MOD-037,Retain unchanged,Feature retained unchanged.,PROPOSED,SUB-0057
+feature,FEAT-00363,Mark an approved expense ready for reimbursement,MOD-037,Retain unchanged,Feature retained unchanged.,PROPOSED,SUB-0057
+feature,FEAT-00364,Create a budget version,MOD-038,Retain unchanged,Feature retained unchanged.,PROPOSED,SUB-0058
+feature,FEAT-00365,Approve a budget version,MOD-038,Retain unchanged,Feature retained unchanged.,PROPOSED,SUB-0058
+feature,FEAT-00366,Compare budget with actuals,MOD-038,Retain unchanged,Feature retained unchanged.,PROPOSED,SUB-0058
+feature,FEAT-00367,Revise a rolling forecast,MOD-038,Retain unchanged,Feature retained unchanged.,PROPOSED,SUB-0058
+feature,FEAT-00368,Refund a captured payment,MOD-039,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0059
+feature,FEAT-00369,Void an uncaptured payment,MOD-039,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0059
+feature,FEAT-00370,Hold a payment for fraud review,MOD-039,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0060
+feature,FEAT-00371,Release or reject a held payment,MOD-039,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0060
+feature,FEAT-00372,Define a business-scoped report,MOD-040,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0061
+feature,FEAT-00373,Schedule report delivery,MOD-040,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0061
+feature,FEAT-00374,Restrict report visibility,MOD-040,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0061
+feature,FEAT-00375,Submit a payment authorization request,MOD-058,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0082
+feature,FEAT-00376,Record a provider result,MOD-058,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0082
+feature,FEAT-00377,Submit a provider refund request,MOD-058,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0082
+feature,FEAT-00378,Record a provider failure,MOD-058,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0082
+feature,FEAT-00379,Record a failed channel publication,MOD-007,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0014
+feature,FEAT-00380,Map a channel product,MOD-007,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0014
+feature,FEAT-00381,Search direct-booking availability,MOD-008,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0015
+feature,FEAT-00382,Submit a direct booking request,MOD-008,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0015
+feature,FEAT-00383,Modify a central reservation,MOD-009,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0016
+feature,FEAT-00384,Cancel a central reservation,MOD-009,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0016
+feature,FEAT-00385,Hand off a central reservation,MOD-009,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0016
+feature,FEAT-00386,Approve a price set,MOD-010,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0017
+feature,FEAT-00387,Release approved prices,MOD-010,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0017
+feature,FEAT-00388,Save a content version,MOD-011,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0018
+feature,FEAT-00389,Attach a media reference,MOD-011,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0018
+feature,FEAT-00390,Record a market rate observation,MOD-012,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0019
+feature,FEAT-00391,Close a parity difference review,MOD-012,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0019
+feature,FEAT-00392,Record a suspected duplicate profile,MOD-013,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0020
+feature,FEAT-00393,Create a sales opportunity,MOD-013,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0021
+feature,FEAT-00394,Record a sales activity,MOD-013,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0021
+feature,FEAT-00395,Enroll a loyalty member,MOD-014,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0022
+feature,FEAT-00396,Record loyalty points earned,MOD-014,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0022
+feature,FEAT-00397,Redeem an accepted award,MOD-014,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0022
+feature,FEAT-00398,Record message delivery status,MOD-015,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0023
+feature,FEAT-00399,Cancel a wake-up call,MOD-015,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0023
+feature,FEAT-00400,Respond to guest feedback,MOD-016,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0024
+feature,FEAT-00401,Escalate a guest complaint,MOD-016,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0024
+feature,FEAT-00402,Close reviewed feedback,MOD-016,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0024
+feature,FEAT-00403,Open a restaurant service period,MOD-017,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0025
+feature,FEAT-00404,Seat a restaurant table,MOD-017,Defer to a research backlog,Seating remains partially evidenced. The feature is retained.,PROPOSED,SUB-0025
+feature,FEAT-00405,Send a kitchen ticket,MOD-017,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0025
+feature,FEAT-00406,Mark a kitchen ticket prepared,MOD-017,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0025
+feature,FEAT-00407,Maintain a recipe reference,MOD-017,Defer to a research backlog,Recipe depletion was not verified. The feature is retained.,PROPOSED,SUB-0086
+feature,FEAT-00408,Record an intended food cost,MOD-017,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0086
+feature,FEAT-00409,Record outlet waste,MOD-017,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0086
+feature,FEAT-00410,Record a room-service order,MOD-017,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0086
+feature,FEAT-00411,Record a minibar posting,MOD-017,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0086
+feature,FEAT-00412,Open an outlet check,MOD-018,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0026
+feature,FEAT-00413,Add an item to a check,MOD-018,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0026
+feature,FEAT-00414,Void an outlet check,MOD-018,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0026
+feature,FEAT-00415,Modify a dining reservation,MOD-019,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0027
+feature,FEAT-00416,Cancel a dining reservation,MOD-019,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0027
+feature,FEAT-00417,Seat a dining reservation,MOD-019,Retain with clarification,Feature retained under the clarified parent module.,PROPOSED,SUB-0027
+feature,FEAT-00418,Assign a spa therapist,MOD-020,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0028
+feature,FEAT-00419,Complete a spa appointment,MOD-020,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0028
+feature,FEAT-00420,Cancel a spa appointment,MOD-020,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0028
+feature,FEAT-00421,Book a tee time,MOD-021,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0029
+feature,FEAT-00422,Check in a tee time,MOD-021,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0029
+feature,FEAT-00423,Cancel a tee time,MOD-021,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0029
+feature,FEAT-00424,Hold function space for an event,MOD-022,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0030
+feature,FEAT-00425,Confirm an event,MOD-022,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0030
+feature,FEAT-00426,Record an intended event contract reference,MOD-022,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0030
+feature,FEAT-00427,Record an intended catering request,MOD-022,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0030
+feature,FEAT-00428,Convert a group opportunity to an event,MOD-022,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0031
+feature,FEAT-00429,Maintain a training course,MOD-035,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0054
+feature,FEAT-00430,Record training completion,MOD-035,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0054
+feature,FEAT-00431,Identify overdue training,MOD-035,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0054
+feature,FEAT-00432,Renew a membership,MOD-043,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0065
+feature,FEAT-00433,Suspend a membership,MOD-043,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0065
+feature,FEAT-00434,Check membership access,MOD-043,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0065
+feature,FEAT-00435,Record parking entry,MOD-044,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0066
+feature,FEAT-00436,Record parking exit,MOD-044,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0066
+feature,FEAT-00437,Record parking payment,MOD-044,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0066
+feature,FEAT-00438,Revoke an access credential,MOD-045,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0067
+feature,FEAT-00439,End a guest Wi-Fi grant,MOD-045,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0068
+feature,FEAT-00440,Record an energy-control override,MOD-046,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0069
+feature,FEAT-00441,Correct a sustainability reading,MOD-046,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0070
+feature,FEAT-00442,Match a casino guest to a hospitality guest,MOD-047,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0071
+feature,FEAT-00443,Record a failed casino guest match,MOD-047,Defer to a research backlog,Feature retained. Parent module is on the research backlog.,PROPOSED,SUB-0071
