@@ -387,6 +387,10 @@ export function apply(prev: SimState, action: string, payload: Record<string, st
       return state;
     }
     const admin = state.people.find((item) => item.id === "amina")!;
+    if (admin.account === "active") {
+      note(state, "block", "The administrator account is already Active. Re-invitation does not change the account.", null);
+      return state;
+    }
     admin.account = "invited";
     admin.tenantMember = true;
     state.customer.tenantStatus = "onboarding";
@@ -398,6 +402,25 @@ export function apply(prev: SimState, action: string, payload: Record<string, st
     if (!person) return state;
     if (state.customer?.status === "disabled") {
       note(state, "block", "Customer account is Disabled.");
+      return state;
+    }
+    const acting = actor(state);
+    const administrator = state.people.find((item) => item.id === "amina");
+    const adminMayAccept = state.role === "superadmin" || ((state.role === "tenantAdmin" || state.role === "businessAdmin") && administrator?.account === "active");
+    if (acting?.id !== person.id && !adminMayAccept) {
+      note(state, "block", "Role permission failed. Only the invited person or an active administrator can accept this invitation.");
+      return state;
+    }
+    if (person.account === "suspended") {
+      note(state, "block", "A suspended account cannot be activated by accepting an invitation. Restore the account.");
+      return state;
+    }
+    if (person.account === "active") {
+      note(state, "block", `${person.name} is already Active. Accepting the invitation does not change the account.`);
+      return state;
+    }
+    if (person.account !== "invited") {
+      note(state, "block", "Only an invited account can accept an invitation.");
       return state;
     }
     person.account = "active";
@@ -680,7 +703,12 @@ export function apply(prev: SimState, action: string, payload: Record<string, st
     }
     if (state.role !== "superadmin" && !requireAdmin(state)) return state;
     const person = state.people.find((item) => item.id === payload.id);
-    if (person) person.account = "suspended";
+    if (!person) return state;
+    if (person.id === "nabila") {
+      note(state, "block", "The Platform Superadmin account cannot be suspended from customer administration.", null);
+      return state;
+    }
+    person.account = "suspended";
     note(state, "ok", "Account suspended. History remains.");
     return state;
   }
@@ -691,7 +719,12 @@ export function apply(prev: SimState, action: string, payload: Record<string, st
     }
     if (state.role !== "superadmin" && !requireAdmin(state)) return state;
     const person = state.people.find((item) => item.id === payload.id);
-    if (person) person.account = "active";
+    if (!person) return state;
+    if (person.account !== "suspended") {
+      note(state, "block", "Restore applies only to a suspended account. An invited account must accept the invitation.");
+      return state;
+    }
+    person.account = "active";
     note(state, "ok", "Account restored to Active.");
     return state;
   }
@@ -728,6 +761,10 @@ export function apply(prev: SimState, action: string, payload: Record<string, st
 
   if (action === "clock-in") {
     if (!requireOperation(state, "MOD-031", ["employee"], "SUB-0046")) return state;
+    if (record!.attendance.timesheet === "approved" || record!.attendance.clockIn) {
+      note(state, "block", "Clock-in refused. This business already has a clock-in or an approved timesheet.");
+      return state;
+    }
     record!.attendance.clockIn = "09:02";
     record!.attendance.exception = null;
     note(state, "ok", "Clock-in recorded on this business only.");
@@ -765,6 +802,10 @@ export function apply(prev: SimState, action: string, payload: Record<string, st
   }
   if (action === "request-leave") {
     if (!requireOperation(state, "MOD-032", ["employee"], "SUB-0048")) return state;
+    if (record!.leave.status === "pending" || record!.leave.status === "approved") {
+      note(state, "block", "Leave request refused. This business already has a pending or approved request.");
+      return state;
+    }
     record!.leave.status = "pending";
     note(state, "ok", "Leave request submitted. Scheduling is not required. DEP-0032 is optional.");
     return state;
@@ -987,6 +1028,10 @@ export function apply(prev: SimState, action: string, payload: Record<string, st
       note(state, "block", "Payment requires an existing unpaid restaurant check.");
       return state;
     }
+    if (business?.modules.includes("MOD-017") && check.status !== "prepared" && check.status !== "payment-failed") {
+      note(state, "block", "Payment waits until the kitchen prepares the fired item.");
+      return state;
+    }
     check.status = "paid";
     note(state, "ok", "Local payment recorded on the check.");
     return state;
@@ -1018,6 +1063,10 @@ export function apply(prev: SimState, action: string, payload: Record<string, st
   }
   if (action === "confirm-order") {
     if (!requireOperation(state, "MOD-041", ["buyer"], "SUB-0062")) return state;
+    if (record!.stock.order === "confirmed" || record!.stock.order === "received") {
+      note(state, "block", "This order is already confirmed or received. A second receipt needs a new order.");
+      return state;
+    }
     record!.stock.order = "confirmed";
     note(state, "ok", "Purchase confirmed. Stock did not increase. AC-047.");
     return state;
@@ -1070,6 +1119,10 @@ export function apply(prev: SimState, action: string, payload: Record<string, st
   }
   if (action === "start-workflow") {
     if (!requireOperation(state, "MOD-025", ["manager", "approver", "employee"])) return state;
+    if (record!.workflow.instanceStatus === "running") {
+      note(state, "block", "A running instance keeps its started version. Start is refused until that instance completes.");
+      return state;
+    }
     record!.workflow.instanceVersion = record!.workflow.definitionVersion;
     record!.workflow.instanceStatus = "running";
     note(state, "ok", `Instance started on version ${record!.workflow.instanceVersion}.`);
@@ -1282,6 +1335,8 @@ export function buildScenario(name: string): SimState {
       { id: "mina", role: "housekeeper" },
       { id: "rahim", role: "inspector" },
     ]);
+    const hotel = state.businesses.find((item) => item.type === "hotel");
+    if (hotel) hotel.inspectionRequired = true;
     state.screen = "workspace";
     state.role = "frontDesk";
     return state;

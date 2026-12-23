@@ -1,0 +1,28 @@
+role,check,baseline_status,final_status,evidence
+Platform Superadmin,publish catalog,Passed,Passed,IND-PUBLISH
+Platform Superadmin,disable customer,Passed,Passed,QA-DISABLED-STOPS-OPS setup
+Tenant administrator,disable customer,Passed,Passed,QA-TENANT-DISABLE
+Employee,disable customer,Passed,Passed,REG-A3
+Invited administrator,save company,Passed,Passed,IND-INVITED-CONFIG
+Employee,create business,Passed,Passed,QA-EMPLOYEE-CREATE-BIZ
+Unassigned employee,clock in,Passed,Passed,QA-INVITED-OR-UNASSIGNED
+Suspended employee,clock in,Passed,Passed,IND-SUSPEND and RETEST-SUSPEND
+Outsider,read business,Passed,Passed,IND-OUTSIDER-READ
+Role assignment,does not create membership,Passed,Passed,REG-A4-MEMBERSHIP
+Role assignment,does not add entitlement or modules,Passed,Passed,IND-ROLE-NO-ENTITLEMENT
+Employee,approve timesheet,Passed,Passed,IND-EMPLOYEE-APPROVE
+Employee,suspend another account,Passed,Passed,IND-EMPLOYEE-SUSPEND
+Outsider,accept administrator invitation,Failed,Passed,IND-OUTSIDER-ACCEPT and RETEST2-OUTSIDER
+Platform Superadmin,restore invited administrator,Failed,Passed,IND-RESTORE-INVITED and RETEST2-RESTORE
+Tenant administrator,accept suspended employee,Failed,Passed,IND-ACCEPT-SUSPENDED and RETEST2-ACCEPT-SUSPENDED
+Tenant administrator,suspend Platform Superadmin,Failed,Passed,IND-SUSPEND-SUPERADMIN
+Employee on hotel scenario,create reservation,Passed,Passed,IND-EMPLOYEE-RESERVE refused because the employee account was not active on that scenario
+Front desk,hotel reservation,Passed,Passed,hotel quick start
+Housekeeper,clean room,Passed,Passed,IND-CLEAN
+Inspector,fail inspection on Hotel stay,Failed,Passed,RETEST2-FAIL-INSPECT
+Server,pay before kitchen preparation,Failed,Passed,RETEST2-PAY-KITCHEN
+Kitchen,prepare fired item,Passed,Passed,happy-restaurant
+Buyer,confirm purchase,Passed,Passed,IND-CONFIRM-STOCK
+Stock user,receive goods,Passed,Passed,IND-RECEIVE
+Manager,restart running workflow,Failed,Passed,RETEST2-WORKFLOW
+Approver,approve leave without request,Passed,Passed,IND-APPROVE-NO-LEAVE

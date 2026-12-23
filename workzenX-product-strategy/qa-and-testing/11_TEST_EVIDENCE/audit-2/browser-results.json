@@ -1,0 +1,117 @@
+{
+  "loadMs": 9,
+  "results": [
+    {
+      "id": "BR2-LOAD",
+      "status": "Passed",
+      "actual": "load 9ms"
+    },
+    {
+      "id": "BR2-SCREEN-Customers and companies",
+      "status": "Passed",
+      "actual": "SIMULATED ENTERPRISE SOFTWARE workzenX Fictional records only. This demonstrat"
+    },
+    {
+      "id": "BR2-SCREEN-Users and activation",
+      "status": "Passed",
+      "actual": "SIMULATED ENTERPRISE SOFTWARE workzenX Fictional records only. This demonstrat"
+    },
+    {
+      "id": "BR2-SCREEN-Workspace templates",
+      "status": "Passed",
+      "actual": "SIMULATED ENTERPRISE SOFTWARE workzenX Fictional records only. This demonstrat"
+    },
+    {
+      "id": "BR2-SCREEN-Solution builder",
+      "status": "Passed",
+      "actual": "SIMULATED ENTERPRISE SOFTWARE workzenX Fictional records only. This demonstrat"
+    },
+    {
+      "id": "BR2-SCREEN-Business workspace",
+      "status": "Passed",
+      "actual": "SIMULATED ENTERPRISE SOFTWARE workzenX Fictional records only. This demonstrat"
+    },
+    {
+      "id": "BR2-SCREEN-Reporting and audit",
+      "status": "Passed",
+      "actual": "SIMULATED ENTERPRISE SOFTWARE workzenX Fictional records only. This demonstrat"
+    },
+    {
+      "id": "BR2-SCREEN-Platform console",
+      "status": "Passed",
+      "actual": "SIMULATED ENTERPRISE SOFTWARE workzenX Fictional records only. This demonstrat"
+    },
+    {
+      "id": "BR2-HOTEL-QUICK-FAIL-INSPECT",
+      "status": "Failed",
+      "actual": "button=true; Inspection is off; clean"
+    },
+    {
+      "id": "BR2-VERIFY-FAIL-CONTROL",
+      "status": "Failed",
+      "actual": "fail verification control=false"
+    },
+    {
+      "id": "BR2-PAY-BEFORE-KITCHEN",
+      "status": "Failed",
+      "actual": "payment recorded while item still sent"
+    },
+    {
+      "id": "BR2-REPEAT-RECEIPT",
+      "status": "Failed",
+      "actual": "stock 24"
+    },
+    {
+      "id": "BR2-WORKFLOW-RESTART",
+      "status": "Failed",
+      "actual": "running instance replaced by version 2"
+    },
+    {
+      "id": "BR2-OUTSIDER-ACCEPT",
+      "status": "Failed",
+      "actual": "outsider activated administrator"
+    },
+    {
+      "id": "BR2-SUSPEND-SUPERADMIN",
+      "status": "Not Run",
+      "actual": "Users screen hides Nabila Chowdhury. Engine accepted tenant-admin suspend of the platform superadmin."
+    },
+    {
+      "id": "BR2-RESTORE-INVITED",
+      "status": "Failed",
+      "actual": "Initial script acted as invited tenant administrator and was refused for that reason. Superadmin retest restored Amina Rahman from Invited to Active. Screenshot restore-invited-admin-superadmin.png."
+    },
+    {
+      "id": "BR2-ATTEND-REPORT",
+      "status": "Passed",
+      "actual": "attendance report scoped"
+    },
+    {
+      "id": "BR2-BRANCH-LABEL",
+      "status": "Passed",
+      "actual": "branch and location labels present"
+    },
+    {
+      "id": "BR2-TABLET",
+      "status": "Passed",
+      "actual": "{\"overflow\":false,\"clock\":true}"
+    },
+    {
+      "id": "BR2-MOBILE",
+      "status": "Passed",
+      "actual": "{\"overflow\":false,\"clock\":true,\"role\":true}"
+    },
+    {
+      "id": "BR2-REFRESH",
+      "status": "Passed",
+      "actual": "scenario survived refresh"
+    },
+    {
+      "id": "BR2-CONSOLE",
+      "status": "Passed",
+      "actual": "errors=none failed=none"
+    }
+  ],
+  "errors": [],
+  "failedRequests": []
+}

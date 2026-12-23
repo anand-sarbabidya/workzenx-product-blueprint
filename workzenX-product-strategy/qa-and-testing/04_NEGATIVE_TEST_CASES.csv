@@ -1,0 +1,22 @@
+test_id,baseline_status,final_status,baseline_actual,final_actual
+QA-REPEAT-CLOCK-IN,Failed,Passed,Second clock-in recorded,Second clock-in refused and time unchanged
+QA-CLOCK-AFTER-APPROVAL,Failed,Passed,Clock-in accepted after approval,Clock-in refused after approval
+QA-LEAVE-REOPEN,Failed,Passed,Approved leave returned to pending,Approved leave stayed approved
+QA-REINVITE-RESETS-ADMIN,Failed,Passed,Administrator returned to Invited,Administrator stayed Active
+QA-SUSPENDED-CLOCK,Passed,Passed,Suspended clock-in refused,Suspended clock-in refused
+QA-MISSING-DEP,Passed,Passed,Missing reservation and room dependencies named,Missing dependencies still named
+QA-UNENTITLED,Passed,Passed,Payroll selection refused,Payroll selection refused
+QA-OUTSIDER-READ,Passed,Passed,Outsider could not read the business,Outsider could not read the business
+QA-DISABLED-STOPS-OPS,Passed,Passed,Disabled customer stopped operation,Disabled customer stopped operation
+QA-DUPLICATE-CHECK,Passed,Passed,Second open check refused,Second open check refused
+QA-DEACTIVATE-PENDING,Passed,Passed,Clock-in stopped after deactivation,Clock-in stopped after deactivation
+QA-CROSS-BIZ-WRITE,Passed,Passed,Cross-business switch refused,Cross-business switch refused
+BR-REPEAT-CLOCK,Failed,Passed,Second clock-in reported success,Second clock-in refused
+BR-LEAVE-REOPEN,Failed,Passed,Approved leave returned to pending,Approved leave stayed approved
+BR-REINVITE,Failed,Passed,Administrator returned to Invited,Administrator stayed Active
+IND-OUTSIDER-ACCEPT,Failed,Passed,Outsider activated the administrator,Outsider acceptance refused
+IND-RESTORE-INVITED,Failed,Passed,Superadmin restore activated an invited administrator,Restore refused and account stayed Invited
+IND-ACCEPT-SUSPENDED,Failed,Passed,Accept invitation reactivated a suspended employee,Accept refused and account stayed suspended
+IND-PAY-BEFORE-KITCHEN,Failed,Passed,Payment recorded while the item was still sent,Payment refused until preparation
+IND-RECONFIRM-RECEIVE,Failed,Passed,Second receipt raised stock from 18 to 24,Second confirmation refused and stock stayed 18
+IND-WF-RESTART,Failed,Passed,Restart replaced the running instance with version 2,Restart refused and instance stayed on version 1

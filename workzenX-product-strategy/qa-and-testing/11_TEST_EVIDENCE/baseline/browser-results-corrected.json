@@ -1,0 +1,142 @@
+[
+  {
+    "id": "BR-LOAD-DESKTOP",
+    "status": "Passed",
+    "actual": "load 1011ms"
+  },
+  {
+    "id": "BR-LOAD-TIME",
+    "status": "Passed",
+    "actual": "1011ms"
+  },
+  {
+    "id": "BR-GUIDED",
+    "status": "Passed",
+    "actual": "guided 334ms"
+  },
+  {
+    "id": "BR-GUIDED-TIME",
+    "status": "Passed",
+    "actual": "334ms"
+  },
+  {
+    "id": "BR-WORKFLOW-CONTROLS",
+    "status": "Failed",
+    "actual": "publish=false start=false; text mentions workflow=true"
+  },
+  {
+    "id": "BR-PROJECT-CONTROLS",
+    "status": "Not Applicable",
+    "actual": "MOD-024 is activated by the software template, but project submodules SUB-0034 and SUB-0035 are classified future. Missing project actions are deferred, not a defect."
+  },
+  {
+    "id": "BR-SUSPEND-CONTROL",
+    "status": "Failed",
+    "actual": "suspend button=false"
+  },
+  {
+    "id": "BR-FAIL-INSPECTION-CONTROL",
+    "status": "Failed",
+    "actual": "fail inspection button=false"
+  },
+  {
+    "id": "BR-ARRIVAL-POLICY-CONTROL",
+    "status": "Failed",
+    "actual": "arrival policy control=false"
+  },
+  {
+    "id": "BR-SCHEDULING-VISIBLE",
+    "status": "Passed",
+    "actual": "MOD-033 visible in builder=true"
+  },
+  {
+    "id": "BR-REFRESH",
+    "status": "Passed",
+    "actual": "clock-in survived refresh"
+  },
+  {
+    "id": "BR-RESET",
+    "status": "Passed",
+    "actual": "reset returned to start"
+  },
+  {
+    "id": "BR-DIRECT",
+    "status": "Passed",
+    "actual": "status 200"
+  },
+  {
+    "id": "BR-HISTORY",
+    "status": "Passed",
+    "actual": "back navigation did not crash; single-page state is local"
+  },
+  {
+    "id": "BR-DESKTOP-ERRORS",
+    "status": "Passed",
+    "actual": "errors=none failed=none"
+  },
+  {
+    "id": "BR-TABLET",
+    "status": "Passed",
+    "actual": "clock visible, overflow=false"
+  },
+  {
+    "id": "BR-TABLET-ERRORS",
+    "status": "Passed",
+    "actual": "none"
+  },
+  {
+    "id": "BR-MOBILE",
+    "status": "Passed",
+    "actual": "clock visible, overflow=false"
+  },
+  {
+    "id": "BR-MOBILE-ERRORS",
+    "status": "Passed",
+    "actual": "none"
+  },
+  {
+    "id": "BR-FILE-OPEN",
+    "status": "Not Applicable",
+    "actual": "File open loads HTML but CSS/JS use absolute /_next/ paths. HTTP hosting is the documented requirement. Not treated as a product defect."
+  },
+  {
+    "id": "BR-FILE-TIME",
+    "status": "Passed",
+    "actual": "1007ms"
+  },
+  {
+    "id": "BR-REPEAT-CLOCK",
+    "status": "Failed",
+    "actual": "second clock-in reported success"
+  },
+  {
+    "id": "BR-CLOCK-AFTER-APPROVAL",
+    "status": "Failed",
+    "actual": "clock-in accepted after approval"
+  },
+  {
+    "id": "BR-LEAVE-REOPEN",
+    "status": "Failed",
+    "actual": "approved leave returned to pending"
+  },
+  {
+    "id": "BR-REINVITE",
+    "status": "Failed",
+    "actual": "administrator returned to Invited"
+  },
+  {
+    "id": "BR-REPORT-CONTEXT",
+    "status": "Failed",
+    "actual": "Attendance report shows Hotel none, Checks 0, and Stock 12."
+  },
+  {
+    "id": "BR-BRANCH-RECORD",
+    "status": "Failed",
+    "actual": "branch and location shown as records"
+  },
+  {
+    "id": "BR-AUDIT2-ERRORS",
+    "status": "Passed",
+    "actual": "none"
+  }
+]

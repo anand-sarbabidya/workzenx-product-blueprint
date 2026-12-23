@@ -1,0 +1,34 @@
+requirement,statement,module,workflow,acceptance,test_case,result,bug_id,capability_class
+REQ-ONBOARD,SaaS onboarding and activation,MOD-057,RX-SCN-001,AC-010,REG-A5,Passed,,implemented
+REQ-ISOLATION,Records isolated by business,MOD-050,RX-SCN-015,AC-049,REG-A1,Passed,,implemented
+REQ-PLATFORM,Only Superadmin disables customer,MOD-057,Access refusals,AC-030,REG-A3,Passed,,implemented
+REQ-MEMBERSHIP,Role assignment does not create membership,MOD-049,RX-SCN-003,AC-034,REG-A4-MEMBERSHIP,Passed,,implemented
+REQ-ATTEND,Standalone attendance cycle,MOD-031,RX-SCN-006,AC-021,QA-CLOCKOUT-NO-IN,Passed,,implemented
+REQ-ATTEND-STATE,Clock-in cannot rewrite an open or approved record,MOD-031,RX-SCN-006,AC-021,BR-REPEAT-CLOCK,Passed,BUG-002,implemented
+REQ-LEAVE,Leave approval requires pending request,MOD-032,RX-SCN-007,AC-041,REG-A8,Passed,,implemented
+REQ-LEAVE-STATE,Approved leave stays approved,MOD-032,RX-SCN-007,AC-041,RETEST-LEAVE,Passed,BUG-003,implemented
+REQ-HOTEL,Checkout does not release room,MOD-004,RX-SCN-010,AC-044,QA-CHECKOUT-DIRTY,Passed,,implemented
+REQ-INSPECT-FAIL,Failed inspection returns room to cleaning,MOD-006,RX-SCN-010,AC-044,RETEST-FAIL-INSPECTION,Passed,BUG-006,implemented
+REQ-REST,Failed payment keeps check open,MOD-018,RX-SCN-011,AC-046,QA-FAILED-PAYMENT-CLOSE,Passed,,implemented
+REQ-STOCK,Receipt increases stock,MOD-042,RX-SCN-012,AC-047,QA-RECEIVE-STOCK,Passed,,implemented
+REQ-MAINT,Unverified restriction blocks release,MOD-027,RX-SCN-013,AC-048,QA-RELEASE-WHILE-UNVERIFIED,Passed,,implemented
+REQ-WF,Running workflow keeps started version,MOD-025,RX-SCN-014,AC-038,RETEST-WORKFLOW,Passed,BUG-004,implemented
+REQ-PROJECT,Project delivery cycle,MOD-024,RX-SCN-014,AC-038,BR-PROJECT-CONTROLS,Not Applicable,,deferred
+REQ-SUSPEND,Suspended account cannot operate,MOD-048,RX-SCN-006,AC-031,RETEST-SUSPEND,Passed,BUG-005,implemented
+REQ-ADMIN,Active administrator is not reset by re-invite,MOD-048,RX-SCN-002,AC-013,BR-REINVITE,Passed,BUG-001,implemented
+REQ-REPORT,Report uses current business records,MOD-053,Reporting,AC-063,BR-REPORT-CONTEXT,Passed,BUG-007,implemented
+REQ-BRANCH,Branch and location shown separately from legal entity,MOD-050,RX-SCN-002,AC-012,BR-BRANCH-RECORD,Passed,BUG-008,implemented
+REQ-ARRIVAL,Arrival policy can be selected and stays labeled,MOD-004,RX-SCN-009,AC-045,BR-ARRIVAL-POLICY-CONTROL,Passed,BUG-009,implemented
+REQ-NIGHT,Hotel night audit,MOD-004,HRS-DEC-004,HRS-DEC-004,none,Not Applicable,,decision-blocked
+REQ-PAYROLL,Payroll remains unentitled,MOD-034,Catalog,AC-017,QA-UNENTITLED,Passed,,documentation-only
+REQ-CHANNEL,Channel operations,MOD-007,Catalog,AC-023,catalog review,Not Applicable,,documentation-only
+REQ-ACCEPT,Only the invited person or an active administrator accepts an invitation,MOD-048,RX-SCN-003,AC-031,IND-OUTSIDER-ACCEPT,Passed,BUG-010,implemented
+REQ-RESTORE,Restore does not activate an invited account,MOD-048,RX-SCN-003,AC-031,IND-RESTORE-INVITED,Passed,BUG-011,implemented
+REQ-SUSPEND-ACCEPT,Accepting an invitation does not reactivate a suspended account,MOD-048,RX-SCN-006,AC-031,IND-ACCEPT-SUSPENDED,Passed,BUG-012,implemented
+REQ-KITCHEN-PAY,Payment waits for kitchen preparation when kitchen is active,MOD-017,RX-SCN-011,AC-046,IND-PAY-BEFORE-KITCHEN,Passed,BUG-013,implemented
+REQ-RECEIPT-ONCE,A received order cannot increase stock again,MOD-042,RX-SCN-012,AC-047,IND-RECONFIRM-RECEIVE,Passed,BUG-014,implemented
+REQ-WF-RUNNING,A running workflow instance is not replaced by a new start,MOD-025,RX-SCN-014,AC-038,IND-WF-RESTART,Passed,BUG-015,implemented
+REQ-HOTEL-INSPECT,Hotel stay can demonstrate failed inspection,MOD-006,RX-SCN-010,AC-044,IND-FAIL-INSPECT-DEFAULT,Passed,BUG-016,implemented
+REQ-VERIFY-FAIL,Failed maintenance verification keeps the restriction,MOD-027,RX-SCN-013,AC-048,BR2-VERIFY-FAIL-CONTROL,Passed,BUG-019,implemented
+REQ-SUPERADMIN-SUSPEND,Customer administration cannot suspend the Platform Superadmin,MOD-057,Access refusals,AC-030,IND-SUSPEND-SUPERADMIN,Passed,BUG-017,implemented
+REQ-GUIDED-ACTOR,Guided demonstration shows the current acting role,MOD-057,RX-SCN-001,AC-065,BR2-GUIDED-ACTOR,Passed,BUG-018,implemented

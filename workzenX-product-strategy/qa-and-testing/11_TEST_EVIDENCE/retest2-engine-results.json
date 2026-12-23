@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ENG2-OUTSIDER",
+    "status": "Passed",
+    "actual": "Role permission failed. Only the invited person or an active administrator can accept this invitation."
+  },
+  {
+    "id": "ENG2-RESTORE",
+    "status": "Passed",
+    "actual": "invited Restore applies only to a suspended account. An invited account must accept the invitation."
+  },
+  {
+    "id": "ENG2-SUSPEND-SUPER",
+    "status": "Passed",
+    "actual": "The Platform Superadmin account cannot be suspended from customer administration."
+  },
+  {
+    "id": "ENG2-ACCEPT-SUSPEND",
+    "status": "Passed",
+    "actual": "A suspended account cannot be activated by accepting an invitation. Restore the account."
+  },
+  {
+    "id": "ENG2-PAY",
+    "status": "Passed",
+    "actual": "Payment waits until the kitchen prepares the fired item."
+  },
+  {
+    "id": "ENG2-RECEIPT",
+    "status": "Passed",
+    "actual": "18"
+  },
+  {
+    "id": "ENG2-WF",
+    "status": "Passed",
+    "actual": "{\"definitionVersion\":2,\"instanceVersion\":1,\"instanceStatus\":\"running\"}"
+  },
+  {
+    "id": "ENG2-INSPECT-FLAG",
+    "status": "Passed",
+    "actual": "true"
+  },
+  {
+    "id": "ENG2-VERIFY-FAIL",
+    "status": "Passed",
+    "actual": "Verification failed. The restriction remains."
+  }
+]

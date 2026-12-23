@@ -1,0 +1,53 @@
+{
+  "first_baseline": {
+    "total": 91,
+    "executed": 89,
+    "passed": 75,
+    "failed": 14,
+    "na": 2,
+    "execution_rate": 97.8,
+    "pass_rate": 84.3
+  },
+  "first_correction": {
+    "total": 96,
+    "executed": 94,
+    "passed": 94,
+    "failed": 0,
+    "na": 2,
+    "execution_rate": 97.9,
+    "pass_rate": 100.0
+  },
+  "second_engine_baseline": {
+    "total": 77,
+    "executed": 76,
+    "passed": 69,
+    "failed": 7,
+    "na": 1,
+    "pass_rate": 90.8
+  },
+  "second_browser_baseline": {
+    "total": 22,
+    "executed": 21,
+    "passed": 14,
+    "failed": 7,
+    "not_run": 1,
+    "pass_rate": 66.7
+  },
+  "final_verification": {
+    "regression_passed": 31,
+    "regression_failed": 0,
+    "engine_retest_passed": 9,
+    "browser_retest_passed": 13,
+    "guided_onboarding": "Passed",
+    "cold_reload_ms": 2004
+  },
+  "bugs_found": 19,
+  "bugs_resolved": 19,
+  "bugs_open": 0,
+  "severity_found": {
+    "S1": 0,
+    "S2": 14,
+    "S3": 5,
+    "S4": 0
+  }
+}

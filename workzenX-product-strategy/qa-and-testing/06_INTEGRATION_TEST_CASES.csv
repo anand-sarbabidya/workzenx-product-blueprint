@@ -1,0 +1,14 @@
+handoff,baseline_status,final_status,evidence
+Attendance to timesheet,Passed,Passed,IND-CLOCK-OUT and IND-APPROVE
+Leave without scheduling,Passed,Passed,IND-LEAVE-NO-SCHED
+Leave to scheduling when inactive,Passed,Passed,IND-SHIFT-OPTIONAL
+Reservation to checkout to housekeeping,Passed,Passed,IND-CHECKOUT-DIRTY and IND-CLEAN
+Checkout to inspection to release,Failed,Passed,Hotel stay initially left inspection off. RETEST2-FAIL-INSPECT returned the room to dirty
+Maintenance verification and release,Failed,Passed,Engine refused unverified release. Fail verification control was absent and was added. RETEST2-FAIL-VERIFY
+Restaurant order to kitchen to payment,Failed,Passed,Payment was accepted before preparation. RETEST2-PAY-KITCHEN refused it
+Failed payment keeps check open,Passed,Passed,IND-FAIL-PAY and IND-CLOSE-UNPAID
+Purchase to receipt to inventory,Failed,Passed,Repeat receipt raised stock to 24. RETEST2-RECEIPT kept stock at 18
+Task assignment to completion,Passed,Passed,IND-COMPLETE-TASK
+Workflow version publication to running instance,Failed,Passed,Restart replaced the running version. RETEST2-WORKFLOW kept version 1
+Business isolation,Passed,Passed,IND-SWITCH-ISOLATION
+Failure in one module does not rewrite another,Passed,Passed,IND-SHIFT-OPTIONAL left approved leave unchanged

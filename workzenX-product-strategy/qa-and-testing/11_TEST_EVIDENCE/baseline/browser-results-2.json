@@ -1,0 +1,37 @@
+[
+  {
+    "id": "BR-REPEAT-CLOCK",
+    "status": "Failed",
+    "actual": "second clock-in reported success"
+  },
+  {
+    "id": "BR-CLOCK-AFTER-APPROVAL",
+    "status": "Failed",
+    "actual": "clock-in accepted after approval"
+  },
+  {
+    "id": "BR-LEAVE-REOPEN",
+    "status": "Failed",
+    "actual": "approved leave returned to pending"
+  },
+  {
+    "id": "BR-REINVITE",
+    "status": "Failed",
+    "actual": "administrator returned to Invited"
+  },
+  {
+    "id": "BR-REPORT-CONTEXT",
+    "status": "Passed",
+    "actual": "attendance report shows hotel and stock fields"
+  },
+  {
+    "id": "BR-BRANCH-RECORD",
+    "status": "Failed",
+    "actual": "branch and location shown as records"
+  },
+  {
+    "id": "BR-AUDIT2-ERRORS",
+    "status": "Passed",
+    "actual": "none"
+  }
+]

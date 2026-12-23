@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>workzenX QA dashboard</title>
+  <style>
+    body { margin: 0; font-family: Georgia, serif; background: #f3f6f4; color: #14211c; }
+    header { background: #102820; color: #f4f7f5; padding: 24px; }
+    main { max-width: 1100px; margin: 0 auto; padding: 24px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+    article { background: white; border: 1px solid #d5e0db; border-radius: 12px; padding: 16px; }
+    .n { font-size: 28px; font-weight: 700; }
+    table { width: 100%; border-collapse: collapse; background: white; }
+    td, th { border-bottom: 1px solid #e4eeea; text-align: left; padding: 8px; }
+  </style>
+</head>
+<body>
+  <header>
+    <p>Independent QA result after the second correction</p>
+    <h1>workzenX prototype dashboard</h1>
+    <p>Computed from executed cases. The two audit waves use different case lists and are shown separately. Not a production certification.</p>
+  </header>
+  <main>
+    <h2>First audit baseline</h2>
+    <section class="grid">
+      <article><p>Total cases</p><p class="n">91</p></article>
+      <article><p>Executed</p><p class="n">89</p></article>
+      <article><p>Passed</p><p class="n">75</p></article>
+      <article><p>Failed</p><p class="n">14</p></article>
+      <article><p>Not applicable</p><p class="n">2</p></article>
+      <article><p>Execution rate</p><p class="n">97.8%</p></article>
+      <article><p>Pass rate</p><p class="n">84.3%</p></article>
+    </section>
+    <h2>Second audit baseline</h2>
+    <section class="grid">
+      <article><p>Engine executed</p><p class="n">76</p></article>
+      <article><p>Engine passed</p><p class="n">69</p></article>
+      <article><p>Engine failed</p><p class="n">7</p></article>
+      <article><p>Engine pass rate</p><p class="n">90.8%</p></article>
+      <article><p>Browser executed</p><p class="n">21</p></article>
+      <article><p>Browser passed</p><p class="n">14</p></article>
+      <article><p>Browser failed</p><p class="n">7</p></article>
+      <article><p>Browser not run</p><p class="n">1</p></article>
+      <article><p>Browser pass rate</p><p class="n">66.7%</p></article>
+    </section>
+    <h2>Final verification after correction</h2>
+    <section class="grid">
+      <article><p>Regression passed</p><p class="n">31</p></article>
+      <article><p>Regression failed</p><p class="n">0</p></article>
+      <article><p>Engine retest passed</p><p class="n">9</p></article>
+      <article><p>Browser retest passed</p><p class="n">13</p></article>
+      <article><p>Guided onboarding</p><p class="n">Passed</p></article>
+      <article><p>Open defects</p><p class="n">0</p></article>
+      <article><p>Resolved defects</p><p class="n">19</p></article>
+    </section>
+    <h2>Defects</h2>
+    <table>
+      <tr><th>Severity</th><th>Found</th><th>Open</th><th>Resolved</th></tr>
+      <tr><td>S1 Critical</td><td>0</td><td>0</td><td>0</td></tr>
+      <tr><td>S2 High</td><td>14</td><td>0</td><td>14</td></tr>
+      <tr><td>S3 Medium</td><td>5</td><td>0</td><td>5</td></tr>
+      <tr><td>S4 Low</td><td>0</td><td>0</td><td>0</td></tr>
+    </table>
+    <h2>Defects by module</h2>
+    <table>
+      <tr><th>Module</th><th>Bugs</th></tr>
+      <tr><td>MOD-048 Identity</td><td>BUG-001, BUG-005, BUG-010, BUG-011, BUG-012</td></tr>
+      <tr><td>MOD-031 Attendance</td><td>BUG-002</td></tr>
+      <tr><td>MOD-032 Leave</td><td>BUG-003</td></tr>
+      <tr><td>MOD-025 Workflow</td><td>BUG-004, BUG-015</td></tr>
+      <tr><td>MOD-006 Housekeeping</td><td>BUG-006, BUG-016</td></tr>
+      <tr><td>MOD-053 Audit</td><td>BUG-007</td></tr>
+      <tr><td>MOD-050 Organization</td><td>BUG-008</td></tr>
+      <tr><td>MOD-004 Front desk</td><td>BUG-009</td></tr>
+      <tr><td>MOD-018 Point of sale</td><td>BUG-013</td></tr>
+      <tr><td>MOD-042 Inventory</td><td>BUG-014</td></tr>
+      <tr><td>MOD-057 Entitlement and activation</td><td>BUG-017, BUG-018</td></tr>
+      <tr><td>MOD-027 Maintenance</td><td>BUG-019</td></tr>
+    </table>
+    <h2>Coverage</h2>
+    <p>Requirement rows: 33. Implemented rows passed after correction. Project delivery is deferred. Night audit is decision-blocked. Payroll and channel remain documentation-only.</p>
+    <p>Workflow coverage after correction includes attendance, leave, hotel inspection and release, maintenance verification, restaurant kitchen and payment, stock receipt, task completion, and workflow version.</p>
+    <p>Regression: the 11 earlier assertions passed after the final correction. Engine regression passed 31 checks.</p>
+    <p>Browser coverage: Chrome 157 desktop, tablet, and mobile tested. Firefox, Chromium, and WebKit Not Tested.</p>
+    <p><strong>Management demonstration readiness:</strong> ready for the corrected simulated prototype. Not production ready.</p>
+  </main>
+</body>
+</html>

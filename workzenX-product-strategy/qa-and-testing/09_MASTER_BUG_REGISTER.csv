@@ -1,0 +1,20 @@
+bug_id,title,severity,priority,management_system,module,submodule,feature,workflow,acceptance,status,retest
+BUG-001,Re-inviting an active administrator returns the account to Invited,S2,P1,Platform onboarding,MOD-048,Identity,,RX-SCN-002,AC-013,Resolved,Passed
+BUG-002,Clock-in can be repeated and accepted after timesheet approval,S2,P1,Workforce,MOD-031,SUB-0046,FEAT-00023,RX-SCN-006,AC-021,Resolved,Passed
+BUG-003,A new leave request resets an approved leave to pending,S2,P1,Workforce,MOD-032,SUB-0048,FEAT-00053,RX-SCN-007,AC-041,Resolved,Passed
+BUG-004,Workflow actions missing from the software workspace,S2,P1,Software delivery,MOD-025,SUB-0036,FEAT-00211,RX-SCN-014,AC-038,Resolved,Passed
+BUG-005,Suspend and restore controls absent,S2,P1,User administration,MOD-048,,,RX-SCN-006,AC-031,Resolved,Passed
+BUG-006,Failed inspection control absent,S2,P1,Hotel operations,MOD-006,SUB-0013,FEAT-00319,RX-SCN-010,AC-044,Resolved,Passed
+BUG-007,Attendance report shows unrelated hotel and stock fields,S3,P2,Reporting,MOD-053,,,RX-SCN-015,AC-063,Resolved,Passed
+BUG-008,Branch not shown as a distinct record,S3,P2,Company setup,MOD-050,,,RX-SCN-002,AC-012,Resolved,Passed
+BUG-009,Arrival continue policy cannot be selected,S3,P2,Hotel configuration,MOD-004,SUB-0008,FEAT-00006,RX-SCN-009,AC-045,Resolved,Passed
+BUG-010,An outsider can accept the administrator invitation,S2,P1,User activation,MOD-048,,,RX-SCN-003,AC-031,Resolved,Passed
+BUG-011,Restore activates an invited administrator who has not accepted,S2,P1,User activation,MOD-048,,,RX-SCN-003,AC-013,Resolved,Passed
+BUG-012,Accept invitation reactivates a suspended employee,S2,P1,User activation,MOD-048,,,RX-SCN-006,AC-031,Resolved,Passed
+BUG-013,Payment succeeds before kitchen preparation,S2,P1,Restaurant operations,MOD-018,SUB-0026,,RX-SCN-011,AC-046,Resolved,Passed
+BUG-014,A received purchase can be confirmed and received again,S2,P1,Inventory and purchasing,MOD-042,SUB-0084,,RX-SCN-012,AC-047,Resolved,Passed
+BUG-015,Starting a workflow again replaces a running instance version,S2,P1,Software delivery,MOD-025,SUB-0036,FEAT-00211,RX-SCN-014,AC-038,Resolved,Passed
+BUG-016,Hotel stay leaves inspection off so failed inspection cannot complete,S2,P1,Hotel operations,MOD-006,SUB-0013,,RX-SCN-010,AC-044,Resolved,Passed
+BUG-017,Tenant administrator can suspend the Platform Superadmin in the engine,S3,P2,Platform administration,MOD-057,,,Access refusals,AC-030,Resolved,Passed
+BUG-018,Guided stage names a fixed actor that can disagree with the selected role,S3,P2,Guided demonstration,MOD-057,,,RX-SCN-001,AC-065,Resolved,Passed
+BUG-019,Failed maintenance verification cannot be performed from the hotel screen,S2,P1,Hotel operations,MOD-027,SUB-0040,,RX-SCN-013,AC-048,Resolved,Passed

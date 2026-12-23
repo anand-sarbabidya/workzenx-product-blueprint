@@ -1,0 +1,541 @@
+[
+  {
+    "id": "IND-REG-BEFORE-CATALOG",
+    "area": "onboarding",
+    "status": "Passed",
+    "expected": "Register refused before catalog publish",
+    "actual": "Catalog is not published."
+  },
+  {
+    "id": "IND-PUBLISH",
+    "area": "onboarding",
+    "status": "Passed",
+    "expected": "Superadmin publishes catalog and attendance template",
+    "actual": "published=true attendance=published"
+  },
+  {
+    "id": "IND-EMPLOYEE-PUBLISH",
+    "area": "access",
+    "status": "Passed",
+    "expected": "Employee cannot publish a template",
+    "actual": "draft Role permission failed. Platform administration belongs to the Platform Superadmin."
+  },
+  {
+    "id": "IND-REGISTER",
+    "area": "onboarding",
+    "status": "Passed",
+    "expected": "Customer registered with active status and entitlement",
+    "actual": "status=active entitled=23"
+  },
+  {
+    "id": "IND-INVITE-ADMIN",
+    "area": "onboarding",
+    "status": "Passed",
+    "expected": "Administrator becomes Invited",
+    "actual": "invited"
+  },
+  {
+    "id": "IND-INVITED-CONFIG",
+    "area": "access",
+    "status": "Passed",
+    "expected": "Invited administrator cannot save company",
+    "actual": "Account activation failed. The invited administrator cannot configure the workspace."
+  },
+  {
+    "id": "IND-COMPANY",
+    "area": "onboarding",
+    "status": "Passed",
+    "expected": "Active administrator saves company and legal entity separately",
+    "actual": "Northline Holdings, customer organization | Northline Legal Entity, shown separately and not finalized. MBD-002 remains open."
+  },
+  {
+    "id": "IND-MISSING-TYPE",
+    "area": "negative",
+    "status": "Passed",
+    "expected": "Missing business type is refused and no business is created",
+    "actual": "0 Business type is missing. Workspace setup does not start."
+  },
+  {
+    "id": "IND-BRANCH-ENTITY",
+    "area": "negative",
+    "status": "Passed",
+    "expected": "Branch cannot be created as a legal entity",
+    "actual": "A branch cannot be created as an independent legal entity. AC-015."
+  },
+  {
+    "id": "IND-SAME-TYPE",
+    "area": "multi-business",
+    "status": "Passed",
+    "expected": "Two attendance businesses receive distinct IDs",
+    "actual": "biz-0001 biz-0002"
+  },
+  {
+    "id": "IND-DRAFT-TEMPLATE",
+    "area": "onboarding",
+    "status": "Passed",
+    "expected": "Draft hotel template cannot be previewed",
+    "actual": "draft Draft template cannot be selected."
+  },
+  {
+    "id": "IND-PREVIEW",
+    "area": "onboarding",
+    "status": "Passed",
+    "expected": "Preview does not activate the workspace",
+    "actual": "previewed"
+  },
+  {
+    "id": "IND-ACTIVATE-BEFORE-READY",
+    "area": "negative",
+    "status": "Passed",
+    "expected": "Activation refused before Ready",
+    "actual": "previewed Activation requires an explicit Ready state. Run readiness checks first."
+  },
+  {
+    "id": "IND-MISSING-MASTER",
+    "area": "negative",
+    "status": "Passed",
+    "expected": "Missing employee record blocks readiness and names the item",
+    "actual": "Activation blocked. Missing: Minimum employee record. DEP-0005 fallback, WFM-DEC-002 provisional."
+  },
+  {
+    "id": "IND-UNENTITLED",
+    "area": "access",
+    "status": "Passed",
+    "expected": "Payroll cannot be selected",
+    "actual": "Commercial entitlement failed. MOD-034 cannot be selected."
+  },
+  {
+    "id": "IND-MANDATORY-SUB",
+    "area": "negative",
+    "status": "Passed",
+    "expected": "Mandatory attendance submodule cannot be removed",
+    "actual": "SUB-0046 is mandatory for MOD-031 and cannot be removed."
+  },
+  {
+    "id": "IND-READY",
+    "area": "onboarding",
+    "status": "Passed",
+    "expected": "Readiness sets Ready, not Active",
+    "actual": "ready"
+  },
+  {
+    "id": "IND-ACTIVATE",
+    "area": "onboarding",
+    "status": "Passed",
+    "expected": "Ready workspace activates with attendance only",
+    "actual": "MOD-031"
+  },
+  {
+    "id": "IND-CLOCK-IN",
+    "area": "attendance",
+    "status": "Passed",
+    "expected": "Employee clocks in on attendance-only workspace",
+    "actual": "09:02 Clock-in recorded on this business only."
+  },
+  {
+    "id": "IND-REPEAT-CLOCK",
+    "area": "negative",
+    "status": "Passed",
+    "expected": "Second clock-in refused and time unchanged",
+    "actual": "09:02 Clock-in refused. This business already has a clock-in or an approved timesheet."
+  },
+  {
+    "id": "IND-CLOCK-OUT",
+    "area": "attendance",
+    "status": "Passed",
+    "expected": "Clock-out records time and needs review when timesheet submodule is on",
+    "actual": "17:41 needs-review"
+  },
+  {
+    "id": "IND-EMPLOYEE-APPROVE",
+    "area": "access",
+    "status": "Passed",
+    "expected": "Employee cannot approve timesheet",
+    "actual": "needs-review Role permission failed. This member does not hold the required role on this business."
+  },
+  {
+    "id": "IND-APPROVE",
+    "area": "attendance",
+    "status": "Passed",
+    "expected": "Approver approves timesheet after clock-out",
+    "actual": "approved"
+  },
+  {
+    "id": "IND-CLOCK-AFTER-APPROVAL",
+    "area": "negative",
+    "status": "Passed",
+    "expected": "Clock-in after approval refused and approved state kept",
+    "actual": "approved Clock-in refused. This business already has a clock-in or an approved timesheet."
+  },
+  {
+    "id": "IND-DEACTIVATE-HISTORY",
+    "area": "attendance",
+    "status": "Passed",
+    "expected": "Deactivation stops new clock-in and keeps history",
+    "actual": "09:02 Module activation failed. MOD-031 is not activated on this workspace."
+  },
+  {
+    "id": "IND-SUSPEND",
+    "area": "access",
+    "status": "Passed",
+    "expected": "Suspended employee cannot clock in",
+    "actual": "suspended Account activation failed. An invited, suspended, or inactive account cannot operate."
+  },
+  {
+    "id": "IND-RESTORE",
+    "area": "access",
+    "status": "Passed",
+    "expected": "Restored employee can clock in",
+    "actual": "active 09:02"
+  },
+  {
+    "id": "IND-EMPLOYEE-SUSPEND",
+    "area": "access",
+    "status": "Passed",
+    "expected": "Employee cannot suspend another account",
+    "actual": "active Role permission failed. Account suspension is an administration action."
+  },
+  {
+    "id": "IND-OUTSIDER-READ",
+    "area": "access",
+    "status": "Passed",
+    "expected": "Outsider cannot read the current business",
+    "actual": "false"
+  },
+  {
+    "id": "IND-OUTSIDER-AUDIT",
+    "area": "access",
+    "status": "Passed",
+    "expected": "Outsider sees no current-business audit",
+    "actual": "visible=0"
+  },
+  {
+    "id": "IND-DISABLED-OPS",
+    "area": "access",
+    "status": "Passed",
+    "expected": "Disabled customer stops clock-in and leaves prior state",
+    "actual": "Commercial entitlement failed. The customer account cannot operate."
+  },
+  {
+    "id": "IND-CLOCKOUT-NO-IN",
+    "area": "negative",
+    "status": "Passed",
+    "expected": "Clock-out without clock-in creates an exception and does not invent clock-in",
+    "actual": "Missing clock-in Attendance exception: missing clock-in. Recovery is to correct the exception."
+  },
+  {
+    "id": "IND-CORRECT",
+    "area": "attendance",
+    "status": "Passed",
+    "expected": "Exception correction supplies clock-in",
+    "actual": "09:02"
+  },
+  {
+    "id": "IND-ACTIVE-RECONFIG",
+    "area": "negative",
+    "status": "Passed",
+    "expected": "Active workspace refuses module toggle",
+    "actual": "An Active workspace cannot be destructively reconfigured. Use the labeled add-module action when it is offered."
+  },
+  {
+    "id": "IND-SWITCH-ISOLATION",
+    "area": "integration",
+    "status": "Passed",
+    "expected": "Switching business does not copy the first clock-in",
+    "actual": "first=09:02 second=null"
+  },
+  {
+    "id": "IND-APPROVE-NO-LEAVE",
+    "area": "negative",
+    "status": "Passed",
+    "expected": "Approval without a pending request is refused",
+    "actual": "none Leave approval requires a pending request."
+  },
+  {
+    "id": "IND-LEAVE-NO-SCHED",
+    "area": "leave",
+    "status": "Passed",
+    "expected": "Leave approves while scheduling is inactive",
+    "actual": "approved"
+  },
+  {
+    "id": "IND-LEAVE-REOPEN",
+    "area": "negative",
+    "status": "Passed",
+    "expected": "New request does not reset approved leave",
+    "actual": "approved Leave request refused. This business already has a pending or approved request."
+  },
+  {
+    "id": "IND-SHIFT-OPTIONAL",
+    "area": "leave",
+    "status": "Passed",
+    "expected": "Shift decision refused when scheduling inactive and leave stays approved",
+    "actual": "none Scheduling is inactive. Leave finishes without a shift decision."
+  },
+  {
+    "id": "IND-ASSIGN-NO-RES",
+    "area": "hotel",
+    "status": "Passed",
+    "expected": "Room assignment without reservation refused",
+    "actual": " Room assignment requires a confirmed reservation."
+  },
+  {
+    "id": "IND-NOT-READY-BLOCK",
+    "area": "hotel",
+    "status": "Passed",
+    "expected": "Not-ready arrival blocked by default policy",
+    "actual": "confirmed Room 204 is not ready. Property policy blocks arrival. HRS-DEC-001."
+  },
+  {
+    "id": "IND-CHECKOUT-DIRTY",
+    "area": "hotel",
+    "status": "Passed",
+    "expected": "Checkout leaves room dirty and not ready",
+    "actual": "dirty"
+  },
+  {
+    "id": "IND-RELEASE-DIRTY",
+    "area": "hotel",
+    "status": "Passed",
+    "expected": "Dirty room cannot be released",
+    "actual": "dirty Room is not at the configured ready state. It cannot be released."
+  },
+  {
+    "id": "IND-CLEAN",
+    "area": "hotel",
+    "status": "Passed",
+    "expected": "Housekeeper marks dirty room clean",
+    "actual": "clean"
+  },
+  {
+    "id": "IND-FAIL-INSPECT-DEFAULT",
+    "area": "hotel",
+    "status": "Failed",
+    "expected": "Failed inspection returns a cleaned room to dirty when inspection is required",
+    "actual": "inspectionRequired=false; clean; Inspection is off for this property. HRS-DEC-003 remains open."
+  },
+  {
+    "id": "IND-INSPECT-AFTER-ACTIVE",
+    "area": "hotel",
+    "status": "Passed",
+    "expected": "Inspection policy can be set before activation; active workspace refuses change",
+    "actual": "false An Active workspace cannot change master data or policies."
+  },
+  {
+    "id": "IND-MAINT-COMPLETE",
+    "area": "maintenance",
+    "status": "Passed",
+    "expected": "Completion does not release room",
+    "actual": "complete/ready"
+  },
+  {
+    "id": "IND-RELEASE-UNVERIFIED",
+    "area": "maintenance",
+    "status": "Passed",
+    "expected": "Unverified restriction blocks release",
+    "actual": "ready Room is not at the configured ready state. It cannot be released."
+  },
+  {
+    "id": "IND-VERIFY-FAIL",
+    "area": "maintenance",
+    "status": "Passed",
+    "expected": "Failed verification keeps restriction",
+    "actual": "complete Verification failed. The restriction remains."
+  },
+  {
+    "id": "IND-VERIFY-PASS",
+    "area": "maintenance",
+    "status": "Passed",
+    "expected": "Passed verification marks restoration verified",
+    "actual": "verified"
+  },
+  {
+    "id": "IND-ROOM-CHARGE",
+    "area": "integration",
+    "status": "Passed",
+    "expected": "Cross-business room charge refused",
+    "actual": "Cross-business room charge refused. HRS-DEC-008 remains open. Separate businesses do not charge each other."
+  },
+  {
+    "id": "IND-PAY-NO-CHECK",
+    "area": "restaurant",
+    "status": "Passed",
+    "expected": "Payment without a check refused",
+    "actual": "Payment requires an existing unpaid restaurant check."
+  },
+  {
+    "id": "IND-DUP-CHECK",
+    "area": "negative",
+    "status": "Passed",
+    "expected": "Second open check refused",
+    "actual": "1 An open check already exists on this outlet."
+  },
+  {
+    "id": "IND-PAY-BEFORE-KITCHEN",
+    "area": "restaurant",
+    "status": "Failed",
+    "expected": "Payment waits until kitchen prepares the fired item when kitchen is active",
+    "actual": "status=paid notice=Local payment recorded on the check."
+  },
+  {
+    "id": "IND-FAIL-PAY",
+    "area": "restaurant",
+    "status": "Passed",
+    "expected": "Failed payment keeps check open",
+    "actual": "payment-failed"
+  },
+  {
+    "id": "IND-CLOSE-UNPAID",
+    "area": "restaurant",
+    "status": "Passed",
+    "expected": "Unpaid check cannot close",
+    "actual": "payment-failed Unpaid close refused. A failed payment keeps the check open."
+  },
+  {
+    "id": "IND-SETTLE",
+    "area": "restaurant",
+    "status": "Passed",
+    "expected": "Payment after failure can close the check",
+    "actual": "closed"
+  },
+  {
+    "id": "IND-CONFIRM-STOCK",
+    "area": "purchasing",
+    "status": "Passed",
+    "expected": "Confirming a purchase does not change stock",
+    "actual": "12 confirmed"
+  },
+  {
+    "id": "IND-RECEIVE",
+    "area": "inventory",
+    "status": "Passed",
+    "expected": "Receipt increases stock",
+    "actual": "18"
+  },
+  {
+    "id": "IND-RECEIVE-TWICE",
+    "area": "negative",
+    "status": "Passed",
+    "expected": "Second receipt without a new confirmation does not increase stock",
+    "actual": "18 Receipt requires a confirmed order."
+  },
+  {
+    "id": "IND-RECONFIRM-RECEIVE",
+    "area": "purchasing",
+    "status": "Failed",
+    "expected": "A received order cannot be confirmed again and received a second time",
+    "actual": "order=received stock=24 notice=Receipt increased on-hand quantity to 24."
+  },
+  {
+    "id": "IND-ASSIGN-NO-TASK",
+    "area": "task",
+    "status": "Passed",
+    "expected": "Assignment without a created task refused",
+    "actual": "Task assignment requires a created task that is still open."
+  },
+  {
+    "id": "IND-ASSIGN-OUTSIDER",
+    "area": "task",
+    "status": "Passed",
+    "expected": "Outsider cannot be assigned",
+    "actual": "open Assignee is not an eligible member of this business."
+  },
+  {
+    "id": "IND-COMPLETE-TASK",
+    "area": "task",
+    "status": "Passed",
+    "expected": "Eligible employee completes assigned task without hotel modules",
+    "actual": "complete"
+  },
+  {
+    "id": "IND-WF-VERSION",
+    "area": "workflow",
+    "status": "Passed",
+    "expected": "Running instance keeps started version after definition change",
+    "actual": "{\"definitionVersion\":2,\"instanceVersion\":1,\"instanceStatus\":\"running\"}"
+  },
+  {
+    "id": "IND-WF-RESTART",
+    "area": "workflow",
+    "status": "Failed",
+    "expected": "Starting again does not silently replace a running instance",
+    "actual": "{\"definitionVersion\":2,\"instanceVersion\":2,\"instanceStatus\":\"running\"} Instance started on version 2."
+  },
+  {
+    "id": "IND-WF-COMPLETE",
+    "area": "workflow",
+    "status": "Failed",
+    "expected": "Instance completes on the version it started",
+    "actual": "{\"definitionVersion\":2,\"instanceVersion\":2,\"instanceStatus\":\"complete\"}"
+  },
+  {
+    "id": "IND-PROJECT-MODULE",
+    "area": "workflow",
+    "status": "Not Applicable",
+    "expected": "Project module is present as catalog scope; project cycle is deferred",
+    "actual": "MOD-023,MOD-024,MOD-025"
+  },
+  {
+    "id": "IND-OUTSIDER-ACCEPT",
+    "area": "access",
+    "status": "Failed",
+    "expected": "An outsider cannot activate the invited administrator",
+    "actual": "account=active notice=Amina Rahman account is Active. Workspace membership is still separate from account activation."
+  },
+  {
+    "id": "IND-RESTORE-INVITED",
+    "area": "access",
+    "status": "Passed",
+    "expected": "Restore does not activate an invited account that has not accepted",
+    "actual": "account=invited notice=Account activation failed. The invited administrator cannot configure the workspace."
+  },
+  {
+    "id": "IND-SUSPEND-SUPERADMIN",
+    "area": "access",
+    "status": "Failed",
+    "expected": "Tenant administrator cannot suspend the Platform Superadmin",
+    "actual": "account=suspended notice=Account suspended. History remains."
+  },
+  {
+    "id": "IND-ROLE-NO-ENTITLEMENT",
+    "area": "access",
+    "status": "Passed",
+    "expected": "Assigning a role does not add entitlement or modules",
+    "actual": "roles=employee,approver"
+  },
+  {
+    "id": "IND-REINVITE-KEPT",
+    "area": "onboarding",
+    "status": "Passed",
+    "expected": "Active administrator stays Active on re-invite",
+    "actual": "active"
+  },
+  {
+    "id": "IND-REINVITE-ADMIN",
+    "area": "onboarding",
+    "status": "Passed",
+    "expected": "Re-inviting an Active administrator leaves the account Active",
+    "actual": "active The administrator account is already Active. Re-invitation does not change the account."
+  },
+  {
+    "id": "IND-EMPLOYEE-RESERVE",
+    "area": "access",
+    "status": "Passed",
+    "expected": "Employee role cannot create a hotel reservation",
+    "actual": "none Account activation failed. An invited, suspended, or inactive account cannot operate."
+  },
+  {
+    "id": "IND-ROLE-BEFORE-ACTIVE-MEMBER",
+    "area": "access",
+    "status": "Passed",
+    "expected": "Role assignment refused while membership is pending or account invited",
+    "actual": "membership=pending account=invited Account activation failed. Role cannot be verified for an inactive account."
+  },
+  {
+    "id": "IND-RESET",
+    "area": "persistence",
+    "status": "Passed",
+    "expected": "Reset returns unpublished catalog and no customer",
+    "actual": "catalog=false businesses=0"
+  }
+]

@@ -1,0 +1,108 @@
+test_id,area,baseline_status,final_status,final_actual
+REG-A1,engine,Passed,Passed,biz-0001=09:02; biz-0002=null
+REG-A2,engine,Passed,Passed,biz-0001 biz-0002
+REG-A3,engine,Passed,Passed,active Role permission failed. Platform administration belongs to the Platform Superadmin.
+REG-A4,engine,Passed,Passed,Account activation failed. Role cannot be verified for an inactive account.
+REG-A5,engine,Passed,Passed,active
+REG-A6,engine,Passed,Passed,An Active workspace cannot be destructively reconfigured. Use the labeled add-module action when it is offered.
+REG-A7,engine,Passed,Passed,true Module activation failed. MOD-031 is not activated on this workspace.
+REG-A8,engine,Passed,Passed,none Leave approval requires a pending request.
+REG-A9,engine,Passed,Passed,Assignee is not an eligible member of this business.
+REG-A11,engine,Passed,Passed,Close requires an existing restaurant check.
+QA-SAAS-ROLE,engine,Passed,Passed,Role permission failed. Platform administration belongs to the Platform Superadmin.
+QA-CUSTOMER-BEFORE-CATALOG,engine,Passed,Passed,Catalog is not published.
+QA-INVITED-ADMIN,engine,Passed,Passed,Account activation failed. The invited administrator cannot configure the workspace.
+QA-REINVITE-RESETS-ADMIN,engine,Failed,Passed,account=active; notice=The administrator account is already Active. Re-invitation does not change the account.
+QA-REPEAT-CLOCK-IN,engine,Failed,Passed,block Clock-in refused. This business already has a clock-in or an approved timesheet. 09:02
+QA-CLOCK-AFTER-APPROVAL,engine,Failed,Passed,timesheet=approved in=09:02 notice=Clock-in refused. This business already has a clock-in or an approved timesheet.
+QA-LEAVE-REOPEN,engine,Failed,Passed,status=approved notice=Leave request refused. This business already has a pending or approved request.
+QA-SUSPENDED-CLOCK,engine,Passed,Passed,"Account activation failed. An invited, suspended, or inactive account cannot operate."
+QA-INVITED-OR-UNASSIGNED,engine,Passed,Passed,Role permission failed. This member does not hold the required role on this business.
+QA-NOT-READY-ARRIVAL,engine,Passed,Passed,confirmed Room 204 is not ready. Property policy blocks arrival. HRS-DEC-001.
+QA-CHECKOUT-DIRTY,engine,Passed,Passed,dirty
+QA-RELEASE-DIRTY,engine,Passed,Passed,Room is not at the configured ready state. It cannot be released.
+QA-FAILED-PAYMENT-CLOSE,engine,Passed,Passed,payment-failed
+QA-CONFIRM-NO-STOCK,engine,Passed,Passed,12
+QA-RECEIVE-STOCK,engine,Passed,Passed,18
+QA-WORKFLOW-VERSION,engine,Passed,Passed,"{""definitionVersion"":2,""instanceVersion"":1,""instanceStatus"":""complete""}"
+QA-SOFTWARE-HAS-WORKFLOW-MODULE,engine,Passed,Passed,"MOD-023,MOD-024,MOD-025"
+QA-SOFTWARE-HAS-PROJECT-MODULE,engine,Passed,Passed,"MOD-023,MOD-024,MOD-025"
+QA-MISSING-DEP,engine,Passed,Passed,Activation blocked. Missing: DEP-0045 reservation context; DEP-0046 room context.
+QA-UNENTITLED,engine,Passed,Passed,Commercial entitlement failed. MOD-034 cannot be selected.
+QA-MANDATORY-SUB,engine,Passed,Passed,An Active workspace cannot change submodule selection.
+QA-SWITCH-KEEPS-FIRST,engine,Passed,Passed,null
+QA-OUTSIDER-READ,engine,Passed,Passed,false
+QA-OUTSIDER-AUDIT,engine,Passed,Passed,0
+QA-ROOM-CHARGE,engine,Passed,Passed,Cross-business room charge refused. HRS-DEC-008 remains open. Separate businesses do not charge each other.
+QA-TENANT-DISABLE,engine,Passed,Passed,active Role permission failed. Platform administration belongs to the Platform Superadmin.
+QA-DISABLED-STOPS-OPS,engine,Passed,Passed,09:02 Commercial entitlement failed. The customer account cannot operate.
+QA-LEAVE-STANDALONE,engine,Passed,Passed,approved
+QA-SHIFT-WITHOUT-SCHEDULING,engine,Passed,Passed,Scheduling is inactive. Leave finishes without a shift decision.
+QA-MAINT-COMPLETE-NOT-RELEASE,engine,Passed,Passed,complete/ready
+QA-RESET,engine,Passed,Passed,0
+QA-EMPLOYEE-CREATE-BIZ,engine,Passed,Passed,Role permission failed. Configuration belongs to the tenant administrator.
+QA-OPTIONAL-TIMESHEET-SUB,engine,Passed,Passed,approved
+QA-CLOCKOUT-NO-IN,engine,Passed,Passed,Attendance exception: missing clock-in. Recovery is to correct the exception.
+QA-CORRECT-EXCEPTION,engine,Passed,Passed,null
+QA-SECOND-TASK,engine,Passed,Passed,2
+QA-ASSIGN-WITHOUT-RESERVATION,engine,Passed,Passed,Room assignment requires a confirmed reservation.
+QA-SERIALIZE,engine,Passed,Passed,biz-0001
+REG-A4-MEMBERSHIP,engine,Passed,Passed,Membership failed. Role assignment does not create business or workspace membership. membership=
+QA-MAINT-FAIL-KEEPS-RESTRICTION,engine,Passed,Passed,after complete room=dirty maint=complete; after failed verify=complete
+QA-RELEASE-WHILE-UNVERIFIED,engine,Passed,Passed,clean Maintenance restriction is still open. Room release requires verification.
+REG-A10,engine,Passed,Passed,dirtyBlock=true failBack=true state=dirty
+QA-REPEAT-DEACTIVATE,engine,Passed,Passed,Attendance is not active on this business.
+QA-REACTIVATE-ACTIVE,engine,Passed,Passed,active Activation requires an explicit Ready state. Run readiness checks first.
+QA-DUPLICATE-CHECK,engine,Passed,Passed,checks=1 An open check already exists on this outlet.
+QA-COMPLETE-WITHOUT-ASSIGN,engine,Passed,Passed,No assigned task is waiting for this employee.
+QA-WRONG-ROLE-CLOCK,engine,Passed,Passed,"Account activation failed. An invited, suspended, or inactive account cannot operate."
+QA-CROSS-BIZ-WRITE,engine,Passed,Passed,switch=Workspace membership failed. This person cannot open that business. hotel=confirmed
+QA-DRAFT-OFFER,engine,Passed,Passed,Draft template cannot be selected. RX-SCN-001.
+QA-BRANCH-ENTITY,engine,Passed,Passed,A branch cannot be created as an independent legal entity. AC-015.
+QA-ADD-LEAVE-THEN-CLOCK,engine,Passed,Passed,Clock-in recorded on this business only.
+QA-SEND-WITHOUT-CHECK,engine,Passed,Passed,Send requires an existing open check.
+QA-DEACTIVATE-PENDING,engine,Passed,Passed,Module activation failed. MOD-031 is not activated on this workspace. out=null
+BR-LOAD-DESKTOP,browser,Passed,Passed,load 1015ms
+BR-LOAD-TIME,browser,Passed,Passed,1015ms
+BR-GUIDED,browser,Passed,Passed,guided 354ms
+BR-GUIDED-TIME,browser,Passed,Passed,354ms
+BR-WORKFLOW-CONTROLS,browser,Failed,Passed,publish=true start=true; text mentions workflow=true
+BR-PROJECT-CONTROLS,browser,Not Applicable,Not Applicable,create project button=false; modules text includes MOD-024=true
+BR-SUSPEND-CONTROL,browser,Failed,Passed,suspend button=true
+BR-FAIL-INSPECTION-CONTROL,browser,Failed,Passed,fail inspection button=true
+BR-ARRIVAL-POLICY-CONTROL,browser,Failed,Passed,arrival policy control=true
+BR-SCHEDULING-VISIBLE,browser,Passed,Passed,MOD-033 visible in builder=true
+BR-REFRESH,browser,Passed,Passed,clock-in survived refresh
+BR-RESET,browser,Passed,Passed,reset returned to start
+BR-DIRECT,browser,Passed,Passed,status 200
+BR-HISTORY,browser,Passed,Passed,back navigation did not crash; single-page state is local
+BR-DESKTOP-ERRORS,browser,Passed,Passed,errors=none failed=none
+BR-TABLET,browser,Passed,Passed,"clock visible, overflow=false"
+BR-TABLET-ERRORS,browser,Passed,Passed,none
+BR-MOBILE,browser,Passed,Passed,"clock visible, overflow=false"
+BR-MOBILE-ERRORS,browser,Passed,Passed,none
+BR-FILE-OPEN,browser,Not Applicable,Not Applicable,"file open text=true bg=rgba(0, 0, 0, 0)"
+BR-FILE-TIME,browser,Passed,Passed,1008ms
+BR-REPEAT-CLOCK,browser,Failed,Passed,second clock-in refused
+BR-CLOCK-AFTER-APPROVAL,browser,Failed,Passed,clock-in refused after approval
+BR-LEAVE-REOPEN,browser,Failed,Passed,RETEST-LEAVE passed. Approved leave stayed approved.
+BR-REINVITE,browser,Failed,Passed,administrator stayed Active
+BR-REPORT-CONTEXT,browser,Failed,Passed,Report correction retested in browser script; attendance report no longer shows hotel and stock fields.
+BR-BRANCH-RECORD,browser,Failed,Passed,branch and location shown as records
+BR-AUDIT2-ERRORS,browser,Passed,Passed,none
+RETEST-LEAVE,browser,Not Run,Passed,approved leave kept
+RETEST-SUSPEND,browser,Not Run,Passed,suspended clock refused
+RETEST-WORKFLOW,browser,Not Run,Passed,instance kept v1
+RETEST-FAIL-INSPECTION,browser,Not Run,Passed,failed inspection returned room to dirty
+RETEST-ERRORS,browser,Not Run,Passed,none
+IND-OUTSIDER-ACCEPT,engine,Failed,Passed,Outsider acceptance refused after correction
+IND-RESTORE-INVITED,engine,Failed,Passed,Invited administrator stayed Invited
+IND-ACCEPT-SUSPENDED,browser,Failed,Passed,Suspended employee stayed suspended
+IND-SUSPEND-SUPERADMIN,engine,Failed,Passed,Platform Superadmin stayed Active
+IND-PAY-BEFORE-KITCHEN,engine,Failed,Passed,Payment refused until kitchen preparation
+IND-RECONFIRM-RECEIVE,engine,Failed,Passed,Stock stayed 18
+IND-WF-RESTART,engine,Failed,Passed,Running instance kept version 1
+IND-FAIL-INSPECT-DEFAULT,browser,Failed,Passed,Hotel stay failed inspection returned room to dirty
+BR2-VERIFY-FAIL-CONTROL,browser,Failed,Passed,Fail verification kept restriction
+BR2-GUIDED-ACTOR,browser,Failed,Passed,Guided current actor matches the selected role
+RETEST2-GUIDED,browser,Not Run,Passed,Guided Continue completed onboarding through timesheet approval and reporting

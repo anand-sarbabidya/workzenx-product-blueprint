@@ -150,7 +150,7 @@ function Guided({ state, stage, run, load }: { state: SimState; stage: (typeof S
       </ol>
       <div className="mt-4 grid gap-2 text-sm md:grid-cols-2">
         <p><span className="font-medium">Start.</span> {stage.start}</p>
-        <p><span className="font-medium">Current actor.</span> {stage.actor}</p>
+        <p><span className="font-medium">Current actor.</span> {ROLE_LABEL[state.role]}. Stage owner: {stage.actor}.</p>
         <p><span className="font-medium">Next handoff.</span> {stage.next}</p>
         <p><span className="font-medium">Decision.</span> {stage.decision}</p>
         <p><span className="font-medium">Recovery.</span> {stage.recovery}</p>
@@ -215,6 +215,8 @@ function Customers({ state, run }: { state: SimState; run: (action: string, payl
         <p>Tenant: {state.customer?.tenantStatus ?? "—"}</p>
         <p>Company: {state.companyProfile || "Not saved"}</p>
         <p>Legal entity: {state.legalEntity || "Not recorded"}</p>
+        <p>Branch: not a legal entity. A location belongs to a business unit.</p>
+        <p>Location: {state.businesses.find((item) => item.id === state.currentBusinessId)?.location || "No business location yet"}</p>
         <p>Entitled modules: {state.entitlement.length}</p>
         <div className="mt-3 flex flex-wrap gap-2">
           <Button onClick={() => run("accept", { id: "amina" })}>Accept administrator invitation</Button>
@@ -268,6 +270,8 @@ function Users({ state, run }: { state: SimState; run: (action: string, payload?
                 <Button size="sm" variant="outline" onClick={() => run("invite-employee", { id: person.id })}>Invite to business</Button>
                 <Button size="sm" variant="outline" onClick={() => run("accept", { id: person.id })}>Accept invitation</Button>
                 <Button size="sm" variant="outline" onClick={() => run("assign-role", { id: person.id, role: roleFor(person.id) })}>Assign operating role</Button>
+                <Button size="sm" variant="outline" onClick={() => run("suspend", { id: person.id })}>Suspend</Button>
+                <Button size="sm" variant="outline" onClick={() => run("restore-account", { id: person.id })}>Restore account</Button>
               </div>
             </div>
           </article>
@@ -358,6 +362,8 @@ function Builder({ state, run, query, setQuery, coverage, setCoverage }: { state
               <Button variant="outline" onClick={() => run("master-data", { field: "menu" })}>Add menu item</Button>
               <Button variant="outline" onClick={() => run("master-data", { field: "storeroom" })}>Add storeroom</Button>
               <Button variant="outline" onClick={() => run("master-data", { field: "inspection", value: "yes" })}>Require inspection</Button>
+              <Button variant="outline" onClick={() => run("master-data", { field: "arrival", value: "continue" })}>Allow not-ready arrival</Button>
+              <Button variant="outline" onClick={() => run("master-data", { field: "arrival", value: "block" })}>Block not-ready arrival</Button>
               <Button variant="outline" onClick={() => run("check-readiness")}>Check readiness</Button>
               <Button onClick={() => run("activate-workspace")}>Activate workspace</Button>
               <Button variant="outline" onClick={() => run("add-module", { id: "MOD-032" })}>Add Leave to attendance business</Button>
@@ -488,6 +494,7 @@ function HotelBoard({ state, run }: { state: SimState; run: (action: string, pay
           <p>{hotel.guest || "No guest"} · {hotel.reservation}</p>
           <p>Room {hotel.room || "Unassigned"}</p>
           <p className="mt-2 inline-flex rounded-full bg-[#e7f4ef] px-2 py-1 text-xs">Room state: {hotel.roomState}</p>
+          <p className="mt-2 text-xs">{state.businesses.find((item) => item.id === state.currentBusinessId)?.inspectionRequired ? "Inspection is required before release on this demonstration. HRS-DEC-003 remains open." : "Inspection is off for this property. HRS-DEC-003 remains open."}</p>
           {hotel.arrivalBlocked ? <p className="text-[#8c3a2f]">{hotel.arrivalBlocked}</p> : null}
         </div>
         <div className="rounded-lg border p-3 text-sm">
@@ -502,10 +509,12 @@ function HotelBoard({ state, run }: { state: SimState; run: (action: string, pay
         {state.role === "frontDesk" && hotel.reservation === "checked-in" ? <Button onClick={() => run("checkout")}>Check out</Button> : null}
         {state.role === "housekeeper" && hotel.roomState === "dirty" ? <Button onClick={() => run("clean-room")}>Mark room cleaned</Button> : null}
         {state.role === "inspector" ? <Button onClick={() => run("inspect-room", { result: "pass" })}>Pass inspection</Button> : null}
+        {state.role === "inspector" ? <Button variant="outline" onClick={() => run("inspect-room", { result: "fail" })}>Fail inspection</Button> : null}
         {(state.role === "housekeeper" || state.role === "frontDesk") && (hotel.roomState === "clean" || hotel.roomState === "inspected") ? <Button onClick={() => run("release-room")}>Release room</Button> : null}
         {state.role === "frontDesk" ? <Button variant="outline" onClick={() => run("open-maintenance")}>Open room restriction</Button> : null}
         {state.role === "frontDesk" && ops.maintenance.status === "restricted" ? <Button variant="outline" onClick={() => run("complete-maintenance")}>Mark work complete</Button> : null}
         {state.role === "frontDesk" && ops.maintenance.status === "complete" ? <Button variant="outline" onClick={() => run("verify-maintenance")}>Verify restoration</Button> : null}
+        {state.role === "frontDesk" && ops.maintenance.status === "complete" ? <Button variant="outline" onClick={() => run("verify-maintenance", { result: "fail" })}>Fail verification</Button> : null}
       </div>
     </article>
   );
@@ -559,6 +568,12 @@ function SoftwareBoard({ state, run }: { state: SimState; run: (action: string, 
         {state.role === "employee" ? <Button onClick={() => run("complete-task")}>Complete assigned task</Button> : null}
       </div>
       <p className="mt-3 text-sm">Workflow definition v{ops.workflow.definitionVersion}. Instance {ops.workflow.instanceStatus}{ops.workflow.instanceVersion ? ` on v${ops.workflow.instanceVersion}` : ""}.</p>
+      <div className="mt-2 flex flex-wrap gap-2">
+        {state.role === "manager" || state.role === "approver" ? <Button variant="outline" onClick={() => run("publish-workflow")}>Publish workflow</Button> : null}
+        {state.role === "manager" || state.role === "approver" ? <Button variant="outline" onClick={() => run("start-workflow")}>Start workflow</Button> : null}
+        {state.role === "manager" || state.role === "approver" ? <Button variant="outline" onClick={() => run("edit-workflow")}>Change definition</Button> : null}
+        {state.role === "employee" || state.role === "manager" ? <Button variant="outline" onClick={() => run("advance-workflow")}>Complete instance</Button> : null}
+      </div>
     </article>
   );
 }
@@ -574,8 +589,11 @@ function Reports({ state, run }: { state: SimState; run: (action: string, payloa
         {!business ? <p className="mt-2">Select a business to see its records.</p> : !canReadBusiness(state, business.id) ? <p className="mt-2">These records are not visible to the current actor.</p> : (
           <div className="mt-2 space-y-1">
             <p>{business.name} · {business.id}</p>
-            <p>Attendance {ops?.attendance.timesheet ?? "none"} · Leave {ops?.leave.status ?? "none"} · Tasks {ops?.tasks.length ?? 0}</p>
-            <p>Hotel {ops?.hotel.reservation ?? "none"} · Checks {ops?.checks.length ?? 0} · Stock {ops?.stock.onHand ?? "—"}</p>
+            {business.type === "attendance" ? <p>Attendance {ops?.attendance.timesheet ?? "none"} · In {ops?.attendance.clockIn ?? "—"} · Out {ops?.attendance.clockOut ?? "—"}</p> : null}
+            {business.type === "workforce" || business.modules.includes("MOD-032") ? <p>Leave {ops?.leave.status ?? "none"}</p> : null}
+            {business.type === "software" ? <p>Tasks {ops?.tasks.length ?? 0} · Workflow {ops?.workflow.instanceStatus ?? "none"}</p> : null}
+            {business.type === "hotel" ? <p>Stay {ops?.hotel.reservation ?? "none"} · Room {ops?.hotel.roomState ?? "—"} · Maintenance {ops?.maintenance.status ?? "none"}</p> : null}
+            {business.type === "restaurant" ? <p>Checks {ops?.checks.length ?? 0} · Stock {ops?.stock.onHand ?? "—"} · Order {ops?.stock.order ?? "none"}</p> : null}
           </div>
         )}
         <Button className="mt-3" variant="outline" onClick={() => run("evidence", { key: "add-module" })}>Add-module evidence</Button>

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "BR-LOAD-DESKTOP",
+    "status": "Passed",
+    "actual": "load 1011ms"
+  },
+  {
+    "id": "BR-LOAD-TIME",
+    "status": "Passed",
+    "actual": "1011ms"
+  },
+  {
+    "id": "BR-GUIDED",
+    "status": "Passed",
+    "actual": "guided 334ms"
+  },
+  {
+    "id": "BR-GUIDED-TIME",
+    "status": "Passed",
+    "actual": "334ms"
+  },
+  {
+    "id": "BR-WORKFLOW-CONTROLS",
+    "status": "Failed",
+    "actual": "publish=false start=false; text mentions workflow=true"
+  },
+  {
+    "id": "BR-PROJECT-CONTROLS",
+    "status": "Failed",
+    "actual": "create project button=false; modules text includes MOD-024=true"
+  },
+  {
+    "id": "BR-SUSPEND-CONTROL",
+    "status": "Failed",
+    "actual": "suspend button=false"
+  },
+  {
+    "id": "BR-FAIL-INSPECTION-CONTROL",
+    "status": "Failed",
+    "actual": "fail inspection button=false"
+  },
+  {
+    "id": "BR-ARRIVAL-POLICY-CONTROL",
+    "status": "Failed",
+    "actual": "arrival policy control=false"
+  },
+  {
+    "id": "BR-SCHEDULING-VISIBLE",
+    "status": "Passed",
+    "actual": "MOD-033 visible in builder=true"
+  },
+  {
+    "id": "BR-REFRESH",
+    "status": "Passed",
+    "actual": "clock-in survived refresh"
+  },
+  {
+    "id": "BR-RESET",
+    "status": "Passed",
+    "actual": "reset returned to start"
+  },
+  {
+    "id": "BR-DIRECT",
+    "status": "Passed",
+    "actual": "status 200"
+  },
+  {
+    "id": "BR-HISTORY",
+    "status": "Passed",
+    "actual": "back navigation did not crash; single-page state is local"
+  },
+  {
+    "id": "BR-DESKTOP-ERRORS",
+    "status": "Passed",
+    "actual": "errors=none failed=none"
+  },
+  {
+    "id": "BR-TABLET",
+    "status": "Passed",
+    "actual": "clock visible, overflow=false"
+  },
+  {
+    "id": "BR-TABLET-ERRORS",
+    "status": "Passed",
+    "actual": "none"
+  },
+  {
+    "id": "BR-MOBILE",
+    "status": "Passed",
+    "actual": "clock visible, overflow=false"
+  },
+  {
+    "id": "BR-MOBILE-ERRORS",
+    "status": "Passed",
+    "actual": "none"
+  },
+  {
+    "id": "BR-FILE-OPEN",
+    "status": "Failed",
+    "actual": "file open text=true bg=rgba(0, 0, 0, 0)"
+  },
+  {
+    "id": "BR-FILE-TIME",
+    "status": "Passed",
+    "actual": "1007ms"
+  }
+]

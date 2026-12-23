@@ -1,0 +1,167 @@
+[
+  {
+    "id": "BR-LOAD-DESKTOP",
+    "status": "Passed",
+    "actual": "load 1015ms"
+  },
+  {
+    "id": "BR-LOAD-TIME",
+    "status": "Passed",
+    "actual": "1015ms"
+  },
+  {
+    "id": "BR-GUIDED",
+    "status": "Passed",
+    "actual": "guided 354ms"
+  },
+  {
+    "id": "BR-GUIDED-TIME",
+    "status": "Passed",
+    "actual": "354ms"
+  },
+  {
+    "id": "BR-WORKFLOW-CONTROLS",
+    "status": "Passed",
+    "actual": "publish=true start=true; text mentions workflow=true"
+  },
+  {
+    "id": "BR-PROJECT-CONTROLS",
+    "status": "Not Applicable",
+    "actual": "create project button=false; modules text includes MOD-024=true"
+  },
+  {
+    "id": "BR-SUSPEND-CONTROL",
+    "status": "Passed",
+    "actual": "suspend button=true"
+  },
+  {
+    "id": "BR-FAIL-INSPECTION-CONTROL",
+    "status": "Passed",
+    "actual": "fail inspection button=true"
+  },
+  {
+    "id": "BR-ARRIVAL-POLICY-CONTROL",
+    "status": "Passed",
+    "actual": "arrival policy control=true"
+  },
+  {
+    "id": "BR-SCHEDULING-VISIBLE",
+    "status": "Passed",
+    "actual": "MOD-033 visible in builder=true"
+  },
+  {
+    "id": "BR-REFRESH",
+    "status": "Passed",
+    "actual": "clock-in survived refresh"
+  },
+  {
+    "id": "BR-RESET",
+    "status": "Passed",
+    "actual": "reset returned to start"
+  },
+  {
+    "id": "BR-DIRECT",
+    "status": "Passed",
+    "actual": "status 200"
+  },
+  {
+    "id": "BR-HISTORY",
+    "status": "Passed",
+    "actual": "back navigation did not crash; single-page state is local"
+  },
+  {
+    "id": "BR-DESKTOP-ERRORS",
+    "status": "Passed",
+    "actual": "errors=none failed=none"
+  },
+  {
+    "id": "BR-TABLET",
+    "status": "Passed",
+    "actual": "clock visible, overflow=false"
+  },
+  {
+    "id": "BR-TABLET-ERRORS",
+    "status": "Passed",
+    "actual": "none"
+  },
+  {
+    "id": "BR-MOBILE",
+    "status": "Passed",
+    "actual": "clock visible, overflow=false"
+  },
+  {
+    "id": "BR-MOBILE-ERRORS",
+    "status": "Passed",
+    "actual": "none"
+  },
+  {
+    "id": "BR-FILE-OPEN",
+    "status": "Not Applicable",
+    "actual": "file open text=true bg=rgba(0, 0, 0, 0)"
+  },
+  {
+    "id": "BR-FILE-TIME",
+    "status": "Passed",
+    "actual": "1008ms"
+  },
+  {
+    "id": "BR-REPEAT-CLOCK",
+    "status": "Passed",
+    "actual": "second clock-in refused"
+  },
+  {
+    "id": "BR-CLOCK-AFTER-APPROVAL",
+    "status": "Passed",
+    "actual": "clock-in refused after approval"
+  },
+  {
+    "id": "BR-LEAVE-REOPEN",
+    "status": "Passed",
+    "actual": "RETEST-LEAVE passed. Approved leave stayed approved."
+  },
+  {
+    "id": "BR-REINVITE",
+    "status": "Passed",
+    "actual": "administrator stayed Active"
+  },
+  {
+    "id": "BR-REPORT-CONTEXT",
+    "status": "Passed",
+    "actual": "Report correction retested in browser script; attendance report no longer shows hotel and stock fields."
+  },
+  {
+    "id": "BR-BRANCH-RECORD",
+    "status": "Passed",
+    "actual": "branch and location shown as records"
+  },
+  {
+    "id": "BR-AUDIT2-ERRORS",
+    "status": "Passed",
+    "actual": "none"
+  },
+  {
+    "id": "RETEST-LEAVE",
+    "status": "Passed",
+    "actual": "approved leave kept"
+  },
+  {
+    "id": "RETEST-SUSPEND",
+    "status": "Passed",
+    "actual": "suspended clock refused"
+  },
+  {
+    "id": "RETEST-WORKFLOW",
+    "status": "Passed",
+    "actual": "instance kept v1"
+  },
+  {
+    "id": "RETEST-FAIL-INSPECTION",
+    "status": "Passed",
+    "actual": "failed inspection returned room to dirty"
+  },
+  {
+    "id": "RETEST-ERRORS",
+    "status": "Passed",
+    "actual": "none"
+  }
+]

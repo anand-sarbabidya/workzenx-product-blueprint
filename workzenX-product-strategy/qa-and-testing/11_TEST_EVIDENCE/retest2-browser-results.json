@@ -1,0 +1,70 @@
+{
+  "loadMs": 2004,
+  "results": [
+    {
+      "id": "RETEST2-LOAD",
+      "status": "Passed",
+      "actual": "cold reload 2004ms"
+    },
+    {
+      "id": "RETEST2-FAIL-INSPECT",
+      "status": "Passed",
+      "actual": "failed inspection returned room to dirty"
+    },
+    {
+      "id": "RETEST2-FAIL-VERIFY",
+      "status": "Passed",
+      "actual": "restriction remained after failed verification"
+    },
+    {
+      "id": "RETEST2-PAY-KITCHEN",
+      "status": "Passed",
+      "actual": "payment refused before kitchen"
+    },
+    {
+      "id": "RETEST2-PAY-AFTER-KITCHEN",
+      "status": "Passed",
+      "actual": "payment recorded after preparation"
+    },
+    {
+      "id": "RETEST2-RECEIPT",
+      "status": "Passed",
+      "actual": "stock 18"
+    },
+    {
+      "id": "RETEST2-WORKFLOW",
+      "status": "Passed",
+      "actual": "running instance kept v1"
+    },
+    {
+      "id": "RETEST2-OUTSIDER",
+      "status": "Passed",
+      "actual": "outsider acceptance refused"
+    },
+    {
+      "id": "RETEST2-RESTORE",
+      "status": "Passed",
+      "actual": "invited administrator stayed invited"
+    },
+    {
+      "id": "RETEST2-ACCEPT-SUSPENDED",
+      "status": "Passed",
+      "actual": "suspended account stayed suspended"
+    },
+    {
+      "id": "RETEST2-GUIDED-ACTOR",
+      "status": "Passed",
+      "actual": "guided actor matches selector"
+    },
+    {
+      "id": "RETEST2-MOBILE",
+      "status": "Passed",
+      "actual": "{\"overflow\":false,\"clock\":true}"
+    },
+    {
+      "id": "RETEST2-CONSOLE",
+      "status": "Passed",
+      "actual": "errors=none failed=none"
+    }
+  ]
+}

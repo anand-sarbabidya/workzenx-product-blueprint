@@ -1,0 +1,290 @@
+[
+  {
+    "id": "REG-A1",
+    "status": "Passed",
+    "expected": "clock-in stays on first business",
+    "actual": "biz-0001=09:02; biz-0002=null"
+  },
+  {
+    "id": "REG-A2",
+    "status": "Passed",
+    "expected": "distinct ids for same type",
+    "actual": "biz-0001 biz-0002"
+  },
+  {
+    "id": "REG-A3",
+    "status": "Passed",
+    "expected": "employee cannot disable",
+    "actual": "active Role permission failed. Platform administration belongs to the Platform Superadmin."
+  },
+  {
+    "id": "REG-A4",
+    "status": "Passed",
+    "expected": "role does not create membership",
+    "actual": "Account activation failed. Role cannot be verified for an inactive account."
+  },
+  {
+    "id": "REG-A5",
+    "status": "Passed",
+    "expected": "activate only after Ready",
+    "actual": "active"
+  },
+  {
+    "id": "REG-A6",
+    "status": "Passed",
+    "expected": "active reconfigure refused",
+    "actual": "An Active workspace cannot be destructively reconfigured. Use the labeled add-module action when it is offered."
+  },
+  {
+    "id": "REG-A7",
+    "status": "Passed",
+    "expected": "history kept and new clock blocked",
+    "actual": "true Module activation failed. MOD-031 is not activated on this workspace."
+  },
+  {
+    "id": "REG-A8",
+    "status": "Passed",
+    "expected": "leave approval needs pending",
+    "actual": "none Leave approval requires a pending request."
+  },
+  {
+    "id": "REG-A9",
+    "status": "Passed",
+    "expected": "assign needs task and eligible member",
+    "actual": "Assignee is not an eligible member of this business."
+  },
+  {
+    "id": "REG-A11",
+    "status": "Passed",
+    "expected": "pay and close need a check",
+    "actual": "Close requires an existing restaurant check."
+  },
+  {
+    "id": "QA-SAAS-ROLE",
+    "status": "Passed",
+    "expected": "non-superadmin cannot publish",
+    "actual": "Role permission failed. Platform administration belongs to the Platform Superadmin."
+  },
+  {
+    "id": "QA-CUSTOMER-BEFORE-CATALOG",
+    "status": "Passed",
+    "expected": "register blocked before publish",
+    "actual": "Catalog is not published."
+  },
+  {
+    "id": "QA-INVITED-ADMIN",
+    "status": "Passed",
+    "expected": "invited admin cannot configure",
+    "actual": "Account activation failed. The invited administrator cannot configure the workspace."
+  },
+  {
+    "id": "QA-REINVITE-RESETS-ADMIN",
+    "status": "Failed",
+    "expected": "re-invite must not silently deactivate an active administrator",
+    "actual": "account=invited; notice=Amina Rahman is Invited. An invited administrator cannot configure a workspace."
+  },
+  {
+    "id": "QA-REPEAT-CLOCK-IN",
+    "status": "Failed",
+    "expected": "second clock-in refused without changing the record",
+    "actual": "ok Clock-in recorded on this business only. 09:02"
+  },
+  {
+    "id": "QA-CLOCK-AFTER-APPROVAL",
+    "status": "Failed",
+    "expected": "approved timesheet is not reopened by another clock-in",
+    "actual": "timesheet=approved in=09:02 notice=Clock-in recorded on this business only."
+  },
+  {
+    "id": "QA-LEAVE-REOPEN",
+    "status": "Failed",
+    "expected": "approved leave is not reset to pending by a new request",
+    "actual": "status=pending notice=Leave request submitted. Scheduling is not required. DEP-0032 is optional."
+  },
+  {
+    "id": "QA-SUSPENDED-CLOCK",
+    "status": "Passed",
+    "expected": "suspended employee cannot clock",
+    "actual": "Account activation failed. An invited, suspended, or inactive account cannot operate."
+  },
+  {
+    "id": "QA-INVITED-OR-UNASSIGNED",
+    "status": "Passed",
+    "expected": "employee without role cannot clock",
+    "actual": "Role permission failed. This member does not hold the required role on this business."
+  },
+  {
+    "id": "QA-NOT-READY-ARRIVAL",
+    "status": "Passed",
+    "expected": "not-ready arrival blocked by default policy",
+    "actual": "confirmed Room 204 is not ready. Property policy blocks arrival. HRS-DEC-001."
+  },
+  {
+    "id": "QA-CHECKOUT-DIRTY",
+    "status": "Passed",
+    "expected": "checkout leaves room dirty",
+    "actual": "dirty"
+  },
+  {
+    "id": "QA-RELEASE-DIRTY",
+    "status": "Passed",
+    "expected": "dirty room cannot be released",
+    "actual": "Room is not at the configured ready state. It cannot be released."
+  },
+  {
+    "id": "QA-FAILED-PAYMENT-CLOSE",
+    "status": "Passed",
+    "expected": "failed payment keeps check open",
+    "actual": "payment-failed"
+  },
+  {
+    "id": "QA-CONFIRM-NO-STOCK",
+    "status": "Passed",
+    "expected": "confirmation does not increase stock",
+    "actual": "12"
+  },
+  {
+    "id": "QA-RECEIVE-STOCK",
+    "status": "Passed",
+    "expected": "receipt increases stock",
+    "actual": "18"
+  },
+  {
+    "id": "QA-WORKFLOW-VERSION",
+    "status": "Passed",
+    "expected": "running instance keeps started version",
+    "actual": "{\"definitionVersion\":2,\"instanceVersion\":1,\"instanceStatus\":\"complete\"}"
+  },
+  {
+    "id": "QA-SOFTWARE-HAS-WORKFLOW-MODULE",
+    "status": "Passed",
+    "expected": "software scenario activates workflow module",
+    "actual": "MOD-023,MOD-024,MOD-025"
+  },
+  {
+    "id": "QA-SOFTWARE-HAS-PROJECT-MODULE",
+    "status": "Passed",
+    "expected": "software template includes project module",
+    "actual": "MOD-023,MOD-024,MOD-025"
+  },
+  {
+    "id": "QA-MISSING-DEP",
+    "status": "Passed",
+    "expected": "missing dependency named",
+    "actual": "Activation blocked. Missing: DEP-0045 reservation context; DEP-0046 room context."
+  },
+  {
+    "id": "QA-UNENTITLED",
+    "status": "Passed",
+    "expected": "payroll cannot be selected",
+    "actual": "Commercial entitlement failed. MOD-034 cannot be selected."
+  },
+  {
+    "id": "QA-MANDATORY-SUB",
+    "status": "Passed",
+    "expected": "mandatory clock submodule cannot be removed on active or configuring",
+    "actual": "An Active workspace cannot change submodule selection."
+  },
+  {
+    "id": "QA-SWITCH-KEEPS-FIRST",
+    "status": "Passed",
+    "expected": "switch preserves first business and shows empty second",
+    "actual": "null"
+  },
+  {
+    "id": "QA-OUTSIDER-READ",
+    "status": "Passed",
+    "expected": "outsider cannot read",
+    "actual": "false"
+  },
+  {
+    "id": "QA-OUTSIDER-AUDIT",
+    "status": "Passed",
+    "expected": "outsider audit excludes business",
+    "actual": "0"
+  },
+  {
+    "id": "QA-ROOM-CHARGE",
+    "status": "Passed",
+    "expected": "cross-business room charge refused",
+    "actual": "Cross-business room charge refused. HRS-DEC-008 remains open. Separate businesses do not charge each other."
+  },
+  {
+    "id": "QA-TENANT-DISABLE",
+    "status": "Passed",
+    "expected": "tenant admin cannot disable customer",
+    "actual": "active Role permission failed. Platform administration belongs to the Platform Superadmin."
+  },
+  {
+    "id": "QA-DISABLED-STOPS-OPS",
+    "status": "Passed",
+    "expected": "disabled customer stops operation and keeps clock-in",
+    "actual": "09:02 Commercial entitlement failed. The customer account cannot operate."
+  },
+  {
+    "id": "QA-LEAVE-STANDALONE",
+    "status": "Passed",
+    "expected": "leave completes without scheduling",
+    "actual": "approved"
+  },
+  {
+    "id": "QA-SHIFT-WITHOUT-SCHEDULING",
+    "status": "Passed",
+    "expected": "shift decision refused when scheduling inactive",
+    "actual": "Scheduling is inactive. Leave finishes without a shift decision."
+  },
+  {
+    "id": "QA-MAINT-COMPLETE-NOT-RELEASE",
+    "status": "Passed",
+    "expected": "completion does not itself release",
+    "actual": "complete/ready"
+  },
+  {
+    "id": "QA-RESET",
+    "status": "Passed",
+    "expected": "reset restores start",
+    "actual": "0"
+  },
+  {
+    "id": "QA-EMPLOYEE-CREATE-BIZ",
+    "status": "Passed",
+    "expected": "employee cannot create business",
+    "actual": "Role permission failed. Configuration belongs to the tenant administrator."
+  },
+  {
+    "id": "QA-OPTIONAL-TIMESHEET-SUB",
+    "status": "Passed",
+    "expected": "without SUB-0047 clock-out does not require approval",
+    "actual": "approved"
+  },
+  {
+    "id": "QA-CLOCKOUT-NO-IN",
+    "status": "Passed",
+    "expected": "missing clock-in exception",
+    "actual": "Attendance exception: missing clock-in. Recovery is to correct the exception."
+  },
+  {
+    "id": "QA-CORRECT-EXCEPTION",
+    "status": "Passed",
+    "expected": "exception can be corrected",
+    "actual": "null"
+  },
+  {
+    "id": "QA-SECOND-TASK",
+    "status": "Passed",
+    "expected": "second create adds another task rather than duplicating silently",
+    "actual": "2"
+  },
+  {
+    "id": "QA-ASSIGN-WITHOUT-RESERVATION",
+    "status": "Passed",
+    "expected": "room assignment requires reservation",
+    "actual": "Room assignment requires a confirmed reservation."
+  },
+  {
+    "id": "QA-SERIALIZE",
+    "status": "Passed",
+    "expected": "state survives serialization used by refresh",
+    "actual": "biz-0001"
+  }
+]

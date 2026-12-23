@@ -1,0 +1,77 @@
+[
+  {
+    "id": "REG-A4-MEMBERSHIP",
+    "status": "Passed",
+    "actual": "Membership failed. Role assignment does not create business or workspace membership. membership="
+  },
+  {
+    "id": "QA-MAINT-FAIL-KEEPS-RESTRICTION",
+    "status": "Passed",
+    "actual": "after complete room=dirty maint=complete; after failed verify=complete"
+  },
+  {
+    "id": "QA-RELEASE-WHILE-UNVERIFIED",
+    "status": "Passed",
+    "actual": "clean Maintenance restriction is still open. Room release requires verification."
+  },
+  {
+    "id": "REG-A10",
+    "status": "Passed",
+    "actual": "dirtyBlock=true failBack=true state=dirty"
+  },
+  {
+    "id": "QA-REPEAT-DEACTIVATE",
+    "status": "Passed",
+    "actual": "Attendance is not active on this business."
+  },
+  {
+    "id": "QA-REACTIVATE-ACTIVE",
+    "status": "Passed",
+    "actual": "active Activation requires an explicit Ready state. Run readiness checks first."
+  },
+  {
+    "id": "QA-DUPLICATE-CHECK",
+    "status": "Passed",
+    "actual": "checks=1 An open check already exists on this outlet."
+  },
+  {
+    "id": "QA-COMPLETE-WITHOUT-ASSIGN",
+    "status": "Passed",
+    "actual": "No assigned task is waiting for this employee."
+  },
+  {
+    "id": "QA-WRONG-ROLE-CLOCK",
+    "status": "Passed",
+    "actual": "Account activation failed. An invited, suspended, or inactive account cannot operate."
+  },
+  {
+    "id": "QA-CROSS-BIZ-WRITE",
+    "status": "Passed",
+    "actual": "switch=Workspace membership failed. This person cannot open that business. hotel=confirmed"
+  },
+  {
+    "id": "QA-DRAFT-OFFER",
+    "status": "Passed",
+    "actual": "Draft template cannot be selected. RX-SCN-001."
+  },
+  {
+    "id": "QA-BRANCH-ENTITY",
+    "status": "Passed",
+    "actual": "A branch cannot be created as an independent legal entity. AC-015."
+  },
+  {
+    "id": "QA-ADD-LEAVE-THEN-CLOCK",
+    "status": "Passed",
+    "actual": "Clock-in recorded on this business only."
+  },
+  {
+    "id": "QA-SEND-WITHOUT-CHECK",
+    "status": "Passed",
+    "actual": "Send requires an existing open check."
+  },
+  {
+    "id": "QA-DEACTIVATE-PENDING",
+    "status": "Passed",
+    "actual": "Module activation failed. MOD-031 is not activated on this workspace. out=null"
+  }
+]

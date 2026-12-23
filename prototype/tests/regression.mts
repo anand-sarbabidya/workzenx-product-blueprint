@@ -208,6 +208,13 @@ check("A11-payment-and-close-require-check", () => {
   blocked(state);
   state = run(state, "open-check");
   state = run(state, "pay-check");
+  blocked(state);
+  assert.equal(state.operations[state.currentBusinessId!].checks[0].status, "open");
+  state = run(state, "send-check");
+  state = run(state, "role", { role: "kitchen" });
+  state = run(state, "prepare-item");
+  state = run(state, "role", { role: "server" });
+  state = run(state, "pay-check");
   assert.equal(state.operations[state.currentBusinessId!].checks[0].status, "paid");
 });
 
@@ -230,6 +237,9 @@ check("happy-hotel", () => {
   state = run(state, "checkout");
   state = run(state, "role", { role: "housekeeper" });
   state = run(state, "clean-room");
+  state = run(state, "role", { role: "inspector" });
+  state = run(state, "inspect-room", { result: "pass" });
+  state = run(state, "role", { role: "housekeeper" });
   state = run(state, "release-room");
   assert.equal(state.operations[state.currentBusinessId!].hotel.roomState, "ready");
 });
@@ -293,6 +303,123 @@ check("missing-dependency", () => {
   state = run(state, "check-readiness");
   blocked(state);
   assert.match(state.notice?.text ?? "", /DEP-0045|DEP-0046|Property/);
+});
+
+check("BUG-001-reinvite", () => {
+  let state = buildScenario("attendance");
+  state = run(state, "role", { role: "superadmin" });
+  state = run(state, "invite-admin");
+  blocked(state);
+  assert.equal(state.people.find((item) => item.id === "amina")?.account, "active");
+});
+
+check("BUG-002-clock-state", () => {
+  let state = buildScenario("attendance");
+  state = run(state, "role", { role: "employee" });
+  state = run(state, "clock-in");
+  state = run(state, "clock-in");
+  blocked(state);
+  state = run(state, "clock-out");
+  state = run(state, "role", { role: "approver" });
+  state = run(state, "approve-time");
+  state = run(state, "role", { role: "employee" });
+  state = run(state, "clock-in");
+  blocked(state);
+  assert.equal(state.operations[state.currentBusinessId!].attendance.timesheet, "approved");
+});
+
+check("BUG-003-leave-state", () => {
+  let state = buildScenario("attendance");
+  state = run(state, "role", { role: "tenantAdmin" });
+  state = run(state, "add-module", { id: "MOD-032" });
+  state = run(state, "role", { role: "employee" });
+  state = run(state, "request-leave");
+  state = run(state, "role", { role: "approver" });
+  state = run(state, "decide-leave", { decision: "approve" });
+  state = run(state, "role", { role: "employee" });
+  state = run(state, "request-leave");
+  blocked(state);
+  assert.equal(state.operations[state.currentBusinessId!].leave.status, "approved");
+});
+
+check("BUG-010-accept-authority", () => {
+  let state = initialState();
+  state = run(state, "publish-catalog");
+  state = run(state, "register-customer");
+  state = run(state, "invite-admin");
+  state = run(state, "role", { role: "outsider" });
+  state = run(state, "accept", { id: "amina" });
+  blocked(state);
+  assert.equal(state.people.find((item) => item.id === "amina")?.account, "invited");
+});
+
+check("BUG-011-restore-invited", () => {
+  let state = initialState();
+  state = run(state, "publish-catalog");
+  state = run(state, "register-customer");
+  state = run(state, "invite-admin");
+  state = run(state, "restore-account", { id: "amina" });
+  blocked(state);
+  assert.equal(state.people.find((item) => item.id === "amina")?.account, "invited");
+});
+
+check("BUG-012-accept-suspended", () => {
+  let state = buildScenario("attendance");
+  state = run(state, "role", { role: "tenantAdmin" });
+  state = run(state, "suspend", { id: "sohana" });
+  state = run(state, "accept", { id: "sohana" });
+  blocked(state);
+  assert.equal(state.people.find((item) => item.id === "sohana")?.account, "suspended");
+});
+
+check("BUG-013-pay-before-kitchen", () => {
+  let state = buildScenario("restaurant");
+  state = run(state, "role", { role: "server" });
+  state = run(state, "open-check");
+  state = run(state, "send-check");
+  state = run(state, "pay-check");
+  blocked(state);
+  assert.equal(state.operations[state.currentBusinessId!].checks[0].status, "sent");
+});
+
+check("BUG-014-repeat-receipt", () => {
+  let state = buildScenario("restaurant");
+  state = run(state, "role", { role: "buyer" });
+  state = run(state, "confirm-order");
+  state = run(state, "role", { role: "stock" });
+  state = run(state, "receive-order");
+  const stock = state.operations[state.currentBusinessId!].stock.onHand;
+  state = run(state, "role", { role: "buyer" });
+  state = run(state, "confirm-order");
+  blocked(state);
+  state = run(state, "role", { role: "stock" });
+  state = run(state, "receive-order");
+  blocked(state);
+  assert.equal(state.operations[state.currentBusinessId!].stock.onHand, stock);
+});
+
+check("BUG-015-workflow-restart", () => {
+  let state = buildScenario("software");
+  state = run(state, "role", { role: "manager" });
+  state = run(state, "start-workflow");
+  state = run(state, "edit-workflow");
+  state = run(state, "start-workflow");
+  blocked(state);
+  assert.equal(state.operations[state.currentBusinessId!].workflow.instanceVersion, 1);
+  assert.equal(state.operations[state.currentBusinessId!].workflow.instanceStatus, "running");
+});
+
+check("BUG-016-hotel-inspection-scenario", () => {
+  const state = buildScenario("hotel");
+  assert.equal(state.businesses[0].inspectionRequired, true);
+});
+
+check("BUG-017-suspend-superadmin", () => {
+  let state = buildScenario("attendance");
+  state = run(state, "role", { role: "tenantAdmin" });
+  state = run(state, "suspend", { id: "nabila" });
+  blocked(state);
+  assert.equal(state.people.find((item) => item.id === "nabila")?.account, "active");
 });
 
 check("audit-scoped", () => {
