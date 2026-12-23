@@ -6,13 +6,14 @@ The Phase 0–5 research baseline remains in [../workzenX-research/](../workzenX
 
 ## Current gate
 
-Stage 1 and Stage 2 are accepted. Stage 3 and Stage 4 Workforce Management were accepted with their documented limitations. The combined Hospitality Management and Restaurant Management tranche was accepted with its documented limitations. The platform configuration, onboarding, workflow, and enterprise tranche was accepted with its documented evidence limitations and unresolved stakeholder decisions. The focused research cycle is complete with recorded coverage limitations. Consolidated functional reconciliation and interactive prototype planning are complete and waiting for one consolidated stakeholder review. The interactive HTML prototype, application implementation, pricing, and changes to the deployed portal are not authorized.
+Stage 1 and Stage 2 are accepted. Stage 3 and Stage 4 Workforce Management were accepted with their documented limitations. The combined Hospitality Management and Restaurant Management tranche was accepted with its documented limitations. The platform configuration, onboarding, workflow, and enterprise tranche was accepted with its documented evidence limitations and unresolved stakeholder decisions. The focused research cycle is complete with recorded coverage limitations. Consolidated functional reconciliation and interactive prototype planning were conditionally accepted and remain the pre-benchmark functional baseline. The strategic enterprise benchmark of Google, Microsoft, and SAP is complete and waiting for final prototype authorization. The interactive HTML prototype, application implementation, technical architecture, pricing, production integration, and changes to the deployed portal are not authorized.
 
 Stage 3 records are in [stage-3-workforce/12_STAGE3_COMPLETION_AND_VALIDATION_REPORT.md](stage-3-workforce/12_STAGE3_COMPLETION_AND_VALIDATION_REPORT.md).
 Stage 4 records are in [stage-4-workforce/12_STAGE4_WORKFORCE_COMPLETION_REPORT.md](stage-4-workforce/12_STAGE4_WORKFORCE_COMPLETION_REPORT.md).
 Hospitality and restaurant records are in [stage-5-hospitality-restaurant/16_COMBINED_TRANCHE_COMPLETION_AND_VALIDATION_REPORT.md](stage-5-hospitality-restaurant/16_COMBINED_TRANCHE_COMPLETION_AND_VALIDATION_REPORT.md).
 Platform, onboarding, workflow, and enterprise records are in [stage-6-platform-onboarding-enterprise/16_COMBINED_COMPLETION_AND_VALIDATION_REPORT.md](stage-6-platform-onboarding-enterprise/16_COMBINED_COMPLETION_AND_VALIDATION_REPORT.md).
 Reconciliation and prototype planning records are in [stage-7-reconciliation-prototype-plan/16_RECONCILIATION_AND_PROTOTYPE_READINESS_REPORT.md](stage-7-reconciliation-prototype-plan/16_RECONCILIATION_AND_PROTOTYPE_READINESS_REPORT.md).
+Strategic enterprise benchmark records are in [strategic-enterprise-benchmark/12_BENCHMARK_COMPLETION_REPORT.md](strategic-enterprise-benchmark/12_BENCHMARK_COMPLETION_REPORT.md).
 
 ## Contents
 
@@ -26,6 +27,7 @@ Reconciliation and prototype planning records are in [stage-7-reconciliation-pro
 | [stage-5-hospitality-restaurant/](stage-5-hospitality-restaurant/16_COMBINED_TRANCHE_COMPLETION_AND_VALIDATION_REPORT.md) | Combined hospitality and restaurant research and strategy records |
 | [stage-6-platform-onboarding-enterprise/](stage-6-platform-onboarding-enterprise/16_COMBINED_COMPLETION_AND_VALIDATION_REPORT.md) | Platform configuration, onboarding, workflow, and enterprise research and strategy records |
 | [stage-7-reconciliation-prototype-plan/](stage-7-reconciliation-prototype-plan/16_RECONCILIATION_AND_PROTOTYPE_READINESS_REPORT.md) | Functional reconciliation and interactive prototype planning records |
+| [strategic-enterprise-benchmark/](strategic-enterprise-benchmark/12_BENCHMARK_COMPLETION_REPORT.md) | Google, Microsoft, and SAP benchmark and targeted Stage 7 impact assessment |
 | [reference-materials/OZ_Workforce_Integrated.html](reference-materials/OZ_Workforce_Integrated.html) | Stakeholder reference HTML, stored for review only |
 
 ## Canonical research references
