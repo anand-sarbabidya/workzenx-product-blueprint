@@ -1,8 +1,7 @@
 # Research progress
 
-Last updated: 2026-12-23
-Current phase: Part F Stages 1 and 2 prepared; stopped for stakeholder approval before focused competitor research
-Phase 0–5 workspace: Preserved. No baseline, workflow, or portal records were changed by the Stage 1 and Stage 2 documents.
+Last updated: 2026-12-22
+Current phase: Phase 4 and Phase 5 external-audit remediation complete; stopped after the corrected audit package
 Phase gate: Phase 0 closed. Phase 1 discovery is Complete with sponsor-accepted limitations. The revised Phase 3 taxonomy remains the functional scope baseline. Phase 2 competitor research is not complete. Tranche 1, Tranche 2, and Tranche 3 drafts are not approved for implementation.
 Clarification status: Amendments approved and applied; Phase 0 not reopened. The original mandate remains unchanged. The multi-business requirement is recorded as an addendum.
 

@@ -1,9 +1,10 @@
 # Stakeholder reference analysis
 
 Date: 2026-12-23
-Status: Stage 1 complete. Awaiting stakeholder review with the Stage 2 plan.
-Reference examined: `OZ_Workforce_Integrated.html`, titled **OZ Workforce · Integration Center**.
+Status: Stage 1 complete. Conditionally accepted in principle. Retained after the workspace correction.
+Reference examined: [../reference-materials/OZ_Workforce_Integrated.html](../reference-materials/OZ_Workforce_Integrated.html), titled **OZ Workforce · Integration Center**.
 Next document: [FOCUSED_RESEARCH_STAGE2_PLAN.md](FOCUSED_RESEARCH_STAGE2_PLAN.md)
+Research baseline: [../../workzenX-research/README.md](../../workzenX-research/README.md)
 
 ## Purpose and boundary
 
@@ -13,7 +14,7 @@ This analysis records the presentation principles that make the reference unders
 
 Sample sites, people, workflows, charges, integrations, and business rules in the reference are illustrative. They are not verified workzenX requirements.
 
-No source code, visual asset, module list, or workflow from the reference is copied into workzenX. The Phase 0–5 workspace, the management visual workflow portal, and the product-direction deck remain unchanged by this analysis.
+No source code, visual asset, module list, or workflow from the reference is copied into workzenX. The Phase 0–5 workspace in `workzenX-research/`, the management visual workflow portal, and the product-direction deck remain the preserved baseline.
 
 ## What the reference actually is
 
@@ -87,7 +88,7 @@ The reference shows handoffs in the work itself.
 
 Linked work is visible on the blocked task. If the reviewer cannot see the linked task, the reference still shows its name and status.
 
-workzenX adoption: show module ownership and the handoff on the operational scenario. A blocked operation should name the unfinished dependency. Use the approved dependency register and cross-module workflows. Do not import the reference handoff rules as workzenX rules.
+workzenX adoption: show module ownership and the handoff on the operational scenario. A blocked operation should name the unfinished dependency. Use the approved dependency register and cross-module workflows in the research baseline. Do not import the reference handoff rules as workzenX rules.
 
 ## 6. Statuses, decisions, and transitions
 
@@ -156,22 +157,26 @@ Design notes list six public help pages and say they informed the design. The ci
 
 The references are not attached to individual stages, rules, or claims. They do not distinguish verified behavior, adapted example, and unsupported assumption. They are a reading list beside the demonstration.
 
-workzenX adoption: attach evidence to the capability it supports, using company, product, source document, evidence claim, and canonical feature or workflow identifier. Show the reference on demand. Mark verified competitor behavior, proposed workzenX behavior, and unverified hypotheses separately. The reference reading list is not workzenX evidence.
+workzenX adoption: attach evidence to the capability it supports, using company, product, source document, evidence claim, and canonical feature or workflow identifier from the research baseline. Show the reference on demand. Mark verified competitor behavior, proposed workzenX behavior, and unverified hypotheses separately. The reference reading list is not workzenX evidence.
 
 ## 12. Principles that apply, and principles that do not
 
 ### Applicable, with an original workzenX treatment
 
+The stakeholder review asked that these principles remain priorities for the later prototype:
+
 | Principle | How workzenX can use it without copying the reference |
 | --- | --- |
+| Clear workflow starting points and business outcomes | Define each core scenario from its trigger through the owning modules to the completed result. |
+| Named actors and responsibilities | Show who acts next on every stage. |
+| Operational state transitions | Show the decision, the resulting state, and the next actor. |
+| Cross-module handoffs | Name the sending module, the receiving module, and the condition that releases the next step. |
+| Blocking conditions and recovery paths | Display why work cannot proceed, and the action that resumes, returns, reassigns, or reconciles it. |
+| Role-based perspectives | Let the reviewer see the same process as each approved role. |
+| Interactive operational demonstrations | Let the reviewer advance a simulated scenario and observe the state change. |
+| On-demand research references | Open source, claim, and identifier from the capability, and keep the default view operational. |
 | Separate daily operations from administration | Give management a short operational path, and keep configuration and specification in their own areas. |
-| Start from a business trigger and end on a business outcome | Define each core scenario from trigger through owning modules to the completed result. |
-| Name the actor on every stage | Show who acts next, and let the reviewer switch role to see the same process. |
-| Show why work cannot proceed | Display the blocking dependency, missing entitlement, inactive module, or missing permission as different reasons. |
-| Make exceptions recoverable | Include failure, return, reassignment, retry, and reconciliation in the scenario, labeled as simulation. |
-| Show cross-module and external handoffs as a short journey | Use workzenX modules and shared services, with system-of-record responsibility stated. |
 | Change the workspace when the business context changes | Drive the workspace from the customer's selected configuration and business unit. |
-| Keep evidence available without crowding the screen | Open source, claim, and identifier from the capability, and keep the default view operational. |
 | Label demonstration limits | State that the later HTML is a functional simulation, with fictional data and no live transactions. |
 
 ### Not applicable as workzenX requirements
