@@ -1,7 +1,7 @@
 # Focused research plan — Stage 2
 
 Date: 2026-12-23
-Status: Revised for stakeholder review. Stage 3 is not authorized.
+Status: Accepted as the Stage 2 plan. Stage 3 was later authorized and is recorded in `../stage-3-workforce/`. This plan itself was not rewritten during Stage 3.
 Depends on: [STAKEHOLDER_REFERENCE_ANALYSIS.md](STAKEHOLDER_REFERENCE_ANALYSIS.md)
 Research baseline: [../../workzenX-research/README.md](../../workzenX-research/README.md)
 
@@ -359,4 +359,4 @@ Those priorities guide later presentation. They do not authorize prototype work 
 
 ## Gate
 
-Stage 3 competitor research has not started. Prototype development, application implementation, and changes to the deployed portal remain unauthorized.
+Stage 3 was later authorized and completed for Workforce Management only. The Stage 3 records are in `../stage-3-workforce/`. Prototype development, application implementation, and changes to the deployed portal remain unauthorized.
