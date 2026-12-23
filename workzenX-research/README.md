@@ -13,6 +13,7 @@ Canonical knowledge base for the workzenX hospitality software research initiati
 | Functional baseline | 59 modules, 86 submodules, 443 features |
 | Workflows and use cases | 197 draft workflows and 99 draft use cases |
 | Application implementation | Out of scope |
+| Part F | Stage 1 reference analysis and Stage 2 plan prepared; Stage 3 research and Stage 7 prototype not started |
 
 ## Read first
 

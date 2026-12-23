@@ -18,6 +18,8 @@ Canonical map of the workzenX research workspace. Update this file when a new ca
 | Document | Purpose |
 | --- | --- |
 | [00_governance/DECISION_LOG.md](00_governance/DECISION_LOG.md) | Approved decisions and amendment history |
+| [00_governance/STAKEHOLDER_REFERENCE_ANALYSIS.md](00_governance/STAKEHOLDER_REFERENCE_ANALYSIS.md) | Stage 1 analysis of the stakeholder reference HTML |
+| [00_governance/FOCUSED_RESEARCH_STAGE2_PLAN.md](00_governance/FOCUSED_RESEARCH_STAGE2_PLAN.md) | Stage 2 focused research plan awaiting approval |
 | [00_governance/mandates/ORIGINAL_RESEARCH_MANDATE.md](00_governance/mandates/ORIGINAL_RESEARCH_MANDATE.md) | Immutable original mandate |
 | [00_governance/mandates/APPROVED_RESEARCH_MANDATE.md](00_governance/mandates/APPROVED_RESEARCH_MANDATE.md) | Approved living mandate |
 | [00_governance/mandates/STAKEHOLDER_REQUIREMENT_ADDENDUM_MULTI_BUSINESS.md](00_governance/mandates/STAKEHOLDER_REQUIREMENT_ADDENDUM_MULTI_BUSINESS.md) | Multi-business workflow stakeholder addendum |
