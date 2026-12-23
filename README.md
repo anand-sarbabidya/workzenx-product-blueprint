@@ -8,4 +8,6 @@ Start with [workzenX-research/README.md](workzenX-research/README.md).
 
 The management visual workflow viewer is in [workzenX-research/management_visual_workflows/](workzenX-research/management_visual_workflows/). Serve that folder over HTTP, or open the repository on Vercel. `vercel.json` sends the site root to the viewer. The viewer is a draft presentation. It is not the workzenX business application.
 
+The Bangla product-direction slide deck is in [product-direction/](product-direction/). On Vercel it is served at `/product-direction/`. Use চালান to start the narration and বিরতি to pause it.
+
 Phase 4 and Phase 5 documentation drafts cover the approved baseline. The corrected external-audit package is `workzenX_Phase0_to_Phase5_Corrected_Audit_Package.zip`. The drafts are not implementation approval. Large-scale Phase 2 remains incomplete.
