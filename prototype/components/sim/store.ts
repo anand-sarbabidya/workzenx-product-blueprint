@@ -4,7 +4,7 @@ import { useSyncExternalStore } from "react";
 import { apply, buildScenario, initialState } from "@/lib/sim/engine";
 import type { SimState } from "@/lib/sim/types";
 
-const STORAGE = "workzenx-prototype-v2";
+const STORAGE = "workzenx-prototype-v3";
 const SERVER_STATE = initialState();
 let clientState: SimState | null = null;
 const listeners = new Set<() => void>();
@@ -39,7 +39,9 @@ export function useSim() {
     writeState(apply(readState(), action, payload));
   };
   const load = (name: string) => {
-    writeState(buildScenario(name));
+    const next = buildScenario(name);
+    next.notice = null;
+    writeState(next);
   };
   return { state, hydrated, run, load };
 }

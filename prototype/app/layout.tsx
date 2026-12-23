@@ -13,8 +13,8 @@ const serif = Source_Serif_4({
 });
 
 export const metadata: Metadata = {
-  title: "workzenX demonstration",
-  description: "Interactive simulated workzenX software for configuration and first operations. Not a production system.",
+  title: "workzenX",
+  description: "Interactive workzenX enterprise demonstration. Fictional records only. Not a production system.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

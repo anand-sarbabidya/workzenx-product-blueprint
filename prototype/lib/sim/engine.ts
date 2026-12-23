@@ -1282,7 +1282,7 @@ function preparePeople(state: SimState, businessType: BusinessType, members: { i
     { action: "accept", payload: { id: "amina" } },
     { action: "role", payload: { role: "tenantAdmin" } },
     { action: "save-company" },
-    { action: "create-business", payload: { type: businessType, name: nameFor(businessType), location: "Dhaka" } },
+    { action: "create-business", payload: { type: businessType, name: nameFor(businessType), location: locationFor(businessType) } },
   ];
   let next = run(state, steps);
   const template = TEMPLATES.find((item) => item.type === businessType);
@@ -1315,6 +1315,14 @@ function nameFor(type: BusinessType) {
   if (type === "hotel") return "Northline Hotel";
   if (type === "restaurant") return "Northline Kitchen";
   return "Northline Software";
+}
+
+function locationFor(type: BusinessType) {
+  if (type === "hotel") return "Gulshan property";
+  if (type === "restaurant") return "Banani outlet";
+  if (type === "software") return "Dhaka studio";
+  if (type === "workforce") return "Dhaka leave office";
+  return "Dhaka desk";
 }
 
 export function buildScenario(name: string): SimState {
@@ -1377,6 +1385,54 @@ export function buildScenario(name: string): SimState {
     state.screen = "workspace";
     state.role = "employee";
     state.currentBusinessId = state.businesses[0]?.id ?? null;
+    return state;
+  }
+  if (name === "holdings") {
+    state = preparePeople(state, "hotel", [
+      { id: "laila", role: "frontDesk" },
+      { id: "mina", role: "housekeeper" },
+      { id: "rahim", role: "inspector" },
+    ]);
+    const hotel = state.businesses.find((item) => item.type === "hotel");
+    if (hotel) hotel.inspectionRequired = true;
+    state.role = "tenantAdmin";
+    state = apply(state, "create-business", { type: "restaurant", name: "Northline Kitchen", location: "Banani outlet" });
+    for (const member of [
+      { id: "nadia", role: "server" },
+      { id: "imran", role: "kitchen" },
+      { id: "sabbir", role: "stock" },
+      { id: "tania", role: "buyer" },
+    ] as const) {
+      state = apply(state, "invite-employee", { id: member.id });
+      state = apply(state, "accept", { id: member.id });
+    }
+    state = apply(state, "preview-template", { id: "tpl-restaurant" });
+    state = apply(state, "master-data", { field: "outlet" });
+    state = apply(state, "master-data", { field: "menu" });
+    state = apply(state, "master-data", { field: "storeroom" });
+    state = apply(state, "check-readiness");
+    state = apply(state, "activate-workspace");
+    for (const member of [
+      { id: "nadia", role: "server" },
+      { id: "imran", role: "kitchen" },
+      { id: "sabbir", role: "stock" },
+      { id: "tania", role: "buyer" },
+    ] as const) state = apply(state, "assign-role", { id: member.id, role: member.role });
+    state = apply(state, "create-business", { type: "software", name: "Northline Software", location: "Dhaka studio" });
+    state = apply(state, "invite-employee", { id: "farhan" });
+    state = apply(state, "accept", { id: "farhan" });
+    state = apply(state, "invite-employee", { id: "sohana" });
+    state = apply(state, "accept", { id: "sohana" });
+    state = apply(state, "preview-template", { id: "tpl-software" });
+    state = apply(state, "master-data", { field: "employee" });
+    state = apply(state, "check-readiness");
+    state = apply(state, "activate-workspace");
+    state = apply(state, "assign-role", { id: "farhan", role: "manager" });
+    state = apply(state, "assign-role", { id: "sohana", role: "employee" });
+    state.currentBusinessId = hotel?.id ?? state.businesses[0]?.id ?? null;
+    state.screen = "workspace";
+    state.role = "tenantAdmin";
+    state.experience = "explore";
     return state;
   }
   return state;

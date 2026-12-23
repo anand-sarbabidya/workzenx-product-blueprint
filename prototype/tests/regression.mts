@@ -1,5 +1,7 @@
 import assert from "node:assert/strict";
 import { apply, buildScenario, canReadBusiness, initialState, visibleAudit } from "../lib/sim/engine";
+import { businessDataset } from "../lib/sim/connected";
+import { hotelSeed, restaurantSeed, softwareSeed } from "../lib/sim/dataset";
 import { CANONICAL } from "../lib/sim/catalog";
 import type { SimState } from "../lib/sim/types";
 
@@ -420,6 +422,49 @@ check("BUG-017-suspend-superadmin", () => {
   state = run(state, "suspend", { id: "nabila" });
   blocked(state);
   assert.equal(state.people.find((item) => item.id === "nabila")?.account, "active");
+});
+
+check("dataset-scale", () => {
+  const hotel = hotelSeed("biz-0001");
+  assert.equal(hotel.rooms.length, 80);
+  assert.equal(hotel.reservations.length, 30);
+  assert.equal(hotel.reservations.filter((item) => item.status === "arriving").length, 12);
+  assert.equal(hotel.reservations.filter((item) => item.status === "departing").length, 8);
+  assert.equal(hotel.housekeeping.length, 15);
+  assert.equal(hotel.maintenance.length, 5);
+  const restaurant = restaurantSeed("biz-0002");
+  assert.equal(restaurant.tables.length, 24);
+  assert.equal(restaurant.menu.length, 40);
+  assert.equal(restaurant.orders.length, 20);
+  assert.equal(restaurant.inventory.length, 15);
+  assert.equal(restaurant.purchases.length, 5);
+  const software = softwareSeed("biz-0003");
+  assert.equal(software.employees.length, 32);
+  assert.equal(software.projects.length, 8);
+  assert.equal(software.tasks.length, 30);
+  const holdings = buildScenario("holdings");
+  assert.equal(holdings.businesses.length, 3);
+  assert.deepEqual(holdings.businesses.map((item) => item.name).sort(), ["Northline Hotel", "Northline Kitchen", "Northline Software"]);
+});
+
+check("connected-hotel-stay", () => {
+  let state = buildScenario("hotel");
+  state = run(state, "role", { role: "frontDesk" });
+  state = run(state, "reserve");
+  state = run(state, "assign-room");
+  state = run(state, "check-in");
+  let data = businessDataset(state, state.businesses[0]);
+  assert.equal(data.kind, "hotel");
+  if (data.kind !== "hotel") return;
+  assert.equal(data.reservations[0].guest, "Farida Noor");
+  assert.equal(data.reservations[0].status, "in-house");
+  assert.equal(data.rooms.find((room) => room.number === "204")?.state, "occupied");
+  state = run(state, "checkout");
+  data = businessDataset(state, state.businesses[0]);
+  if (data.kind !== "hotel") return;
+  assert.equal(data.housekeeping[0].room, "204");
+  assert.equal(data.housekeeping[0].status, "queued");
+  assert.equal(data.rooms.find((room) => room.number === "204")?.state, "dirty");
 });
 
 check("audit-scoped", () => {
