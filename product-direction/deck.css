@@ -33,6 +33,7 @@ p { margin: 0 0 10px; }
 .controls button, .tab, .reset { border: 1px solid #d5dde6; background: white; color: var(--navy); border-radius: 8px; padding: 8px 12px; cursor: pointer; }
 .controls button.primary { background: var(--teal); color: white; border-color: var(--teal); min-width: 108px; }
 .status { color: #d5e4ea; min-width: 180px; text-align: center; }
+.controls audio { width: min(280px, 100%); height: 36px; }
 .progress { color: #d5e4ea; }
 .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 12px; }
 .tab[aria-selected="true"] { background: var(--navy); color: white; }
