@@ -2,7 +2,7 @@
 
 This repository holds the research foundation for **workzenX**, a modular hospitality-first software ecosystem.
 
-The current work is research and requirements planning. It does not include application code, interface design, or a technology-stack selection.
+The research baseline remains the historical record. The interactive simulated workspace is in [prototype/](prototype/README.md). It is a demonstration application, not a production system.
 
 Start with [workzenX-research/README.md](workzenX-research/README.md).
 
