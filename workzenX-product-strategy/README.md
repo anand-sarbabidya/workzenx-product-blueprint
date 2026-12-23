@@ -6,9 +6,10 @@ The Phase 0–5 research baseline remains in [../workzenX-research/](../workzenX
 
 ## Current gate
 
-Stage 1 and Stage 2 are accepted. Stage 3 Workforce Management research is complete and waiting for stakeholder review. Stage 4, later industry research, prototype development, application implementation, and changes to the deployed portal are not authorized.
+Stage 1 and Stage 2 are accepted. Stage 3 Workforce Management research was accepted with its documented limitations. Stage 4 Workforce Management strategy is complete and waiting for stakeholder review. Later industry research, prototype development, application implementation, and changes to the deployed portal are not authorized.
 
 Stage 3 records are in [stage-3-workforce/12_STAGE3_COMPLETION_AND_VALIDATION_REPORT.md](stage-3-workforce/12_STAGE3_COMPLETION_AND_VALIDATION_REPORT.md).
+Stage 4 records are in [stage-4-workforce/12_STAGE4_WORKFORCE_COMPLETION_REPORT.md](stage-4-workforce/12_STAGE4_WORKFORCE_COMPLETION_REPORT.md).
 
 ## Contents
 
@@ -18,6 +19,7 @@ Stage 3 records are in [stage-3-workforce/12_STAGE3_COMPLETION_AND_VALIDATION_RE
 | [governance/FOCUSED_RESEARCH_STAGE2_PLAN.md](governance/FOCUSED_RESEARCH_STAGE2_PLAN.md) | Stage 2 focused research plan and preliminary shortlist |
 | [governance/WORKSPACE_CORRECTION.md](governance/WORKSPACE_CORRECTION.md) | Record of the separate-workspace correction |
 | [stage-3-workforce/](stage-3-workforce/12_STAGE3_COMPLETION_AND_VALIDATION_REPORT.md) | Stage 3 Workforce Management research records |
+| [stage-4-workforce/](stage-4-workforce/12_STAGE4_WORKFORCE_COMPLETION_REPORT.md) | Stage 4 Workforce Management strategy records |
 | [reference-materials/OZ_Workforce_Integrated.html](reference-materials/OZ_Workforce_Integrated.html) | Stakeholder reference HTML, stored for review only |
 
 ## Canonical research references
