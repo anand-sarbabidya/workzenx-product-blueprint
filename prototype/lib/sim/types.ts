@@ -11,7 +11,8 @@ export type Role =
   | "server"
   | "kitchen"
   | "stock"
-  | "buyer";
+  | "buyer"
+  | "outsider";
 
 export type AccountStatus = "invited" | "active" | "suspended" | "deactivated";
 export type WorkspaceStatus =
@@ -22,7 +23,21 @@ export type WorkspaceStatus =
   | "ready"
   | "active";
 export type BusinessType = "attendance" | "workforce" | "hotel" | "restaurant" | "software";
-export type Area = "platform" | "setup" | "builder" | "workspace" | "catalog" | "audit";
+export type Screen =
+  | "platform"
+  | "customers"
+  | "users"
+  | "templates"
+  | "builder"
+  | "workspace"
+  | "reports";
+export type Experience = "guided" | "explore";
+export type Coverage =
+  | "interactive"
+  | "documentation-only"
+  | "future"
+  | "research backlog"
+  | "decision-blocked";
 
 export type Person = {
   id: string;
@@ -42,9 +57,12 @@ export type Business = {
   location: string;
   workspace: WorkspaceStatus;
   modules: string[];
+  inactiveModules: string[];
   selected: string[];
   submodules: string[];
+  selectedSubmodules: string[];
   templateId: string | null;
+  start: "template" | "blank" | null;
   employeeRecord: boolean;
   outlet: boolean;
   menuItem: boolean;
@@ -57,10 +75,81 @@ export type Business = {
   timesheetApproval: boolean;
 };
 
+export type AttendanceRecord = {
+  clockIn: string | null;
+  clockOut: string | null;
+  exception: string | null;
+  timesheet: "none" | "needs-review" | "approved" | "returned";
+};
+
+export type LeaveRecord = {
+  status: "none" | "pending" | "approved" | "declined";
+  shiftDecision: "none" | "kept" | "opened" | "covered";
+  replacement: string;
+};
+
+export type TaskRecord = {
+  id: string;
+  title: string;
+  status: "open" | "assigned" | "complete";
+  assignee: string;
+};
+
+export type HotelRecord = {
+  reservation: "none" | "confirmed" | "checked-in" | "checked-out";
+  guest: string;
+  room: string;
+  roomState: "ready" | "occupied" | "dirty" | "clean" | "inspected" | "not-ready";
+  arrivalBlocked: string | null;
+};
+
+export type CheckRecord = {
+  id: string;
+  status: "open" | "sent" | "prepared" | "payment-failed" | "paid" | "closed";
+  item: string;
+};
+
+export type StockRecord = {
+  onHand: number;
+  counted: boolean;
+  order: "none" | "confirmed" | "received";
+};
+
+export type MaintenanceRecord = {
+  status: "none" | "open" | "restricted" | "complete" | "verified";
+  roomReleased: boolean;
+};
+
+export type WorkflowRecord = {
+  definitionVersion: number;
+  instanceVersion: number | null;
+  instanceStatus: "none" | "running" | "complete";
+};
+
+export type BusinessOps = {
+  attendance: AttendanceRecord;
+  leave: LeaveRecord;
+  tasks: TaskRecord[];
+  hotel: HotelRecord;
+  checks: CheckRecord[];
+  stock: StockRecord;
+  maintenance: MaintenanceRecord;
+  workflow: WorkflowRecord;
+};
+
+export type AuditEntry = {
+  id: string;
+  businessId: string | null;
+  text: string;
+  kind: "ok" | "block" | "info";
+};
+
 export type Notice = { kind: "ok" | "block"; text: string };
 
 export type SimState = {
-  area: Area;
+  experience: Experience;
+  screen: Screen;
+  guideStage: number;
   role: Role;
   catalogPublished: boolean;
   templates: Record<string, "draft" | "published">;
@@ -74,48 +163,11 @@ export type SimState = {
   companyProfile: string;
   legalEntity: string;
   businesses: Business[];
+  businessSeq: number;
   currentBusinessId: string | null;
   people: Person[];
-  audit: string[];
+  operations: Record<string, BusinessOps>;
+  audit: AuditEntry[];
   notice: Notice | null;
-  attendance: {
-    clockIn: string | null;
-    clockOut: string | null;
-    exception: string | null;
-    timesheet: "none" | "needs-review" | "approved" | "returned";
-  };
-  leave: {
-    status: "none" | "pending" | "approved" | "declined";
-    shiftDecision: "none" | "kept" | "opened" | "covered";
-    replacement: string;
-  };
-  task: {
-    status: "none" | "open" | "assigned" | "complete";
-    assignee: string;
-  };
-  hotel: {
-    reservation: "none" | "confirmed" | "checked-in" | "checked-out";
-    room: string;
-    roomState: "ready" | "occupied" | "dirty" | "clean" | "inspected" | "not-ready";
-    arrivalBlocked: string | null;
-  };
-  check: {
-    status: "none" | "open" | "sent" | "prepared" | "payment-failed" | "paid" | "closed";
-    item: string;
-  };
-  stock: {
-    onHand: number;
-    counted: boolean;
-    order: "none" | "confirmed" | "received";
-  };
-  maintenance: {
-    status: "none" | "open" | "restricted" | "complete" | "verified";
-    roomReleased: boolean;
-  };
-  workflow: {
-    definitionVersion: number;
-    instanceVersion: number | null;
-    instanceStatus: "none" | "running" | "complete";
-  };
-  sourceOpen: boolean;
+  evidenceKey: string | null;
 };

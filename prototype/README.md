@@ -1,12 +1,12 @@
-# workzenX simulated workspace
+# workzenX demonstration
 
-This is an interactive simulated application. A reviewer configures a fictional customer, activates a workspace, switches role and business, and completes operating cycles.
+This is an interactive simulated workzenX application. A reviewer can follow a guided journey or explore the same fictional records.
 
-It is not a production system. It does not contact live identity, payment, channel, or payroll services. Open stakeholder decisions stay labeled on the screens that use them.
+It is not a production system. It does not contact live identity, payment, channel, or payroll services. Open stakeholder decisions stay labeled.
 
 The stakeholder OZ Workforce HTML is an explanatory reference only. This interface is original.
 
-## Run locally
+## Run the development server
 
 ```bash
 cd prototype
@@ -16,21 +16,38 @@ npm run dev
 
 The development server listens on `http://127.0.0.1:43127`.
 
-## Suggested first path
+## Regression tests
 
-1. As Platform Superadmin, publish the catalog and the attendance-only template.
-2. Register Northline Holdings and invite the administrator.
-3. Switch to the tenant administrator. Configuration stays blocked until the invitation is accepted.
-4. Save the company profile and create the attendance business. The workspace is still Draft.
-5. Invite the employee, preview the published template, add the minimum employee record, and activate the workspace.
-6. Assign operational roles, then clock in, clock out, and approve the timesheet.
+```bash
+cd prototype
+npm test
+```
 
-Reset simulation restores the starting records.
+## Static export
 
-## Scope
+The packaged review copy is a static export. Open `index.html` from the file system will not load the Next.js assets, because those assets use absolute `/_next/` paths.
 
-The priority journey is SaaS configuration, company setup, user activation, workspace template setup, module configuration, workspace activation, and the first attendance cycle.
+```bash
+cd prototype
+npm install
+npm run build:static
+python3 -m http.server 43217 --bind 127.0.0.1 --directory out
+```
 
-Later screens cover leave, tasks, hotel arrival and checkout, restaurant settlement, inventory receipt, maintenance, workflow version, and business switching.
+Then open `http://127.0.0.1:43217/`.
 
-Documentation-only and future items stay in the catalog. They are not given fake operating cycles.
+Hosting requirements:
+
+- Serve the export folder over HTTP or HTTPS.
+- The host must serve `/_next/` assets from the export root.
+- No application server, database, or secret is required.
+- Browser storage keeps the fictional simulation in `localStorage` key `workzenx-prototype-v2`.
+
+`npm run build:static` sets `NEXT_STATIC_EXPORT=1`, which enables `output: "export"` and `trailingSlash`. The development configuration keeps Cache Components on. Cache Components are not used for the static export.
+
+## Suggested review
+
+1. Use Guided demonstration and Continue to walk the seven stages.
+2. Use Explore software and the quick-start scenarios for attendance, hotel, restaurant, software work, and two attendance businesses.
+3. Open Evidence on an operational screen for the recorded source and open decisions.
+4. Use exception checks only when testing a refusal.

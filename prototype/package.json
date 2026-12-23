@@ -6,7 +6,9 @@
     "dev": "next dev -H 127.0.0.1 -p 43127",
     "build": "next build",
     "start": "next start -H 127.0.0.1 -p 43127",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "npx --yes tsx tests/regression.mts",
+    "build:static": "NEXT_STATIC_EXPORT=1 next build"
   },
   "dependencies": {
     "@base-ui/react": "^1.10.0",

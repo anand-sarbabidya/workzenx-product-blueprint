@@ -1,5 +1,5 @@
-import { Simulator } from "@/components/sim/simulator";
+import { WorkzenApp } from "@/components/sim/app";
 
 export default function Home() {
-  return <Simulator />;
+  return <WorkzenApp />;
 }
