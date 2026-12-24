@@ -1,0 +1,501 @@
+requirement_id,historical_module,historical_submodule,historical_feature,historical_workflow_reference,corrected_module,corrected_submodule,corrected_feature,workflow_reference_class,related_canonical_workflow,mapping_correction,workflow_note
+ORG-0001,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0002,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0003,,,,,,,,,,,
+ORG-0004,,,,,,,,,,,
+ORG-0005,MOD-059,SUB-0083,FEAT-00022,,MOD-059,SUB-0083,FEAT-00022,,,,
+ORG-0006,MOD-049,SUB-0073,FEAT-00013,,MOD-049,SUB-0073,FEAT-00013,,,,
+ORG-0007,MOD-049,SUB-0073,FEAT-00013,,MOD-049,SUB-0073,FEAT-00013,,,,
+ORG-0008,MOD-048,SUB-0072,,,MOD-048,SUB-0072,,,,,
+ORG-0009,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0010,MOD-059,SUB-0083,,,MOD-059,SUB-0083,,,,,
+ORG-0011,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0012,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0013,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0014,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0015,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0016,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0017,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0018,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0019,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0020,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0021,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0022,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0023,MOD-050,SUB-0074,,,MOD-050,SUB-0074,,,,,
+ORG-0024,MOD-050,SUB-0074,,,MOD-050,SUB-0074,,,,,
+ORG-0025,MOD-050,SUB-0074,,,MOD-050,SUB-0074,,,,,
+ORG-0026,MOD-029,SUB-0043,,,MOD-029,SUB-0043,,,,,
+ORG-0027,MOD-031,SUB-0046,,,MOD-031,SUB-0046,,,,,
+ORG-0028,MOD-023,SUB-0032,,,MOD-023,SUB-0032,,,,,
+ORG-0029,MOD-006,SUB-0012,,,MOD-006,SUB-0012,,,,,
+ORG-0030,MOD-006,SUB-0013,,,MOD-006,SUB-0013,,,,,
+ORG-0031,MOD-027,SUB-0040,,,MOD-027,SUB-0040,,,,,
+ORG-0032,MOD-027,SUB-0040,,,MOD-027,SUB-0040,,,,,
+ORG-0033,MOD-022,SUB-0031,,,MOD-022,SUB-0031,,,,,
+ORG-0034,MOD-051,SUB-0075,,,MOD-051,SUB-0075,,,,,
+ORG-0035,MOD-054,SUB-0078,,,MOD-054,SUB-0078,,,,,
+ORG-0036,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0037,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0038,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0039,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0040,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0041,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0042,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0043,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0044,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0045,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0046,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0047,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0048,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0049,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0050,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0051,MOD-050,SUB-0074,,,MOD-050,SUB-0074,,,,,
+ORG-0052,MOD-050,SUB-0074,,,MOD-050,SUB-0074,,,,,
+ORG-0053,MOD-050,SUB-0074,,,MOD-050,SUB-0074,,,,,
+ORG-0054,MOD-050,SUB-0074,,,MOD-050,SUB-0074,,,,,
+ORG-0055,MOD-050,SUB-0074,,,MOD-050,SUB-0074,,,,,
+ORG-0056,MOD-050,SUB-0074,,,MOD-050,SUB-0074,,,,,
+ORG-0057,MOD-050,SUB-0074,,,MOD-050,SUB-0074,,,,,
+ORG-0058,MOD-050,SUB-0074,,,MOD-050,SUB-0074,,,,,
+ORG-0059,MOD-050,SUB-0074,,,MOD-050,SUB-0074,,,,,
+ORG-0060,MOD-050,SUB-0074,,,MOD-050,SUB-0074,,,,,
+ORG-0061,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0062,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0063,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0064,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0065,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0066,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0067,MOD-048,SUB-0072,,WF-USER-INVITE,MOD-048,SUB-0072,,proposed_workflow,,,"Local alias for user invitation. Related canonical workflow WF-00004 is identity operations, not this alias."
+ORG-0068,MOD-048,SUB-0072,,WF-USER-INVITE,MOD-048,SUB-0072,,proposed_workflow,,,"Local alias for user invitation. Related canonical workflow WF-00004 is identity operations, not this alias."
+ORG-0069,MOD-048,SUB-0072,,WF-USER-INVITE,MOD-048,SUB-0072,,proposed_workflow,,,"Local alias for user invitation. Related canonical workflow WF-00004 is identity operations, not this alias."
+ORG-0070,MOD-048,SUB-0072,,WF-USER-INVITE,MOD-048,SUB-0072,,proposed_workflow,,,"Local alias for user invitation. Related canonical workflow WF-00004 is identity operations, not this alias."
+ORG-0071,MOD-048,SUB-0072,,WF-USER-INVITE,MOD-048,SUB-0072,,proposed_workflow,,,"Local alias for user invitation. Related canonical workflow WF-00004 is identity operations, not this alias."
+ORG-0072,MOD-048,SUB-0072,,WF-USER-INVITE,MOD-048,SUB-0072,,proposed_workflow,,,"Local alias for user invitation. Related canonical workflow WF-00004 is identity operations, not this alias."
+ORG-0073,MOD-048,SUB-0072,,WF-USER-INVITE,MOD-048,SUB-0072,,proposed_workflow,,,"Local alias for user invitation. Related canonical workflow WF-00004 is identity operations, not this alias."
+ORG-0074,MOD-048,SUB-0072,,WF-USER-INVITE,MOD-048,SUB-0072,,proposed_workflow,,,"Local alias for user invitation. Related canonical workflow WF-00004 is identity operations, not this alias."
+ORG-0075,MOD-048,SUB-0072,,WF-USER-INVITE,MOD-048,SUB-0072,,proposed_workflow,,,"Local alias for user invitation. Related canonical workflow WF-00004 is identity operations, not this alias."
+ORG-0076,MOD-048,SUB-0072,,WF-USER-INVITE,MOD-048,SUB-0072,,proposed_workflow,,,"Local alias for user invitation. Related canonical workflow WF-00004 is identity operations, not this alias."
+ORG-0077,MOD-050,SUB-0074,,WF-SITE,MOD-050,SUB-0074,,proposed_workflow,WF-00002,,Local alias for site and location setup. Related canonical workflow is tenant and business structure.
+ORG-0078,MOD-050,SUB-0074,,WF-SITE,MOD-050,SUB-0074,,proposed_workflow,WF-00002,,Local alias for site and location setup. Related canonical workflow is tenant and business structure.
+ORG-0079,MOD-050,SUB-0074,,WF-SITE,MOD-050,SUB-0074,,proposed_workflow,WF-00002,,Local alias for site and location setup. Related canonical workflow is tenant and business structure.
+ORG-0080,MOD-050,SUB-0074,,WF-SITE,MOD-050,SUB-0074,,proposed_workflow,WF-00002,,Local alias for site and location setup. Related canonical workflow is tenant and business structure.
+ORG-0081,MOD-050,SUB-0074,,WF-SITE,MOD-050,SUB-0074,,proposed_workflow,WF-00002,,Local alias for site and location setup. Related canonical workflow is tenant and business structure.
+ORG-0082,MOD-050,SUB-0074,,WF-SITE,MOD-050,SUB-0074,,proposed_workflow,WF-00002,,Local alias for site and location setup. Related canonical workflow is tenant and business structure.
+ORG-0083,MOD-050,SUB-0074,,WF-SITE,MOD-050,SUB-0074,,proposed_workflow,WF-00002,,Local alias for site and location setup. Related canonical workflow is tenant and business structure.
+ORG-0084,MOD-050,SUB-0074,,WF-SITE,MOD-050,SUB-0074,,proposed_workflow,WF-00002,,Local alias for site and location setup. Related canonical workflow is tenant and business structure.
+ORG-0085,MOD-050,SUB-0074,,WF-SITE,MOD-050,SUB-0074,,proposed_workflow,WF-00002,,Local alias for site and location setup. Related canonical workflow is tenant and business structure.
+ORG-0086,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0087,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0088,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0089,MOD-049,SUB-0073,FEAT-00013,,MOD-049,SUB-0073,FEAT-00013,,,,
+ORG-0090,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0091,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0092,MOD-050,SUB-0074,,,MOD-050,SUB-0074,,,,,
+ORG-0093,MOD-049,SUB-0073,FEAT-00013,,MOD-049,SUB-0073,FEAT-00013,,,,
+ORG-0094,MOD-050,SUB-0074,,,MOD-050,SUB-0074,,,,,
+ORG-0095,MOD-051,SUB-0075,,,MOD-051,SUB-0075,,,,,
+ORG-0096,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0097,MOD-054,SUB-0078,,,MOD-054,SUB-0078,,,,,
+ORG-0098,MOD-054,SUB-0078,,,MOD-054,SUB-0078,,,,,
+ORG-0099,MOD-059,SUB-0083,,,MOD-059,SUB-0083,,,,,
+ORG-0100,MOD-059,SUB-0083,,,MOD-059,SUB-0083,,,,,
+ORG-0101,MOD-059,SUB-0083,,,MOD-059,SUB-0083,,,,,
+ORG-0102,MOD-059,SUB-0083,,,MOD-059,SUB-0083,,,,,
+ORG-0103,MOD-059,SUB-0083,,,MOD-059,SUB-0083,,,,,
+ORG-0104,MOD-059,SUB-0083,,,MOD-059,SUB-0083,,,,,
+ORG-0105,MOD-059,SUB-0083,,,MOD-059,SUB-0083,,,,,
+ORG-0106,,,,,,,,,,,
+ORG-0107,MOD-006,SUB-0012,,,MOD-006,SUB-0012,,,,,
+ORG-0108,MOD-006,SUB-0012,,,MOD-006,SUB-0012,,,,,
+ORG-0109,MOD-006,SUB-0012,,,MOD-006,SUB-0012,,,,,
+ORG-0110,MOD-006,SUB-0012,,,MOD-006,SUB-0012,,,,,
+ORG-0111,MOD-006,SUB-0012,,,MOD-006,SUB-0012,,,,,
+ORG-0112,MOD-006,SUB-0012,,,MOD-006,SUB-0012,,,,,
+ORG-0113,MOD-006,SUB-0012,,,MOD-006,SUB-0012,,,,,
+ORG-0114,MOD-006,SUB-0012,,,MOD-006,SUB-0012,,,,,
+ORG-0115,MOD-056,SUB-0012,,,MOD-056,SUB-0080,,,,Submodule SUB-0012 belongs to MOD-006. Reports placement corrected to SUB-0080.,
+ORG-0116,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0117,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0118,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0119,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0120,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0121,MOD-029,SUB-0043,,,MOD-029,SUB-0043,,,,,
+ORG-0122,MOD-029,SUB-0043,,,MOD-029,SUB-0043,,,,,
+ORG-0123,MOD-029,SUB-0043,,,MOD-029,SUB-0043,,,,,
+ORG-0124,MOD-029,SUB-0043,,,MOD-029,SUB-0043,,,,,
+ORG-0125,MOD-031,SUB-0043,,,MOD-031,SUB-0046,FEAT-00197,,,Submodule SUB-0043 belongs to MOD-029. Attendance policies corrected to SUB-0046 and FEAT-00197.,
+ORG-0126,MOD-031,SUB-0047,,,MOD-031,SUB-0047,,,,,
+ORG-0127,MOD-029,SUB-0043,,,MOD-029,SUB-0043,,,,,
+ORG-0128,MOD-031,SUB-0043,,,MOD-031,SUB-0047,FEAT-00202,,,Submodule SUB-0043 belongs to MOD-029. Workforce attendance reports corrected to SUB-0047 and FEAT-00202.,
+ORG-0129,MOD-031,SUB-0046,FEAT-00023,WFM-SCN-004,MOD-031,SUB-0046,FEAT-00023,local_scenario_alias,WF-00012,,Stage 3 scenario alias for attendance correction. Not a canonical workflow identifier.
+ORG-0130,MOD-031,SUB-0046,FEAT-00023,WFM-SCN-004,MOD-031,SUB-0046,FEAT-00023,local_scenario_alias,WF-00012,,Stage 3 scenario alias for attendance correction. Not a canonical workflow identifier.
+ORG-0131,MOD-031,SUB-0046,FEAT-00023,WFM-SCN-004,MOD-031,SUB-0046,FEAT-00023,local_scenario_alias,WF-00012,,Stage 3 scenario alias for attendance correction. Not a canonical workflow identifier.
+ORG-0132,MOD-031,SUB-0046,FEAT-00023,WFM-SCN-004,MOD-031,SUB-0046,FEAT-00023,local_scenario_alias,WF-00012,,Stage 3 scenario alias for attendance correction. Not a canonical workflow identifier.
+ORG-0133,MOD-031,SUB-0046,FEAT-00023,WFM-SCN-004,MOD-031,SUB-0046,FEAT-00023,local_scenario_alias,WF-00012,,Stage 3 scenario alias for attendance correction. Not a canonical workflow identifier.
+ORG-0134,MOD-031,SUB-0046,FEAT-00023,WFM-SCN-004,MOD-031,SUB-0046,FEAT-00023,local_scenario_alias,WF-00012,,Stage 3 scenario alias for attendance correction. Not a canonical workflow identifier.
+ORG-0135,MOD-031,SUB-0046,FEAT-00023,WFM-SCN-004,MOD-031,SUB-0046,FEAT-00023,local_scenario_alias,WF-00012,,Stage 3 scenario alias for attendance correction. Not a canonical workflow identifier.
+ORG-0136,MOD-029,SUB-0043,,WF-EMPLOYEE,MOD-029,SUB-0043,,proposed_workflow,WF-00010,,Local alias for employee create or update. Related canonical workflow is employee records.
+ORG-0137,MOD-029,SUB-0043,,WF-EMPLOYEE,MOD-029,SUB-0043,,proposed_workflow,WF-00010,,Local alias for employee create or update. Related canonical workflow is employee records.
+ORG-0138,MOD-029,SUB-0043,,WF-EMPLOYEE,MOD-029,SUB-0043,,proposed_workflow,WF-00010,,Local alias for employee create or update. Related canonical workflow is employee records.
+ORG-0139,MOD-029,SUB-0043,,WF-EMPLOYEE,MOD-029,SUB-0043,,proposed_workflow,WF-00010,,Local alias for employee create or update. Related canonical workflow is employee records.
+ORG-0140,MOD-029,SUB-0043,,WF-EMPLOYEE,MOD-029,SUB-0043,,proposed_workflow,WF-00010,,Local alias for employee create or update. Related canonical workflow is employee records.
+ORG-0141,MOD-029,SUB-0043,,WF-EMPLOYEE,MOD-029,SUB-0043,,proposed_workflow,WF-00010,,Local alias for employee create or update. Related canonical workflow is employee records.
+ORG-0142,MOD-029,SUB-0043,,WF-EMPLOYEE,MOD-029,SUB-0043,,proposed_workflow,WF-00010,,Local alias for employee create or update. Related canonical workflow is employee records.
+ORG-0143,MOD-029,SUB-0043,,WF-EMPLOYEE,MOD-029,SUB-0043,,proposed_workflow,WF-00010,,Local alias for employee create or update. Related canonical workflow is employee records.
+ORG-0144,MOD-029,SUB-0043,,WF-EMPLOYEE,MOD-029,SUB-0043,,proposed_workflow,WF-00010,,Local alias for employee create or update. Related canonical workflow is employee records.
+ORG-0145,MOD-029,SUB-0043,,WF-EMPLOYEE,MOD-029,SUB-0043,,proposed_workflow,WF-00010,,Local alias for employee create or update. Related canonical workflow is employee records.
+ORG-0146,MOD-029,SUB-0043,,WF-EMPLOYEE,MOD-029,SUB-0043,,proposed_workflow,WF-00010,,Local alias for employee create or update. Related canonical workflow is employee records.
+ORG-0147,MOD-029,SUB-0043,,WF-EMPLOYEE,MOD-029,SUB-0043,,proposed_workflow,WF-00010,,Local alias for employee create or update. Related canonical workflow is employee records.
+ORG-0148,MOD-029,SUB-0043,,WF-EMPLOYEE,MOD-029,SUB-0043,,proposed_workflow,WF-00010,,Local alias for employee create or update. Related canonical workflow is employee records.
+ORG-0149,MOD-029,SUB-0043,,WF-EMPLOYEE,MOD-029,SUB-0043,,proposed_workflow,WF-00010,,Local alias for employee create or update. Related canonical workflow is employee records.
+ORG-0150,MOD-029,SUB-0043,,WF-EMPLOYEE,MOD-029,SUB-0043,,proposed_workflow,WF-00010,,Local alias for employee create or update. Related canonical workflow is employee records.
+ORG-0151,MOD-029,SUB-0043,,WF-EMPLOYEE,MOD-029,SUB-0043,,proposed_workflow,WF-00010,,Local alias for employee create or update. Related canonical workflow is employee records.
+ORG-0152,MOD-029,SUB-0043,,WF-EMPLOYEE,MOD-029,SUB-0043,,proposed_workflow,WF-00010,,Local alias for employee create or update. Related canonical workflow is employee records.
+ORG-0153,MOD-031,SUB-0047,FEAT-00105,WFM-SCN-004,MOD-031,SUB-0047,FEAT-00105,local_scenario_alias,WF-00012,,Stage 3 scenario alias for attendance correction. Not a canonical workflow identifier.
+ORG-0154,MOD-031,SUB-0047,,WFM-SCN-004,MOD-031,SUB-0047,,local_scenario_alias,WF-00012,,Stage 3 scenario alias for attendance correction. Not a canonical workflow identifier.
+ORG-0155,MOD-031,SUB-0047,,WFM-SCN-004,MOD-031,SUB-0047,,local_scenario_alias,WF-00012,,Stage 3 scenario alias for attendance correction. Not a canonical workflow identifier.
+ORG-0156,MOD-031,SUB-0047,,WFM-SCN-004,MOD-031,SUB-0047,,local_scenario_alias,WF-00012,,Stage 3 scenario alias for attendance correction. Not a canonical workflow identifier.
+ORG-0157,MOD-031,SUB-0047,,WFM-SCN-004,MOD-031,SUB-0047,,local_scenario_alias,WF-00012,,Stage 3 scenario alias for attendance correction. Not a canonical workflow identifier.
+ORG-0158,MOD-031,SUB-0047,,WFM-SCN-004,MOD-031,SUB-0047,,local_scenario_alias,WF-00012,,Stage 3 scenario alias for attendance correction. Not a canonical workflow identifier.
+ORG-0159,MOD-031,SUB-0046,,,MOD-031,SUB-0046,,,,,
+ORG-0160,MOD-031,SUB-0046,,,MOD-031,SUB-0046,,,,,
+ORG-0161,MOD-031,SUB-0046,,,MOD-031,SUB-0046,,,,,
+ORG-0162,MOD-031,SUB-0046,,,MOD-031,SUB-0046,,,,,
+ORG-0163,MOD-031,SUB-0046,,,MOD-031,SUB-0046,,,,,
+ORG-0164,MOD-031,SUB-0046,,,MOD-031,SUB-0046,,,,,
+ORG-0165,MOD-031,SUB-0046,,,MOD-031,SUB-0046,,,,,
+ORG-0166,MOD-031,SUB-0046,,,MOD-031,SUB-0046,,,,,
+ORG-0167,MOD-031,SUB-0046,,,MOD-031,SUB-0046,,,,,
+ORG-0168,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0169,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0170,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0171,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0172,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0173,MOD-031,SUB-0046,FEAT-00023,WFM-SCN-003,MOD-031,SUB-0046,FEAT-00023,local_scenario_alias,WF-00013,,Stage 3 scenario alias for clock-in. Not a canonical workflow identifier.
+ORG-0174,MOD-031,SUB-0046,FEAT-00023,WFM-SCN-003,MOD-031,SUB-0046,FEAT-00023,local_scenario_alias,WF-00013,,Stage 3 scenario alias for clock-in. Not a canonical workflow identifier.
+ORG-0175,MOD-031,SUB-0046,FEAT-00023,WFM-SCN-003,MOD-031,SUB-0046,FEAT-00023,local_scenario_alias,WF-00013,,Stage 3 scenario alias for clock-in. Not a canonical workflow identifier.
+ORG-0176,MOD-031,SUB-0046,FEAT-00023,WFM-SCN-003,MOD-031,SUB-0046,FEAT-00023,local_scenario_alias,WF-00013,,Stage 3 scenario alias for clock-in. Not a canonical workflow identifier.
+ORG-0177,MOD-031,SUB-0046,FEAT-00024,WFM-SCN-003,MOD-031,SUB-0046,FEAT-00024,local_scenario_alias,WF-00013,,Stage 3 scenario alias for clock-in. Not a canonical workflow identifier.
+ORG-0178,MOD-031,SUB-0046,FEAT-00024,WFM-SCN-003,MOD-031,SUB-0046,FEAT-00024,local_scenario_alias,WF-00013,,Stage 3 scenario alias for clock-in. Not a canonical workflow identifier.
+ORG-0179,MOD-031,SUB-0046,FEAT-00024,WFM-SCN-003,MOD-031,SUB-0046,FEAT-00024,local_scenario_alias,WF-00013,,Stage 3 scenario alias for clock-in. Not a canonical workflow identifier.
+ORG-0180,MOD-031,SUB-0046,FEAT-00023,WFM-SCN-003,MOD-031,SUB-0046,FEAT-00023,local_scenario_alias,WF-00013,,Stage 3 scenario alias for clock-in. Not a canonical workflow identifier.
+ORG-0181,MOD-031,SUB-0046,FEAT-00023,WFM-SCN-003,MOD-031,SUB-0046,FEAT-00023,local_scenario_alias,WF-00013,,Stage 3 scenario alias for clock-in. Not a canonical workflow identifier.
+ORG-0182,MOD-023,SUB-0032,FEAT-00156,WF-TASK,MOD-023,SUB-0032,FEAT-00156,proposed_workflow,WF-00018,,Local alias for task create and execute. Related canonical workflow is task management end-to-end.
+ORG-0183,MOD-023,SUB-0032,,WF-TASK,MOD-023,SUB-0032,,proposed_workflow,WF-00018,,Local alias for task create and execute. Related canonical workflow is task management end-to-end.
+ORG-0184,MOD-023,SUB-0032,,WF-TASK,MOD-023,SUB-0032,,proposed_workflow,WF-00018,,Local alias for task create and execute. Related canonical workflow is task management end-to-end.
+ORG-0185,MOD-023,SUB-0032,,WF-TASK,MOD-023,SUB-0032,,proposed_workflow,WF-00018,,Local alias for task create and execute. Related canonical workflow is task management end-to-end.
+ORG-0186,MOD-023,SUB-0032,,WF-TASK,MOD-023,SUB-0032,,proposed_workflow,WF-00018,,Local alias for task create and execute. Related canonical workflow is task management end-to-end.
+ORG-0187,MOD-023,SUB-0032,,WF-TASK,MOD-023,SUB-0032,,proposed_workflow,WF-00018,,Local alias for task create and execute. Related canonical workflow is task management end-to-end.
+ORG-0188,MOD-023,SUB-0032,,WF-TASK,MOD-023,SUB-0032,,proposed_workflow,WF-00018,,Local alias for task create and execute. Related canonical workflow is task management end-to-end.
+ORG-0189,MOD-023,SUB-0032,,WF-TASK,MOD-023,SUB-0032,,proposed_workflow,WF-00018,,Local alias for task create and execute. Related canonical workflow is task management end-to-end.
+ORG-0190,MOD-023,SUB-0032,,WF-TASK,MOD-023,SUB-0032,,proposed_workflow,WF-00018,,Local alias for task create and execute. Related canonical workflow is task management end-to-end.
+ORG-0191,MOD-023,SUB-0032,,WF-TASK,MOD-023,SUB-0032,,proposed_workflow,WF-00018,,Local alias for task create and execute. Related canonical workflow is task management end-to-end.
+ORG-0192,MOD-023,SUB-0032,FEAT-00156,WF-TASK,MOD-023,SUB-0032,FEAT-00156,proposed_workflow,WF-00018,,Local alias for task create and execute. Related canonical workflow is task management end-to-end.
+ORG-0193,MOD-023,SUB-0032,,WF-TASK,MOD-023,SUB-0032,,proposed_workflow,WF-00018,,Local alias for task create and execute. Related canonical workflow is task management end-to-end.
+ORG-0194,MOD-023,SUB-0032,FEAT-00156,WF-TASK,MOD-023,SUB-0032,FEAT-00156,proposed_workflow,WF-00018,,Local alias for task create and execute. Related canonical workflow is task management end-to-end.
+ORG-0195,MOD-027,SUB-0040,FEAT-00019,WF-REQUEST,MOD-027,SUB-0040,FEAT-00019,proposed_workflow,,,Proposed facility service-request workflow. Not hotel workflow WF-00070.
+ORG-0196,MOD-027,SUB-0040,FEAT-00019,WF-REQUEST,MOD-027,SUB-0040,FEAT-00019,proposed_workflow,,,Proposed facility service-request workflow. Not hotel workflow WF-00070.
+ORG-0197,MOD-027,SUB-0040,FEAT-00019,WF-REQUEST,MOD-027,SUB-0040,FEAT-00019,proposed_workflow,,,Proposed facility service-request workflow. Not hotel workflow WF-00070.
+ORG-0198,MOD-027,SUB-0040,FEAT-00019,WF-REQUEST,MOD-027,SUB-0040,FEAT-00019,proposed_workflow,,,Proposed facility service-request workflow. Not hotel workflow WF-00070.
+ORG-0199,MOD-027,SUB-0040,FEAT-00019,WF-REQUEST,MOD-027,SUB-0040,FEAT-00019,proposed_workflow,,,Proposed facility service-request workflow. Not hotel workflow WF-00070.
+ORG-0200,MOD-027,SUB-0040,FEAT-00019,WF-REQUEST,MOD-027,SUB-0040,FEAT-00019,proposed_workflow,,,Proposed facility service-request workflow. Not hotel workflow WF-00070.
+ORG-0201,MOD-027,SUB-0040,FEAT-00019,WF-REQUEST,MOD-027,SUB-0040,FEAT-00019,proposed_workflow,,,Proposed facility service-request workflow. Not hotel workflow WF-00070.
+ORG-0202,MOD-027,SUB-0040,FEAT-00019,WF-REQUEST,MOD-027,SUB-0040,FEAT-00019,proposed_workflow,,,Proposed facility service-request workflow. Not hotel workflow WF-00070.
+ORG-0203,MOD-027,SUB-0040,FEAT-00019,WF-REQUEST,MOD-027,SUB-0040,FEAT-00019,proposed_workflow,,,Proposed facility service-request workflow. Not hotel workflow WF-00070.
+ORG-0204,MOD-027,SUB-0040,FEAT-00019,WF-REQUEST,MOD-027,SUB-0040,FEAT-00019,proposed_workflow,,,Proposed facility service-request workflow. Not hotel workflow WF-00070.
+ORG-0205,MOD-027,SUB-0040,FEAT-00330,WF-REQUEST,MOD-027,SUB-0040,,proposed_workflow,,FEAT-00330 is a hotel request feature under MOD-026. Facility service request keeps MOD-027. No canonical facility-request feature is assigned.,Proposed facility service-request workflow. Not hotel workflow WF-00070.
+ORG-0206,MOD-023,SUB-0032,,,MOD-023,SUB-0032,,,,,
+ORG-0207,MOD-023,SUB-0032,,,MOD-023,SUB-0032,,,,,
+ORG-0208,MOD-023,SUB-0032,,,MOD-023,SUB-0032,,,,,
+ORG-0209,MOD-023,SUB-0032,,,MOD-023,SUB-0032,,,,,
+ORG-0210,MOD-023,SUB-0032,,,MOD-023,SUB-0032,,,,,
+ORG-0211,MOD-023,SUB-0032,,,MOD-023,SUB-0032,,,,,
+ORG-0212,MOD-023,SUB-0032,,,MOD-023,SUB-0032,,,,,
+ORG-0213,MOD-023,SUB-0032,,,MOD-023,SUB-0032,,,,,
+ORG-0214,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0215,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0216,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0217,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0218,MOD-056,SUB-0080,,,MOD-056,SUB-0080,,,,,
+ORG-0219,MOD-006,SUB-0012,FEAT-00017,,MOD-006,SUB-0012,FEAT-00017,,,,
+ORG-0220,MOD-006,SUB-0012,FEAT-00017,,MOD-006,SUB-0012,FEAT-00017,,,,
+ORG-0221,MOD-006,SUB-0012,FEAT-00017,,MOD-006,SUB-0012,FEAT-00017,,,,
+ORG-0222,MOD-006,SUB-0012,FEAT-00017,,MOD-006,SUB-0012,FEAT-00017,,,,
+ORG-0223,MOD-006,SUB-0012,FEAT-00017,,MOD-006,SUB-0012,FEAT-00017,,,,
+ORG-0224,MOD-006,SUB-0012,FEAT-00017,,MOD-006,SUB-0012,FEAT-00017,,,,
+ORG-0225,MOD-006,SUB-0012,FEAT-00322,,MOD-006,SUB-0013,FEAT-00322,,,FEAT-00322 belongs to SUB-0013.,
+ORG-0226,MOD-006,SUB-0012,FEAT-00017,,MOD-006,SUB-0012,FEAT-00017,,,,
+ORG-0227,MOD-006,SUB-0012,FEAT-00017,,MOD-006,SUB-0012,FEAT-00017,,,,
+ORG-0228,MOD-006,SUB-0012,FEAT-00018,HRS cleaning cycle,MOD-006,SUB-0013,FEAT-00018,local_scenario_alias,WF-00067,FEAT-00018 belongs to SUB-0013. Cleaning execution still uses assignment state in SUB-0012; the cited checklist feature parent is SUB-0013.,Local housekeeping scenario label. Not a canonical workflow identifier.
+ORG-0229,MOD-006,SUB-0012,FEAT-00017,,MOD-006,SUB-0012,FEAT-00017,,,,
+ORG-0230,MOD-006,SUB-0012,FEAT-00017,,MOD-006,SUB-0012,FEAT-00017,,,,
+ORG-0231,MOD-006,SUB-0013,FEAT-00018,,MOD-006,SUB-0013,FEAT-00018,,,,
+ORG-0232,MOD-006,SUB-0012,FEAT-00321,,MOD-006,SUB-0013,FEAT-00321,,,FEAT-00321 belongs to SUB-0013. Linen research remains deferred.,
+ORG-0233,MOD-006,SUB-0012,,,MOD-006,SUB-0012,,,,,
+ORG-0234,MOD-006,SUB-0012,FEAT-00017,,MOD-006,SUB-0012,FEAT-00017,,,,
+ORG-0235,MOD-006,SUB-0012,FEAT-00320,,MOD-006,SUB-0013,FEAT-00320,,,FEAT-00320 belongs to SUB-0013.,
+ORG-0236,MOD-006,SUB-0012,FEAT-00320,,MOD-006,SUB-0013,FEAT-00320,,,FEAT-00320 belongs to SUB-0013.,
+ORG-0237,MOD-006,SUB-0012,FEAT-00320,,MOD-006,SUB-0013,FEAT-00320,,,FEAT-00320 belongs to SUB-0013.,
+ORG-0238,MOD-006,SUB-0012,FEAT-00017,,MOD-006,SUB-0012,FEAT-00017,,,,
+ORG-0239,MOD-006,SUB-0012,FEAT-00017,,MOD-006,SUB-0012,FEAT-00017,,,,
+ORG-0240,MOD-006,SUB-0013,FEAT-00322,WF-LOST,MOD-006,SUB-0013,FEAT-00322,proposed_workflow,,,Proposed lost-and-found workflow. No canonical workflow identifier exists.
+ORG-0241,MOD-006,SUB-0013,FEAT-00322,WF-LOST,MOD-006,SUB-0013,FEAT-00322,proposed_workflow,,,Proposed lost-and-found workflow. No canonical workflow identifier exists.
+ORG-0242,MOD-006,SUB-0013,FEAT-00322,WF-LOST,MOD-006,SUB-0013,FEAT-00322,proposed_workflow,,,Proposed lost-and-found workflow. No canonical workflow identifier exists.
+ORG-0243,MOD-006,SUB-0013,FEAT-00322,WF-LOST,MOD-006,SUB-0013,FEAT-00322,proposed_workflow,,,Proposed lost-and-found workflow. No canonical workflow identifier exists.
+ORG-0244,MOD-006,SUB-0013,FEAT-00322,WF-LOST,MOD-006,SUB-0013,FEAT-00322,proposed_workflow,,,Proposed lost-and-found workflow. No canonical workflow identifier exists.
+ORG-0245,MOD-006,SUB-0013,FEAT-00322,WF-LOST,MOD-006,SUB-0013,FEAT-00322,proposed_workflow,,,Proposed lost-and-found workflow. No canonical workflow identifier exists.
+ORG-0246,MOD-006,SUB-0013,FEAT-00322,WF-LOST,MOD-006,SUB-0013,FEAT-00322,proposed_workflow,,,Proposed lost-and-found workflow. No canonical workflow identifier exists.
+ORG-0247,MOD-006,SUB-0013,FEAT-00322,WF-LOST,MOD-006,SUB-0013,FEAT-00322,proposed_workflow,,,Proposed lost-and-found workflow. No canonical workflow identifier exists.
+ORG-0248,MOD-006,SUB-0013,FEAT-00322,WF-LOST,MOD-006,SUB-0013,FEAT-00322,proposed_workflow,,,Proposed lost-and-found workflow. No canonical workflow identifier exists.
+ORG-0249,MOD-006,SUB-0013,FEAT-00322,WF-LOST,MOD-006,SUB-0013,FEAT-00322,proposed_workflow,,,Proposed lost-and-found workflow. No canonical workflow identifier exists.
+ORG-0250,MOD-006,SUB-0013,FEAT-00180,,MOD-006,SUB-0012,FEAT-00180,,,"FEAT-00180 belongs to SUB-0012, not SUB-0013.",
+ORG-0251,MOD-006,SUB-0013,FEAT-00180,,MOD-006,SUB-0012,FEAT-00180,,,"FEAT-00180 belongs to SUB-0012, not SUB-0013.",
+ORG-0252,MOD-006,SUB-0013,FEAT-00180,,MOD-006,SUB-0012,FEAT-00180,,,"FEAT-00180 belongs to SUB-0012, not SUB-0013.",
+ORG-0253,MOD-006,SUB-0013,FEAT-00180,,MOD-006,SUB-0012,FEAT-00180,,,"FEAT-00180 belongs to SUB-0012, not SUB-0013.",
+ORG-0254,MOD-006,SUB-0013,FEAT-00180,,MOD-006,SUB-0012,FEAT-00180,,,"FEAT-00180 belongs to SUB-0012, not SUB-0013.",
+ORG-0255,MOD-006,SUB-0013,FEAT-00180,,MOD-006,SUB-0012,FEAT-00180,,,"FEAT-00180 belongs to SUB-0012, not SUB-0013.",
+ORG-0256,MOD-006,SUB-0013,FEAT-00180,,MOD-006,SUB-0012,FEAT-00180,,,"FEAT-00180 belongs to SUB-0012, not SUB-0013.",
+ORG-0257,MOD-006,SUB-0013,FEAT-00180,,MOD-006,SUB-0012,FEAT-00180,,,"FEAT-00180 belongs to SUB-0012, not SUB-0013.",
+ORG-0258,MOD-006,SUB-0013,FEAT-00180,,MOD-006,SUB-0012,FEAT-00180,,,"FEAT-00180 belongs to SUB-0012, not SUB-0013.",
+ORG-0259,MOD-006,SUB-0013,FEAT-00180,,MOD-006,SUB-0012,FEAT-00180,,,"FEAT-00180 belongs to SUB-0012, not SUB-0013.",
+ORG-0260,MOD-006,SUB-0012,FEAT-00180,,MOD-006,SUB-0012,FEAT-00180,,,,
+ORG-0261,MOD-006,SUB-0012,FEAT-00180,,MOD-006,SUB-0012,FEAT-00180,,,,
+ORG-0262,MOD-006,SUB-0012,FEAT-00180,,MOD-006,SUB-0012,FEAT-00180,,,,
+ORG-0263,MOD-006,SUB-0012,FEAT-00180,,MOD-006,SUB-0012,FEAT-00180,,,,
+ORG-0264,MOD-006,SUB-0012,FEAT-00180,,MOD-006,SUB-0012,FEAT-00180,,,,
+ORG-0265,MOD-006,SUB-0012,FEAT-00180,,MOD-006,SUB-0012,FEAT-00180,,,,
+ORG-0266,MOD-006,SUB-0012,FEAT-00180,,MOD-006,SUB-0012,FEAT-00180,,,,
+ORG-0267,MOD-006,SUB-0012,FEAT-00180,,MOD-006,SUB-0012,FEAT-00180,,,,
+ORG-0268,MOD-006,SUB-0012,FEAT-00180,,MOD-006,SUB-0012,FEAT-00180,,,,
+ORG-0269,MOD-006,SUB-0012,FEAT-00017,WF-HK-ASSIGN,MOD-006,SUB-0012,FEAT-00017,proposed_workflow,WF-00067,,Local alias for room assignment. Related canonical workflow is cleaning assignment and status.
+ORG-0270,MOD-006,SUB-0012,FEAT-00017,WF-HK-ASSIGN,MOD-006,SUB-0012,FEAT-00017,proposed_workflow,WF-00067,,Local alias for room assignment. Related canonical workflow is cleaning assignment and status.
+ORG-0271,MOD-006,SUB-0012,FEAT-00017,WF-HK-ASSIGN,MOD-006,SUB-0012,FEAT-00017,proposed_workflow,WF-00067,,Local alias for room assignment. Related canonical workflow is cleaning assignment and status.
+ORG-0272,MOD-006,SUB-0012,FEAT-00017,WF-HK-ASSIGN,MOD-006,SUB-0012,FEAT-00017,proposed_workflow,WF-00067,,Local alias for room assignment. Related canonical workflow is cleaning assignment and status.
+ORG-0273,MOD-006,SUB-0012,FEAT-00017,WF-HK-ASSIGN,MOD-006,SUB-0012,FEAT-00017,proposed_workflow,WF-00067,,Local alias for room assignment. Related canonical workflow is cleaning assignment and status.
+ORG-0274,MOD-006,SUB-0012,FEAT-00017,WF-HK-ASSIGN,MOD-006,SUB-0012,FEAT-00017,proposed_workflow,WF-00067,,Local alias for room assignment. Related canonical workflow is cleaning assignment and status.
+ORG-0275,MOD-006,SUB-0012,FEAT-00316,WF-HK-ASSIGN,MOD-006,SUB-0012,FEAT-00316,proposed_workflow,WF-00067,,Local alias for room assignment. Related canonical workflow is cleaning assignment and status.
+ORG-0276,MOD-006,SUB-0012,FEAT-00017,WF-HK-ASSIGN,MOD-006,SUB-0012,FEAT-00017,proposed_workflow,WF-00067,,Local alias for room assignment. Related canonical workflow is cleaning assignment and status.
+ORG-0277,MOD-006,SUB-0012,FEAT-00017,WF-HK-ASSIGN,MOD-006,SUB-0012,FEAT-00017,proposed_workflow,WF-00067,,Local alias for room assignment. Related canonical workflow is cleaning assignment and status.
+ORG-0278,MOD-006,SUB-0013,FEAT-00317,HRS-DEC-003,MOD-006,SUB-0013,FEAT-00018,decision_reference_misfiled,WF-00068,FEAT-00317 is room release under SUB-0012 and does not describe inspection. Inspection is corrected to FEAT-00018. HRS-DEC-003 remains open.,"HRS-DEC-003 is an open decision, not a workflow identifier. Related canonical workflow is housekeeping inspection."
+ORG-0279,MOD-006,SUB-0013,FEAT-00018,,MOD-006,SUB-0013,FEAT-00018,,,,
+ORG-0280,MOD-006,SUB-0013,FEAT-00018,,MOD-006,SUB-0013,FEAT-00018,,,,
+ORG-0281,MOD-006,SUB-0013,FEAT-00018,,MOD-006,SUB-0013,FEAT-00018,,,,
+ORG-0282,MOD-006,SUB-0013,FEAT-00018,,MOD-006,SUB-0013,FEAT-00018,,,,
+ORG-0283,MOD-006,SUB-0013,FEAT-00018,,MOD-006,SUB-0013,FEAT-00018,,,,
+ORG-0284,MOD-006,SUB-0013,FEAT-00018,,MOD-006,SUB-0013,FEAT-00018,,,,
+ORG-0285,MOD-006,SUB-0013,FEAT-00319,HRS-DEC-003,MOD-006,SUB-0013,FEAT-00319,decision_reference_misfiled,WF-00068,,"HRS-DEC-003 is an open decision, not a workflow identifier. Related canonical workflow is housekeeping inspection."
+ORG-0286,MOD-027,SUB-0040,FEAT-00120,,MOD-027,SUB-0040,FEAT-00120,,,,
+ORG-0287,MOD-027,SUB-0040,FEAT-00120,,MOD-027,SUB-0040,FEAT-00120,,,,
+ORG-0288,MOD-027,SUB-0040,FEAT-00120,,MOD-027,SUB-0040,FEAT-00120,,,,
+ORG-0289,MOD-027,SUB-0040,FEAT-00120,,MOD-027,SUB-0040,FEAT-00120,,,,
+ORG-0290,MOD-027,SUB-0040,FEAT-00120,,MOD-027,SUB-0040,FEAT-00120,,,,
+ORG-0291,MOD-027,SUB-0040,FEAT-00120,,MOD-027,SUB-0040,FEAT-00120,,,,
+ORG-0292,MOD-028,SUB-0042,FEAT-00052,,MOD-028,SUB-0042,FEAT-00052,,,,
+ORG-0293,MOD-027,SUB-0040,FEAT-00120,,MOD-027,SUB-0040,FEAT-00120,,,,
+ORG-0294,MOD-027,SUB-0040,FEAT-00120,,MOD-027,SUB-0040,FEAT-00120,,,,
+ORG-0295,MOD-027,SUB-0040,,,MOD-027,SUB-0040,,,,,
+ORG-0296,MOD-027,SUB-0040,,,MOD-027,SUB-0040,,,,,
+ORG-0297,MOD-027,SUB-0040,,,MOD-027,SUB-0040,,,,,
+ORG-0298,MOD-027,SUB-0040,,,MOD-027,SUB-0040,,,,,
+ORG-0299,MOD-027,SUB-0040,,,MOD-027,SUB-0040,,,,,
+ORG-0300,MOD-027,SUB-0040,FEAT-00120,WF-WO,MOD-027,SUB-0040,FEAT-00120,proposed_workflow,WF-00159,,Local alias for work-order execution. Related canonical workflow is the work-order state model.
+ORG-0301,MOD-027,SUB-0040,FEAT-00120,WF-WO,MOD-027,SUB-0040,FEAT-00120,proposed_workflow,WF-00159,,Local alias for work-order execution. Related canonical workflow is the work-order state model.
+ORG-0302,MOD-027,SUB-0040,FEAT-00120,WF-WO,MOD-027,SUB-0040,FEAT-00120,proposed_workflow,WF-00159,,Local alias for work-order execution. Related canonical workflow is the work-order state model.
+ORG-0303,MOD-027,SUB-0040,FEAT-00120,WF-WO,MOD-027,SUB-0040,FEAT-00120,proposed_workflow,WF-00159,,Local alias for work-order execution. Related canonical workflow is the work-order state model.
+ORG-0304,MOD-027,SUB-0040,FEAT-00120,WF-WO,MOD-027,SUB-0040,FEAT-00120,proposed_workflow,WF-00159,,Local alias for work-order execution. Related canonical workflow is the work-order state model.
+ORG-0305,MOD-027,SUB-0040,FEAT-00120,WF-WO,MOD-027,SUB-0040,FEAT-00120,proposed_workflow,WF-00159,,Local alias for work-order execution. Related canonical workflow is the work-order state model.
+ORG-0306,MOD-027,SUB-0040,FEAT-00120,WF-WO,MOD-027,SUB-0040,FEAT-00120,proposed_workflow,WF-00159,,Local alias for work-order execution. Related canonical workflow is the work-order state model.
+ORG-0307,MOD-027,SUB-0040,FEAT-00120,WF-WO,MOD-027,SUB-0040,FEAT-00120,proposed_workflow,WF-00159,,Local alias for work-order execution. Related canonical workflow is the work-order state model.
+ORG-0308,MOD-027,SUB-0040,FEAT-00120,WF-WO,MOD-027,SUB-0040,FEAT-00120,proposed_workflow,WF-00159,,Local alias for work-order execution. Related canonical workflow is the work-order state model.
+ORG-0309,MOD-028,SUB-0042,FEAT-00337,WF-WO,MOD-028,SUB-0042,FEAT-00337,proposed_workflow,WF-00159,,Local alias for work-order execution. Related canonical workflow is the work-order state model.
+ORG-0310,MOD-028,SUB-0042,FEAT-00052,WF-SCAN,MOD-028,SUB-0042,FEAT-00052,proposed_workflow,WF-00092,,Proposed asset-scan workflow. Asset management remains deferred. Related canonical workflow is the asset register.
+ORG-0311,MOD-028,SUB-0042,FEAT-00052,WF-SCAN,MOD-028,SUB-0042,FEAT-00052,proposed_workflow,WF-00092,,Proposed asset-scan workflow. Asset management remains deferred. Related canonical workflow is the asset register.
+ORG-0312,MOD-028,SUB-0042,FEAT-00052,WF-SCAN,MOD-028,SUB-0042,FEAT-00052,proposed_workflow,WF-00092,,Proposed asset-scan workflow. Asset management remains deferred. Related canonical workflow is the asset register.
+ORG-0313,MOD-028,SUB-0042,FEAT-00052,WF-SCAN,MOD-028,SUB-0042,FEAT-00052,proposed_workflow,WF-00092,,Proposed asset-scan workflow. Asset management remains deferred. Related canonical workflow is the asset register.
+ORG-0314,MOD-027,SUB-0040,,,MOD-027,SUB-0040,,,,,
+ORG-0315,MOD-027,SUB-0040,,,MOD-027,SUB-0040,,,,,
+ORG-0316,MOD-027,SUB-0040,,,MOD-027,SUB-0040,,,,,
+ORG-0317,MOD-027,SUB-0040,,,MOD-027,SUB-0040,,,,,
+ORG-0318,MOD-027,SUB-0040,,,MOD-027,SUB-0040,,,,,
+ORG-0319,MOD-028,SUB-0042,,,MOD-028,SUB-0042,,,,,
+ORG-0320,MOD-027,SUB-0041,,,MOD-027,SUB-0041,,,,,
+ORG-0321,MOD-027,SUB-0040,,,MOD-027,SUB-0040,,,,,
+ORG-0322,MOD-027,SUB-0040,,,MOD-027,SUB-0040,,,,,
+ORG-0323,MOD-027,SUB-0040,,,MOD-027,SUB-0040,,,,,
+ORG-0324,MOD-027,SUB-0040,,,MOD-027,SUB-0040,,,,,
+ORG-0325,MOD-027,SUB-0040,,,MOD-027,SUB-0040,,,,,
+ORG-0326,MOD-027,SUB-0040,,,MOD-027,SUB-0040,,,,,
+ORG-0327,MOD-027,SUB-0040,,,MOD-027,SUB-0040,,,,,
+ORG-0328,MOD-027,SUB-0040,,,MOD-027,SUB-0040,,,,,
+ORG-0329,MOD-027,SUB-0040,,,MOD-027,SUB-0040,,,,,
+ORG-0330,MOD-027,SUB-0040,,,MOD-027,SUB-0040,,,,,
+ORG-0331,MOD-027,SUB-0040,FEAT-00323,WF-TRIAGE,MOD-027,SUB-0040,,proposed_workflow,,FEAT-00323 is a hotel request feature under MOD-026. Facility triage keeps MOD-027. No canonical triage feature is assigned.,Proposed facility triage workflow. Not hotel request workflow WF-00070.
+ORG-0332,MOD-027,SUB-0040,,WF-TRIAGE,MOD-027,SUB-0040,,proposed_workflow,,,Proposed facility triage workflow. Not hotel request workflow WF-00070.
+ORG-0333,MOD-027,SUB-0040,,WF-TRIAGE,MOD-027,SUB-0040,,proposed_workflow,,,Proposed facility triage workflow. Not hotel request workflow WF-00070.
+ORG-0334,MOD-027,SUB-0040,,WF-TRIAGE,MOD-027,SUB-0040,,proposed_workflow,,,Proposed facility triage workflow. Not hotel request workflow WF-00070.
+ORG-0335,MOD-027,SUB-0040,,WF-TRIAGE,MOD-027,SUB-0040,,proposed_workflow,,,Proposed facility triage workflow. Not hotel request workflow WF-00070.
+ORG-0336,MOD-027,SUB-0040,,WF-TRIAGE,MOD-027,SUB-0040,,proposed_workflow,,,Proposed facility triage workflow. Not hotel request workflow WF-00070.
+ORG-0337,MOD-027,SUB-0040,,WF-TRIAGE,MOD-027,SUB-0040,,proposed_workflow,,,Proposed facility triage workflow. Not hotel request workflow WF-00070.
+ORG-0338,MOD-027,SUB-0040,,WF-TRIAGE,MOD-027,SUB-0040,,proposed_workflow,,,Proposed facility triage workflow. Not hotel request workflow WF-00070.
+ORG-0339,MOD-027,SUB-0040,FEAT-00120,WF-WO,MOD-027,SUB-0040,FEAT-00120,proposed_workflow,WF-00159,,Local alias for work-order execution. Related canonical workflow is the work-order state model.
+ORG-0340,MOD-027,SUB-0040,FEAT-00120,WF-WO,MOD-027,SUB-0040,FEAT-00120,proposed_workflow,WF-00159,,Local alias for work-order execution. Related canonical workflow is the work-order state model.
+ORG-0341,MOD-027,SUB-0040,FEAT-00120,WF-WO,MOD-027,SUB-0040,FEAT-00120,proposed_workflow,WF-00159,,Local alias for work-order execution. Related canonical workflow is the work-order state model.
+ORG-0342,MOD-027,SUB-0040,FEAT-00120,WF-WO,MOD-027,SUB-0040,FEAT-00120,proposed_workflow,WF-00159,,Local alias for work-order execution. Related canonical workflow is the work-order state model.
+ORG-0343,MOD-027,SUB-0040,FEAT-00120,WF-WO,MOD-027,SUB-0040,FEAT-00120,proposed_workflow,WF-00159,,Local alias for work-order execution. Related canonical workflow is the work-order state model.
+ORG-0344,MOD-027,SUB-0040,FEAT-00120,WF-WO,MOD-027,SUB-0040,FEAT-00120,proposed_workflow,WF-00159,,Local alias for work-order execution. Related canonical workflow is the work-order state model.
+ORG-0345,MOD-027,SUB-0040,FEAT-00120,WF-WO,MOD-027,SUB-0040,FEAT-00120,proposed_workflow,WF-00159,,Local alias for work-order execution. Related canonical workflow is the work-order state model.
+ORG-0346,MOD-022,SUB-0031,FEAT-00140,,MOD-022,SUB-0031,FEAT-00140,,,,
+ORG-0347,MOD-022,SUB-0031,FEAT-00140,,MOD-022,SUB-0031,FEAT-00140,,,,
+ORG-0348,MOD-022,SUB-0031,FEAT-00140,,MOD-022,SUB-0031,FEAT-00140,,,,
+ORG-0349,MOD-022,SUB-0031,FEAT-00140,,MOD-022,SUB-0031,FEAT-00140,,,,
+ORG-0350,MOD-022,SUB-0031,FEAT-00140,,MOD-022,SUB-0031,FEAT-00140,,,,
+ORG-0351,MOD-022,SUB-0031,FEAT-00140,,MOD-022,SUB-0031,FEAT-00140,,,,
+ORG-0352,MOD-022,SUB-0031,FEAT-00140,,MOD-022,SUB-0031,FEAT-00140,,,,
+ORG-0353,MOD-022,SUB-0031,FEAT-00140,,MOD-022,SUB-0031,FEAT-00140,,,,
+ORG-0354,,,,WF-MEETING,,,,proposed_workflow,,,Proposed internal meeting workflow. No canonical module or workflow owns internal meetings.
+ORG-0355,,,,WF-MEETING,,,,proposed_workflow,,,Proposed internal meeting workflow. No canonical module or workflow owns internal meetings.
+ORG-0356,,,,WF-MEETING,,,,proposed_workflow,,,Proposed internal meeting workflow. No canonical module or workflow owns internal meetings.
+ORG-0357,,,,WF-MEETING,,,,proposed_workflow,,,Proposed internal meeting workflow. No canonical module or workflow owns internal meetings.
+ORG-0358,,,,WF-MEETING,,,,proposed_workflow,,,Proposed internal meeting workflow. No canonical module or workflow owns internal meetings.
+ORG-0359,,,,WF-MEETING,,,,proposed_workflow,,,Proposed internal meeting workflow. No canonical module or workflow owns internal meetings.
+ORG-0360,,,,WF-MEETING,,,,proposed_workflow,,,Proposed internal meeting workflow. No canonical module or workflow owns internal meetings.
+ORG-0361,,,,WF-MEETING,,,,proposed_workflow,,,Proposed internal meeting workflow. No canonical module or workflow owns internal meetings.
+ORG-0362,,,,WF-MEETING,,,,proposed_workflow,,,Proposed internal meeting workflow. No canonical module or workflow owns internal meetings.
+ORG-0363,,,,WF-MEETING,,,,proposed_workflow,,,Proposed internal meeting workflow. No canonical module or workflow owns internal meetings.
+ORG-0364,,,,WF-MEETING,,,,proposed_workflow,,,Proposed internal meeting workflow. No canonical module or workflow owns internal meetings.
+ORG-0365,MOD-023,SUB-0032,,WF-MEETING,MOD-023,SUB-0032,,proposed_workflow,,,Proposed internal meeting workflow. No canonical module or workflow owns internal meetings.
+ORG-0366,,,,WF-MEETING,,,,proposed_workflow,,,Proposed internal meeting workflow. No canonical module or workflow owns internal meetings.
+ORG-0367,MOD-051,SUB-0075,,WF-APPROVE,MOD-051,SUB-0075,,proposed_workflow,WF-00017,,Local alias for approval decision. Related canonical workflow is workflow versioning and approvals.
+ORG-0368,MOD-051,SUB-0075,,WF-APPROVE,MOD-051,SUB-0075,,proposed_workflow,WF-00017,,Local alias for approval decision. Related canonical workflow is workflow versioning and approvals.
+ORG-0369,MOD-051,SUB-0075,,WF-APPROVE,MOD-051,SUB-0075,,proposed_workflow,WF-00017,,Local alias for approval decision. Related canonical workflow is workflow versioning and approvals.
+ORG-0370,MOD-051,SUB-0075,,WF-APPROVE,MOD-051,SUB-0075,,proposed_workflow,WF-00017,,Local alias for approval decision. Related canonical workflow is workflow versioning and approvals.
+ORG-0371,MOD-051,SUB-0075,,WF-APPROVE,MOD-051,SUB-0075,,proposed_workflow,WF-00017,,Local alias for approval decision. Related canonical workflow is workflow versioning and approvals.
+ORG-0372,MOD-054,SUB-0078,FEAT-00014,,MOD-054,SUB-0078,FEAT-00014,,,,
+ORG-0373,MOD-054,SUB-0078,FEAT-00014,,MOD-054,SUB-0078,FEAT-00014,,,,
+ORG-0374,MOD-054,SUB-0078,FEAT-00014,,MOD-054,SUB-0078,FEAT-00014,,,,
+ORG-0375,MOD-054,SUB-0078,FEAT-00014,,MOD-054,SUB-0078,FEAT-00014,,,,
+ORG-0376,MOD-054,SUB-0078,FEAT-00014,,MOD-054,SUB-0078,FEAT-00014,,,,
+ORG-0377,MOD-054,SUB-0078,FEAT-00014,,MOD-054,SUB-0078,FEAT-00014,,,,
+ORG-0378,MOD-054,SUB-0078,FEAT-00014,,MOD-054,SUB-0078,FEAT-00014,,,,
+ORG-0379,MOD-054,SUB-0078,FEAT-00014,,MOD-054,SUB-0078,FEAT-00014,,,,
+ORG-0380,MOD-054,SUB-0078,FEAT-00014,,MOD-054,SUB-0078,FEAT-00014,,,,
+ORG-0381,MOD-054,SUB-0078,FEAT-00014,,MOD-054,SUB-0078,FEAT-00014,,,,
+ORG-0382,MOD-054,SUB-0078,,,MOD-054,SUB-0078,,,,,
+ORG-0383,MOD-054,SUB-0078,,,MOD-054,SUB-0078,,,,,
+ORG-0384,MOD-054,SUB-0078,,,MOD-054,SUB-0078,,,,,
+ORG-0385,MOD-054,SUB-0078,,,MOD-054,SUB-0078,,,,,
+ORG-0386,MOD-054,SUB-0078,,,MOD-054,SUB-0078,,,,,
+ORG-0387,MOD-054,SUB-0078,,,MOD-054,SUB-0078,,,,,
+ORG-0388,MOD-054,SUB-0078,,,MOD-054,SUB-0078,,,,,
+ORG-0389,MOD-054,SUB-0078,FEAT-00014,WF-CONNECT,MOD-054,SUB-0078,FEAT-00014,proposed_workflow,WF-00111,,Local alias for integration configuration. Related canonical workflow is integration gateway operations.
+ORG-0390,MOD-054,SUB-0078,FEAT-00014,WF-CONNECT,MOD-054,SUB-0078,FEAT-00014,proposed_workflow,WF-00111,,Local alias for integration configuration. Related canonical workflow is integration gateway operations.
+ORG-0391,MOD-054,SUB-0078,FEAT-00014,WF-CONNECT,MOD-054,SUB-0078,FEAT-00014,proposed_workflow,WF-00111,,Local alias for integration configuration. Related canonical workflow is integration gateway operations.
+ORG-0392,MOD-054,SUB-0078,FEAT-00014,WF-CONNECT,MOD-054,SUB-0078,FEAT-00014,proposed_workflow,WF-00111,,Local alias for integration configuration. Related canonical workflow is integration gateway operations.
+ORG-0393,MOD-054,SUB-0078,FEAT-00014,WF-CONNECT,MOD-054,SUB-0078,FEAT-00014,proposed_workflow,WF-00111,,Local alias for integration configuration. Related canonical workflow is integration gateway operations.
+ORG-0394,MOD-054,SUB-0078,FEAT-00014,WF-CONNECT,MOD-054,SUB-0078,FEAT-00014,proposed_workflow,WF-00111,,Local alias for integration configuration. Related canonical workflow is integration gateway operations.
+ORG-0395,MOD-054,SUB-0078,FEAT-00014,WF-CONNECT,MOD-054,SUB-0078,FEAT-00014,proposed_workflow,WF-00111,,Local alias for integration configuration. Related canonical workflow is integration gateway operations.
+ORG-0396,MOD-054,SUB-0078,FEAT-00014,WF-CONNECT,MOD-054,SUB-0078,FEAT-00014,proposed_workflow,WF-00111,,Local alias for integration configuration. Related canonical workflow is integration gateway operations.
+ORG-0397,MOD-054,SUB-0078,FEAT-00014,WF-CONNECT,MOD-054,SUB-0078,FEAT-00014,proposed_workflow,WF-00111,,Local alias for integration configuration. Related canonical workflow is integration gateway operations.
+ORG-0398,MOD-054,SUB-0078,,WF-WEBHOOK,MOD-054,SUB-0078,,proposed_workflow,WF-00147,,Proposed webhook workflow. Related canonical workflow is the integration gateway end-to-end operation.
+ORG-0399,MOD-054,SUB-0078,,WF-WEBHOOK,MOD-054,SUB-0078,,proposed_workflow,WF-00147,,Proposed webhook workflow. Related canonical workflow is the integration gateway end-to-end operation.
+ORG-0400,MOD-054,SUB-0078,,WF-WEBHOOK,MOD-054,SUB-0078,,proposed_workflow,WF-00147,,Proposed webhook workflow. Related canonical workflow is the integration gateway end-to-end operation.
+ORG-0401,MOD-054,SUB-0078,,WF-WEBHOOK,MOD-054,SUB-0078,,proposed_workflow,WF-00147,,Proposed webhook workflow. Related canonical workflow is the integration gateway end-to-end operation.
+ORG-0402,MOD-054,SUB-0078,,WF-WEBHOOK,MOD-054,SUB-0078,,proposed_workflow,WF-00147,,Proposed webhook workflow. Related canonical workflow is the integration gateway end-to-end operation.
+ORG-0403,MOD-054,SUB-0078,,WF-WEBHOOK,MOD-054,SUB-0078,,proposed_workflow,WF-00147,,Proposed webhook workflow. Related canonical workflow is the integration gateway end-to-end operation.
+ORG-0404,MOD-054,SUB-0078,,WF-WEBHOOK,MOD-054,SUB-0078,,proposed_workflow,WF-00147,,Proposed webhook workflow. Related canonical workflow is the integration gateway end-to-end operation.
+ORG-0405,,,,,,,,,,,
+ORG-0406,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0407,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0408,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0409,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0410,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0411,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0412,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0413,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0414,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0415,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0416,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0417,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0418,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0419,MOD-053,SUB-0077,,WF-AUDIT,MOD-053,SUB-0077,,proposed_workflow,WF-00040,,Local alias for audit review. Related canonical workflow is audit and change history.
+ORG-0420,MOD-053,SUB-0077,,WF-AUDIT,MOD-053,SUB-0077,,proposed_workflow,WF-00040,,Local alias for audit review. Related canonical workflow is audit and change history.
+ORG-0421,MOD-053,SUB-0077,,WF-AUDIT,MOD-053,SUB-0077,,proposed_workflow,WF-00040,,Local alias for audit review. Related canonical workflow is audit and change history.
+ORG-0422,MOD-053,SUB-0077,,WF-AUDIT,MOD-053,SUB-0077,,proposed_workflow,WF-00040,,Local alias for audit review. Related canonical workflow is audit and change history.
+ORG-0423,MOD-053,SUB-0077,,WF-AUDIT,MOD-053,SUB-0077,,proposed_workflow,WF-00040,,Local alias for audit review. Related canonical workflow is audit and change history.
+ORG-0424,MOD-053,SUB-0077,,WF-AUDIT,MOD-053,SUB-0077,,proposed_workflow,WF-00040,,Local alias for audit review. Related canonical workflow is audit and change history.
+ORG-0425,MOD-053,SUB-0077,,WF-AUDIT,MOD-053,SUB-0077,,proposed_workflow,WF-00040,,Local alias for audit review. Related canonical workflow is audit and change history.
+ORG-0426,MOD-053,SUB-0077,,WF-AUDIT,MOD-053,SUB-0077,,proposed_workflow,WF-00040,,Local alias for audit review. Related canonical workflow is audit and change history.
+ORG-0427,MOD-029,SUB-0043,,,MOD-029,SUB-0043,,,,,
+ORG-0428,MOD-031,SUB-0046,,,MOD-031,SUB-0046,,,,,
+ORG-0429,MOD-023,SUB-0032,,,MOD-023,SUB-0032,,,,,
+ORG-0430,MOD-006,SUB-0012,,,MOD-006,SUB-0012,,,,,
+ORG-0431,MOD-027,SUB-0040,,,MOD-027,SUB-0040,,,,,
+ORG-0432,MOD-028,SUB-0042,,,MOD-028,SUB-0042,,,,,
+ORG-0433,,,,,,,,,,,
+ORG-0434,MOD-052,SUB-0076,,,MOD-052,SUB-0076,,,,,
+ORG-0435,MOD-054,SUB-0078,,,MOD-054,SUB-0078,,,,,
+ORG-0436,MOD-050,SUB-0074,,,MOD-050,SUB-0074,,,,,
+ORG-0437,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0438,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0439,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0440,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0441,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0442,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0443,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0444,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0445,MOD-057,SUB-0081,,,MOD-057,SUB-0081,,,,,
+ORG-0446,MOD-049,SUB-0073,,,MOD-049,SUB-0073,,,,,
+ORG-0447,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0448,MOD-051,SUB-0075,,,MOD-051,SUB-0075,,,,,
+ORG-0449,MOD-027,SUB-0040,,,MOD-027,SUB-0040,,,,,
+ORG-0450,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0451,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0452,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0453,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0454,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0455,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0456,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0457,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0458,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0459,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0460,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0461,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0462,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0463,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0464,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0465,MOD-053,SUB-0077,,,MOD-053,SUB-0077,,,,,
+ORG-0466,MOD-048,,,,MOD-048,,,,,,
+ORG-0467,MOD-049,,,,MOD-049,,,,,,
+ORG-0468,MOD-050,,,,MOD-050,,,,,,
+ORG-0469,MOD-029,,,,MOD-029,,,,,,
+ORG-0470,MOD-029,,,,MOD-029,,,,,,
+ORG-0471,MOD-031,,,,MOD-031,,,,,,
+ORG-0472,MOD-031,,,,MOD-031,,,,,,
+ORG-0473,MOD-023,,,,MOD-023,,,,,,
+ORG-0474,MOD-023,,,,MOD-023,,,,,,
+ORG-0475,MOD-027,,,,MOD-027,,,,,,
+ORG-0476,MOD-006,,,,MOD-006,,,,,,
+ORG-0477,MOD-006,,,,MOD-006,,,,,,
+ORG-0478,MOD-006,,,,MOD-006,,,,,,
+ORG-0479,MOD-006,,,,MOD-006,,,,,,
+ORG-0480,MOD-027,,,,MOD-027,,,,,,
+ORG-0481,MOD-028,,,,MOD-028,,,,,,
+ORG-0482,MOD-027,,,,MOD-027,,,,,,
+ORG-0483,MOD-027,,,,MOD-027,,,,,,
+ORG-0484,MOD-027,,,,MOD-027,,,,,,
+ORG-0485,MOD-027,,,,MOD-027,,,,,,
+ORG-0486,,,,,,,,,,,
+ORG-0487,MOD-051,,,,MOD-051,,,,,,
+ORG-0488,MOD-054,,,,MOD-054,,,,,,
+ORG-0489,MOD-054,,,,MOD-054,,,,,,
+ORG-0490,MOD-053,,,,MOD-053,,,,,,
+ORG-0491,MOD-049,SUB-0073,FEAT-00013,,MOD-049,SUB-0073,FEAT-00013,,,,
+ORG-0492,MOD-049,SUB-0073,FEAT-00013,,MOD-049,SUB-0073,FEAT-00013,,,,
+ORG-0493,MOD-049,SUB-0073,FEAT-00013,,MOD-049,SUB-0073,FEAT-00013,,,,
+ORG-0494,MOD-049,SUB-0073,FEAT-00013,,MOD-049,SUB-0073,FEAT-00013,,,,
+ORG-0495,MOD-049,SUB-0073,FEAT-00013,,MOD-049,SUB-0073,FEAT-00013,,,,
+ORG-0496,MOD-049,SUB-0073,FEAT-00013,,MOD-049,SUB-0073,FEAT-00013,,,,
+ORG-0497,MOD-049,SUB-0073,FEAT-00013,,MOD-049,SUB-0073,FEAT-00013,,,,
+ORG-0498,MOD-049,SUB-0073,FEAT-00013,,MOD-049,SUB-0073,FEAT-00013,,,,
+ORG-0499,MOD-049,SUB-0073,FEAT-00013,,MOD-049,SUB-0073,FEAT-00013,,,,
+ORG-0500,MOD-049,SUB-0073,FEAT-00013,,MOD-049,SUB-0073,FEAT-00013,,,,

@@ -1,0 +1,19 @@
+{
+  "contract_status": "proposed",
+  "key": "room_cleaning_form",
+  "title": "Execute room cleaning",
+  "endpoint": "POST /housekeeping/assignments/{id}/actions/submit-inspection",
+  "permission": "housekeeping.cleaning.execute",
+  "workflow_actions_outside_form": ["ACCEPT", "START", "SUBMIT_INSPECTION"],
+  "fields": [
+    {"name": "assignment_id", "type": "hidden_reference", "required": true, "description": "Assigned to the user or team."},
+    {"name": "checklist_responses", "type": "dynamic_checklist", "required": true, "description": "Required items mandatory."},
+    {"name": "linen_usage", "type": "repeatable_rows", "required": false, "description": "Item and quantity. Quantity greater than or equal to zero."},
+    {"name": "amenity_usage", "type": "repeatable_rows", "required": false, "description": "Item and quantity. Quantity greater than or equal to zero."},
+    {"name": "issue_found", "type": "switch", "required": false},
+    {"name": "issue_category", "type": "select", "requiredWhen": "issue_found == true"},
+    {"name": "issue_description", "type": "textarea", "requiredWhen": "issue_found == true"},
+    {"name": "notes", "type": "textarea", "required": false}
+  ],
+  "open_decision": "HRS-DEC-003 remains open for PASS and room Ready."
+}

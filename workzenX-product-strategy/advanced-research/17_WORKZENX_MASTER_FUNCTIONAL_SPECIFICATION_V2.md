@@ -4,6 +4,20 @@ Date: 2026-12-24
 Status: Research-enriched successor to the Actor-Wise Structured Functionality Guide. Ready for consolidated review. Not an implementation authorization.
 Stop point: Stage 13 prototype redesign has not started.
 
+## Controlled revision after semantic audit
+
+This revision does not rewrite the historical coverage classifications. It records the audit corrections and the technical strengthening completed before Stage 13.
+
+- Three submodule-parent mappings and 19 feature-parent mappings are corrected in [25_CORRECTED_CANONICAL_TRACEABILITY.csv](25_CORRECTED_CANONICAL_TRACEABILITY.csv). The Stage 8 register keeps the historical mapping columns.
+- 175 workflow references are classified as proposed workflows, local scenario aliases, or a misfiled decision reference. None was already a canonical workflow identifier.
+- Current coverage is [26_SEMANTIC_COVERAGE_REGISTER.csv](26_SEMANTIC_COVERAGE_REGISTER.csv). Field coverage now requires the correct activity, type, required rule, and validation. Blank-page notes are excluded from functional completeness.
+- Facility service requests are not hotel request features. ORG-0205 and ORG-0331 no longer cite FEAT-00330 or FEAT-00323.
+- Inspection is mapped to FEAT-00018. FEAT-00317 remains room release. HRS-DEC-003 stays open.
+- Technical direction is [WORKZENX_TECHNICAL_DIRECTION_V1.md](WORKZENX_TECHNICAL_DIRECTION_V1.md). The technology stack is not finalized.
+- Priority journey contracts are in [30_PRIORITY_JOURNEY_DEVELOPER_SPECIFICATIONS.md](30_PRIORITY_JOURNEY_DEVELOPER_SPECIFICATIONS.md) and [contracts/](contracts/). Those API contracts remain proposed.
+
+The earlier statement that the documentation is suitable for developer handover is narrowed by [31_DEVELOPER_HANDOVER_READINESS.md](31_DEVELOPER_HANDOVER_READINESS.md): suitable for review, not authorized for build.
+
 ## Section status
 
 | Section | Status |
@@ -124,4 +138,4 @@ New clarification items from this tranche:
 
 ## Handover readiness
 
-The specification is suitable for developer review and further architecture work. It is not suitable as an authorization to implement production software, choose a database, or redesign the prototype. Field rules, permissions, states, and acceptance criteria are present for the original activities. Open decisions are labeled and are not silently closed.
+The specification is suitable for developer review and further architecture work. It is not suitable as an authorization to implement production software, choose a database, or redesign the prototype. Open decisions are labeled and are not silently closed. Current readiness is stated in the developer handover assessment.

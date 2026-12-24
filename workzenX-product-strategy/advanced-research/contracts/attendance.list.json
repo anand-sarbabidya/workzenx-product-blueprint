@@ -1,0 +1,11 @@
+{
+  "contract_status": "proposed",
+  "key": "attendance_exception_list",
+  "endpoint": "GET /attendance/exceptions",
+  "permission": "attendance correction review authority",
+  "quickSearch": ["employee_no", "employee_name"],
+  "columns": ["employee", "site", "exception_type", "occurred_at", "status"],
+  "filters": ["site", "status", "date_range", "exception_type"],
+  "default_sort": "exception urgency, then newest",
+  "scope_rule": "Rows outside the actor scope are omitted by the server."
+}

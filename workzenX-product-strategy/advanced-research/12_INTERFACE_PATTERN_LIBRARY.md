@@ -62,7 +62,7 @@ Bulk assignment, such as assigning several rooms, validates every selected recor
 
 ## Empty, loading, error, forbidden, and conflict states
 
-Loading uses a skeleton without layout jump. Empty explains the absence and the permitted next action. Validation keeps entered values. Forbidden shows an access message and safe navigation. Conflict says the record changed and requires refresh. Success shows the server reference.
+Loading uses a skeleton without layout jump. Empty explains the absence and the permitted next action. Validation keeps entered values. Forbidden shows an access message and safe navigation. Conflict says the record changed and requires refresh. Offline mobile queues only supported actions, marks them Pending Sync, and preserves the idempotency key. Success shows the server reference.
 
 ## Permission denied
 

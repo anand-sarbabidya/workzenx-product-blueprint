@@ -9,12 +9,12 @@ Permission: `facility.work_order.execute`.
 | work_order_id | reference | Yes | Assigned work order. |
 | action | action | Yes | ACCEPT, ARRIVE, START, HOLD, RESUME, SUBMIT_COMPLETE. |
 | checklist_responses | dynamic checklist | Conditional | Required items enforced. |
-| time_log | timer or action | Conditional | No overlapping invalid logs. |
+| time_log | timer or action | Conditional | Work, break, or travel time where configured. No overlapping invalid logs. |
 | parts | repeatable rows | No | Quantity greater than zero. |
 | resolution | textarea | Conditional | Required on completion. |
 | hold_reason | select or textarea | Conditional | Required for HOLD. |
 | photos | camera or upload | Conditional | Policy dependent. |
-| meter_reading | number | No | Monotonic rules if the asset defines them. |
+| meter_reading | number | No | Optional asset meter reading. Monotonic rules if applicable. |
 
 ## Scan asset
 
@@ -33,9 +33,9 @@ Permission: `facility.request.manage`.
 | Field | Type | Required | Validation |
 | --- | --- | --- | --- |
 | request_id | reference | Yes | Incoming request. |
-| category_id | select | Yes | Confirmed category. |
+| category_id | select | Yes | Final service classification. |
 | priority | select | Yes | Operational priority. |
-| sla_policy_id | select | Conditional | Derived if configured. |
+| sla_policy_id | select | Conditional | Derived if configured. Applicable response and resolution policy. |
 | team_id | select | No | Responsible team. |
 | decision | action | Yes | APPROVE, REJECT, CONVERT. |
 | reason | textarea | Conditional | Required for rejection. |
@@ -64,7 +64,7 @@ Permission: `meetings.meeting.create`.
 | starts_at | datetime | Yes | Start. |
 | ends_at | datetime | Yes | After start. |
 | timezone | select or text | Yes | Interpretation timezone. |
-| participants | multi-select | Yes | Allowed participants. |
+| participants | multi-select | Yes | Employees, users, or approved external participants. |
 | location_id | select | No | Room conflict checked. |
 | virtual_meeting_url | URL | No | Online link. |
 | agenda_items | repeatable | No | Ordered entries. |
@@ -93,7 +93,7 @@ Permission: `connect.integration.configure`.
 | integration_type | select | Yes | PMS, HRMS, PAYROLL, ERP, BIOMETRIC, BMS_IOT, CUSTOM. |
 | connection_method | select | Yes | PLUGIN, REST_API, WEBHOOK, SFTP, OAUTH. |
 | base_url | URL | Conditional | Allowlist and SSRF protection. |
-| auth_type | select | Yes | Supported authentication type. |
+| auth_type | select | Yes | OAuth2, API key, basic, or custom supported type. |
 | credentials | sensitive | Conditional | Stored server-side. Never returned in plaintext. |
 | scopes | multi-select | Yes | Least privilege. |
 | enabled | switch | Yes | Only after a successful test. |
@@ -106,7 +106,7 @@ Permission: `connect.webhook.manage`.
 | --- | --- | --- | --- |
 | url | URL | Yes | HTTPS. SSRF and domain validation. |
 | events | multi-select | Yes | Allowed outbound events. |
-| signing_secret | secret | System | Show once. Rotate. Store protected. |
+| signing_secret | secret | System | Generated and rotatable. Show once. Hash or encrypt on the server. |
 | is_active | switch | Yes | Delivery enabled. |
 | retry_policy | select | No | Retry and backoff policy. |
 

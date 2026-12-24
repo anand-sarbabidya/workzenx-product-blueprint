@@ -1,0 +1,26 @@
+{
+  "contract_status": "proposed",
+  "operation": "POST /businesses/{id}/module-activations",
+  "permission": "company module administration, exact code not yet approved",
+  "request": {
+    "module_id": "MOD-031",
+    "submodule_ids": ["SUB-0046"],
+    "activate": true
+  },
+  "server_rules": [
+    "catalog item is published",
+    "commercial entitlement is present",
+    "required dependencies are active",
+    "a submodule cannot activate without its module"
+  ],
+  "success_response": {
+    "module_id": "MOD-031",
+    "activation_state": "ACTIVE"
+  },
+  "errors": {
+    "422": "Unknown module or inactive dependency",
+    "403": "Not entitled or not authorized",
+    "409": "Activation changed since the client read it"
+  },
+  "open_decision": "MBD-009"
+}

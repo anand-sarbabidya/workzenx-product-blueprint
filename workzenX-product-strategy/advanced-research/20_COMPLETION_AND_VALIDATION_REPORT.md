@@ -35,6 +35,10 @@ Status: Stages 8 through 12 complete for consolidated review. Stage 13 not start
 6. Each registered original requirement is preserved. Superseded count is zero.
 7. The documentation is suitable for developer handover and further architecture work. It is not an implementation authorization.
 
+## Later semantic audit correction
+
+A later closure exercise corrected canonical parent mappings, classified workflow aliases, and replaced field-name presence checks with semantic verification. The historical classifications above are unchanged. Current readiness is in [31_DEVELOPER_HANDOVER_READINESS.md](31_DEVELOPER_HANDOVER_READINESS.md). Stage 13 remains unstarted.
+
 ## Structural counts
 
 The register, crosswalk, and traceability matrix each contain 500 requirements. Classification counts are in the gap analysis.

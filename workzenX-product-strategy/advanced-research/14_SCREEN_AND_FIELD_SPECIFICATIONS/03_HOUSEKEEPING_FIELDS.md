@@ -46,7 +46,7 @@ Permission: `housekeeping.assignment.assign`.
 | team_id | remote select | Conditional | Employee or team required. |
 | priority | select | Yes | LOW, MEDIUM, HIGH, CRITICAL. |
 | expected_start_at | datetime | No | Planning time. |
-| notes | textarea | No | Instructions. |
+| notes | textarea | No | Special operational notes. |
 
 ## Inspect room
 

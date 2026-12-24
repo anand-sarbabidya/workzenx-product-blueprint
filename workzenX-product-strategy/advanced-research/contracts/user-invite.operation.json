@@ -1,0 +1,25 @@
+{
+  "contract_status": "proposed",
+  "operation": "POST /users/invitations",
+  "permission": ["core.user.create", "core.role.manage"],
+  "idempotency_key_required": true,
+  "request": {
+    "email": "alex.rivera@examplecorp.com",
+    "display_name": "Alex Rivera",
+    "employee_id": null,
+    "roles": ["site_employee"],
+    "scope_type": "SITE",
+    "scope_ids": ["site_1001"],
+    "send_invite": true
+  },
+  "success_response": {
+    "status": "INVITED",
+    "user_reference": "usr_1001",
+    "invitation_reference": "inv_1001"
+  },
+  "errors": {
+    "422": "Invalid email, role, or scope target",
+    "403": "Missing permission, scope, entitlement, or membership",
+    "409": "Duplicate identity or idempotency key reused with a different payload"
+  }
+}

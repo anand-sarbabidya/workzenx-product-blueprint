@@ -26,7 +26,7 @@ Permission: `core.tenant.configure`. Screen: form and tree.
 | timezone | select | Yes | IANA timezone. |
 | currency | select | No | Default operational currency. |
 | address | textarea | No | Site address. |
-| location_parent_id | tree select | Conditional | No cycles. |
+| location_parent_id | tree select | Conditional | Building, floor, or zone parent. No cycles. |
 | location_type | select | Conditional | BUILDING, FLOOR, ZONE, ROOM, SPACE, or configured equivalent. |
 | is_active | switch | Yes | Inactive sites reject new transactions. |
 
@@ -50,4 +50,4 @@ Permission: `workforce.employee.create/update`.
 | manager_employee_id | remote select | No | No self reference or cycle. |
 | hire_date | date | No | Start date. |
 | termination_date | date | Conditional | Not before hire date. |
-| attendance_required | switch | No | Default true. |
+| attendance_required | switch | No | Default true. Whether attendance rules apply. |

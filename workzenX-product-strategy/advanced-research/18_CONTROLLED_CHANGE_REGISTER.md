@@ -16,5 +16,9 @@ Historical baseline files are unchanged.
 | AR-CCR-008 | Keep historical stack conventions distinct from approved architecture | No architecture decision has been approved | Proposed distinction |
 | AR-CCR-009 | Add logical data, integration, API, security, and reporting specifications | Those research areas were not started | Applied in advanced research only |
 | AR-CCR-010 | Do not redesign the prototype in this tranche | Stage 13 waits for review | Applied |
+| AR-CCR-011 | Correct three submodule-parent and 19 feature-parent mappings in the corrected traceability register | Canonical parent datasets disagree with the Stage 8 mappings | Applied in advanced research. Historical register columns preserved |
+| AR-CCR-012 | Classify 175 workflow references instead of treating local aliases as canonical workflow IDs | No populated reference matched WF-00000 or XWF-0000 | Applied |
+| AR-CCR-013 | Replace field-name presence checks with semantic field verification | A field name on the wrong activity is not coverage | Applied |
+| AR-CCR-014 | Keep the technology stack unapproved | AR-DEC-004 remains open | Applied in technical direction V1 |
 
 No canonical feature was deleted. No original requirement was superseded.

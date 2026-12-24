@@ -1,0 +1,68 @@
+{
+  "contract_status": "proposed",
+  "key": "user_invite_form",
+  "title": "Create user and access",
+  "endpoint": "POST /users/invitations",
+  "permission": "core.user.create",
+  "sections": [
+    {
+      "key": "identity",
+      "fields": [
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": true,
+          "description": "Normalize. Unique according to the identity model."
+        },
+        {
+          "name": "display_name",
+          "label": "Display name",
+          "type": "text",
+          "required": true,
+          "description": "Name shown in the interface."
+        },
+        {
+          "name": "employee_id",
+          "label": "Employee",
+          "type": "remote_select",
+          "required": false,
+          "description": "Must belong to the tenant."
+        }
+      ]
+    },
+    {
+      "key": "access",
+      "fields": [
+        {
+          "name": "roles",
+          "label": "Roles",
+          "type": "multi_select",
+          "required": true,
+          "description": "Only roles the administrator can grant."
+        },
+        {
+          "name": "scope_type",
+          "label": "Scope",
+          "type": "select",
+          "required": true,
+          "description": "OWN, TEAM, DEPARTMENT, SITE, or COMPANY. SYSTEM only for platform."
+        },
+        {
+          "name": "scope_ids",
+          "label": "Scope targets",
+          "type": "multi_select",
+          "requiredWhen": "scope_type != COMPANY",
+          "description": "Required when scope is not company-wide."
+        },
+        {
+          "name": "send_invite",
+          "label": "Send invitation",
+          "type": "switch",
+          "required": false,
+          "description": "Sends the onboarding email."
+        }
+      ]
+    }
+  ]
+}

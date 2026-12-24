@@ -1,0 +1,27 @@
+{
+  "contract_status": "proposed",
+  "operation": "POST /webhooks",
+  "permission": "connect.webhook.manage",
+  "request": {
+    "url": "https://hooks.examplecorp.com/workzenx",
+    "events": ["attendance.correction.approved"],
+    "is_active": true,
+    "retry_policy": "exponential_backoff"
+  },
+  "success_response": {
+    "webhook_reference": "wh_1001",
+    "signing_secret_shown_once": true
+  },
+  "delivery_rules": [
+    "HTTPS POST",
+    "sign the payload",
+    "do not follow redirects",
+    "honor Retry-After on 429",
+    "dead-letter after the retry policy ends"
+  ],
+  "errors": {
+    "422": "URL, event, or destination rejected",
+    "403": "Missing webhook permission",
+    "409": "Endpoint changed or replay conflict"
+  }
+}

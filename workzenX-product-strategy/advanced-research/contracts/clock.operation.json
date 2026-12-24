@@ -1,0 +1,30 @@
+{
+  "contract_status": "proposed",
+  "operation": "POST /attendance/clock-events",
+  "permission": "attendance.clock.execute",
+  "scope": "OWN",
+  "idempotency_key_required": true,
+  "standalone": "Scheduling, payroll, and biometric devices are not required.",
+  "request": {
+    "event_type": "CLOCK_IN",
+    "occurred_at": "2026-12-24T02:15:00Z",
+    "source": "MOBILE",
+    "site_id": "site_1001",
+    "device_id": "device_88"
+  },
+  "server_rules": [
+    "event_type is confirmed from the allowed action, not from an arbitrary client sequence",
+    "device_id is not sole identity",
+    "latitude and longitude are accepted only when location policy is enabled"
+  ],
+  "success_response": {
+    "attendance_status": "CLOCKED_IN",
+    "event_reference": "clk_1001",
+    "server_time": "2026-12-24T02:15:01Z"
+  },
+  "errors": {
+    "422": "Invalid event, drift, or location",
+    "403": "Clock permission, activation, or scope failed",
+    "409": "State conflict or idempotency payload mismatch"
+  }
+}
