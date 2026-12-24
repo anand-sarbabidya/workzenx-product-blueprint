@@ -15,6 +15,7 @@ This revision does not rewrite the historical coverage classifications. It recor
 - Inspection is mapped to FEAT-00018. FEAT-00317 remains room release. HRS-DEC-003 stays open.
 - Technical direction is [WORKZENX_TECHNICAL_DIRECTION_V1.md](WORKZENX_TECHNICAL_DIRECTION_V1.md). The technology stack is not finalized.
 - Priority journey contracts are in [30_PRIORITY_JOURNEY_DEVELOPER_SPECIFICATIONS.md](30_PRIORITY_JOURNEY_DEVELOPER_SPECIFICATIONS.md) and [contracts/](contracts/). Those API contracts remain proposed.
+- Cross-industry technical coverage for the canonical catalog is recorded in [MANAGEMENT_SYSTEM_TECHNICAL_ASSESSMENT.md](MANAGEMENT_SYSTEM_TECHNICAL_ASSESSMENT.md). Demonstration workspace names do not define scope. Historical classifications are unchanged. Stage 13 remains unstarted.
 
 The earlier statement that the documentation is suitable for developer handover is narrowed by [31_DEVELOPER_HANDOVER_READINESS.md](31_DEVELOPER_HANDOVER_READINESS.md): suitable for review, not authorized for build.
 

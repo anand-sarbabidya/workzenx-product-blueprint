@@ -2,7 +2,7 @@
 
 Date: 2026-12-24
 Status: Validation of existing registers and contracts for the pre-Stage 13 archive.
-No new research was performed. Stage 13 remains unstarted.
+The historical checks below remain unchanged. A later section records the cross-industry coverage addition. Stage 13 remains unstarted.
 
 ## Checks
 
@@ -31,3 +31,19 @@ No new research was performed. Stage 13 remains unstarted.
 ## Archive integrity
 
 The ZIP manifest records each packaged file path, byte size, and SHA-256. Archive validation confirms that every manifested file is present and that each checksum matches.
+
+## Cross-industry coverage addition
+
+Date: 2026-12-24
+The cross-industry assessment reuses the existing research. It does not change the historical classifications above. Stage 13 remains unstarted.
+
+| Check | Result |
+| --- | --- |
+| Coverage matrix rows | 944 |
+| Modules assessed | 59 |
+| Assessment dimensions | 16 |
+| Fully specified rows | 59, all canonical hierarchy |
+| Partially specified rows | 621 |
+| Further technical investigation rows | 260 |
+| Deferred rows | 4, asset-management lifecycle |
+| Historical research baseline modified | No |

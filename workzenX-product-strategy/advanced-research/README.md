@@ -10,4 +10,6 @@ The historical coverage classifications remain in the original requirement regis
 
 The pre-Stage 13 review groups are in [33_REQUIREMENT_DISPOSITION_REGISTER.csv](33_REQUIREMENT_DISPOSITION_REGISTER.csv). Stage 13 remains unstarted.
 
+Cross-industry technical coverage is in [MANAGEMENT_SYSTEM_TECHNICAL_ASSESSMENT.md](MANAGEMENT_SYSTEM_TECHNICAL_ASSESSMENT.md) and [CROSS_INDUSTRY_TECHNICAL_COVERAGE_MATRIX.csv](CROSS_INDUSTRY_TECHNICAL_COVERAGE_MATRIX.csv). Demonstration workspace names do not define product scope. Stage 13 remains unstarted.
+
 The original guide is stored at [source/WorkzenX_Actor_Wise_Structured_Functionality_Guide.pdf](source/WorkzenX_Actor_Wise_Structured_Functionality_Guide.pdf).

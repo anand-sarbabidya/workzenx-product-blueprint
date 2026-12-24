@@ -5,6 +5,8 @@ Status: Recommended technical direction for consolidated review.
 This document does not approve a technology stack, a database, or implementation.
 Stage 13 is not started.
 
+The examples in this direction are not the product boundary. Cross-industry coverage for the canonical catalog is assessed in [MANAGEMENT_SYSTEM_TECHNICAL_ASSESSMENT.md](MANAGEMENT_SYSTEM_TECHNICAL_ASSESSMENT.md). Fictional demonstration workspaces do not limit which management systems a customer may configure.
+
 Supporting research: [29_TECHNICAL_PATTERN_RESEARCH.md](29_TECHNICAL_PATTERN_RESEARCH.md). Decisions: [28_TECHNICAL_DECISION_AND_TRADEOFF_REGISTER.md](28_TECHNICAL_DECISION_AND_TRADEOFF_REGISTER.md).
 
 ## Recommended logical architecture
