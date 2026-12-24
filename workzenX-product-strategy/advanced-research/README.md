@@ -8,4 +8,6 @@ Stage 13, the enterprise interactive prototype V2, is not started. Review this s
 
 The historical coverage classifications remain in the original requirement register. The corrected review registers are [25_CORRECTED_CANONICAL_TRACEABILITY.csv](25_CORRECTED_CANONICAL_TRACEABILITY.csv) and [26_SEMANTIC_COVERAGE_REGISTER.csv](26_SEMANTIC_COVERAGE_REGISTER.csv). The earlier post-reconciliation register is retained as the pre-correction draft.
 
+The pre-Stage 13 review groups are in [33_REQUIREMENT_DISPOSITION_REGISTER.csv](33_REQUIREMENT_DISPOSITION_REGISTER.csv). Stage 13 remains unstarted.
+
 The original guide is stored at [source/WorkzenX_Actor_Wise_Structured_Functionality_Guide.pdf](source/WorkzenX_Actor_Wise_Structured_Functionality_Guide.pdf).
