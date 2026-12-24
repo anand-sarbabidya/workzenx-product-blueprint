@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "summary": {
+    "features": 443,
+    "requirements": 500,
+    "transitions": 2556
+  },
+  "fixture_detections": [
+    "fixture requirement ORG-0001",
+    "fixture requirement ORG-9999",
+    "fixture workflow S14A-BAD-1"
+  ],
+  "errors": []
+}

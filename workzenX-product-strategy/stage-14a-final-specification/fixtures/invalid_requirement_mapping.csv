@@ -1,0 +1,3 @@
+requirement_id,pdf_page,original_requirement,corrected_module,final_classification,specification_file,specification_section
+ORG-0001,1,The guide is written for backend developers.,MOD-057,Not re-closed in Stage 14A,PRIORITY_OPERATIONAL_CONTRACTS/00_SHARED_RULES.md,S14A-SHR-ACCESS
+ORG-9999,99,Invented requirement.,MOD-027,Fully specified at functional level,missing.md,none
