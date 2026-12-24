@@ -1,5 +1,5 @@
 import { ACTOR_FOR_ROLE, MANDATORY_SUBMODULES, MODULES, ROLE_LABEL, TEMPLATES, submodulesFor } from "./catalog";
-import { liveRestaurant } from "./connected";
+import { liveHotel, liveRestaurant, liveSoftware } from "./connected";
 import type {
   AuditEntry,
   Business,
@@ -69,6 +69,10 @@ export function emptyOps(): BusinessOps {
     workflow: defaultWorkflow(),
     dayClose: { status: "open", sales: 0, excluded: [], overrideReason: "", actor: "" },
     payroll: { status: "none", employee: "", hours: "", note: "" },
+    reservationOverlay: {},
+    roomOverlay: {},
+    orderOverlay: {},
+    taskOverlay: {},
   };
 }
 
@@ -221,12 +225,14 @@ function requireOperation(state: SimState, moduleId: string, roles: Role[], subm
 }
 
 export function canReadBusiness(state: SimState, businessId: string | null) {
-  if (!businessId) return state.role === "superadmin" || state.role === "tenantAdmin" || state.role === "businessAdmin";
-  if (state.role === "superadmin" || state.role === "tenantAdmin" || state.role === "businessAdmin") {
-    return state.businesses.some((item) => item.id === businessId);
-  }
   const person = actor(state);
-  return Boolean(person?.businessIds.includes(businessId) && person.workspaceMembership[businessId] === "active");
+  if (!person || person.account !== "active") return false;
+  if (state.customer?.status === "disabled") return false;
+  if (!businessId) return state.role === "superadmin" || state.role === "tenantAdmin" || state.role === "businessAdmin";
+  if (!state.businesses.some((item) => item.id === businessId)) return false;
+  if (state.role === "superadmin" || state.role === "tenantAdmin" || state.role === "businessAdmin") return true;
+  if (!person.businessIds.includes(businessId) || person.workspaceMembership[businessId] !== "active") return false;
+  return (person.roles[businessId] ?? []).includes(state.role);
 }
 
 export function visibleAudit(state: SimState) {
@@ -767,8 +773,25 @@ export function apply(prev: SimState, action: string, payload: Record<string, st
       note(state, "block", "Add-module applies only to an Active business.");
       return state;
     }
+    const horizontal = ["MOD-031", "MOD-032", "MOD-033", "MOD-023", "MOD-025"];
+    if (!(payload.id === "MOD-032" && business.type === "attendance") && !horizontal.includes(payload.id)) {
+      note(state, "block", "Only horizontal modules can be added to an active business in this demonstration. MBD-009 remains open.");
+      return state;
+    }
     if (payload.id !== "MOD-032" || business.type !== "attendance") {
-      note(state, "block", "Only the provisional example of adding Leave to an attendance business is simulated. MBD-009 remains open.");
+      if (!state.entitlement.includes(payload.id)) {
+        note(state, "block", `Commercial entitlement failed. ${payload.id} is not entitled.`);
+        return state;
+      }
+      if ((payload.id === "MOD-031" || payload.id === "MOD-032" || payload.id === "MOD-023") && !business.employeeRecord) {
+        business.employeeRecord = true;
+      }
+      if (!business.modules.includes(payload.id)) business.modules.push(payload.id);
+      for (const sub of MANDATORY_SUBMODULES[payload.id] ?? []) {
+        if (!business.submodules.includes(sub)) business.submodules.push(sub);
+      }
+      business.inactiveModules = business.inactiveModules.filter((id) => id !== payload.id);
+      note(state, "ok", `${payload.id} added to ${business.name}. Existing records were kept. MBD-009 remains open.`);
       return state;
     }
     if (!state.entitlement.includes("MOD-032")) {
@@ -899,6 +922,17 @@ export function apply(prev: SimState, action: string, payload: Record<string, st
   }
   if (action === "complete-task") {
     if (!requireOperation(state, "MOD-023", ["employee"])) return state;
+    if (payload.id && business && !payload.id.startsWith("task-")) {
+      const current = liveSoftware(business, record!);
+      const seeded = current.tasks.find((item) => item.id === payload.id);
+      if (!seeded || seeded.status !== "assigned" || seeded.assignee !== actor(state)?.name) {
+        note(state, "block", "The selected task is not assigned to this employee.");
+        return state;
+      }
+      record!.taskOverlay[seeded.id] = "complete";
+      note(state, "ok", `${seeded.title} completed.`);
+      return state;
+    }
     const task = record!.tasks.find((item) => item.status === "assigned" && item.assignee === actor(state)?.name);
     if (!task) {
       note(state, "block", "No assigned task is waiting for this employee.");
@@ -932,6 +966,27 @@ export function apply(prev: SimState, action: string, payload: Record<string, st
   }
   if (action === "check-in") {
     if (!requireOperation(state, "MOD-004", ["frontDesk"], "SUB-0008")) return state;
+    if (payload.id && business && !payload.id.endsWith("-LIVE")) {
+      const current = liveHotel(business, record!);
+      const stay = current.reservations.find((item) => item.id === payload.id);
+      if (!stay) {
+        note(state, "block", "That reservation is not on this business.");
+        return state;
+      }
+      if (stay.status !== "arriving" && stay.status !== "confirmed") {
+        note(state, "block", "Check-in requires an arriving reservation.");
+        return state;
+      }
+      const room = current.rooms.find((item) => item.number === stay.room);
+      if (!room || room.state !== "ready") {
+        note(state, "block", `Room ${stay.room} is not ready. Check-in stays blocked.`);
+        return state;
+      }
+      record!.reservationOverlay[stay.id] = "in-house";
+      record!.roomOverlay[stay.room] = "occupied";
+      note(state, "ok", `${stay.guest} checked in to room ${stay.room}.`);
+      return state;
+    }
     if (record!.hotel.reservation !== "confirmed" || !record!.hotel.room) {
       note(state, "block", "Required dependency inactive. Check-in needs a reservation and an assigned room.");
       return state;
@@ -955,6 +1010,18 @@ export function apply(prev: SimState, action: string, payload: Record<string, st
   }
   if (action === "checkout") {
     if (!requireOperation(state, "MOD-004", ["frontDesk"])) return state;
+    if (payload.id && business && !payload.id.endsWith("-LIVE")) {
+      const current = liveHotel(business, record!);
+      const stay = current.reservations.find((item) => item.id === payload.id);
+      if (!stay || stay.status !== "in-house") {
+        note(state, "block", "Checkout requires the selected in-house stay.");
+        return state;
+      }
+      record!.reservationOverlay[stay.id] = "checked-out";
+      record!.roomOverlay[stay.room] = "dirty";
+      note(state, "ok", `${stay.guest} checked out. Room ${stay.room} is dirty and is not released.`);
+      return state;
+    }
     if (record!.hotel.reservation !== "checked-in") {
       note(state, "block", "No in-house stay.");
       return state;
@@ -1040,6 +1107,17 @@ export function apply(prev: SimState, action: string, payload: Record<string, st
   }
   if (action === "prepare-item") {
     if (!requireOperation(state, "MOD-017", ["kitchen"], "SUB-0025")) return state;
+    if (payload.id && business && !payload.id.startsWith("chk-")) {
+      const current = liveRestaurant(business, record!);
+      const order = current.orders.find((item) => item.id === payload.id);
+      if (!order || order.status !== "sent") {
+        note(state, "block", "Kitchen prepares only the selected fired item.");
+        return state;
+      }
+      record!.orderOverlay[order.id] = "prepared";
+      note(state, "ok", `Kitchen completed ${order.item} on ${order.id}.`);
+      return state;
+    }
     const check = currentCheck(state);
     if (!check || check.status !== "sent") {
       note(state, "block", "Kitchen prepares only fired items on an existing check.");

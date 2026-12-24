@@ -179,7 +179,14 @@ export type BusinessOps = {
   workflow: WorkflowRecord;
   dayClose: DayCloseRecord;
   payroll: PayrollHandoff;
+  reservationOverlay: Record<string, ReservationStatus>;
+  roomOverlay: Record<string, RoomState>;
+  orderOverlay: Record<string, string>;
+  taskOverlay: Record<string, string>;
 };
+
+export type ReservationStatus = "confirmed" | "arriving" | "in-house" | "departing" | "checked-out" | "cancelled";
+export type RoomState = "ready" | "occupied" | "dirty" | "clean" | "inspected" | "not-ready" | "restricted";
 
 export type AuditEntry = {
   id: string;

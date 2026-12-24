@@ -146,8 +146,8 @@ export function searchCatalog(query: string, coverage: string) {
     return id.toLowerCase().includes(needle) || name.toLowerCase().includes(needle);
   };
   return {
-    modules: CANONICAL.modules.filter((item) => match(item.id, item.name, item.coverage)).slice(0, 40),
-    submodules: CANONICAL.submodules.filter((item) => match(item.id, item.name, item.coverage)).slice(0, 40),
-    features: CANONICAL.features.filter((item) => match(item.id, item.name, item.coverage)).slice(0, 40),
+    modules: CANONICAL.modules.filter((item) => match(item.id, item.name, item.coverage)),
+    submodules: CANONICAL.submodules.filter((item) => match(item.id, item.name, item.coverage)),
+    features: CANONICAL.features.filter((item) => match(item.id, item.name, item.coverage)),
   };
 }

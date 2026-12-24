@@ -1,5 +1,5 @@
 area,coverage,demonstration
-Canonical catalog 10 domains 59 modules 86 submodules 443 features,interactive catalog,Coverage classes remain labeled from the Stage 14A baseline
+Canonical catalog 10 domains 59 modules 86 submodules 443 features,interactive catalog,All modules submodules and features are searchable and paginated with coverage classes preserved
 SaaS configuration and customer registration,interactive,Platform Superadmin publishes the catalog and registers a named customer
 Tenant provisioning and company setup,interactive,Tenant status and company profile are separate records
 User invitation and activation,interactive,Invited accounts cannot operate until activation
@@ -15,7 +15,8 @@ Workforce attendance and leave,interactive,Clocking and leave stay on the curren
 Procurement receipt and inventory,interactive,Confirmation does not increase stock and receipt does
 Facility and maintenance,interactive,Verification does not release the room
 Configurable workflow,interactive,Template stages actors inputs version pinning and recovery
-Shared administration search inbox notifications activity,interactive,Each surface is filtered by membership and current business
+Shared administration search inbox notifications activity,interactive,Each surface requires an active account an active customer membership and the selected role
+Cross-industry horizontal modules,interactive,Attendance or leave added to a hotel shows that hotel's workforce records
 Folio payroll calculation channel distribution,documentation-only,Labeled and not simulated as complete products
 Payroll handoff,interactive limited,Approved time only and no statutory formula
 Cross-business membership,decision-blocked demonstration,Refused until an explicit demonstration grant MBD-004

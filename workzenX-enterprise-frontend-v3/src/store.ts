@@ -59,6 +59,10 @@ function normalize(state: SimState): SimState {
       projects: current?.projects ?? [],
       tasks: (current?.tasks ?? []).map((task) => ({ ...task, projectId: task.projectId ?? "" })),
       maintenance: { ...blank.maintenance, ...current?.maintenance },
+      reservationOverlay: current?.reservationOverlay ?? {},
+      roomOverlay: current?.roomOverlay ?? {},
+      orderOverlay: current?.orderOverlay ?? {},
+      taskOverlay: current?.taskOverlay ?? {},
       workflow: {
         ...defaultWorkflow(),
         ...current?.workflow,

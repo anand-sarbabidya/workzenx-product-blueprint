@@ -18,7 +18,7 @@ Reset demonstration restores Northline Holdings.
 
 Start guided journey, then use Continue. The path covers SaaS publication, customer registration, administrator invitation and activation, company setup, business creation, template or blank configuration, module selection, readiness, role assignment, and the first business operation.
 
-Continue does not skip a required form. Customer registration and business creation stay on their screens until the form is completed.
+Continue does not skip a required form. Customer registration and business creation stay on their screens until the form is completed. For software, hotel, restaurant, and attendance, the guide invites and activates the required members before readiness, then assigns their roles before the first operation.
 
 ## Free exploration
 

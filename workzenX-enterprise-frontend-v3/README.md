@@ -18,7 +18,7 @@ npm test
 npm run build
 ```
 
-`npm test` reruns the Stage 13 regression checks against the V3 simulation and the V3 interaction checks. Also rerun the original Stage 13 suite with `npm run test:stage13`.
+`npm test` reruns the Stage 13 regression checks against the V3 simulation, the V3 interaction checks, and the audit correction checks. Also rerun the original Stage 13 suite with `npm run test:stage13`.
 
 The deployable static export is written to `dist/` by the build and copied to `export/`.
 

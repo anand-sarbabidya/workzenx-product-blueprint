@@ -49,8 +49,8 @@ export function searchRecords(state: SimState, query: string): SearchHit[] {
       for (const item of data.tasks) push(item.id, item.title, `Task · ${item.status}`, "tasks");
       for (const item of data.projects) push(item.id, item.name, `Project · ${item.status}`, "projects");
     }
-    if (data.kind === "workforce" || business.modules.includes("MOD-031")) {
-      const people = data.kind === "workforce" ? data.employees : [];
+    if ("employees" in data) {
+      const people = state.role === "employee" ? data.employees.filter((item) => item.name === state.people.find((person) => person.id === "sohana")?.name) : data.employees;
       for (const item of people) push(item.id, item.name, item.department, "directory");
     }
   }

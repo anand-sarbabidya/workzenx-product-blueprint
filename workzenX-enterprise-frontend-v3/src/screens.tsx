@@ -40,6 +40,7 @@ export function HomeScreen({ state, load, onOpen }: { state: SimState; load: (na
 }
 
 export function PlatformScreen({ state, run }: { state: SimState; run: Run }) {
+  if (state.role !== "superadmin") return <Alert type="error" showIcon message="Platform administration belongs to the Platform Superadmin." />;
   const [open, setOpen] = useState(false);
   const [form] = Form.useForm<{ name: string; contact: string }>();
   return (
@@ -52,12 +53,14 @@ export function PlatformScreen({ state, run }: { state: SimState; run: Run }) {
             <Button type="primary" onClick={() => run("publish-catalog")}>Publish catalog</Button>
             <Button onClick={() => setOpen(true)}>Register customer</Button>
             <Button onClick={() => run("invite-admin")}>Invite administrator</Button>
+            <Button onClick={() => run("disable-customer")}>Disable customer</Button>
+            <Button onClick={() => run("restore-customer")}>Restore customer</Button>
           </Space>
         }
       />
       <div className="metric-row">
         <Metric label="Catalog" value={state.catalogPublished ? "Published" : "Draft"} />
-        <Metric label="Customer" value={state.customer?.name ?? "None"} hint={state.customer?.tenantStatus ?? "Not provisioned"} />
+        <Metric label="Customer" value={state.customer?.name ?? "None"} hint={state.customer ? `${state.customer.status} · ${state.customer.tenantStatus}` : "Not provisioned"} />
         <Metric label="Entitled modules" value={String(state.entitlement.length)} />
       </div>
       <Alert type="info" showIcon message="Prototype assumption" description="Registration provisions one active demonstration tenant. Scenario loading replaces that tenant. This is not a production tenancy model." />
@@ -84,6 +87,7 @@ export function CatalogScreen() {
       </div>
       <RecordTable empty="No catalog records match." rows={results.modules.map((row) => ({ id: row.id, name: row.name, status: row.coverage }))} columns={[{ key: "id", title: "ID" }, { key: "name", title: "Module" }, { key: "status", title: "Coverage" }]} />
       <RecordTable empty="No submodules match." rows={results.submodules.map((row) => ({ id: row.id, name: row.name, status: row.coverage }))} columns={[{ key: "id", title: "ID" }, { key: "name", title: "Submodule" }, { key: "status", title: "Coverage" }]} />
+      <RecordTable empty="No features match." rows={results.features.map((row) => ({ id: row.id, name: row.name, status: row.coverage }))} columns={[{ key: "id", title: "ID" }, { key: "name", title: "Feature" }, { key: "status", title: "Coverage" }]} />
     </section>
   );
 }
@@ -161,6 +165,12 @@ export function UnitsScreen({ state, run, onOpen }: { state: SimState; run: Run;
 }
 
 export function PeopleScreen({ state, run }: { state: SimState; run: Run }) {
+  if (state.role !== "superadmin" && state.role !== "tenantAdmin" && state.role !== "businessAdmin") {
+    return <Alert type="error" showIcon message="People administration is not available for this role." />;
+  }
+  const actor = state.people.find((person) => person.id === (state.role === "superadmin" ? "nabila" : "amina"));
+  if (!actor || actor.account !== "active") return <Alert type="error" showIcon message="Account activation failed. A suspended or inactive account cannot open people records." />;
+  if (state.customer?.status === "disabled" && state.role !== "superadmin") return <Alert type="error" showIcon message="Customer account is Disabled. Setup and operation stop. Records remain." />;
   return (
     <section>
       <PageHead title="People and activation" subtitle="Invitation, account activation, membership, and role assignment are separate steps." />
@@ -254,6 +264,7 @@ export function BuilderScreen({ state, run }: { state: SimState; run: Run }) {
         <Button onClick={() => run("check-readiness")}>Check readiness</Button>
         <Button type="primary" onClick={() => run("activate-workspace")}>Activate workspace</Button>
         <Button onClick={() => run("add-module", { id: "MOD-032" })}>Add Leave later</Button>
+        <Button onClick={() => run("add-module", { id: "MOD-031" })}>Add Attendance later</Button>
       </Space>
       <Alert style={{ marginTop: 16 }} type="info" showIcon message="Dependencies" description="Front desk needs reservations and rooms. Housekeeping needs rooms. A mandatory submodule cannot be removed. Payroll and channel operations are not entitled in this demonstration." />
     </section>
@@ -263,7 +274,12 @@ export function BuilderScreen({ state, run }: { state: SimState; run: Run }) {
 export function OperationsScreen({ state, run, view, onRecord }: { state: SimState; run: Run; view: string; onRecord: (title: string, lines: string[]) => void }) {
   const business = state.businesses.find((item) => item.id === state.currentBusinessId) ?? null;
   if (!business) return <Alert type="warning" showIcon message="Select a business to open operations." />;
-  if (!canReadBusiness(state, business.id)) return <Alert type="error" showIcon message="Workspace membership failed" description="This role cannot open the current business. Switch to a role that belongs to it. The previous role is not restored automatically." />;
+  if (!canReadBusiness(state, business.id)) {
+    const reason = state.customer?.status === "disabled"
+      ? "Customer account is Disabled. Operational records cannot be opened. Records remain."
+      : "The account may be suspended, lack membership, or lack the selected role on this business.";
+    return <Alert type="error" showIcon message="Access refused" description={reason} />;
+  }
   if (business.workspace !== "active") return <Alert type="warning" showIcon message="This workspace is not Active" description="Finish the solution builder, check readiness, and activate before operational records are used." />;
   const data = businessDataset(state, business);
   const ops = currentOps(state);
@@ -337,7 +353,13 @@ export function OperationsScreen({ state, run, view, onRecord }: { state: SimSta
       <section>
         <PageHead title={viewLabel(view)} subtitle="Checkout does not release a room. Inspection pass does not release a room while HRS-DEC-003 remains open." />
         <HotelActions state={state} run={run} view={view} />
-        <RecordTable empty="No records on this business." rows={rows} columns={[{ key: "name", title: "Record" }, { key: "detail", title: "Detail" }, { key: "status", title: "Status" }]} onOpen={(row) => onRecord(row.name, [row.detail, row.status, business.name])} />
+        <RecordTable empty="No records on this business." rows={rows.map((row) => ({ ...row, detail: `${row.detail} · actionable` }))} columns={[{ key: "name", title: "Record" }, { key: "detail", title: "Detail" }, { key: "status", title: "Status" }]} onOpen={(row) => onRecord(row.name, [row.detail, row.status, business.name, row.id])} />
+        {view === "reservations" ? rows.filter((row) => row.status === "arriving" || row.status === "confirmed").slice(0, 3).map((row) => (
+          <Button key={row.id} onClick={() => run("check-in", { id: row.id })}>Check in {row.name}</Button>
+        )) : null}
+        {view === "reservations" ? rows.filter((row) => row.status === "in-house").slice(0, 3).map((row) => (
+          <Button key={`out-${row.id}`} onClick={() => run("checkout", { id: row.id })}>Check out {row.name}</Button>
+        )) : null}
       </section>
     );
   }
@@ -355,7 +377,10 @@ export function OperationsScreen({ state, run, view, onRecord }: { state: SimSta
         <PageHead title={viewLabel(view)} subtitle="A failed payment keeps the check open. Close of day is refused while checks remain open." />
         <RestaurantActions run={run} view={view} />
         {view === "close" ? <ClosePanel state={state} run={run} /> : null}
-        <RecordTable empty="No records on this outlet." rows={rows} columns={[{ key: "name", title: "Record" }, { key: "detail", title: "Detail" }, { key: "status", title: "Status" }]} onOpen={(row) => onRecord(row.name, [row.detail, row.status])} />
+        <RecordTable empty="No records on this outlet." rows={rows} columns={[{ key: "name", title: "Record" }, { key: "detail", title: "Detail" }, { key: "status", title: "Status" }]} onOpen={(row) => onRecord(row.name, [row.detail, row.status, row.id])} />
+        {view === "kitchen" ? rows.filter((row) => row.status === "sent" && !row.id.startsWith("chk-")).slice(0, 3).map((row) => (
+          <Button key={row.id} onClick={() => run("prepare-item", { id: row.id })}>Prepare {row.id}</Button>
+        )) : null}
         {view === "close" ? data.orders.filter((item) => item.status !== "paid" && item.status !== "closed" && !item.id.startsWith("chk-")).map((item) => (
           <Button key={item.id} onClick={() => run("settle-open-check", { id: item.id })}>Settle {item.id}</Button>
         )) : null}
@@ -380,7 +405,10 @@ export function OperationsScreen({ state, run, view, onRecord }: { state: SimSta
           <Button onClick={() => run("verify-task", { result: "fail" })}>Fail verification</Button>
           <Button onClick={() => run("complete-project")}>Complete project</Button>
         </Space>
-        <RecordTable empty="No work records." rows={rows} columns={[{ key: "name", title: "Record" }, { key: "detail", title: "Detail" }, { key: "status", title: "Status" }]} onOpen={(row) => onRecord(row.name, [row.detail, row.status])} />
+        <RecordTable empty="No work records." rows={rows} columns={[{ key: "name", title: "Record" }, { key: "detail", title: "Detail" }, { key: "status", title: "Status" }]} onOpen={(row) => onRecord(row.name, [row.detail, row.status, row.id])} />
+        {view === "tasks" ? rows.filter((row) => row.status === "assigned" && row.detail === "Sohana Akter").slice(0, 3).map((row) => (
+          <Button key={row.id} onClick={() => run("complete-task", { id: row.id })}>Complete {row.id}</Button>
+        )) : null}
       </section>
     );
   }
@@ -390,15 +418,15 @@ export function OperationsScreen({ state, run, view, onRecord }: { state: SimSta
     if ((view === "attendance" || view === "time" || view === "exceptions") && !business.modules.includes("MOD-031") && !business.inactiveModules.includes("MOD-031")) {
       return <Alert type="warning" showIcon message="Attendance is not activated on this business." />;
     }
-    const workforce = data.kind === "workforce" ? data : businessDataset(state, business);
-    const employees = "employees" in workforce ? workforce.employees : [];
-    const attendance = "attendance" in workforce ? workforce.attendance : [];
-    const leave = "leave" in workforce ? workforce.leave : [];
-    const shifts = "shifts" in workforce ? workforce.shifts : [];
-    const rows = view === "directory" ? employees.map((item) => ({ id: item.id, name: item.name, detail: item.department, status: "active" }))
-      : view === "leave" ? leave.map((item) => ({ id: item.id, name: item.employee, detail: item.dates, status: item.status }))
-        : view === "shifts" ? shifts.map((item) => ({ id: item.id, name: item.employee, detail: `${item.day} ${item.window}`, status: "scheduled" }))
-          : attendance.filter((item) => view === "exceptions" ? item.status === "exception" : true).map((item) => ({ id: item.id, name: item.date, detail: `${item.clockIn}–${item.clockOut}`, status: item.status }));
+    const workforce = data;
+    const employees = "employees" in workforce ? workforce.employees.filter((item) => state.role !== "employee" || item.name === "Sohana Akter") : [];
+    const attendance = "attendance" in workforce ? workforce.attendance.filter((item) => state.role !== "employee" || employees.some((employee) => employee.id === item.employeeId)) : [];
+    const leave = "leave" in workforce ? workforce.leave.filter((item) => state.role !== "employee" || item.employee === "Sohana Akter") : [];
+    const shifts = "shifts" in workforce ? workforce.shifts.filter((item) => state.role !== "employee" || item.employee === "Sohana Akter") : [];
+    const rows = view === "directory" ? employees.map((item) => ({ id: item.id, name: item.name, detail: `${item.department} · ${business.name}`, status: "active" }))
+      : view === "leave" ? leave.map((item) => ({ id: item.id, name: item.employee, detail: `${item.dates} · ${business.name}`, status: item.status }))
+        : view === "shifts" ? shifts.map((item) => ({ id: item.id, name: item.employee, detail: `${item.day} ${item.window} · ${business.name}`, status: "scheduled" }))
+          : attendance.filter((item) => view === "exceptions" ? item.status === "exception" : true).map((item) => ({ id: item.id, name: item.date, detail: `${item.clockIn}–${item.clockOut} · ${business.name}`, status: item.status }));
     return (
       <section>
         <PageHead title={viewLabel(view)} subtitle="Clocking, leave, and approval stay on the current business." />
@@ -505,7 +533,7 @@ export function WorkflowScreen({ state, run }: { state: SimState; run: Run }) {
           ["wf-release", "Release note approval", "Same stage pattern, named for a release"],
           ["wf-incident", "Incident review", "Log, triage, and close"],
         ].map(([id, name, detail]) => (
-          <Card key={id} title={name}><p>{detail}</p><Button onClick={() => run("select-workflow-template", { id })}>Select and preview</Button></Card>
+          <Card key={id} title={name}><p>{detail}</p><p className="muted">Demonstration template. Stage actors, checklist items, and required inputs are previewed below after selection. Unsupported designer features are not simulated.</p><Button onClick={() => run("select-workflow-template", { id })}>Select and preview</Button></Card>
         ))}
       </div>
       <Descriptions bordered size="small" column={1} style={{ marginBottom: 16 }}>

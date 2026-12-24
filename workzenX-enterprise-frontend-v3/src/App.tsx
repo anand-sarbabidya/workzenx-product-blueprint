@@ -52,28 +52,24 @@ function navItems(state: SimState) {
   const items: { key: string; label: string; group: string }[] = [{ key: "home", label: "Scenario library", group: "Start" }];
   if (business && business.workspace === "active" && canReadBusiness(state, business.id)) {
     items.push({ key: "overview", label: "Overview", group: business.name });
-    if (business.type === "hotel") {
-      if (business.modules.includes("MOD-002")) items.push({ key: "rooms", label: "Rooms", group: business.name });
-      if (business.modules.includes("MOD-003")) items.push({ key: "reservations", label: "Reservations", group: business.name });
-      if (business.modules.includes("MOD-006")) items.push({ key: "housekeeping", label: "Housekeeping", group: business.name });
-      if (business.modules.includes("MOD-027")) items.push({ key: "maintenance", label: "Maintenance", group: business.name });
-    }
-    if (business.type === "restaurant") {
-      items.push({ key: "tables", label: "Tables", group: business.name });
-      if (business.modules.includes("MOD-018")) items.push({ key: "orders", label: "Orders", group: business.name }, { key: "close", label: "Close of day", group: business.name });
-      if (business.modules.includes("MOD-017")) items.push({ key: "kitchen", label: "Kitchen", group: business.name });
-      if (business.modules.includes("MOD-042")) items.push({ key: "inventory", label: "Inventory", group: business.name });
-      if (business.modules.includes("MOD-041")) items.push({ key: "purchasing", label: "Purchasing", group: business.name });
-    }
-    if (business.type === "software") {
-      if (business.modules.includes("MOD-024")) items.push({ key: "projects", label: "Projects", group: business.name });
-      if (business.modules.includes("MOD-023")) items.push({ key: "tasks", label: "Tasks", group: business.name });
-      if (business.modules.includes("MOD-025")) items.push({ key: "workflow", label: "Workflows", group: business.name });
-    }
+    if (business.modules.includes("MOD-002")) items.push({ key: "rooms", label: "Rooms", group: business.name });
+    if (business.modules.includes("MOD-003")) items.push({ key: "reservations", label: "Reservations", group: business.name });
+    if (business.modules.includes("MOD-006")) items.push({ key: "housekeeping", label: "Housekeeping", group: business.name });
+    if (business.modules.includes("MOD-027")) items.push({ key: "maintenance", label: "Maintenance", group: business.name });
+    if (business.type === "restaurant" || business.modules.includes("MOD-018")) items.push({ key: "tables", label: "Tables", group: business.name });
+    if (business.modules.includes("MOD-018")) items.push({ key: "orders", label: "Orders", group: business.name }, { key: "close", label: "Close of day", group: business.name });
+    if (business.modules.includes("MOD-017")) items.push({ key: "kitchen", label: "Kitchen", group: business.name });
+    if (business.modules.includes("MOD-042")) items.push({ key: "inventory", label: "Inventory", group: business.name });
+    if (business.modules.includes("MOD-041")) items.push({ key: "purchasing", label: "Purchasing", group: business.name });
+    if (business.modules.includes("MOD-024")) items.push({ key: "projects", label: "Projects", group: business.name });
+    if (business.modules.includes("MOD-023")) items.push({ key: "tasks", label: "Tasks", group: business.name });
+    if (business.modules.includes("MOD-025")) items.push({ key: "workflow", label: "Workflows", group: business.name });
     if (business.modules.includes("MOD-031") || business.inactiveModules.includes("MOD-031")) items.push({ key: "attendance", label: "Attendance", group: business.name });
     if (business.modules.includes("MOD-032")) items.push({ key: "leave", label: "Leave", group: business.name });
     if (business.modules.includes("MOD-033")) items.push({ key: "shifts", label: "Shifts", group: business.name });
-    items.push({ key: "directory", label: "Employees", group: business.name });
+    if (business.modules.includes("MOD-031") || business.modules.includes("MOD-032") || business.type === "attendance" || business.type === "workforce" || business.type === "software") {
+      items.push({ key: "directory", label: "Employees", group: business.name });
+    }
   }
   if (state.role === "superadmin") {
     items.push({ key: "platform", label: "SaaS configuration", group: "Platform" }, { key: "templates", label: "Templates", group: "Platform" }, { key: "catalog", label: "Catalog", group: "Platform" });
@@ -192,7 +188,7 @@ export default function App() {
               </div>
             )}
             {state.notice ? <Alert style={{ marginBottom: 12 }} type={state.notice.kind === "block" ? "error" : "success"} showIcon message={state.notice.text} closable onClose={() => run("clear-notice")} /> : null}
-            {business && !canReadBusiness(state, business.id) ? <Alert style={{ marginBottom: 12 }} type="error" showIcon message="This role cannot open the selected business." description="Choose a business this person belongs to, or switch to a role with membership. Search, inbox, and activity follow the same rule." /> : null}
+            {business && !canReadBusiness(state, business.id) ? <Alert style={{ marginBottom: 12 }} type="error" showIcon message="This account cannot open the selected business." description={state.customer?.status === "disabled" ? "Customer account is Disabled. Operational records cannot be opened." : "The account may be suspended, lack membership, or lack the selected role. Search, inbox, and activity follow the same rule."} /> : null}
             {view === "home" ? <HomeScreen state={state} load={(name) => { load(name); go(name === "onboarding" ? "platform" : "overview"); }} onOpen={go} /> : null}
             {view === "platform" || view === "customers" ? <PlatformScreen state={state} run={run} /> : null}
             {view === "catalog" ? <CatalogScreen /> : null}
@@ -236,7 +232,7 @@ export default function App() {
         )) : <p>No approvals are waiting for this role on a business it can read.</p>}
       </Drawer>
       <Drawer title={record?.title ?? "Record"} open={Boolean(record)} onClose={() => setRecord(null)}>
-        {record?.lines.map((line, index) => <p key={line}><strong>{["Detail", "Status", "Business"][index] ?? "Note"}: </strong>{line}</p>)}
+        {record?.lines.map((line, index) => <p key={`${line}-${index}`}><strong>{["Detail", "Status", "Business or ID", "Record ID"][index] ?? "Note"}: </strong>{line}</p>)}
       </Drawer>
       <Drawer title="Research reference" open={evidenceOpen} onClose={() => setEvidenceOpen(false)}>
         <Dropdown menu={{ items: [{ key: "saas", label: "SaaS invitation" }, { key: "company", label: "Company separation" }], onClick: (event) => run("evidence", { key: event.key }) }}>

@@ -57,13 +57,25 @@ export function liveHotel(business: Business, ops: BusinessOps | undefined) {
       status: ops.maintenance.status === "open" ? "restricted" : ops.maintenance.status,
     });
   }
-  return { rooms: seed.rooms, reservations, housekeeping, maintenance };
+  for (const room of seed.rooms) {
+    const overlay = ops?.roomOverlay?.[room.number];
+    if (overlay) room.state = overlay;
+  }
+  const updatedReservations = reservations.map((item) => {
+    const overlay = ops?.reservationOverlay?.[item.id];
+    return overlay ? { ...item, status: overlay } : item;
+  });
+  return { rooms: seed.rooms, reservations: updatedReservations, housekeeping, maintenance };
 }
 
 export function liveRestaurant(business: Business, ops: BusinessOps | undefined) {
   const seed = restaurantSeed(business.id);
   const settled = new Set(ops?.stock.settledOrderIds ?? []);
-  const orders = seed.orders.map((order) => settled.has(order.id) ? { ...order, status: "paid" } : { ...order });
+  const orders = seed.orders.map((order) => {
+    const overlay = ops?.orderOverlay?.[order.id];
+    if (overlay) return { ...order, status: overlay };
+    return settled.has(order.id) ? { ...order, status: "paid" } : { ...order };
+  });
   for (const check of ops?.checks ?? []) {
     orders.unshift({
       id: check.id,
@@ -91,7 +103,10 @@ export function liveRestaurant(business: Business, ops: BusinessOps | undefined)
 
 export function liveSoftware(business: Business, ops: BusinessOps | undefined) {
   const seed = softwareSeed(business.id);
-  const tasks = [...seed.tasks];
+  const tasks = seed.tasks.map((item) => {
+    const overlay = ops?.taskOverlay?.[item.id];
+    return overlay ? { ...item, status: overlay } : { ...item };
+  });
   for (const task of ops?.tasks ?? []) {
     tasks.unshift({
       id: task.id,
@@ -165,10 +180,17 @@ export function restaurantCloseView(business: Business, ops: BusinessOps | undef
   };
 }
 
+function sharedWorkforce(business: Business, ops: BusinessOps | undefined) {
+  const active = business.modules.includes("MOD-031") || business.modules.includes("MOD-032") || business.modules.includes("MOD-033") || business.inactiveModules.includes("MOD-031");
+  if (!active && business.type !== "attendance" && business.type !== "workforce" && business.type !== "software") return {};
+  return liveWorkforce(business, ops);
+}
+
 export function businessDataset(state: SimState, business: Business) {
   const ops = state.operations[business.id];
-  if (business.type === "hotel") return { kind: "hotel" as const, ...liveHotel(business, ops) };
-  if (business.type === "restaurant") return { kind: "restaurant" as const, ...liveRestaurant(business, ops) };
-  if (business.type === "software") return { kind: "software" as const, ...liveSoftware(business, ops) };
+  const shared = sharedWorkforce(business, ops);
+  if (business.type === "hotel") return { kind: "hotel" as const, ...liveHotel(business, ops), ...shared };
+  if (business.type === "restaurant") return { kind: "restaurant" as const, ...liveRestaurant(business, ops), ...shared };
+  if (business.type === "software") return { kind: "software" as const, ...liveSoftware(business, ops), ...shared };
   return { kind: "workforce" as const, ...liveWorkforce(business, ops) };
 }

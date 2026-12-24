@@ -8,7 +8,7 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview --host 127.0.0.1 --port 43262",
-    "test": "tsx tests/regression.mts && tsx tests/v3.mts",
+    "test": "tsx tests/regression.mts && tsx tests/v3.mts && tsx tests/audit.mts",
     "test:stage13": "npm test --prefix ../prototype"
   },
   "dependencies": {
