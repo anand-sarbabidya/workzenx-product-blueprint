@@ -41,14 +41,14 @@ Hosting requirements:
 - Serve the export folder over HTTP or HTTPS.
 - The host must serve `/_next/` assets from the export root.
 - No application server, database, or secret is required.
-- Browser storage keeps the fictional simulation in `localStorage` key `workzenx-prototype-v3`.
+- Browser storage keeps the fictional simulation in `localStorage` key `workzenx-prototype-v4`. A first visit opens the populated Northline Hotel workspace.
 
 `npm run build:static` sets `NEXT_STATIC_EXPORT=1`, which enables `output: "export"` and `trailingSlash`. The development configuration keeps Cache Components on. Cache Components are not used for the static export.
 
 ## Suggested review
 
-1. Use Guided demonstration. Continue performs the next setup or attendance action and opens the matching screen.
-2. Use Explore software. Northline Holdings opens the hotel, kitchen, and software businesses together. The standalone attendance, hotel, restaurant, software, and two-attendance scenarios are ready without finishing onboarding.
+1. The first visit opens Northline Hotel with fictional operating records. Switch business from the sidebar to Northline Kitchen or Northline Software.
+2. Use Guided demonstration when you want the setup journey. Continue performs the next setup or attendance action and opens the matching screen. Explore returns to the populated workspaces.
 3. Switch the simulated role to perform the action that belongs to that role. Connected lists update from the same simulation record.
 4. Open Evidence on an operational screen for the recorded source, canonical IDs, and open decisions.
 5. Reset clears the local simulation. Fresh onboarding starts the setup journey again.

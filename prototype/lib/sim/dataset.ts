@@ -118,10 +118,10 @@ export function hotelSeed(businessId: string) {
       state: number === "204" ? "ready" : pick(states, index),
     };
   });
+  const stayRooms = rooms.filter((room) => room.number !== "204");
   const reservations: ReservationRecord[] = Array.from({ length: 30 }, (_, index) => {
     const status: ReservationRecord["status"] = index < 12 ? "arriving" : index < 20 ? "departing" : index < 26 ? "in-house" : "confirmed";
-    const roomIndex = (index * 3 + 1) % rooms.length;
-    const room = rooms[roomIndex].number === "204" ? rooms[(roomIndex + 1) % rooms.length].number : rooms[roomIndex].number;
+    const room = stayRooms[index].number;
     const arrivalDay = 20 + (index % 6);
     return {
       id: `RSV-${businessId}-${String(index + 1).padStart(3, "0")}`,
@@ -134,10 +134,12 @@ export function hotelSeed(businessId: string) {
       live: false,
     };
   });
+  const reserved = new Set(reservations.map((item) => item.room));
+  const vacantRooms = stayRooms.filter((room) => !reserved.has(room.number));
   const housekeeping: HousekeepingTask[] = Array.from({ length: 15 }, (_, index) => ({
     id: `HK-${businessId}-${String(index + 1).padStart(2, "0")}`,
     businessId,
-    room: rooms[index + 8].number,
+    room: vacantRooms[index].number,
     status: index < 6 ? "queued" : index < 11 ? "cleaning" : "inspection",
     assignee: index % 2 === 0 ? "Mina Sultana" : "Housekeeping team",
   }));
@@ -149,6 +151,16 @@ export function hotelSeed(businessId: string) {
     priority: index === 0 ? "high" : index < 3 ? "medium" : "low",
     status: index === 4 ? "verified" : "open",
   }));
+  const occupied = new Set(reservations.filter((item) => item.status === "in-house" || item.status === "departing").map((item) => item.room));
+  const cleaning = new Set(housekeeping.filter((item) => item.status === "queued" || item.status === "cleaning").map((item) => item.room));
+  const inspecting = new Set(housekeeping.filter((item) => item.status === "inspection").map((item) => item.room));
+  for (const room of rooms) {
+    if (room.number === "204") room.state = "ready";
+    else if (cleaning.has(room.number)) room.state = "dirty";
+    else if (inspecting.has(room.number)) room.state = "clean";
+    else if (occupied.has(room.number)) room.state = "occupied";
+    else room.state = "ready";
+  }
   return { rooms, reservations, housekeeping, maintenance };
 }
 

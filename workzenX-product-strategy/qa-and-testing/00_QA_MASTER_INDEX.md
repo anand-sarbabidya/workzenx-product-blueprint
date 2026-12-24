@@ -22,6 +22,7 @@ Status: Independent audit completed. Baseline failures were saved before correct
 | [14_QA_EXECUTIVE_SUMMARY.md](14_QA_EXECUTIVE_SUMMARY.md) | Summary |
 | [15_RELEASE_READINESS_ASSESSMENT.md](15_RELEASE_READINESS_ASSESSMENT.md) | Readiness |
 | [16_HIGH_FIDELITY_REDESIGN_QA.md](16_HIGH_FIDELITY_REDESIGN_QA.md) | Redesign verification |
+| [17_VISUAL_MATURITY_QA.md](17_VISUAL_MATURITY_QA.md) | Visual maturity comparison |
 | [QA_DASHBOARD.html](QA_DASHBOARD.html) | Computed dashboard |
 
 The first baseline is under `11_TEST_EVIDENCE/baseline/`. The second independent baseline is under `11_TEST_EVIDENCE/audit-2/`. Corrections are recorded against bug IDs and do not replace those failures.

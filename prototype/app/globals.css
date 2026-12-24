@@ -49,14 +49,14 @@
 }
 
 :root {
-  --background: #f4f6f8;
-  --foreground: #142033;
+  --background: #f3f1eb;
+  --foreground: #1c2430;
   --card: #ffffff;
   --card-foreground: #142033;
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.145 0 0);
-  --primary: #0f4c5c;
-  --primary-foreground: #f7fbfc;
+  --primary: #0f5c56;
+  --primary-foreground: #f7fbfa;
   --secondary: oklch(0.97 0 0);
   --secondary-foreground: oklch(0.205 0 0);
   --muted: oklch(0.97 0 0);
