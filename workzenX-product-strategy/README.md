@@ -32,7 +32,9 @@ Strategic enterprise benchmark records are in [strategic-enterprise-benchmark/12
 | [reference-materials/OZ_Workforce_Integrated.html](reference-materials/OZ_Workforce_Integrated.html) | Stakeholder reference HTML, stored for review only |
 | [advanced-research/](advanced-research/17_WORKZENX_MASTER_FUNCTIONAL_SPECIFICATION_V2.md) | Stages 8–12 reconciliation of the original actor-wise guide. Historical research is unchanged. |
 | [stage-13/](stage-13/02_DEMONSTRATION_GUIDE.md) | Stage 13 interactive demonstration. Not a production system. |
-| [stage-14-production-specifications/](stage-14-production-specifications/19_WORKZENX_MASTER_FUNCTIONAL_SPECIFICATION_V3.md) | Stage 14 production functional specifications for review. Stage 15 is not started. |
+| [stage-14-production-specifications/](stage-14-production-specifications/19_WORKZENX_MASTER_FUNCTIONAL_SPECIFICATION_V3.md) | Stage 14 production functional specifications for review. |
+| [stage-15-architecture-evaluation/](stage-15-architecture-evaluation/MASTER_INDEX.md) | Stage 15 architecture evaluation and stakeholder decision package. Unapproved. |
+| [stage-16-engineering-design/](stage-16-engineering-design/MASTER_INDEX.md) | Stage 16 execution plan and approval requirements. Detailed design has not started. |
 
 ## Canonical research references
 

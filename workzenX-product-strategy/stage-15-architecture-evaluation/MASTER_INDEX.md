@@ -1,7 +1,7 @@
 # Stage 15 architecture evaluation index
 
 Date: 2026-12-24
-Status: Evaluation complete for stakeholder review. Not approved.
+Status: Closed for architecture evaluation. Not approved. Stage 16 preparation is in `../stage-16-engineering-design/`.
 
 1. [Architecture principles and constraints](01_ARCHITECTURE_PRINCIPLES_AND_CONSTRAINTS.md)
 2. [Architecture options comparison](02_ARCHITECTURE_OPTIONS_COMPARISON.md)
