@@ -1,0 +1,18 @@
+{
+  "features": 443,
+  "requirements": 500,
+  "transitions": 2556,
+  "dispositions": {
+    "Fully specified at functional level": 300,
+    "Decision-dependent": 12,
+    "Specified with a precisely identified limitation": 124,
+    "Jurisdiction-dependent": 7
+  },
+  "requirement_classifications": {
+    "Document observation or documentation requirement": 4,
+    "Architecture-dependent": 2,
+    "Specified with a precisely identified limitation": 489,
+    "Fully specified at functional level": 4,
+    "Decision-dependent": 1
+  }
+}

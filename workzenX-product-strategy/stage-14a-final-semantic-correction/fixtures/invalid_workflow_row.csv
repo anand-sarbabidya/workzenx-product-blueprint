@@ -1,0 +1,2 @@
+transition_id,feature_id,current_state,permission_code,path
+S14A-BAD-1,FEAT-00023,See contract state rule,Named in the contract permission section,success

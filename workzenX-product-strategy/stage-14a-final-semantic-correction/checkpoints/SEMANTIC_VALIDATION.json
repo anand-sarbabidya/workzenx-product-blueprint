@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "production_errors": [],
+  "fixture_errors": [
+    "BAD-1 contains placeholder: State allowed by the acceptance criterion",
+    "BAD-1 contains placeholder: Resulting state named by the feature contract",
+    "BAD-1 contains placeholder: Caller holding",
+    "BAD-2 reopening path is not supported by the reviewed state or acceptance",
+    "ORG-0051 is fully specified from a restatement register",
+    "ORG-0001 still has an operating module"
+  ]
+}

@@ -1,0 +1,449 @@
+feature_id,module_id,feature_name,permission_code,permission_status,data_scope,approval_separate_from_execution,enforcement
+FEAT-00001,MOD-013,Create and maintain a customer profile,mod013.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00002,MOD-003,Search availability and create a reservation,reservations.manage,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00003,MOD-003,Cancel or reinstate a reservation,mod003.record.close,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00004,MOD-003,Create and manage group blocks,reservations.manage,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00005,MOD-002,View the room diary and assign rooms,mod002.record.update,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00006,MOD-004,Check a guest in,mod004.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00007,MOD-004,Queue an arrival,mod004.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00008,MOD-002,Review and update room status,mod002.record.update,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00009,MOD-006,Generate and assign housekeeping tasks,housekeeping.assignment.assign,original,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00010,MOD-005,Open and manage a guest folio,mod005.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00011,MOD-004,Close the business date,mod004.record.close,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00012,MOD-057,Configure screens and property controls,core.tenant.configure,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00013,MOD-049,Configure roles and permissions,core.role.manage,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00014,MOD-054,Exchange data with external systems,connect.integration.configure,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00015,MOD-040,Run operational reports,mod040.record.view,proposed,SCOPE OF CALLER,yes,Server. Hidden client controls are not authorization.
+FEAT-00016,MOD-014,"Manage loyalty claims, tiers, and awards",mod014.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00017,MOD-006,Assign cleaning jobs and show the housekeeping timeline,mod006.record.update,proposed,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00018,MOD-006,Use housekeeping checklists and inspections,housekeeping.cleaning.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00019,MOD-027,Create a maintenance request from housekeeping,facility.request.create,original,OWN,yes,Server. Hidden client controls are not authorization.
+FEAT-00020,MOD-006,Synchronize housekeeping with the property system,housekeeping.cleaning.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00021,MOD-027,Plan and schedule preventive maintenance,facility.work_order.view,original,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00022,MOD-059,Use the product in more than one language,mod059.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00023,MOD-031,Clock in and clock out,attendance.clock.execute,original,OWN,yes,Server. Hidden client controls are not authorization.
+FEAT-00024,MOD-031,Apply location controls to clock events,attendance.clock.execute,original,OWN,yes,Server. Hidden client controls are not authorization.
+FEAT-00025,MOD-033,Create and publish shifts,schedule.publish,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00026,MOD-032,Record time off on the schedule,leave.request,proposed,OWN,yes,Server. Hidden client controls are not authorization.
+FEAT-00027,MOD-033,Forecast labor for a schedule,mod033.record.view,proposed,SCOPE OF CALLER,yes,Server. Hidden client controls are not authorization.
+FEAT-00028,MOD-033,Generate a draft or recommended schedule,mod033.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00029,MOD-034,Run payroll across locations,mod034.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00030,MOD-023,Create and update a work item,tasks.task.create,original,TEAM,yes,Server. Hidden client controls are not authorization.
+FEAT-00031,MOD-023,Break work into subtasks and checklists,tasks.task.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00032,MOD-024,"View work in list, board, and timeline forms",mod024.record.view,proposed,SCOPE OF CALLER,yes,Server. Hidden client controls are not authorization.
+FEAT-00033,MOD-025,Automate a workflow from a trigger,mod025.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00034,MOD-023,Configure custom fields and task types,tasks.task.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00035,MOD-023,Create recurring work,tasks.task.create,original,TEAM,yes,Server. Hidden client controls are not authorization.
+FEAT-00036,MOD-023,Share a work item,tasks.task.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00037,MOD-003,Book a member rate or multi-leg stay,mod003.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00038,MOD-005,Post a reservation charge,mod005.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00039,MOD-005,Adjust a reservation charge,mod005.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00040,MOD-005,Transfer reservation charges,mod005.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00041,MOD-005,Post a folio payment,mod005.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00042,MOD-005,Generate a folio or invoice,mod005.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00043,MOD-004,Check a guest out,mod004.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00044,MOD-002,Take a room out of order or out of service,mod002.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00045,MOD-004,Close a cashier shift,mod004.record.close,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00046,MOD-006,Predict or record cleaning duration,housekeeping.cleaning.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00047,MOD-006,View housekeeping work above one property,housekeeping.assignment.assign,original,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00048,MOD-026,Track hotel service jobs,mod026.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00049,MOD-023,Send internal team messages,tasks.task.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00050,MOD-027,Control a preventive-maintenance cycle,facility.work_order.view,original,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00051,MOD-027,Prioritize maintenance by room occupancy,facility.work_order.view,original,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00052,MOD-028,Register assets for maintenance,mod028.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00053,MOD-032,Request time off,mod032.record.operate,proposed,OWN,yes,Server. Hidden client controls are not authorization.
+FEAT-00054,MOD-032,Approve or decline time off,*.approve,original,CONFIGURED,yes,Server. Hidden client controls are not authorization.
+FEAT-00055,MOD-032,Maintain leave balances and policies,mod032.record.update,proposed,OWN,yes,Server. Hidden client controls are not authorization.
+FEAT-00056,MOD-031,Review a time card,attendance.clock.execute,original,OWN,yes,Server. Hidden client controls are not authorization.
+FEAT-00057,MOD-024,Define task dependencies,mod024.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00058,MOD-023,Attach files and comments to a work item,tasks.task.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00059,MOD-023,Follow a work item,tasks.task.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00060,MOD-023,Save and apply a task template,tasks.task.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00061,MOD-023,Import work items from a spreadsheet,tasks.task.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00062,MOD-049,Restrict who can configure custom fields,core.role.manage,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00063,MOD-003,Create a walk-in reservation,reservations.manage,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00064,MOD-005,Keep a folio open after departure,mod005.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00065,MOD-015,Send a guest message or set a wake-up call,mod015.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00066,MOD-002,"Set availability, restrictions, and sell limits",mod002.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00067,MOD-006,Record housekeeping discrepancies and room conditions,housekeeping.cleaning.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00068,MOD-045,Encode or issue a room key,mod045.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00069,MOD-026,"Record a guest request, complaint, or incident",mod026.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00070,MOD-053,Review an operational change log,audit.view,original,COMPANY/SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00071,MOD-026,Record a shift handover,mod026.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00072,MOD-026,"Track parcels, valet, baggage, or lost items",mod026.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00073,MOD-055,Create and schedule a data export,mod055.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00074,MOD-005,Export folio or fiscal supporting documents,mod005.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00075,MOD-054,Monitor asynchronous integration requests,connect.integration.configure,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00076,MOD-036,Manage accounts receivable,mod036.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00077,MOD-057,Recalculate synchronized operational data,core.tenant.configure,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00078,MOD-006,Record housekeeping exceptions,housekeeping.cleaning.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00079,MOD-023,Assign a shift task list,mod023.record.update,proposed,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00080,MOD-034,Run a regular payroll from time records,mod034.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00081,MOD-034,Run an off-cycle payroll,mod034.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00082,MOD-029,Send a team announcement,workforce.employee.update,original,COMPANY/SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00083,MOD-030,Post a job and collect hiring intake,mod030.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00084,MOD-024,Create project documents and dashboards,mod024.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00085,MOD-023,Track time against work items,tasks.task.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00086,MOD-059,Use task management on a mobile device,mod059.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00087,MOD-004,Check out from a departure list or report,mod004.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00088,MOD-007,"Publish channel rates, availability, and restrictions",mod007.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00089,MOD-005,Split a bill and adjust folio lines,mod005.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00090,MOD-005,Refund a folio payment,mod005.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00091,MOD-003,Create a split-stay reservation,reservations.manage,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00092,MOD-003,Create a rate plan,reservations.manage,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00093,MOD-003,Issue a booking confirmation,mod003.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00094,MOD-004,Add an accompanying guest,frontdesk.checkin,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00095,MOD-006,Configure housekeeping status codes and cleaning schedules,housekeeping.cleaning.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00096,MOD-048,Sign in through the shared access service,mod048.record.operate,proposed,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00097,MOD-025,Run a workflow instance,mod025.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00098,MOD-025,Add an approval step to a workflow,workflow.design,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00099,MOD-025,Configure conditional workflow logic,mod025.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00100,MOD-050,Switch or separate organizational accounts,core.tenant.configure,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00101,MOD-024,Configure statuses and workflow transitions,mod024.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00102,MOD-024,Create a project workspace,mod024.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00103,MOD-050,Create a legal entity and organization hierarchy,core.tenant.configure,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00104,MOD-029,Configure an HR approval process,workforce.employee.update,original,COMPANY/SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00105,MOD-031,Approve a timesheet,attendance.correction.approve,original,COMPANY/SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00106,MOD-009,Create a central reservation,mod009.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00107,MOD-008,Create a direct-booking widget,mod008.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00108,MOD-010,Set a base price and upload prices,mod010.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00109,MOD-013,Unify guest profiles across outlets,mod013.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00110,MOD-004,Complete mobile or guest self check-in,mod004.record.close,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00111,MOD-018,Take an outlet payment and maintain menu items,mod018.record.update,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00112,MOD-036,Create and send an accounting invoice,mod036.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00113,MOD-042,Create a storeroom or inventory site,inventory.stock.manage,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00114,MOD-041,Create a requisition or purchase order,procurement.document.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00115,MOD-048,Assign an application and create an access realm,core.user.create,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00116,MOD-039,Take a hospitality payment,mod039.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00117,MOD-054,Create an integration process and call hospitality APIs,connect.integration.configure,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00118,MOD-041,Approve a procurement document,*.approve,original,CONFIGURED,yes,Server. Hidden client controls are not authorization.
+FEAT-00119,MOD-050,Enable organization structure inside one account,core.tenant.configure,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00120,MOD-027,"Create, start, and complete a work order",facility.work_order.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00121,MOD-013,Create and customize a CRM pipeline,mod013.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00122,MOD-037,Create and submit an expense report,mod037.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00123,MOD-025,Enable workflow version control,mod025.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00124,MOD-019,Book a dining reservation,mod019.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00125,MOD-013,Apply a group guest-profile hierarchy,mod013.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00126,MOD-011,Manage and distribute hotel content,mod011.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00127,MOD-012,Review market rates and parity violations,mod012.record.view,proposed,SCOPE OF CALLER,yes,Server. Hidden client controls are not authorization.
+FEAT-00128,MOD-015,Sell ancillary offers and guide a call-center booking,mod015.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00129,MOD-016,Collect reviews and guest feedback,mod016.record.view,proposed,SCOPE OF CALLER,yes,Server. Hidden client controls are not authorization.
+FEAT-00130,MOD-045,Manage guest and staff access,mod045.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00131,MOD-015,Build a shared guest itinerary,mod015.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00132,MOD-020,Schedule spa services,mod020.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00133,MOD-022,Create an event,mod022.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00134,MOD-043,Manage club membership operations,mod043.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00135,MOD-039,Score card-authorization fraud risk,mod039.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00136,MOD-026,Raise a staff safety alert,mod026.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00137,MOD-035,Assign hospitality training,mod035.record.update,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00138,MOD-008,Publish a hospitality website,mod008.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00139,MOD-012,Bid and match metasearch prices,mod012.record.view,proposed,SCOPE OF CALLER,yes,Server. Hidden client controls are not authorization.
+FEAT-00140,MOD-022,Identify group meeting opportunities,mod022.record.view,proposed,SCOPE OF CALLER,yes,Server. Hidden client controls are not authorization.
+FEAT-00141,MOD-021,Operate a golf tee sheet and multi-course operation,mod021.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00142,MOD-044,Control parking access and payment,mod044.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00143,MOD-046,Control guestroom energy use,mod046.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00144,MOD-046,Collect hotel sustainability data,mod046.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00145,MOD-045,Present in-room media and manage guest Wi-Fi,mod045.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00146,MOD-038,Create a budget and rolling forecast,mod038.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00147,MOD-036,Import accounting actuals,mod036.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00148,MOD-029,Configure location and workforce settings,workforce.employee.update,original,COMPANY/SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00149,MOD-017,Represent restaurant management beyond the register,mod017.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00150,MOD-024,Support software delivery and testing statuses,mod024.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00151,MOD-047,Exchange casino and hotel guest data,mod047.record.update,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00152,MOD-050,Operate multiple businesses inside one tenant,core.tenant.configure,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00153,MOD-051,Use a shared workflow runtime inside business modules,mod051.record.operate,proposed,ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00154,MOD-039,Separate business payment management from payment integration,mod039.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00155,MOD-023,Define custom task types,tasks.task.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00156,MOD-023,Use a task checklist,tasks.task.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00157,MOD-023,Comment on a work item,tasks.task.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00158,MOD-015,Schedule a wake-up call,mod015.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00159,MOD-002,Take a room out of service,mod002.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00160,MOD-004,Flag an arrival for advance check-in,mod004.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00161,MOD-004,Check in multiple arrivals together,mod004.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00162,MOD-004,Reverse a same-day check-in,mod004.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00163,MOD-004,Reinstate a checked-out reservation,mod004.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00164,MOD-002,Place a room on hold,mod002.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00165,MOD-002,Swap or shift assigned rooms,mod002.record.update,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00166,MOD-002,Move an in-house guest to another room,mod002.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00167,MOD-002,Batch-assign rooms to arrivals,mod002.record.update,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00168,MOD-018,Add or archive a menu item,pos.check.manage,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00169,MOD-045,Manage guest Wi-Fi access,mod045.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00170,MOD-007,Set channel sell limits,mod007.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00171,MOD-007,Bulk-update channel inventory,mod007.record.update,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00172,MOD-007,Distribute a multi-property rate plan,mod007.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00173,MOD-041,Create and post a purchase order,procurement.document.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00174,MOD-009,Guide a call-center reservation,mod009.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00175,MOD-024,Create a project dashboard,mod024.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00176,MOD-003,Book a multi-leg stay,mod003.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00177,MOD-002,Review property availability,mod002.record.view,proposed,SCOPE OF CALLER,yes,Server. Hidden client controls are not authorization.
+FEAT-00178,MOD-055,Schedule a data export,mod055.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00179,MOD-005,Maintain fiscal supporting documents,mod005.record.update,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00180,MOD-006,Use the housekeeping board,housekeeping.cleaning.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00181,MOD-006,Track housekeeping attendant progress,housekeeping.cleaning.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00182,MOD-026,Create and manage a hotel request ticket,mod026.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00183,MOD-029,Automate an HR workflow,workforce.employee.update,original,COMPANY/SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00184,MOD-050,Add another business to an account,core.tenant.configure,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00185,MOD-023,Assign a work item to one or more people,tasks.task.create,original,TEAM,yes,Server. Hidden client controls are not authorization.
+FEAT-00186,MOD-050,Share or restrict a record by company,core.tenant.configure,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00187,MOD-050,Configure inter-company transactions,core.tenant.configure,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00188,MOD-026,Manage hotel service orders,mod026.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00189,MOD-033,Generate a recommended weekly schedule,mod033.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00190,MOD-002,Maintain sell limits,mod002.record.update,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00191,MOD-002,Apply a temporary room condition,mod002.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00192,MOD-001,Coordinate property stay operations,mod001.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00193,MOD-052,Deliver operational notifications,mod052.record.operate,proposed,OWN,yes,Server. Hidden client controls are not authorization.
+FEAT-00194,MOD-056,Produce operational and consolidated reports,mod056.record.view,proposed,SCOPE OF CALLER,yes,Server. Hidden client controls are not authorization.
+FEAT-00195,MOD-058,Connect a payment provider,mod058.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00196,MOD-031,Register or import the minimum employee data required for attendance,attendance.clock.execute,original,OWN,yes,Server. Hidden client controls are not authorization.
+FEAT-00197,MOD-031,Configure attendance policies,attendance.clock.execute,original,OWN,yes,Server. Hidden client controls are not authorization.
+FEAT-00198,MOD-031,Record mobile attendance,attendance.clock.execute,original,OWN,yes,Server. Hidden client controls are not authorization.
+FEAT-00199,MOD-031,Record late arrival and early departure,attendance.clock.execute,original,OWN,yes,Server. Hidden client controls are not authorization.
+FEAT-00200,MOD-031,Resolve missing attendance entries,attendance.clock.execute,original,OWN,yes,Server. Hidden client controls are not authorization.
+FEAT-00201,MOD-031,Correct attendance with approval,attendance.correction.approve,original,COMPANY/SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00202,MOD-031,Produce attendance reports,attendance.clock.execute,original,OWN,yes,Server. Hidden client controls are not authorization.
+FEAT-00203,MOD-031,Export approved time for optional payroll integration,attendance.correction.approve,original,COMPANY/SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00204,MOD-023,Set task priority and deadline,tasks.task.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00205,MOD-023,Approve or reject a task,*.approve,original,CONFIGURED,yes,Server. Hidden client controls are not authorization.
+FEAT-00206,MOD-023,Reassign a task,mod023.record.update,proposed,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00207,MOD-023,Escalate an overdue task,tasks.task.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00208,MOD-023,Complete and reopen a task,tasks.task.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00209,MOD-023,Assign a task across authorized businesses,mod023.record.update,proposed,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00210,MOD-025,"Define workflow stages, statuses, and transitions",mod025.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00211,MOD-025,Publish a workflow definition,mod025.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00212,MOD-025,Deactivate a workflow definition,mod025.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00213,MOD-025,Run different workflows in the same business,mod025.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00214,MOD-025,Escalate a workflow step when a deadline passes,mod025.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00215,MOD-025,Restrict workflow access by role,mod025.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00216,MOD-050,Onboard a tenant,core.tenant.configure,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00217,MOD-050,Create a business inside an existing tenant,core.tenant.configure,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00218,MOD-050,Invite a user into a tenant and business,core.user.create,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00219,MOD-057,Record customer module entitlement,core.tenant.configure,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00220,MOD-057,Activate or deactivate a module for a business,core.tenant.configure,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00221,MOD-048,Provision a user account for an invited person,core.user.create,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00222,MOD-049,Assign a business-specific role,core.role.manage,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00223,MOD-049,Enforce tenant-level and business-level authorization,core.role.manage,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00224,MOD-029,Create and maintain an employee record,workforce.employee.create,original,COMPANY/SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00225,MOD-029,Assign an employee to one or more businesses,mod029.record.update,proposed,COMPANY/SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00226,MOD-029,Onboard and offboard an employee,workforce.employee.update,original,COMPANY/SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00227,MOD-031,Apply shift rules to attendance without requiring workforce scheduling,attendance.clock.execute,original,OWN,yes,Server. Hidden client controls are not authorization.
+FEAT-00228,MOD-031,Record overtime against attendance,attendance.clock.execute,original,OWN,yes,Server. Hidden client controls are not authorization.
+FEAT-00229,MOD-050,Manage tenant lifecycle states,core.tenant.configure,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00230,MOD-050,Grant a user membership in more than one business,core.tenant.configure,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00231,MOD-050,Manage business units and locations,core.tenant.configure,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00232,MOD-057,Classify master data as tenant-shared or business-specific,core.tenant.configure,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00233,MOD-025,Create and customize a workflow template,workflow.design,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00234,MOD-023,Record a task dependency,tasks.task.create,original,TEAM,yes,Server. Hidden client controls are not authorization.
+FEAT-00235,MOD-048,Select an authorized business context after sign-in,mod048.record.operate,proposed,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00236,MOD-031,Record web attendance,attendance.clock.execute,original,OWN,yes,Server. Hidden client controls are not authorization.
+FEAT-00237,MOD-023,Produce task reports,tasks.task.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00238,MOD-024,Create and update a project,mod024.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00239,MOD-024,Assign project members,mod024.record.update,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00240,MOD-024,Close and reopen a project,mod024.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00241,MOD-030,Record a candidate application,mod030.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00242,MOD-030,Move an application through hiring statuses,mod030.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00243,MOD-030,Record an interview outcome,mod030.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00244,MOD-030,Record a hiring decision,mod030.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00245,MOD-032,Cancel a leave request,mod032.record.close,proposed,OWN,yes,Server. Hidden client controls are not authorization.
+FEAT-00246,MOD-032,Operate leave without payroll,mod032.record.operate,proposed,OWN,yes,Server. Hidden client controls are not authorization.
+FEAT-00247,MOD-033,Configure a business-specific shift policy,mod033.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00248,MOD-033,Assign an employee to a shift,mod033.record.update,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00249,MOD-034,Configure payroll calculation inputs,mod034.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00250,MOD-034,Record unresolved jurisdiction payroll obligations,mod034.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00251,MOD-034,Run payroll from imported time without leave management,mod034.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00252,MOD-001,Configure a hotel property,mod001.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00253,MOD-001,Manage multiple properties in one tenant,mod001.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00254,MOD-001,Maintain property operational settings and policies,mod001.record.update,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00255,MOD-001,Maintain the property business date,mod001.record.update,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00256,MOD-001,Define accommodation types,mod001.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00257,MOD-001,Show a property operational dashboard,mod001.record.view,proposed,SCOPE OF CALLER,yes,Server. Hidden client controls are not authorization.
+FEAT-00258,MOD-001,Coordinate activated lodging modules,mod001.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00259,MOD-001,Control multi-property and multi-business access,mod001.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00260,MOD-001,Produce property operational reports,mod001.record.view,proposed,SCOPE OF CALLER,yes,Server. Hidden client controls are not authorization.
+FEAT-00261,MOD-001,Synchronize cross-module stay status,mod001.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00262,MOD-001,Record property configuration exceptions,mod001.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00263,MOD-002,Define room types and categories,mod002.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00264,MOD-002,Maintain physical room inventory,mod002.record.update,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00265,MOD-002,Configure room amenities,mod002.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00266,MOD-002,Set room occupancy capacity,mod002.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00267,MOD-002,Reconcile room occupancy,mod002.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00268,MOD-002,Record housekeeping status on a room,rooms.status.manage,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00269,MOD-002,Record a room inspection result,*.approve,original,CONFIGURED,yes,Server. Hidden client controls are not authorization.
+FEAT-00270,MOD-002,Apply a maintenance restriction to a room,mod002.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00271,MOD-002,Allocate a room type to a reservation,mod002.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00272,MOD-002,Change an assigned room,mod002.record.update,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00273,MOD-002,Report room availability,mod002.record.view,proposed,SCOPE OF CALLER,yes,Server. Hidden client controls are not authorization.
+FEAT-00274,MOD-002,Distinguish sellable availability from physical inventory,mod002.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00275,MOD-003,Create a corporate reservation,reservations.manage,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00276,MOD-003,Modify a reservation,mod003.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00277,MOD-003,Record a reservation deposit or guarantee,reservations.manage,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00278,MOD-003,Process a no-show,mod003.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00279,MOD-003,Place a reservation on a waiting list,mod003.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00280,MOD-003,Schedule arrival and departure,mod003.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00281,MOD-003,Record booking source and guest details,reservations.manage,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00282,MOD-003,Select a room type during booking,mod003.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00283,MOD-003,Apply group overbooking and sell-limit policy,mod003.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00284,MOD-003,Attach a package to a rate plan,mod003.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00285,MOD-003,Produce reservation reports,mod003.record.view,proposed,SCOPE OF CALLER,yes,Server. Hidden client controls are not authorization.
+FEAT-00286,MOD-004,Register a guest at arrival,mod004.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00287,MOD-004,Record identity verification status,frontdesk.checkin,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00288,MOD-004,Perform early check-in,mod004.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00289,MOD-004,Check in a walk-in guest,mod004.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00290,MOD-004,Operate an in-house stay,mod004.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00291,MOD-004,Perform late check-out,mod004.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00292,MOD-004,Perform express checkout,mod004.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00293,MOD-004,Handle a check-out exception,mod004.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00294,MOD-004,Change a room during the stay,mod004.record.update,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00295,MOD-004,Open a cashier shift,frontdesk.checkin,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00296,MOD-004,Hand over a front-desk shift,mod004.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00297,MOD-004,Reconcile reservations and occupancy,mod004.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00298,MOD-004,Run night audit checks,mod004.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00299,MOD-004,Advance the business date,mod004.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00300,MOD-004,Record a night-audit exception,frontdesk.checkin,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00301,MOD-004,Produce front-desk operational reports,mod004.record.view,proposed,SCOPE OF CALLER,yes,Server. Hidden client controls are not authorization.
+FEAT-00302,MOD-005,Create multiple folio windows,mod005.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00303,MOD-005,Configure charge types,mod005.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00304,MOD-005,Post a room charge,mod005.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00305,MOD-005,Post an ancillary charge,mod005.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00306,MOD-005,Apply a folio discount,mod005.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00307,MOD-005,Post a deposit to a folio,mod005.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00308,MOD-005,Route charges to corporate billing,mod005.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00309,MOD-005,Request and approve a refund,*.approve,original,CONFIGURED,yes,Server. Hidden client controls are not authorization.
+FEAT-00310,MOD-005,Settle a folio,mod005.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00311,MOD-005,Configure tax and service charge display,mod005.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00312,MOD-005,Reconcile folio postings,mod005.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00313,MOD-005,Retain folio history,mod005.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00314,MOD-006,Maintain housekeeping personnel assignments,mod006.record.update,proposed,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00315,MOD-006,Assign cleaning manually or automatically,housekeeping.assignment.assign,original,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00316,MOD-006,Set cleaning priority,housekeeping.cleaning.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00317,MOD-006,Release a room after cleaning,housekeeping.cleaning.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00318,MOD-006,Report housekeeping productivity,housekeeping.assignment.assign,original,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00319,MOD-006,Return a failed inspection to cleaning rework,housekeeping.inspection.verify,original,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00320,MOD-006,Escalate a housekeeping finding to maintenance,housekeeping.cleaning.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00321,MOD-006,Record linen and laundry as unresolved scope,housekeeping.cleaning.execute,original,OWN/ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00322,MOD-006,Record a housekeeping lost-and-found item,housekeeping.lost_found.create,original,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00323,MOD-026,Classify a hotel service request,mod026.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00324,MOD-026,Assign a hotel service request,mod026.record.update,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00325,MOD-026,Set request priority and deadline,mod026.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00326,MOD-026,Escalate an overdue service request,mod026.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00327,MOD-026,Transfer a request between departments,mod026.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00328,MOD-026,Complete a hotel service request,mod026.record.close,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00329,MOD-026,Record guest feedback on a request,mod026.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00330,MOD-026,Refer a service request to maintenance,mod026.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00331,MOD-026,Report hotel service requests,mod026.record.view,proposed,SCOPE OF CALLER,yes,Server. Hidden client controls are not authorization.
+FEAT-00332,MOD-027,Assign a work order to a technician,facility.work_order.assign,original,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00333,MOD-027,Record work-order labor and parts,facility.work_order.execute,original,ASSIGNED,yes,Server. Hidden client controls are not authorization.
+FEAT-00334,MOD-027,Restrict a room from a maintenance work order,facility.work_order.view,original,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00335,MOD-027,Generate due preventive work,facility.work_order.view,original,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00336,MOD-027,Defer preventive maintenance,facility.work_order.view,original,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00337,MOD-028,Record asset location and condition,mod028.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00338,MOD-028,Link an asset to a work order,mod028.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00339,MOD-028,Retire an asset,mod028.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00340,MOD-041,Maintain a supplier record,mod041.record.update,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00341,MOD-041,Receive goods against a purchase order,mod041.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00342,MOD-041,Reject a procurement document,*.approve,original,CONFIGURED,yes,Server. Hidden client controls are not authorization.
+FEAT-00343,MOD-042,Record stock on hand,inventory.stock.manage,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00344,MOD-042,Issue stock from a storeroom,mod042.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00345,MOD-042,Transfer stock between storerooms,mod042.record.operate,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00346,MOD-042,Count stock and record a variance,inventory.stock.manage,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00347,MOD-054,Configure an integration endpoint,connect.integration.configure,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00348,MOD-054,Retry a failed integration request,connect.integration.configure,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00349,MOD-054,Map integration fields,connect.integration.configure,original,COMPANY,yes,Server. Hidden client controls are not authorization.
+FEAT-00350,MOD-036,Maintain a billing account,mod036.record.update,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00351,MOD-036,Allocate a receipt to a receivable,mod036.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00352,MOD-036,Issue a credit note,mod036.record.update,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00353,MOD-036,Maintain a chart of accounts,mod036.record.update,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00354,MOD-036,Post a balanced journal,mod036.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00355,MOD-036,Record a supplier payable,mod036.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00356,MOD-036,Record a cash or bank movement,mod036.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00357,MOD-036,Record a reconciliation difference,mod036.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00358,MOD-036,Classify a posting by cost center,mod036.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00359,MOD-036,Close an accounting period,mod036.record.close,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00360,MOD-037,Add an expense line,mod037.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00361,MOD-037,Record an expense receipt reference,mod037.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00362,MOD-037,Approve or reject an expense report,*.approve,original,CONFIGURED,yes,Server. Hidden client controls are not authorization.
+FEAT-00363,MOD-037,Mark an approved expense ready for reimbursement,*.approve,original,CONFIGURED,yes,Server. Hidden client controls are not authorization.
+FEAT-00364,MOD-038,Create a budget version,mod038.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00365,MOD-038,Approve a budget version,*.approve,original,CONFIGURED,yes,Server. Hidden client controls are not authorization.
+FEAT-00366,MOD-038,Compare budget with actuals,mod038.record.view,proposed,SCOPE OF CALLER,yes,Server. Hidden client controls are not authorization.
+FEAT-00367,MOD-038,Revise a rolling forecast,mod038.record.view,proposed,SCOPE OF CALLER,yes,Server. Hidden client controls are not authorization.
+FEAT-00368,MOD-039,Refund a captured payment,mod039.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00369,MOD-039,Void an uncaptured payment,mod039.record.close,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00370,MOD-039,Hold a payment for fraud review,mod039.record.view,proposed,SCOPE OF CALLER,yes,Server. Hidden client controls are not authorization.
+FEAT-00371,MOD-039,Release or reject a held payment,*.approve,original,CONFIGURED,yes,Server. Hidden client controls are not authorization.
+FEAT-00372,MOD-040,Define a business-scoped report,mod040.record.view,proposed,SCOPE OF CALLER,yes,Server. Hidden client controls are not authorization.
+FEAT-00373,MOD-040,Schedule report delivery,mod040.record.view,proposed,SCOPE OF CALLER,yes,Server. Hidden client controls are not authorization.
+FEAT-00374,MOD-040,Restrict report visibility,mod040.record.view,proposed,SCOPE OF CALLER,yes,Server. Hidden client controls are not authorization.
+FEAT-00375,MOD-058,Submit a payment authorization request,mod058.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00376,MOD-058,Record a provider result,mod058.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00377,MOD-058,Submit a provider refund request,mod058.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00378,MOD-058,Record a provider failure,mod058.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00379,MOD-007,Record a failed channel publication,mod007.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00380,MOD-007,Map a channel product,mod007.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00381,MOD-008,Search direct-booking availability,mod008.record.view,proposed,SCOPE OF CALLER,yes,Server. Hidden client controls are not authorization.
+FEAT-00382,MOD-008,Submit a direct booking request,mod008.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00383,MOD-009,Modify a central reservation,mod009.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00384,MOD-009,Cancel a central reservation,mod009.record.close,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00385,MOD-009,Hand off a central reservation,mod009.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00386,MOD-010,Approve a price set,*.approve,original,CONFIGURED,yes,Server. Hidden client controls are not authorization.
+FEAT-00387,MOD-010,Release approved prices,*.approve,original,CONFIGURED,yes,Server. Hidden client controls are not authorization.
+FEAT-00388,MOD-011,Save a content version,mod011.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00389,MOD-011,Attach a media reference,mod011.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00390,MOD-012,Record a market rate observation,mod012.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00391,MOD-012,Close a parity difference review,mod012.record.close,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00392,MOD-013,Record a suspected duplicate profile,mod013.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00393,MOD-013,Create a sales opportunity,mod013.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00394,MOD-013,Record a sales activity,mod013.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00395,MOD-014,Enroll a loyalty member,mod014.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00396,MOD-014,Record loyalty points earned,mod014.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00397,MOD-014,Redeem an accepted award,mod014.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00398,MOD-015,Record message delivery status,mod015.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00399,MOD-015,Cancel a wake-up call,mod015.record.close,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00400,MOD-016,Respond to guest feedback,mod016.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00401,MOD-016,Escalate a guest complaint,mod016.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00402,MOD-016,Close reviewed feedback,mod016.record.close,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00403,MOD-017,Open a restaurant service period,mod017.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00404,MOD-017,Seat a restaurant table,mod017.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00405,MOD-017,Send a kitchen ticket,mod017.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00406,MOD-017,Mark a kitchen ticket prepared,mod017.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00407,MOD-017,Maintain a recipe reference,mod017.record.update,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00408,MOD-017,Record an intended food cost,mod017.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00409,MOD-017,Record outlet waste,mod017.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00410,MOD-017,Record a room-service order,mod017.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00411,MOD-017,Record a minibar posting,mod017.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00412,MOD-018,Open an outlet check,pos.check.manage,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00413,MOD-018,Add an item to a check,pos.check.manage,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00414,MOD-018,Void an outlet check,mod018.record.close,proposed,SITE,yes,Server. Hidden client controls are not authorization.
+FEAT-00415,MOD-019,Modify a dining reservation,mod019.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00416,MOD-019,Cancel a dining reservation,mod019.record.close,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00417,MOD-019,Seat a dining reservation,mod019.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00418,MOD-020,Assign a spa therapist,mod020.record.update,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00419,MOD-020,Complete a spa appointment,mod020.record.close,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00420,MOD-020,Cancel a spa appointment,mod020.record.close,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00421,MOD-021,Book a tee time,mod021.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00422,MOD-021,Check in a tee time,mod021.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00423,MOD-021,Cancel a tee time,mod021.record.close,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00424,MOD-022,Hold function space for an event,mod022.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00425,MOD-022,Confirm an event,mod022.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00426,MOD-022,Record an intended event contract reference,mod022.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00427,MOD-022,Record an intended catering request,mod022.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00428,MOD-022,Convert a group opportunity to an event,mod022.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00429,MOD-035,Maintain a training course,mod035.record.update,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00430,MOD-035,Record training completion,mod035.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00431,MOD-035,Identify overdue training,mod035.record.view,proposed,SCOPE OF CALLER,yes,Server. Hidden client controls are not authorization.
+FEAT-00432,MOD-043,Renew a membership,mod043.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00433,MOD-043,Suspend a membership,mod043.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00434,MOD-043,Check membership access,mod043.record.view,proposed,SCOPE OF CALLER,yes,Server. Hidden client controls are not authorization.
+FEAT-00435,MOD-044,Record parking entry,mod044.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00436,MOD-044,Record parking exit,mod044.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00437,MOD-044,Record parking payment,mod044.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00438,MOD-045,Revoke an access credential,mod045.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00439,MOD-045,End a guest Wi-Fi grant,mod045.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00440,MOD-046,Record an energy-control override,mod046.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00441,MOD-046,Correct a sustainability reading,mod046.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00442,MOD-047,Match a casino guest to a hospitality guest,mod047.record.operate,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+FEAT-00443,MOD-047,Record a failed casino guest match,mod047.record.create,proposed,BUSINESS,yes,Server. Hidden client controls are not authorization.
+ORG-0481,MOD-028,Original permission code preserved,assets.asset.view,original,As assigned by the role,yes,Server. Hidden client controls are not authorization.
+ORG-0482,MOD-027,Original permission code preserved,facility.request.manage,original,As assigned by the role,yes,Server. Hidden client controls are not authorization.
+ORG-0484,MOD-027,Original permission code preserved,facility.work_order.verify,original,As assigned by the role,yes,Server. Hidden client controls are not authorization.
+ORG-0486,,Original permission code preserved,meetings.meeting.create,original,As assigned by the role,yes,Server. Hidden client controls are not authorization.
+ORG-0489,MOD-054,Original permission code preserved,connect.webhook.manage,original,As assigned by the role,yes,Server. Hidden client controls are not authorization.

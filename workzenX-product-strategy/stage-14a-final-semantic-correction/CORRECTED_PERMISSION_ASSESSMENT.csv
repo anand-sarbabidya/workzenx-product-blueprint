@@ -1,0 +1,444 @@
+feature_id,feature_name,assessed_permission,permission_status,reason,data_scope
+FEAT-00001,Create and maintain a customer profile,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00002,Search availability and create a reservation,reservations.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00003,Cancel or reinstate a reservation,reservations.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00004,Create and manage group blocks,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00005,View the room diary and assign rooms,"Room assignment authority, property scope.",reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00006,Check a guest in,frontdesk.checkin,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00007,Queue an arrival,"Front-desk read scope, property.",reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00008,Review and update room status,"Room status authority, property scope.",reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00009,Generate and assign housekeeping tasks,housekeeping.assignment.assign,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00010,Open and manage a guest folio,"Folio authority, property scope.",reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00011,Close the business date,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00012,Configure screens and property controls,core.tenant.configure,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00013,Configure roles and permissions,core.role.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00014,Exchange data with external systems,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00015,Run operational reports,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SCOPE OF CALLER
+FEAT-00016,"Manage loyalty claims, tiers, and awards",,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00017,Assign cleaning jobs and show the housekeeping timeline,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00018,Use housekeeping checklists and inspections,housekeeping.cleaning.execute,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",ASSIGNED
+FEAT-00019,Create a maintenance request from housekeeping,Finding uses housekeeping execute permission. Request ownership is MOD-027.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN
+FEAT-00020,Synchronize housekeeping with the property system,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00021,Plan and schedule preventive maintenance,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00022,Use the product in more than one language,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00023,Clock in and clock out,attendance.clock.execute,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN
+FEAT-00024,Apply location controls to clock events,attendance.clock.execute,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN
+FEAT-00025,Create and publish shifts,schedule.publish,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00026,Record time off on the schedule,Schedule read scope.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN
+FEAT-00027,Forecast labor for a schedule,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SCOPE OF CALLER
+FEAT-00028,Generate a draft or recommended schedule,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00029,Run payroll across locations,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00030,Create and update a work item,tasks.task.create,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",TEAM
+FEAT-00031,Break work into subtasks and checklists,tasks.task.create,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00032,"View work in list, board, and timeline forms",,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SCOPE OF CALLER
+FEAT-00033,Automate a workflow from a trigger,workflow.design,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00034,Configure custom fields and task types,"Custom-field configuration authority from FEAT-00062, plus task type authority.",controlled recommendation,Task configuration is not task execution.,OWN/ASSIGNED
+FEAT-00035,Create recurring work,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",TEAM
+FEAT-00036,Share a work item,"Task share authority, business scope.",reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00037,Book a member rate or multi-leg stay,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00038,Post a reservation charge,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00039,Adjust a reservation charge,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00040,Transfer reservation charges,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00041,Post a folio payment,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00042,Generate a folio or invoice,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00043,Check a guest out,frontdesk.checkin,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00044,Take a room out of order or out of service,Room restriction authority.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00045,Close a cashier shift,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00046,Predict or record cleaning duration,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00047,View housekeeping work above one property,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00048,Track hotel service jobs,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00049,Send internal team messages,Team scope. The message does not widen task visibility.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00050,Control a preventive-maintenance cycle,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00051,Prioritize maintenance by room occupancy,facility.request.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00052,Register assets for maintenance,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00053,Request time off,leave.request,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN
+FEAT-00054,Approve or decline time off,*.approve,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",CONFIGURED
+FEAT-00055,Maintain leave balances and policies,Leave policy authority.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN
+FEAT-00056,Review a time card,"Employee OWN. Approver uses attendance review scope. Original correction approval code applies when deciding, not when only reading.",reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN
+FEAT-00057,Define task dependencies,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00058,Attach files and comments to a work item,Task read and execute scope. Attachment follows the task's visibility.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00059,Follow a work item,Task visibility. A user cannot follow a task they cannot see.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00060,Save and apply a task template,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00061,Import work items from a spreadsheet,tasks.task.create,controlled recommendation,Import creates work items. It is not task execution.,OWN/ASSIGNED
+FEAT-00062,Restrict who can configure custom fields,config.custom_field.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00063,Create a walk-in reservation,reservations.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00064,Keep a folio open after departure,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00065,Send a guest message or set a wake-up call,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00066,"Set availability, restrictions, and sell limits",,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00067,Record housekeeping discrepancies and room conditions,housekeeping.cleaning.execute,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00068,Encode or issue a room key,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00069,"Record a guest request, complaint, or incident",,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00070,Review an operational change log,audit.view,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY/SITE
+FEAT-00071,Record a shift handover,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00072,"Track parcels, valet, baggage, or lost items",,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00073,Create and schedule a data export,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00074,Export folio or fiscal supporting documents,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00075,Monitor asynchronous integration requests,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00076,Manage accounts receivable,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00077,Recalculate synchronized operational data,core.tenant.configure,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00078,Record housekeeping exceptions,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00079,Assign a shift task list,Assignment authority. Shift read when MOD-033 is active.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00080,Run a regular payroll from time records,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00081,Run an off-cycle payroll,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00082,Send a team announcement,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",COMPANY/SITE
+FEAT-00083,Post a job and collect hiring intake,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00084,Create project documents and dashboards,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00085,Track time against work items,tasks.task.execute,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",ASSIGNED
+FEAT-00086,Use task management on a mobile device,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00087,Check out from a departure list or report,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00088,"Publish channel rates, availability, and restrictions",,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00089,Split a bill and adjust folio lines,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00090,Refund a folio payment,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00091,Create a split-stay reservation,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00092,Create a rate plan,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00093,Issue a booking confirmation,reservations.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00094,Add an accompanying guest,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00095,Configure housekeeping status codes and cleaning schedules,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00096,Sign in through the shared access service,"No business permission is required to attempt sign-in. After sign-in, business data still requires S14A-SHR-ACCESS.",reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00097,Run a workflow instance,workflow.execute,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00098,Add an approval step to a workflow,workflow.design,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00099,Configure conditional workflow logic,workflow.design,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00100,Switch or separate organizational accounts,Existing membership in the target context.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00101,Configure statuses and workflow transitions,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00102,Create a project workspace,projects.project.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00103,Create a legal entity and organization hierarchy,core.tenant.configure,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00104,Configure an HR approval process,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",COMPANY/SITE
+FEAT-00105,Approve a timesheet,attendance.timesheet.approve,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY/SITE
+FEAT-00106,Create a central reservation,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00107,Create a direct-booking widget,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00108,Set a base price and upload prices,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00109,Unify guest profiles across outlets,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00110,Complete mobile or guest self check-in,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00111,Take an outlet payment and maintain menu items,"POS payment authority, outlet scope.",reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00112,Create and send an accounting invoice,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00113,Create a storeroom or inventory site,inventory.storeroom.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00114,Create a requisition or purchase order,procurement.document.create,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00115,Assign an application and create an access realm,"Platform authority, SYSTEM. A company administrator cannot create another tenant's realm.",reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SYSTEM
+FEAT-00116,Take a hospitality payment,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00117,Create an integration process and call hospitality APIs,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00118,Approve a procurement document,*.approve,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",CONFIGURED
+FEAT-00119,Enable organization structure inside one account,core.tenant.configure,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00120,"Create, start, and complete a work order",facility.work_order.assign,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00121,Create and customize a CRM pipeline,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00122,Create and submit an expense report,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00123,Enable workflow version control,workflow.design,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00124,Book a dining reservation,dining.reservation.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00125,Apply a group guest-profile hierarchy,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00126,Manage and distribute hotel content,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00127,Review market rates and parity violations,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SCOPE OF CALLER
+FEAT-00128,Sell ancillary offers and guide a call-center booking,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00129,Collect reviews and guest feedback,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SCOPE OF CALLER
+FEAT-00130,Manage guest and staff access,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00131,Build a shared guest itinerary,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00132,Schedule spa services,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00133,Create an event,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00134,Manage club membership operations,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00135,Score card-authorization fraud risk,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00136,Raise a staff safety alert,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00137,Assign hospitality training,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00138,Publish a hospitality website,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00139,Bid and match metasearch prices,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SCOPE OF CALLER
+FEAT-00140,Identify group meeting opportunities,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SCOPE OF CALLER
+FEAT-00141,Operate a golf tee sheet and multi-course operation,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00142,Control parking access and payment,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00143,Control guestroom energy use,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00144,Collect hotel sustainability data,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00145,Present in-room media and manage guest Wi-Fi,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00146,Create a budget and rolling forecast,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00147,Import accounting actuals,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00148,Configure location and workforce settings,workforce.employee.update,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY/SITE
+FEAT-00149,Represent restaurant management beyond the register,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00150,Support software delivery and testing statuses,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00151,Exchange casino and hotel guest data,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00152,Operate multiple businesses inside one tenant,Membership and grants inside the current business. S14A-SHR-ACCESS.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00153,Use a shared workflow runtime inside business modules,Step role plus the subject module permission.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",ASSIGNED
+FEAT-00154,Separate business payment management from payment integration,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00155,Define custom task types,tasks.type.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00156,Use a task checklist,tasks.task.execute,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00157,Comment on a work item,Task visibility scope.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00158,Schedule a wake-up call,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00159,Take a room out of service,Room restriction authority.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00160,Flag an arrival for advance check-in,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00161,Check in multiple arrivals together,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00162,Reverse a same-day check-in,frontdesk.checkin.reverse,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00163,Reinstate a checked-out reservation,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00164,Place a room on hold,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00165,Swap or shift assigned rooms,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00166,Move an in-house guest to another room,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00167,Batch-assign rooms to arrivals,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00168,Add or archive a menu item,Menu maintenance authority.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00169,Manage guest Wi-Fi access,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00170,Set channel sell limits,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00171,Bulk-update channel inventory,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00172,Distribute a multi-property rate plan,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00173,Create and post a purchase order,Purchase order post authority.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00174,Guide a call-center reservation,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00175,Create a project dashboard,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00176,Book a multi-leg stay,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00177,Review property availability,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SCOPE OF CALLER
+FEAT-00178,Schedule a data export,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00179,Maintain fiscal supporting documents,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00180,Use the housekeeping board,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00181,Track housekeeping attendant progress,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00182,Create and manage a hotel request ticket,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00183,Automate an HR workflow,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",COMPANY/SITE
+FEAT-00184,Add another business to an account,core.tenant.configure,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00185,Assign a work item to one or more people,tasks.task.create,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",TEAM
+FEAT-00186,Share or restrict a record by company,Current business membership. Share grant is not approved.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00187,Configure inter-company transactions,core.tenant.configure,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00188,Manage hotel service orders,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00189,Generate a recommended weekly schedule,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00190,Maintain sell limits,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00191,Apply a temporary room condition,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00192,Coordinate property stay operations,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00193,Deliver operational notifications,Recipient sees notices addressed to that user in the current business. No original notification permission code exists.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN
+FEAT-00194,Produce operational and consolidated reports,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SCOPE OF CALLER
+FEAT-00195,Connect a payment provider,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00196,Register or import the minimum employee data required for attendance,attendance.employee.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN
+FEAT-00197,Configure attendance policies,attendance.policy.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN
+FEAT-00198,Record mobile attendance,attendance.clock.execute,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN
+FEAT-00199,Record late arrival and early departure,Derived from the accepted clock event.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN
+FEAT-00200,Resolve missing attendance entries,attendance.correction.approve,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN
+FEAT-00201,Correct attendance with approval,attendance.correction.approve,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY/SITE
+FEAT-00202,Produce attendance reports,Same scope as the attendance records being reported.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN
+FEAT-00203,Export approved time for optional payroll integration,Export authority. Audit export permission is a separate open decision and does not authorize this export by itself.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY/SITE
+FEAT-00204,Set task priority and deadline,tasks.task.create,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00205,Approve or reject a task,tasks.task.execute,controlled recommendation,Approval does not grant execution.,CONFIGURED
+FEAT-00206,Reassign a task,Assignment authority.,controlled recommendation,Reassignment is distinct from execution.,OWN/ASSIGNED
+FEAT-00207,Escalate an overdue task,Job runs in the task business.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00208,Complete and reopen a task,tasks.task.execute,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",ASSIGNED
+FEAT-00209,Assign a task across authorized businesses,Assignment authority plus a cross-business grant that is not approved.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00210,"Define workflow stages, statuses, and transitions",workflow.design,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00211,Publish a workflow definition,workflow.design,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00212,Deactivate a workflow definition,workflow.design,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00213,Run different workflows in the same business,workflow.design,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00214,Escalate a workflow step when a deadline passes,Job runs inside the instance business. Recipient still needs step authority to decide.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00215,Restrict workflow access by role,workflow.design,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00216,Onboard a tenant,"Platform authority, SYSTEM.",reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SYSTEM
+FEAT-00217,Create a business inside an existing tenant,core.tenant.configure,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00218,Invite a user into a tenant and business,core.user.create,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00219,Record customer module entitlement,"Platform authority, SYSTEM.",reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SYSTEM
+FEAT-00220,Activate or deactivate a module for a business,core.tenant.configure,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00221,Provision a user account for an invited person,core.user.create,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00222,Assign a business-specific role,core.role.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00223,Enforce tenant-level and business-level authorization,The permission and scope required by the called feature.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00224,Create and maintain an employee record,workforce.employee.create,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY/SITE
+FEAT-00225,Assign an employee to one or more businesses,workforce.employee.update,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY/SITE
+FEAT-00226,Onboard and offboard an employee,workforce.employee.update,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY/SITE
+FEAT-00227,Apply shift rules to attendance without requiring workforce scheduling,Policy configuration uses attendance policy authority. Evaluation is system-owned.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN
+FEAT-00228,Record overtime against attendance,Attendance review scope.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN
+FEAT-00229,Manage tenant lifecycle states,"Platform authority, SYSTEM.",reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SYSTEM
+FEAT-00230,Grant a user membership in more than one business,core.user.create,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00231,Manage business units and locations,core.tenant.configure,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00232,Classify master data as tenant-shared or business-specific,core.tenant.configure,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00233,Create and customize a workflow template,workflow.design,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00234,Record a task dependency,tasks.task.create,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",TEAM
+FEAT-00235,Select an authorized business context after sign-in,Membership in the selected business. No extra permission code is approved for context selection.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00236,Record web attendance,attendance.clock.execute,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN
+FEAT-00237,Produce task reports,Same scope as the tasks being reported.,controlled recommendation,Reporting is a read. tasks.task.execute is not the reporting permission.,OWN/ASSIGNED
+FEAT-00238,Create and update a project,projects.project.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00239,Assign project members,projects.project.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00240,Close and reopen a project,projects.project.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00241,Record a candidate application,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00242,Move an application through hiring statuses,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00243,Record an interview outcome,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00244,Record a hiring decision,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00245,Cancel a leave request,OWN for the requester. Approver scope when cancelling another employee's leave.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN
+FEAT-00246,Operate leave without payroll,Leave request and approval scope.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN
+FEAT-00247,Configure a business-specific shift policy,schedule.policy.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00248,Assign an employee to a shift,"Schedule assignment authority, business scope.",reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00249,Configure payroll calculation inputs,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00250,Record unresolved jurisdiction payroll obligations,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00251,Run payroll from imported time without leave management,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00252,Configure a hotel property,property.configure,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00253,Manage multiple properties in one tenant,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00254,Maintain property operational settings and policies,property.configure,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00255,Maintain the property business date,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00256,Define accommodation types,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00257,Show a property operational dashboard,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SCOPE OF CALLER
+FEAT-00258,Coordinate activated lodging modules,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00259,Control multi-property and multi-business access,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00260,Produce property operational reports,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SCOPE OF CALLER
+FEAT-00261,Synchronize cross-module stay status,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00262,Record property configuration exceptions,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00263,Define room types and categories,Property configuration authority.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00264,Maintain physical room inventory,Property configuration authority.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00265,Configure room amenities,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00266,Set room occupancy capacity,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00267,Reconcile room occupancy,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00268,Record housekeeping status on a room,Housekeeping status authority. Checkout may set unclean through FEAT-00043.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00269,Record a room inspection result,housekeeping.inspection.verify,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",CONFIGURED
+FEAT-00270,Apply a maintenance restriction to a room,facility.work_order.execute,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00271,Allocate a room type to a reservation,Reservation or room assignment authority.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00272,Change an assigned room,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00273,Report room availability,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SCOPE OF CALLER
+FEAT-00274,Distinguish sellable availability from physical inventory,Reservation or front-desk read scope.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00275,Create a corporate reservation,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00276,Modify a reservation,reservations.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00277,Record a reservation deposit or guarantee,Reservation manage authority. Payment capture uses payment services when those are active.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00278,Process a no-show,reservations.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00279,Place a reservation on a waiting list,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00280,Schedule arrival and departure,reservations.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00281,Record booking source and guest details,reservations.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00282,Select a room type during booking,reservations.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00283,Apply group overbooking and sell-limit policy,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00284,Attach a package to a rate plan,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00285,Produce reservation reports,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SCOPE OF CALLER
+FEAT-00286,Register a guest at arrival,frontdesk.checkin,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00287,Record identity verification status,frontdesk.checkin,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00288,Perform early check-in,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00289,Check in a walk-in guest,frontdesk.checkin,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00290,Operate an in-house stay,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00291,Perform late check-out,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00292,Perform express checkout,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00293,Handle a check-out exception,Front-desk stay authority.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00294,Change a room during the stay,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00295,Open a cashier shift,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00296,Hand over a front-desk shift,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00297,Reconcile reservations and occupancy,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00298,Run night audit checks,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00299,Advance the business date,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00300,Record a night-audit exception,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00301,Produce front-desk operational reports,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SCOPE OF CALLER
+FEAT-00302,Create multiple folio windows,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00303,Configure charge types,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00304,Post a room charge,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00305,Post an ancillary charge,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00306,Apply a folio discount,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00307,Post a deposit to a folio,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00308,Route charges to corporate billing,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00309,Request and approve a refund,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",CONFIGURED
+FEAT-00310,Settle a folio,Folio settlement authority.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00311,Configure tax and service charge display,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00312,Reconcile folio postings,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00313,Retain folio history,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00314,Maintain housekeeping personnel assignments,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00315,Assign cleaning manually or automatically,housekeeping.assignment.assign,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00316,Set cleaning priority,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00317,Release a room after cleaning,housekeeping.room.release,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00318,Report housekeeping productivity,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00319,Return a failed inspection to cleaning rework,housekeeping.inspection.verify,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00320,Escalate a housekeeping finding to maintenance,housekeeping.cleaning.execute,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00321,Record linen and laundry as unresolved scope,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",OWN/ASSIGNED
+FEAT-00322,Record a housekeeping lost-and-found item,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00323,Classify a hotel service request,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00324,Assign a hotel service request,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00325,Set request priority and deadline,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00326,Escalate an overdue service request,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00327,Transfer a request between departments,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00328,Complete a hotel service request,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00329,Record guest feedback on a request,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00330,Refer a service request to maintenance,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00331,Report hotel service requests,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SCOPE OF CALLER
+FEAT-00332,Assign a work order to a technician,facility.work_order.assign,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00333,Record work-order labor and parts,facility.work_order.execute,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",ASSIGNED
+FEAT-00334,Restrict a room from a maintenance work order,"Work-order execute or maintenance restriction authority, plus room restriction acceptance by MOD-002.",reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00335,Generate due preventive work,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00336,Defer preventive maintenance,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00337,Record asset location and condition,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00338,Link an asset to a work order,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00339,Retire an asset,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00340,Maintain a supplier record,procurement.supplier.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00341,Receive goods against a purchase order,procurement.receipt.execute,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00342,Reject a procurement document,Procurement approval authority.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",CONFIGURED
+FEAT-00343,Record stock on hand,Inventory read scope.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00344,Issue stock from a storeroom,inventory.stock.issue,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00345,Transfer stock between storerooms,Inventory transfer authority.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00346,Count stock and record a variance,Inventory count authority.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00347,Configure an integration endpoint,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00348,Retry a failed integration request,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00349,Map integration fields,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",COMPANY
+FEAT-00350,Maintain a billing account,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00351,Allocate a receipt to a receivable,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00352,Issue a credit note,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00353,Maintain a chart of accounts,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00354,Post a balanced journal,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00355,Record a supplier payable,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00356,Record a cash or bank movement,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00357,Record a reconciliation difference,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00358,Classify a posting by cost center,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00359,Close an accounting period,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00360,Add an expense line,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00361,Record an expense receipt reference,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00362,Approve or reject an expense report,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",CONFIGURED
+FEAT-00363,Mark an approved expense ready for reimbursement,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",CONFIGURED
+FEAT-00364,Create a budget version,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00365,Approve a budget version,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",CONFIGURED
+FEAT-00366,Compare budget with actuals,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SCOPE OF CALLER
+FEAT-00367,Revise a rolling forecast,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SCOPE OF CALLER
+FEAT-00368,Refund a captured payment,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00369,Void an uncaptured payment,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00370,Hold a payment for fraud review,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SCOPE OF CALLER
+FEAT-00371,Release or reject a held payment,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",CONFIGURED
+FEAT-00372,Define a business-scoped report,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SCOPE OF CALLER
+FEAT-00373,Schedule report delivery,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SCOPE OF CALLER
+FEAT-00374,Restrict report visibility,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SCOPE OF CALLER
+FEAT-00375,Submit a payment authorization request,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00376,Record a provider result,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00377,Submit a provider refund request,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00378,Record a provider failure,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00379,Record a failed channel publication,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00380,Map a channel product,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00381,Search direct-booking availability,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SCOPE OF CALLER
+FEAT-00382,Submit a direct booking request,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00383,Modify a central reservation,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00384,Cancel a central reservation,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00385,Hand off a central reservation,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00386,Approve a price set,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",CONFIGURED
+FEAT-00387,Release approved prices,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",CONFIGURED
+FEAT-00388,Save a content version,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00389,Attach a media reference,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00390,Record a market rate observation,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00391,Close a parity difference review,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00392,Record a suspected duplicate profile,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00393,Create a sales opportunity,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00394,Record a sales activity,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00395,Enroll a loyalty member,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00396,Record loyalty points earned,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00397,Redeem an accepted award,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00398,Record message delivery status,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00399,Cancel a wake-up call,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00400,Respond to guest feedback,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00401,Escalate a guest complaint,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00402,Close reviewed feedback,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00403,Open a restaurant service period,restaurant.service.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00404,Seat a restaurant table,"Restaurant service authority, outlet scope.",reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00405,Send a kitchen ticket,Check manage authority. Kitchen path requires MOD-017 active.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00406,Mark a kitchen ticket prepared,restaurant.kitchen.execute,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00407,Maintain a recipe reference,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00408,Record an intended food cost,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00409,Record outlet waste,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00410,Record a room-service order,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00411,Record a minibar posting,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00412,Open an outlet check,pos.check.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00413,Add an item to a check,pos.check.manage,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00414,Void an outlet check,pos.check.void,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",SITE
+FEAT-00415,Modify a dining reservation,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00416,Cancel a dining reservation,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00417,Seat a dining reservation,Dining reservation authority.,reviewed prior contract,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00418,Assign a spa therapist,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00419,Complete a spa appointment,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00420,Cancel a spa appointment,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00421,Book a tee time,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00422,Check in a tee time,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00423,Cancel a tee time,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00424,Hold function space for an event,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00425,Confirm an event,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00426,Record an intended event contract reference,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00427,Record an intended catering request,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00428,Convert a group opportunity to an event,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00429,Maintain a training course,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00430,Record training completion,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00431,Identify overdue training,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SCOPE OF CALLER
+FEAT-00432,Renew a membership,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00433,Suspend a membership,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00434,Check membership access,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",SCOPE OF CALLER
+FEAT-00435,Record parking entry,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00436,Record parking exit,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00437,Record parking payment,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00438,Revoke an access credential,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00439,End a guest Wi-Fi grant,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00440,Record an energy-control override,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00441,Correct a sustainability reading,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00442,Match a casino guest to a hospitality guest,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
+FEAT-00443,Record a failed casino guest match,,not named in reviewed sources,"Reviewed prior contract, original code, or permission not named.",BUSINESS
