@@ -30,6 +30,7 @@ Strategic enterprise benchmark records are in [strategic-enterprise-benchmark/12
 | [strategic-enterprise-benchmark/](strategic-enterprise-benchmark/12_BENCHMARK_COMPLETION_REPORT.md) | Google, Microsoft, and SAP benchmark and targeted Stage 7 impact assessment |
 | [stage-7-prototype-addendum/](stage-7-prototype-addendum/00_ADDENDUM_CONTROL.md) | Controlled corrections after the pre-prototype audit, and the authoritative prototype coverage matrix |
 | [reference-materials/OZ_Workforce_Integrated.html](reference-materials/OZ_Workforce_Integrated.html) | Stakeholder reference HTML, stored for review only |
+| [advanced-research/](advanced-research/17_WORKZENX_MASTER_FUNCTIONAL_SPECIFICATION_V2.md) | Stages 8–12 reconciliation of the original actor-wise guide. Historical research is unchanged. Stage 13 is not started. |
 
 ## Canonical research references
 
