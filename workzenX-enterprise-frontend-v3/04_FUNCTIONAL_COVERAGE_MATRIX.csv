@@ -1,0 +1,24 @@
+area,coverage,demonstration
+Canonical catalog 10 domains 59 modules 86 submodules 443 features,interactive catalog,Coverage classes remain labeled from the Stage 14A baseline
+SaaS configuration and customer registration,interactive,Platform Superadmin publishes the catalog and registers a named customer
+Tenant provisioning and company setup,interactive,Tenant status and company profile are separate records
+User invitation and activation,interactive,Invited accounts cannot operate until activation
+Business creation,interactive,A business can be created with a custom name and type
+Workspace template selection,interactive,Published templates can be previewed and selected
+Blank configuration and module selection,interactive,Solution builder supports blank start and module toggles
+Mandatory dependencies and readiness,interactive,Readiness lists missing dependencies and blocks activation
+Role and permission assignment,interactive,Role assignment requires activation and membership
+Hospitality stay and room release,interactive,Checkout creates housekeeping work and release stays separate
+Restaurant order kitchen payment and close,interactive,Payment updates the check and inventory consumption
+Project and task review,interactive,Project completion requires verified tasks
+Workforce attendance and leave,interactive,Clocking and leave stay on the current business
+Procurement receipt and inventory,interactive,Confirmation does not increase stock and receipt does
+Facility and maintenance,interactive,Verification does not release the room
+Configurable workflow,interactive,Template stages actors inputs version pinning and recovery
+Shared administration search inbox notifications activity,interactive,Each surface is filtered by membership and current business
+Folio payroll calculation channel distribution,documentation-only,Labeled and not simulated as complete products
+Payroll handoff,interactive limited,Approved time only and no statutory formula
+Cross-business membership,decision-blocked demonstration,Refused until an explicit demonstration grant MBD-004
+Business-level module activation,demonstration assumption,MBD-009 remains open
+Restaurant close override,demonstration assumption,HRS-DEC-005 remains open
+Inspection and room release,interactive with open decision,Inspection pass does not release the room HRS-DEC-003
