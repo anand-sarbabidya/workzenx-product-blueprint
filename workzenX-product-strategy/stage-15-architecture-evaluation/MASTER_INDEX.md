@@ -22,6 +22,15 @@ Status: Evaluation complete for stakeholder review. Not approved.
 17. [Production development roadmap](17_PRODUCTION_DEVELOPMENT_ROADMAP.md)
 18. [Stakeholder architecture approval document](18_STAKEHOLDER_ARCHITECTURE_APPROVAL.md)
 
+Stakeholder decision package, not an approval:
+
+- [Executive architecture decision package](decision-package/EXECUTIVE_ARCHITECTURE_DECISION_PACKAGE.md)
+- [Stakeholder decision checklist](decision-package/STAKEHOLDER_DECISION_CHECKLIST.md)
+- [Recommended technology stack decision](decision-package/RECOMMENDED_TECHNOLOGY_STACK_DECISION.md)
+- [Detailed engineering design plan](decision-package/DETAILED_ENGINEERING_DESIGN_PLAN.md)
+- [Production development readiness gate](decision-package/PRODUCTION_DEVELOPMENT_READINESS_GATE.md)
+- [Structuring artifact resolution](decision-package/STRUCTURING_ARTIFACT_RESOLUTION.csv)
+
 Audit export, not an approval:
 
 - [Audit export sources](audit-export/)
