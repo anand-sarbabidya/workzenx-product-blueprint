@@ -6,4 +6,4 @@ Stage 14A is conditionally accepted for this evaluation. The evaluation is not f
 
 Start with [MASTER_INDEX.md](MASTER_INDEX.md). Review the recommended architecture and the open decisions, then record approval or required changes in the stakeholder approval document.
 
-The specification limitations carried forward from Stage 14A remain open. Do not treat this workspace as a production build.
+The specification limitations carried forward from Stage 14A remain open. Proposed solutions for those limitations are in `refinement/`. They are not approved. Do not treat this workspace as a production build.

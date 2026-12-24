@@ -22,6 +22,17 @@ Status: Evaluation complete for stakeholder review. Not approved.
 17. [Production development roadmap](17_PRODUCTION_DEVELOPMENT_ROADMAP.md)
 18. [Stakeholder architecture approval document](18_STAKEHOLDER_ARCHITECTURE_APPROVAL.md)
 
+Research-driven refinement, not approved:
+
+- [Research-driven solution recommendations](refinement/RESEARCH_DRIVEN_SOLUTION_RECOMMENDATIONS.md)
+- [Architecture-blocking feature solution register](refinement/ARCHITECTURE_BLOCKING_FEATURE_SOLUTION_REGISTER.csv)
+- [Proposed feature specification enhancements](refinement/PROPOSED_FEATURE_SPECIFICATION_ENHANCEMENTS/README.md)
+- [Research-to-solution traceability matrix](refinement/RESEARCH_TO_SOLUTION_TRACEABILITY_MATRIX.csv)
+- [Recommended stakeholder decision register](refinement/RECOMMENDED_STAKEHOLDER_DECISION_REGISTER.md)
+- [Architecture impact and refinement report](refinement/ARCHITECTURE_IMPACT_AND_REFINEMENT_REPORT.md)
+- [Updated stakeholder architecture approval](refinement/UPDATED_STAKEHOLDER_ARCHITECTURE_APPROVAL.md)
+- [Remaining implementation readiness backlog](refinement/REMAINING_IMPLEMENTATION_READINESS_BACKLOG.md)
+
 Preflight correction for Stage 14A traceability:
 
 - [Requirement citation correction](../stage-14a-full-rollout/REQUIREMENT_CITATION_CORRECTION.md)

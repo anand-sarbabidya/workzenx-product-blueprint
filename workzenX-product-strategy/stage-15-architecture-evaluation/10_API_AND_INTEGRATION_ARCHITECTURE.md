@@ -45,6 +45,8 @@ API clients authenticate before any resource call. The server derives tenant and
 
 The Stage 14A functional API catalog remains the backlog. Where a prior contract names an operation, that operation is retained as a functional proposal. Where the reviewed source does not name an operation, the backlog row stays unnamed. This architecture does not invent those 280 operations.
 
+Refinement note, 2026-12-24: proposed functional operation identifiers are recorded in `refinement/`. Physical paths remain unselected. The proposed identifiers are not approved contracts.
+
 Refinement for Stage 15 is limited to these principles: commands are explicit, refusals use the shared error contract, retryable commands are idempotent, lists are scoped and paginated, and external publication happens after commit. Named operations are not rewritten into a new approved contract set.
 
 ## Events, webhooks, and jobs

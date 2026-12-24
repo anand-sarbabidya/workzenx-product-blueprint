@@ -44,6 +44,8 @@ Data scopes used by the functional records are platform, tenant, business, site,
 
 280 canonical features still have no named permission in the reviewed sources. Those operations cannot be implemented as authorized commands until a permission is specified. Architecture evaluation does not invent the missing codes.
 
+Refinement note, 2026-12-24: proposed permission codes for those features are recorded in `refinement/`. They are recommendations. They are not approved and they do not change this authorization model.
+
 ## Business-specific roles
 
 A role assignment belongs to one business membership under MBD-004 Alternative A. Alternative B remains available as a refusal policy. The same person may later hold different roles in two businesses only if Alternative A is approved. Until then, the authorization model can store the separate assignments without treating that storage as approval.

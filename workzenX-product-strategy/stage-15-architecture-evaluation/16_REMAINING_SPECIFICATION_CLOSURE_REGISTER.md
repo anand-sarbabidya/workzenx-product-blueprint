@@ -44,6 +44,8 @@ Sixteen platform features are marked architecture-blocking in the disposition re
 
 These gaps block authorized implementation of those platform operations. They do not convert the recommended logical architecture into an approval.
 
+Refinement note, 2026-12-24: proposed solutions for these 16 features are in `refinement/ARCHITECTURE_BLOCKING_FEATURE_SOLUTION_REGISTER.csv`. The gaps remain open until those proposals are approved. The Stage 14A authoritative records are unchanged.
+
 ## Implementation-blocking features
 
 280 canonical features have at least one carried-forward limitation and are marked implementation-blocking. The other 163 features have recorded permission, API, field, and lifecycle detail in the disposition register. Those 163 features still remain unapproved where a stakeholder decision applies.

@@ -1,0 +1,1057 @@
+feature_id,module_id,field_id,display_label,recorded_type,proposed_logical_type,approval_status
+FEAT-00001,MOD-013,identity_fields,identity fields,type not named in the reviewed source,text,proposed; not approved
+FEAT-00001,MOD-013,contacts,contacts,type not named in the reviewed source,text,proposed; not approved
+FEAT-00002,MOD-003,property,property,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00002,MOD-003,guest_name,guest name,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00002,MOD-003,room_type,room type,type not named in the reviewed source,select,proposed; not approved
+FEAT-00002,MOD-003,booking_source,booking source,type not named in the reviewed source,text,proposed; not approved
+FEAT-00003,MOD-003,reservation,reservation,type not named in the reviewed source,text,proposed; not approved
+FEAT-00003,MOD-003,cancellation_reason,cancellation reason,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00005,MOD-002,reservation,reservation,type not named in the reviewed source,text,proposed; not approved
+FEAT-00005,MOD-002,room_identifier,room identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00006,MOD-004,reservation,reservation,type not named in the reviewed source,text,proposed; not approved
+FEAT-00006,MOD-004,assigned_room,assigned room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00006,MOD-004,identity_verification_status,identity verification status,type not named in the reviewed source,select,proposed; not approved
+FEAT-00007,MOD-004,property,property,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00008,MOD-002,room,room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00008,MOD-002,requested_condition_when_updating,requested condition when updating,type not named in the reviewed source,text,proposed; not approved
+FEAT-00009,MOD-006,room,room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00009,MOD-006,service_type,service type,type not named in the reviewed source,select,proposed; not approved
+FEAT-00009,MOD-006,employee_or_team,employee or team,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00009,MOD-006,priority,priority,type not named in the reviewed source,text,proposed; not approved
+FEAT-00010,MOD-005,stay_identifier,stay identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00012,MOD-057,control_key,control key,type not named in the reviewed source,text,proposed; not approved
+FEAT-00012,MOD-057,value,value,type not named in the reviewed source,text,proposed; not approved
+FEAT-00012,MOD-057,business,business,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00013,MOD-049,role_name,role name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00013,MOD-049,permission_codes,permission codes,type not named in the reviewed source,text,proposed; not approved
+FEAT-00013,MOD-049,business_applicability,business applicability,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00014,MOD-054,endpoint,endpoint,type not named in the reviewed source,text,proposed; not approved
+FEAT-00014,MOD-054,map,map,type not named in the reviewed source,text,proposed; not approved
+FEAT-00014,MOD-054,and_payload_reference,and payload reference,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00015,MOD-040,definition,definition,type not named in the reviewed source,text,proposed; not approved
+FEAT-00015,MOD-040,business,business,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00015,MOD-040,period,period,type not named in the reviewed source,date,proposed; not approved
+FEAT-00015,MOD-040,and_filters,and filters,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00016,MOD-014,member,member,type not named in the reviewed source,text,proposed; not approved
+FEAT-00016,MOD-014,activity,activity,type not named in the reviewed source,text,proposed; not approved
+FEAT-00016,MOD-014,points,points,type not named in the reviewed source,text,proposed; not approved
+FEAT-00016,MOD-014,and_award,and award,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00018,MOD-006,linen_and_amenity_quantities,linen and amenity quantities,type not named in the reviewed source,text,proposed; not approved
+FEAT-00018,MOD-006,issue_details_when_an_issue_is_found,issue details when an issue is found,type not named in the reviewed source,text,proposed; not approved
+FEAT-00018,MOD-006,inspection_result_pass_fail_or_rework,"inspection result PASS, FAIL, or REWORK",type not named in the reviewed source,text,proposed; not approved
+FEAT-00019,MOD-027,room,room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00019,MOD-027,source_assignment,source assignment,type not named in the reviewed source,text,proposed; not approved
+FEAT-00021,MOD-027,asset,asset,type not named in the reviewed source,text,proposed; not approved
+FEAT-00021,MOD-027,interval,interval,type not named in the reviewed source,text,proposed; not approved
+FEAT-00021,MOD-027,due_work,due work,type not named in the reviewed source,text,proposed; not approved
+FEAT-00021,MOD-027,and_completion_or_deferral_reason,and completion or deferral reason,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00022,MOD-059,inputs_language_choice_and_requested_function,Inputs: Language choice and requested function,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00023,MOD-031,event_intent_clock_in_or_clock_out,event intent clock-in or clock-out,type not named in the reviewed source,text,proposed; not approved
+FEAT-00023,MOD-031,idempotency_key,idempotency key,type not named in the reviewed source,text,proposed; not approved
+FEAT-00023,MOD-031,location_fields_only_when_policy_requires_them,location fields only when policy requires them,type not named in the reviewed source,text,proposed; not approved
+FEAT-00024,MOD-031,longitude_or_site_evidence,"longitude, or site evidence",type not named in the reviewed source,text,proposed; not approved
+FEAT-00024,MOD-031,only_when_policy_requires_location,only when policy requires location,type not named in the reviewed source,text,proposed; not approved
+FEAT-00025,MOD-033,start,start,type not named in the reviewed source,date,proposed; not approved
+FEAT-00025,MOD-033,end,end,type not named in the reviewed source,date,proposed; not approved
+FEAT-00025,MOD-033,site,site,type not named in the reviewed source,text,proposed; not approved
+FEAT-00025,MOD-033,employee_when_assigned,employee when assigned,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00026,MOD-032,approved_leave_reference,approved leave reference,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00027,MOD-033,inputs_business,Inputs: Business,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00027,MOD-033,and_configured_forecast_inputs,and configured forecast inputs,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00028,MOD-033,inputs_business,Inputs: Business,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00028,MOD-033,shift_policy,shift policy,type not named in the reviewed source,text,proposed; not approved
+FEAT-00028,MOD-033,shift_times,shift times,type not named in the reviewed source,text,proposed; not approved
+FEAT-00028,MOD-033,and_eligible_employee,and eligible employee,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00029,MOD-034,inputs_authorized_locations,Inputs: Authorized locations,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00029,MOD-034,time_records_or_imported_time,time records or imported time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00029,MOD-034,and_configured_calculation_inputs,and configured calculation inputs,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00030,MOD-023,title_maximum_220,title maximum 220,type not named in the reviewed source,text,proposed; not approved
+FEAT-00030,MOD-023,description,description,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00030,MOD-023,priority,priority,type not named in the reviewed source,text,proposed; not approved
+FEAT-00030,MOD-023,site_when_used,site when used,type not named in the reviewed source,text,proposed; not approved
+FEAT-00030,MOD-023,start,start,type not named in the reviewed source,date,proposed; not approved
+FEAT-00030,MOD-023,due,due,type not named in the reviewed source,text,proposed; not approved
+FEAT-00030,MOD-023,task_type,task type,type not named in the reviewed source,select,proposed; not approved
+FEAT-00031,MOD-023,parent_task,parent task,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00031,MOD-023,subtask_title,subtask title,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00032,MOD-024,inputs_business,Inputs: Business,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00032,MOD-024,project_name,project name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00032,MOD-024,members_from_the_owning_business,members from the owning business,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00032,MOD-024,view_choice,view choice,type not named in the reviewed source,text,proposed; not approved
+FEAT-00032,MOD-024,and_document_or_dashboard_content,and document or dashboard content,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00033,MOD-025,event_name,event name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00033,MOD-025,workflow,workflow,type not named in the reviewed source,text,proposed; not approved
+FEAT-00033,MOD-025,condition,condition,type not named in the reviewed source,text,proposed; not approved
+FEAT-00034,MOD-023,task_type,task type,type not named in the reviewed source,select,proposed; not approved
+FEAT-00034,MOD-023,field_key,field key,type not named in the reviewed source,text,proposed; not approved
+FEAT-00034,MOD-023,label,label,type not named in the reviewed source,text,proposed; not approved
+FEAT-00034,MOD-023,type,type,type not named in the reviewed source,select,proposed; not approved
+FEAT-00034,MOD-023,required_rule,required rule,type not named in the reviewed source,text,proposed; not approved
+FEAT-00035,MOD-023,inputs_template_content,Inputs: Template content,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00035,MOD-023,recurrence_rule,recurrence rule,type not named in the reviewed source,text,proposed; not approved
+FEAT-00035,MOD-023,and_business,and business,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00036,MOD-023,task,task,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00036,MOD-023,participant,participant,type not named in the reviewed source,text,proposed; not approved
+FEAT-00043,MOD-004,stay_identifier,stay identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00044,MOD-002,room,room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00044,MOD-002,restriction_type_out_of_order_or_out_of_service,restriction type out of order or out of service,type not named in the reviewed source,select,proposed; not approved
+FEAT-00044,MOD-002,reason,reason,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00044,MOD-002,start,start,type not named in the reviewed source,date,proposed; not approved
+FEAT-00044,MOD-002,expected_return,expected return,type not named in the reviewed source,text,proposed; not approved
+FEAT-00049,MOD-023,business,business,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00049,MOD-023,recipients,recipients,type not named in the reviewed source,text,proposed; not approved
+FEAT-00049,MOD-023,message_text,message text,type not named in the reviewed source,text,proposed; not approved
+FEAT-00049,MOD-023,optional_task_reference,optional task reference,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00050,MOD-027,asset,asset,type not named in the reviewed source,text,proposed; not approved
+FEAT-00050,MOD-027,interval,interval,type not named in the reviewed source,text,proposed; not approved
+FEAT-00050,MOD-027,due_work,due work,type not named in the reviewed source,text,proposed; not approved
+FEAT-00050,MOD-027,and_completion_or_deferral_reason,and completion or deferral reason,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00051,MOD-027,request,request,type not named in the reviewed source,text,proposed; not approved
+FEAT-00051,MOD-027,room_occupancy,room occupancy,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00052,MOD-028,asset_identity,asset identity,type not named in the reviewed source,text,proposed; not approved
+FEAT-00052,MOD-028,location,location,type not named in the reviewed source,text,proposed; not approved
+FEAT-00052,MOD-028,and_condition,and condition,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00053,MOD-032,leave_type,leave type,type not named in the reviewed source,select,proposed; not approved
+FEAT-00053,MOD-032,start,start,type not named in the reviewed source,date,proposed; not approved
+FEAT-00053,MOD-032,end,end,type not named in the reviewed source,date,proposed; not approved
+FEAT-00053,MOD-032,reason,reason,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00054,MOD-032,decision_approve_or_decline,decision APPROVE or DECLINE,type not named in the reviewed source,text,proposed; not approved
+FEAT-00054,MOD-032,comment_required_on_decline,comment required on decline,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00055,MOD-032,leave_type_name,leave type name,type not named in the reviewed source,select,proposed; not approved
+FEAT-00055,MOD-032,whether_approval_is_required,whether approval is required,type not named in the reviewed source,text,proposed; not approved
+FEAT-00055,MOD-032,whether_a_balance_is_tracked,whether a balance is tracked,type not named in the reviewed source,text,proposed; not approved
+FEAT-00056,MOD-031,time_card_identifier,time card identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00057,MOD-024,inputs_project,Inputs: Project,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00057,MOD-024,work_item,work item,type not named in the reviewed source,text,proposed; not approved
+FEAT-00057,MOD-024,dependency,dependency,type not named in the reviewed source,text,proposed; not approved
+FEAT-00057,MOD-024,target_status,target status,type not named in the reviewed source,select,proposed; not approved
+FEAT-00057,MOD-024,and_close_or_reopen_request,and close or reopen request,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00058,MOD-023,task,task,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00058,MOD-023,file,file,type not named in the reviewed source,text,proposed; not approved
+FEAT-00058,MOD-023,file_name,file name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00059,MOD-023,task,task,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00060,MOD-023,inputs_template_content,Inputs: Template content,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00060,MOD-023,recurrence_rule,recurrence rule,type not named in the reviewed source,text,proposed; not approved
+FEAT-00060,MOD-023,and_business,and business,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00061,MOD-023,spreadsheet_file,spreadsheet file,type not named in the reviewed source,text,proposed; not approved
+FEAT-00061,MOD-023,business,business,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00062,MOD-049,field_key,field key,type not named in the reviewed source,text,proposed; not approved
+FEAT-00062,MOD-049,label,label,type not named in the reviewed source,text,proposed; not approved
+FEAT-00062,MOD-049,type,type,type not named in the reviewed source,select,proposed; not approved
+FEAT-00062,MOD-049,required_rule,required rule,type not named in the reviewed source,text,proposed; not approved
+FEAT-00062,MOD-049,owning_record_type,owning record type,type not named in the reviewed source,select,proposed; not approved
+FEAT-00063,MOD-003,guest,guest,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00063,MOD-003,room_type,room type,type not named in the reviewed source,select,proposed; not approved
+FEAT-00063,MOD-003,property,property,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00064,MOD-005,reservation_identifier,reservation identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00065,MOD-015,guest_contact,guest contact,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00065,MOD-015,content,content,type not named in the reviewed source,text,proposed; not approved
+FEAT-00065,MOD-015,time,time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00065,MOD-015,and_itinerary_items,and itinerary items,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00067,MOD-006,room,room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00067,MOD-006,expected_condition,expected condition,type not named in the reviewed source,text,proposed; not approved
+FEAT-00067,MOD-006,found_condition,found condition,type not named in the reviewed source,text,proposed; not approved
+FEAT-00067,MOD-006,note,note,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00068,MOD-045,holder,holder,type not named in the reviewed source,text,proposed; not approved
+FEAT-00068,MOD-045,access_point,access point,type not named in the reviewed source,text,proposed; not approved
+FEAT-00068,MOD-045,and_validity,and validity,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00070,MOD-053,filters_for_time,filters for time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00070,MOD-053,actor,actor,type not named in the reviewed source,text,proposed; not approved
+FEAT-00070,MOD-053,record,record,type not named in the reviewed source,text,proposed; not approved
+FEAT-00070,MOD-053,action,action,type not named in the reviewed source,text,proposed; not approved
+FEAT-00073,MOD-055,inputs_business,Inputs: Business,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00073,MOD-055,rows,rows,type not named in the reviewed source,text,proposed; not approved
+FEAT-00073,MOD-055,and_export_selection,and export selection,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00075,MOD-054,endpoint,endpoint,type not named in the reviewed source,text,proposed; not approved
+FEAT-00075,MOD-054,map,map,type not named in the reviewed source,text,proposed; not approved
+FEAT-00075,MOD-054,and_payload_reference,and payload reference,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00076,MOD-036,billed_party,billed party,type not named in the reviewed source,text,proposed; not approved
+FEAT-00076,MOD-036,lines,lines,type not named in the reviewed source,list,proposed; not approved
+FEAT-00076,MOD-036,and_receipt_allocation,and receipt allocation,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00077,MOD-057,business,business,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00077,MOD-057,recalculation_type,recalculation type,type not named in the reviewed source,select,proposed; not approved
+FEAT-00077,MOD-057,source_record_reference,source record reference,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00079,MOD-023,shift_or_local_shift_reference,shift or local shift reference,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00079,MOD-023,task_identifiers,task identifiers,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00079,MOD-023,employees,employees,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00080,MOD-034,inputs_authorized_locations,Inputs: Authorized locations,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00080,MOD-034,time_records_or_imported_time,time records or imported time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00080,MOD-034,and_configured_calculation_inputs,and configured calculation inputs,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00081,MOD-034,inputs_employees,Inputs: Employees,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00081,MOD-034,and_business,and business,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00082,MOD-029,inputs_announcement_text,Inputs: Announcement text,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00082,MOD-029,audience,audience,type not named in the reviewed source,text,proposed; not approved
+FEAT-00082,MOD-029,approval_steps,approval steps,type not named in the reviewed source,text,proposed; not approved
+FEAT-00082,MOD-029,and_employee_request,and employee request,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00083,MOD-030,inputs_business,Inputs: Business,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00083,MOD-030,job_details,job details,type not named in the reviewed source,text,proposed; not approved
+FEAT-00083,MOD-030,intake_answers,intake answers,type not named in the reviewed source,text,proposed; not approved
+FEAT-00083,MOD-030,status,status,type not named in the reviewed source,select,proposed; not approved
+FEAT-00083,MOD-030,interview_outcome,interview outcome,type not named in the reviewed source,text,proposed; not approved
+FEAT-00083,MOD-030,and_hire_or_no_hire_decision,and hire or no-hire decision,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00084,MOD-024,inputs_business,Inputs: Business,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00084,MOD-024,project_name,project name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00084,MOD-024,members_from_the_owning_business,members from the owning business,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00084,MOD-024,view_choice,view choice,type not named in the reviewed source,text,proposed; not approved
+FEAT-00084,MOD-024,and_document_or_dashboard_content,and document or dashboard content,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00085,MOD-023,task,task,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00085,MOD-023,start,start,type not named in the reviewed source,date,proposed; not approved
+FEAT-00085,MOD-023,end_or_duration,end or duration,type not named in the reviewed source,text,proposed; not approved
+FEAT-00085,MOD-023,note,note,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00086,MOD-059,inputs_language_choice_and_requested_function,Inputs: Language choice and requested function,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00087,MOD-004,reservation_identifier,reservation identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00088,MOD-007,channel,channel,type not named in the reviewed source,text,proposed; not approved
+FEAT-00088,MOD-007,product,product,type not named in the reviewed source,text,proposed; not approved
+FEAT-00088,MOD-007,rate,rate,type not named in the reviewed source,decimal,proposed; not approved
+FEAT-00088,MOD-007,availability,availability,type not named in the reviewed source,text,proposed; not approved
+FEAT-00088,MOD-007,and_restriction,and restriction,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00091,MOD-003,reservation_identifier,reservation identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00093,MOD-003,reservation_identifier,reservation identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00094,MOD-004,reservation_identifier,reservation identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00096,MOD-048,sign_in_identifier,sign-in identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00097,MOD-025,workflow_identifier,workflow identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00097,MOD-025,subject_record,subject record,type not named in the reviewed source,text,proposed; not approved
+FEAT-00097,MOD-025,idempotency_key,idempotency key,type not named in the reviewed source,text,proposed; not approved
+FEAT-00098,MOD-025,step_name,step name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00098,MOD-025,approver_role,approver role,type not named in the reviewed source,text,proposed; not approved
+FEAT-00098,MOD-025,rejection_target_status,rejection target status,type not named in the reviewed source,select,proposed; not approved
+FEAT-00098,MOD-025,whether_comment_is_required_on_rejection,whether comment is required on rejection,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00099,MOD-025,transition,transition,type not named in the reviewed source,text,proposed; not approved
+FEAT-00099,MOD-025,condition_field,condition field,type not named in the reviewed source,text,proposed; not approved
+FEAT-00099,MOD-025,operator,operator,type not named in the reviewed source,text,proposed; not approved
+FEAT-00099,MOD-025,comparison_value,comparison value,type not named in the reviewed source,text,proposed; not approved
+FEAT-00100,MOD-050,target_tenant_or_business_the_server_has_already_authorized,target tenant or business the server has already authorized,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00101,MOD-024,inputs_project,Inputs: Project,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00101,MOD-024,work_item,work item,type not named in the reviewed source,text,proposed; not approved
+FEAT-00101,MOD-024,dependency,dependency,type not named in the reviewed source,text,proposed; not approved
+FEAT-00101,MOD-024,target_status,target status,type not named in the reviewed source,select,proposed; not approved
+FEAT-00101,MOD-024,and_close_or_reopen_request,and close or reopen request,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00102,MOD-024,project_identifier,project identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00103,MOD-050,legal_name,legal name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00104,MOD-029,inputs_announcement_text,Inputs: Announcement text,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00104,MOD-029,audience,audience,type not named in the reviewed source,text,proposed; not approved
+FEAT-00104,MOD-029,approval_steps,approval steps,type not named in the reviewed source,text,proposed; not approved
+FEAT-00104,MOD-029,and_employee_request,and employee request,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00105,MOD-031,timesheet_identifier,timesheet identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00105,MOD-031,decision,decision,type not named in the reviewed source,text,proposed; not approved
+FEAT-00105,MOD-031,comment_on_rejection,comment on rejection,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00106,MOD-009,guest,guest,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00106,MOD-009,product,product,type not named in the reviewed source,text,proposed; not approved
+FEAT-00106,MOD-009,and_notes,and notes,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00107,MOD-008,product,product,type not named in the reviewed source,text,proposed; not approved
+FEAT-00107,MOD-008,occupancy,occupancy,type not named in the reviewed source,text,proposed; not approved
+FEAT-00107,MOD-008,and_guest_contact,and guest contact,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00108,MOD-010,product,product,type not named in the reviewed source,text,proposed; not approved
+FEAT-00108,MOD-010,and_prices,and prices,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00109,MOD-013,identity_fields,identity fields,type not named in the reviewed source,text,proposed; not approved
+FEAT-00109,MOD-013,contacts,contacts,type not named in the reviewed source,text,proposed; not approved
+FEAT-00110,MOD-004,identity_verification_status,identity verification status,type not named in the reviewed source,select,proposed; not approved
+FEAT-00110,MOD-004,assigned_room,assigned room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00110,MOD-004,reservation_identifier,reservation identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00111,MOD-018,check,check,type not named in the reviewed source,text,proposed; not approved
+FEAT-00111,MOD-018,tender_type,tender type,type not named in the reviewed source,select,proposed; not approved
+FEAT-00111,MOD-018,idempotency_key,idempotency key,type not named in the reviewed source,text,proposed; not approved
+FEAT-00112,MOD-036,billed_party,billed party,type not named in the reviewed source,text,proposed; not approved
+FEAT-00112,MOD-036,lines,lines,type not named in the reviewed source,list,proposed; not approved
+FEAT-00112,MOD-036,and_receipt_allocation,and receipt allocation,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00113,MOD-042,storeroom_code,storeroom code,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00113,MOD-042,name,name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00113,MOD-042,site,site,type not named in the reviewed source,text,proposed; not approved
+FEAT-00113,MOD-042,business,business,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00114,MOD-041,supplier_when_the_document_is_a_purchase_order,supplier when the document is a purchase order,type not named in the reviewed source,text,proposed; not approved
+FEAT-00114,MOD-041,business,business,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00115,MOD-048,tenant_identifier,tenant identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00115,MOD-048,realm_name,realm name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00115,MOD-048,allowed_sign_in_identifier_type,allowed sign-in identifier type,type not named in the reviewed source,select,proposed; not approved
+FEAT-00116,MOD-039,payer_reference,payer reference,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00116,MOD-039,and_method_reference,and method reference,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00117,MOD-054,endpoint,endpoint,type not named in the reviewed source,text,proposed; not approved
+FEAT-00117,MOD-054,map,map,type not named in the reviewed source,text,proposed; not approved
+FEAT-00117,MOD-054,and_payload_reference,and payload reference,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00118,MOD-041,document,document,type not named in the reviewed source,text,proposed; not approved
+FEAT-00118,MOD-041,decision,decision,type not named in the reviewed source,text,proposed; not approved
+FEAT-00118,MOD-041,comment_on_rejection,comment on rejection,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00119,MOD-050,confirmation_that_structure_maintenance_is_enabled,confirmation that structure maintenance is enabled,type not named in the reviewed source,boolean,proposed; not approved
+FEAT-00120,MOD-027,source_request,source request,type not named in the reviewed source,text,proposed; not approved
+FEAT-00120,MOD-027,planned_start,planned start,type not named in the reviewed source,text,proposed; not approved
+FEAT-00120,MOD-027,planned_end,planned end,type not named in the reviewed source,text,proposed; not approved
+FEAT-00120,MOD-027,completion_resolution,completion resolution,type not named in the reviewed source,text,proposed; not approved
+FEAT-00121,MOD-013,pipeline_name,pipeline name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00121,MOD-013,stages,stages,type not named in the reviewed source,text,proposed; not approved
+FEAT-00121,MOD-013,opportunity,opportunity,type not named in the reviewed source,text,proposed; not approved
+FEAT-00121,MOD-013,and_activity_note,and activity note,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00122,MOD-037,claimant,claimant,type not named in the reviewed source,text,proposed; not approved
+FEAT-00122,MOD-037,lines,lines,type not named in the reviewed source,list,proposed; not approved
+FEAT-00122,MOD-037,and_decision,and decision,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00123,MOD-025,workflow_identifier,workflow identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00123,MOD-025,source_published_version,source published version,type not named in the reviewed source,text,proposed; not approved
+FEAT-00124,MOD-019,outlet,outlet,type not named in the reviewed source,text,proposed; not approved
+FEAT-00124,MOD-019,guest_name,guest name,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00124,MOD-019,visit_time,visit time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00124,MOD-019,party_size,party size,type not named in the reviewed source,text,proposed; not approved
+FEAT-00125,MOD-013,identity_fields,identity fields,type not named in the reviewed source,text,proposed; not approved
+FEAT-00125,MOD-013,contacts,contacts,type not named in the reviewed source,text,proposed; not approved
+FEAT-00126,MOD-011,content_text,content text,type not named in the reviewed source,text,proposed; not approved
+FEAT-00126,MOD-011,language,language,type not named in the reviewed source,text,proposed; not approved
+FEAT-00126,MOD-011,and_media_reference,and media reference,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00127,MOD-012,source,source,type not named in the reviewed source,text,proposed; not approved
+FEAT-00127,MOD-012,product,product,type not named in the reviewed source,text,proposed; not approved
+FEAT-00127,MOD-012,and_rates,and rates,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00128,MOD-015,guest_contact,guest contact,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00128,MOD-015,content,content,type not named in the reviewed source,text,proposed; not approved
+FEAT-00128,MOD-015,time,time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00128,MOD-015,and_itinerary_items,and itinerary items,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00129,MOD-016,source,source,type not named in the reviewed source,text,proposed; not approved
+FEAT-00129,MOD-016,comment,comment,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00129,MOD-016,rating,rating,type not named in the reviewed source,text,proposed; not approved
+FEAT-00129,MOD-016,and_response,and response,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00130,MOD-045,holder,holder,type not named in the reviewed source,text,proposed; not approved
+FEAT-00130,MOD-045,access_point,access point,type not named in the reviewed source,text,proposed; not approved
+FEAT-00130,MOD-045,and_validity,and validity,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00131,MOD-015,guest_contact,guest contact,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00131,MOD-015,content,content,type not named in the reviewed source,text,proposed; not approved
+FEAT-00131,MOD-015,time,time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00131,MOD-015,and_itinerary_items,and itinerary items,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00132,MOD-020,service,service,type not named in the reviewed source,text,proposed; not approved
+FEAT-00132,MOD-020,therapist,therapist,type not named in the reviewed source,text,proposed; not approved
+FEAT-00132,MOD-020,time,time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00132,MOD-020,and_guest,and guest,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00133,MOD-022,event_name,event name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00133,MOD-022,space,space,type not named in the reviewed source,text,proposed; not approved
+FEAT-00133,MOD-022,and_attendance,and attendance,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00134,MOD-043,member,member,type not named in the reviewed source,text,proposed; not approved
+FEAT-00134,MOD-043,type,type,type not named in the reviewed source,select,proposed; not approved
+FEAT-00134,MOD-043,and_term,and term,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00135,MOD-039,payment,payment,type not named in the reviewed source,text,proposed; not approved
+FEAT-00135,MOD-039,risk_result,risk result,type not named in the reviewed source,text,proposed; not approved
+FEAT-00135,MOD-039,and_decision,and decision,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00137,MOD-035,course,course,type not named in the reviewed source,text,proposed; not approved
+FEAT-00137,MOD-035,learner,learner,type not named in the reviewed source,text,proposed; not approved
+FEAT-00138,MOD-008,product,product,type not named in the reviewed source,text,proposed; not approved
+FEAT-00138,MOD-008,occupancy,occupancy,type not named in the reviewed source,text,proposed; not approved
+FEAT-00138,MOD-008,and_guest_contact,and guest contact,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00139,MOD-012,source,source,type not named in the reviewed source,text,proposed; not approved
+FEAT-00139,MOD-012,product,product,type not named in the reviewed source,text,proposed; not approved
+FEAT-00139,MOD-012,and_rates,and rates,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00140,MOD-022,source,source,type not named in the reviewed source,text,proposed; not approved
+FEAT-00140,MOD-022,and_estimated_size,and estimated size,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00141,MOD-021,course,course,type not named in the reviewed source,text,proposed; not approved
+FEAT-00141,MOD-021,time,time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00141,MOD-021,players,players,type not named in the reviewed source,text,proposed; not approved
+FEAT-00141,MOD-021,and_booking_contact,and booking contact,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00142,MOD-044,vehicle_reference,vehicle reference,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00142,MOD-044,location,location,type not named in the reviewed source,text,proposed; not approved
+FEAT-00142,MOD-044,and_payment_reference,and payment reference,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00143,MOD-046,room,room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00143,MOD-046,mode,mode,type not named in the reviewed source,text,proposed; not approved
+FEAT-00143,MOD-046,and_setpoint,and setpoint,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00144,MOD-046,category,category,type not named in the reviewed source,text,proposed; not approved
+FEAT-00144,MOD-046,period,period,type not named in the reviewed source,date,proposed; not approved
+FEAT-00144,MOD-046,and_value,and value,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00145,MOD-045,guest_or_device,guest or device,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00145,MOD-045,room,room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00145,MOD-045,and_grant_period,and grant period,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00146,MOD-038,period,period,type not named in the reviewed source,date,proposed; not approved
+FEAT-00146,MOD-038,lines,lines,type not named in the reviewed source,list,proposed; not approved
+FEAT-00146,MOD-038,and_decision,and decision,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00147,MOD-036,period,period,type not named in the reviewed source,date,proposed; not approved
+FEAT-00148,MOD-029,allowed_site_identifiers,allowed site identifiers,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00148,MOD-029,employee_numbering_rule,employee numbering rule,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00148,MOD-029,whether_attendance_may_use_the_minimum_employee_record,whether attendance may use the minimum employee record,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00149,MOD-017,outlet,outlet,type not named in the reviewed source,text,proposed; not approved
+FEAT-00149,MOD-017,table,table,type not named in the reviewed source,text,proposed; not approved
+FEAT-00149,MOD-017,items,items,type not named in the reviewed source,text,proposed; not approved
+FEAT-00149,MOD-017,and_quantities,and quantities,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00150,MOD-024,inputs_project,Inputs: Project,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00150,MOD-024,work_item,work item,type not named in the reviewed source,text,proposed; not approved
+FEAT-00150,MOD-024,dependency,dependency,type not named in the reviewed source,text,proposed; not approved
+FEAT-00150,MOD-024,target_status,target status,type not named in the reviewed source,select,proposed; not approved
+FEAT-00150,MOD-024,and_close_or_reopen_request,and close or reopen request,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00151,MOD-047,both_guest_references_and_the_data_fields_allowed_for_exchange,both guest references and the data fields allowed for exchange,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00152,MOD-050,current_business_context,Current business context,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00153,MOD-051,instance,instance,type not named in the reviewed source,text,proposed; not approved
+FEAT-00153,MOD-051,action,action,type not named in the reviewed source,text,proposed; not approved
+FEAT-00153,MOD-051,comment_when_required,comment when required,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00153,MOD-051,idempotency_key,idempotency key,type not named in the reviewed source,text,proposed; not approved
+FEAT-00154,MOD-039,payer_reference,payer reference,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00154,MOD-039,and_method_reference,and method reference,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00155,MOD-023,type_name,type name,type not named in the reviewed source,select,proposed; not approved
+FEAT-00155,MOD-023,approval_required_flag,approval required flag,type not named in the reviewed source,boolean,proposed; not approved
+FEAT-00155,MOD-023,default_priority,default priority,type not named in the reviewed source,text,proposed; not approved
+FEAT-00156,MOD-023,task,task,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00156,MOD-023,checklist_item_text,checklist item text,type not named in the reviewed source,text,proposed; not approved
+FEAT-00156,MOD-023,required_flag,required flag,type not named in the reviewed source,boolean,proposed; not approved
+FEAT-00156,MOD-023,completion_flag,completion flag,type not named in the reviewed source,boolean,proposed; not approved
+FEAT-00157,MOD-023,task,task,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00157,MOD-023,comment_text,comment text,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00158,MOD-015,guest_contact,guest contact,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00158,MOD-015,content,content,type not named in the reviewed source,text,proposed; not approved
+FEAT-00158,MOD-015,time,time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00158,MOD-015,and_itinerary_items,and itinerary items,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00159,MOD-002,room,room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00159,MOD-002,reason,reason,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00159,MOD-002,expected_return,expected return,type not named in the reviewed source,text,proposed; not approved
+FEAT-00160,MOD-004,reservation_identifier,reservation identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00161,MOD-004,assigned_room,assigned room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00162,MOD-004,stay,stay,type not named in the reviewed source,text,proposed; not approved
+FEAT-00162,MOD-004,reason,reason,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00163,MOD-004,assigned_room,assigned room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00163,MOD-004,reservation_identifier,reservation identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00165,MOD-002,assigned_room,assigned room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00165,MOD-002,reservation_identifier,reservation identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00166,MOD-002,reservation_identifier,reservation identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00167,MOD-002,assigned_room,assigned room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00168,MOD-018,item_name,item name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00168,MOD-018,price,price,type not named in the reviewed source,decimal,proposed; not approved
+FEAT-00168,MOD-018,outlet,outlet,type not named in the reviewed source,text,proposed; not approved
+FEAT-00168,MOD-018,active_flag,active flag,type not named in the reviewed source,boolean,proposed; not approved
+FEAT-00169,MOD-045,guest_or_device,guest or device,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00169,MOD-045,room,room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00169,MOD-045,and_grant_period,and grant period,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00170,MOD-007,channel,channel,type not named in the reviewed source,text,proposed; not approved
+FEAT-00170,MOD-007,product,product,type not named in the reviewed source,text,proposed; not approved
+FEAT-00170,MOD-007,rate,rate,type not named in the reviewed source,decimal,proposed; not approved
+FEAT-00170,MOD-007,availability,availability,type not named in the reviewed source,text,proposed; not approved
+FEAT-00170,MOD-007,and_restriction,and restriction,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00171,MOD-007,channel,channel,type not named in the reviewed source,text,proposed; not approved
+FEAT-00171,MOD-007,product,product,type not named in the reviewed source,text,proposed; not approved
+FEAT-00171,MOD-007,rate,rate,type not named in the reviewed source,decimal,proposed; not approved
+FEAT-00171,MOD-007,availability,availability,type not named in the reviewed source,text,proposed; not approved
+FEAT-00171,MOD-007,and_restriction,and restriction,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00172,MOD-007,channel,channel,type not named in the reviewed source,text,proposed; not approved
+FEAT-00172,MOD-007,product,product,type not named in the reviewed source,text,proposed; not approved
+FEAT-00172,MOD-007,rate,rate,type not named in the reviewed source,decimal,proposed; not approved
+FEAT-00172,MOD-007,availability,availability,type not named in the reviewed source,text,proposed; not approved
+FEAT-00172,MOD-007,and_restriction,and restriction,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00173,MOD-041,purchase_order_identifier,purchase order identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00174,MOD-009,guest,guest,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00174,MOD-009,product,product,type not named in the reviewed source,text,proposed; not approved
+FEAT-00174,MOD-009,and_notes,and notes,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00175,MOD-024,inputs_business,Inputs: Business,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00175,MOD-024,project_name,project name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00175,MOD-024,members_from_the_owning_business,members from the owning business,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00175,MOD-024,view_choice,view choice,type not named in the reviewed source,text,proposed; not approved
+FEAT-00175,MOD-024,and_document_or_dashboard_content,and document or dashboard content,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00178,MOD-055,inputs_business,Inputs: Business,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00178,MOD-055,rows,rows,type not named in the reviewed source,text,proposed; not approved
+FEAT-00178,MOD-055,and_export_selection,and export selection,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00182,MOD-026,assigned_room,assigned room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00183,MOD-029,inputs_announcement_text,Inputs: Announcement text,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00183,MOD-029,audience,audience,type not named in the reviewed source,text,proposed; not approved
+FEAT-00183,MOD-029,approval_steps,approval steps,type not named in the reviewed source,text,proposed; not approved
+FEAT-00183,MOD-029,and_employee_request,and employee request,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00184,MOD-050,new_business_name,new business name,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00184,MOD-050,business_type,business type,type not named in the reviewed source,select,proposed; not approved
+FEAT-00185,MOD-023,task,task,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00185,MOD-023,assignee_identifiers,assignee identifiers,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00186,MOD-050,record_identifier,record identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00187,MOD-050,none_accepted,None accepted,type not named in the reviewed source,text,proposed; not approved
+FEAT-00189,MOD-033,inputs_business,Inputs: Business,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00189,MOD-033,shift_policy,shift policy,type not named in the reviewed source,text,proposed; not approved
+FEAT-00189,MOD-033,shift_times,shift times,type not named in the reviewed source,text,proposed; not approved
+FEAT-00189,MOD-033,and_eligible_employee,and eligible employee,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00192,MOD-001,assigned_room,assigned room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00192,MOD-001,reservation_identifier,reservation identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00193,MOD-052,recipient,recipient,type not named in the reviewed source,text,proposed; not approved
+FEAT-00193,MOD-052,business,business,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00193,MOD-052,event_type,event type,type not named in the reviewed source,select,proposed; not approved
+FEAT-00193,MOD-052,subject_record,subject record,type not named in the reviewed source,text,proposed; not approved
+FEAT-00193,MOD-052,message,message,type not named in the reviewed source,text,proposed; not approved
+FEAT-00194,MOD-056,inputs_report,Inputs: Report,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00194,MOD-056,business_scope,business scope,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00195,MOD-058,connection_reference,connection reference,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00195,MOD-058,payment_reference,payment reference,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00196,MOD-031,employee_identifier,employee identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00196,MOD-031,display_name,display name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00196,MOD-031,business_membership,business membership,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00196,MOD-031,active_state,active state,type not named in the reviewed source,boolean,proposed; not approved
+FEAT-00197,MOD-031,require_location,require location,type not named in the reviewed source,text,proposed; not approved
+FEAT-00197,MOD-031,allow_correction,allow correction,type not named in the reviewed source,text,proposed; not approved
+FEAT-00197,MOD-031,expected_sequence_rules,expected sequence rules,type not named in the reviewed source,text,proposed; not approved
+FEAT-00197,MOD-031,timezone_of_the_site,timezone of the site,type not named in the reviewed source,text,proposed; not approved
+FEAT-00198,MOD-031,clock_fields,Clock fields,type not named in the reviewed source,text,proposed; not approved
+FEAT-00198,MOD-031,source_mobile,source MOBILE,type not named in the reviewed source,text,proposed; not approved
+FEAT-00198,MOD-031,idempotency_key,idempotency key,type not named in the reviewed source,text,proposed; not approved
+FEAT-00198,MOD-031,device_capture_time_as_evidence_only,device capture time as evidence only,type not named in the reviewed source,text,proposed; not approved
+FEAT-00199,MOD-031,accepted_clock_time,accepted clock time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00199,MOD-031,applicable_shift_start_or_end,applicable shift start or end,type not named in the reviewed source,text,proposed; not approved
+FEAT-00200,MOD-031,attendance_record,attendance record,type not named in the reviewed source,text,proposed; not approved
+FEAT-00200,MOD-031,missing_event_type,missing event type,type not named in the reviewed source,select,proposed; not approved
+FEAT-00200,MOD-031,proposed_value,proposed value,type not named in the reviewed source,text,proposed; not approved
+FEAT-00201,MOD-031,correction_identifier,correction identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00201,MOD-031,original_event,original event,type not named in the reviewed source,text,proposed; not approved
+FEAT-00201,MOD-031,requested_value,requested value,type not named in the reviewed source,text,proposed; not approved
+FEAT-00201,MOD-031,decision_approve_or_reject,decision APPROVE or REJECT,type not named in the reviewed source,text,proposed; not approved
+FEAT-00201,MOD-031,comment_required_on_rejection,comment required on rejection,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00201,MOD-031,approved_value_when_policy_permits,approved value when policy permits,type not named in the reviewed source,text,proposed; not approved
+FEAT-00202,MOD-031,site,site,type not named in the reviewed source,text,proposed; not approved
+FEAT-00202,MOD-031,employee_filters_inside_scope,employee filters inside scope,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00203,MOD-031,approved_timesheet_period,approved timesheet period,type not named in the reviewed source,text,proposed; not approved
+FEAT-00203,MOD-031,business,business,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00204,MOD-023,priority_low,priority LOW,type not named in the reviewed source,text,proposed; not approved
+FEAT-00204,MOD-023,medium,MEDIUM,type not named in the reviewed source,text,proposed; not approved
+FEAT-00204,MOD-023,high_or_critical_due_time,"HIGH, or CRITICAL; due time",type not named in the reviewed source,text,proposed; not approved
+FEAT-00205,MOD-023,decision_approve_or_reject,decision APPROVE or REJECT,type not named in the reviewed source,text,proposed; not approved
+FEAT-00205,MOD-023,comment_required_on_rejection,comment required on rejection,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00206,MOD-023,task,task,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00206,MOD-023,new_assignees,new assignees,type not named in the reviewed source,text,proposed; not approved
+FEAT-00206,MOD-023,reason,reason,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00207,MOD-023,task_deadline,task deadline,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00207,MOD-023,current_state,current state,type not named in the reviewed source,select,proposed; not approved
+FEAT-00208,MOD-023,task,task,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00208,MOD-023,reopen_reason_when_reopening,reopen reason when reopening,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00209,MOD-023,task,task,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00209,MOD-023,assignee_in_another_business,assignee in another business,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00210,MOD-025,stages,stages,type not named in the reviewed source,text,proposed; not approved
+FEAT-00210,MOD-025,statuses,statuses,type not named in the reviewed source,select,proposed; not approved
+FEAT-00210,MOD-025,transitions,transitions,type not named in the reviewed source,text,proposed; not approved
+FEAT-00210,MOD-025,initial_status,initial status,type not named in the reviewed source,select,proposed; not approved
+FEAT-00210,MOD-025,terminal_statuses,terminal statuses,type not named in the reviewed source,select,proposed; not approved
+FEAT-00211,MOD-025,definition_identifier,definition identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00211,MOD-025,draft_version,draft version,type not named in the reviewed source,text,proposed; not approved
+FEAT-00212,MOD-025,workflow_identifier,workflow identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00212,MOD-025,reason,reason,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00213,MOD-025,workflow_identifier_selected_for_the_subject,workflow identifier selected for the subject,type not named in the reviewed source,select,proposed; not approved
+FEAT-00214,MOD-025,instance,instance,type not named in the reviewed source,text,proposed; not approved
+FEAT-00214,MOD-025,step,step,type not named in the reviewed source,text,proposed; not approved
+FEAT-00214,MOD-025,deadline,deadline,type not named in the reviewed source,text,proposed; not approved
+FEAT-00215,MOD-025,start_roles,start roles,type not named in the reviewed source,text,proposed; not approved
+FEAT-00215,MOD-025,step_roles,step roles,type not named in the reviewed source,text,proposed; not approved
+FEAT-00216,MOD-050,customer_name,customer name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00216,MOD-050,primary_contact,primary contact,type not named in the reviewed source,text,proposed; not approved
+FEAT-00216,MOD-050,recorded_commercial_entitlement_reference,recorded commercial entitlement reference,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00216,MOD-050,first_administrator_email,first administrator email,type not named in the reviewed source,email,proposed; not approved
+FEAT-00217,MOD-050,business_name,business name,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00217,MOD-050,business_type,business type,type not named in the reviewed source,select,proposed; not approved
+FEAT-00217,MOD-050,optional_site,optional site,type not named in the reviewed source,text,proposed; not approved
+FEAT-00218,MOD-050,email,email,type not named in the reviewed source,email,proposed; not approved
+FEAT-00218,MOD-050,display_name,display name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00218,MOD-050,business,business,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00218,MOD-050,role,role,type not named in the reviewed source,text,proposed; not approved
+FEAT-00218,MOD-050,scope,scope,type not named in the reviewed source,text,proposed; not approved
+FEAT-00218,MOD-050,optional_employee_link,optional employee link,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00219,MOD-057,tenant,tenant,type not named in the reviewed source,text,proposed; not approved
+FEAT-00219,MOD-057,catalog_module_identifier,catalog module identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00219,MOD-057,entitled_or_withdrawn,entitled or withdrawn,type not named in the reviewed source,text,proposed; not approved
+FEAT-00219,MOD-057,effective_time,effective time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00220,MOD-057,business,business,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00220,MOD-057,module_identifier,module identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00220,MOD-057,action_activate_or_deactivate,action ACTIVATE or DEACTIVATE,type not named in the reviewed source,text,proposed; not approved
+FEAT-00221,MOD-048,normalized_email,normalized email,type not named in the reviewed source,email,proposed; not approved
+FEAT-00221,MOD-048,display_name,display name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00221,MOD-048,optional_employee_link,optional employee link,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00222,MOD-049,user,user,type not named in the reviewed source,text,proposed; not approved
+FEAT-00222,MOD-049,role,role,type not named in the reviewed source,text,proposed; not approved
+FEAT-00222,MOD-049,scope,scope,type not named in the reviewed source,text,proposed; not approved
+FEAT-00222,MOD-049,scope_identifiers_when_the_scope_is_not_business_wide,scope identifiers when the scope is not business-wide,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00222,MOD-049,grant_version,grant version,type not named in the reviewed source,text,proposed; not approved
+FEAT-00223,MOD-049,authenticated_caller,Authenticated caller,type not named in the reviewed source,text,proposed; not approved
+FEAT-00223,MOD-049,server_derived_tenant_and_business,server-derived tenant and business,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00223,MOD-049,target_record,target record,type not named in the reviewed source,text,proposed; not approved
+FEAT-00223,MOD-049,required_permission,required permission,type not named in the reviewed source,text,proposed; not approved
+FEAT-00224,MOD-029,employee_identifier,employee identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00224,MOD-029,display_name,display name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00224,MOD-029,business_membership,business membership,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00224,MOD-029,active_state,active state,type not named in the reviewed source,boolean,proposed; not approved
+FEAT-00224,MOD-029,and_other_fields_the_business_marks_required,and other fields the business marks required,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00225,MOD-029,employee,employee,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00225,MOD-029,business,business,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00226,MOD-029,employee,employee,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00226,MOD-029,offboard_reason,offboard reason,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00227,MOD-031,shift_start,shift start,type not named in the reviewed source,text,proposed; not approved
+FEAT-00227,MOD-031,shift_end,shift end,type not named in the reviewed source,text,proposed; not approved
+FEAT-00227,MOD-031,site,site,type not named in the reviewed source,text,proposed; not approved
+FEAT-00227,MOD-031,applicable_employee_group,applicable employee group,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00228,MOD-031,attendance_duration_and_the_applicable_overtime_rule,attendance duration and the applicable overtime rule,type not named in the reviewed source,text,proposed; not approved
+FEAT-00228,MOD-031,when_one_exists,when one exists,type not named in the reviewed source,text,proposed; not approved
+FEAT-00229,MOD-050,tenant,tenant,type not named in the reviewed source,text,proposed; not approved
+FEAT-00229,MOD-050,action_activate,action ACTIVATE,type not named in the reviewed source,text,proposed; not approved
+FEAT-00229,MOD-050,suspend,SUSPEND,type not named in the reviewed source,text,proposed; not approved
+FEAT-00229,MOD-050,restore_or_retire,"RESTORE, or RETIRE",type not named in the reviewed source,text,proposed; not approved
+FEAT-00229,MOD-050,reason_for_suspend_or_retire,reason for suspend or retire,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00230,MOD-050,user,user,type not named in the reviewed source,text,proposed; not approved
+FEAT-00230,MOD-050,second_business,second business,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00230,MOD-050,role_for_that_business,role for that business,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00231,MOD-050,site_code,site code,type not named in the reviewed source,text,proposed; not approved
+FEAT-00231,MOD-050,site_name,site name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00231,MOD-050,location_name,location name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00231,MOD-050,parent_location,parent location,type not named in the reviewed source,text,proposed; not approved
+FEAT-00231,MOD-050,active_flag,active flag,type not named in the reviewed source,boolean,proposed; not approved
+FEAT-00232,MOD-057,master_data_type,master-data type,type not named in the reviewed source,select,proposed; not approved
+FEAT-00232,MOD-057,requested_classification,requested classification,type not named in the reviewed source,text,proposed; not approved
+FEAT-00233,MOD-025,template_name,template name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00233,MOD-025,source_definition_or_blank_template,source definition or blank template,type not named in the reviewed source,text,proposed; not approved
+FEAT-00233,MOD-025,business,business,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00234,MOD-023,successor_task,successor task,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00234,MOD-023,predecessor_task,predecessor task,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00235,MOD-048,business_identifier_that_the_server_already_knows_the_user_may_enter,business identifier that the server already knows the user may enter,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00236,MOD-031,same_as_feat_00023,Same as FEAT-00023,type not named in the reviewed source,text,proposed; not approved
+FEAT-00236,MOD-031,plus_source_web,plus source WEB,type not named in the reviewed source,text,proposed; not approved
+FEAT-00237,MOD-023,status,status,type not named in the reviewed source,select,proposed; not approved
+FEAT-00237,MOD-023,assignee,assignee,type not named in the reviewed source,text,proposed; not approved
+FEAT-00237,MOD-023,overdue_filters_inside_scope,overdue filters inside scope,type not named in the reviewed source,text,proposed; not approved
+FEAT-00238,MOD-024,project_name,project name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00238,MOD-024,business,business,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00238,MOD-024,start,start,type not named in the reviewed source,date,proposed; not approved
+FEAT-00238,MOD-024,end,end,type not named in the reviewed source,date,proposed; not approved
+FEAT-00239,MOD-024,project,project,type not named in the reviewed source,text,proposed; not approved
+FEAT-00239,MOD-024,member,member,type not named in the reviewed source,text,proposed; not approved
+FEAT-00239,MOD-024,project_role,project role,type not named in the reviewed source,text,proposed; not approved
+FEAT-00240,MOD-024,project,project,type not named in the reviewed source,text,proposed; not approved
+FEAT-00240,MOD-024,reason,reason,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00241,MOD-030,inputs_business,Inputs: Business,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00241,MOD-030,job_details,job details,type not named in the reviewed source,text,proposed; not approved
+FEAT-00241,MOD-030,intake_answers,intake answers,type not named in the reviewed source,text,proposed; not approved
+FEAT-00241,MOD-030,status,status,type not named in the reviewed source,select,proposed; not approved
+FEAT-00241,MOD-030,interview_outcome,interview outcome,type not named in the reviewed source,text,proposed; not approved
+FEAT-00241,MOD-030,and_hire_or_no_hire_decision,and hire or no-hire decision,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00242,MOD-030,inputs_business,Inputs: Business,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00242,MOD-030,job_details,job details,type not named in the reviewed source,text,proposed; not approved
+FEAT-00242,MOD-030,intake_answers,intake answers,type not named in the reviewed source,text,proposed; not approved
+FEAT-00242,MOD-030,status,status,type not named in the reviewed source,select,proposed; not approved
+FEAT-00242,MOD-030,interview_outcome,interview outcome,type not named in the reviewed source,text,proposed; not approved
+FEAT-00242,MOD-030,and_hire_or_no_hire_decision,and hire or no-hire decision,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00243,MOD-030,inputs_business,Inputs: Business,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00243,MOD-030,job_details,job details,type not named in the reviewed source,text,proposed; not approved
+FEAT-00243,MOD-030,intake_answers,intake answers,type not named in the reviewed source,text,proposed; not approved
+FEAT-00243,MOD-030,status,status,type not named in the reviewed source,select,proposed; not approved
+FEAT-00243,MOD-030,interview_outcome,interview outcome,type not named in the reviewed source,text,proposed; not approved
+FEAT-00243,MOD-030,and_hire_or_no_hire_decision,and hire or no-hire decision,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00244,MOD-030,inputs_business,Inputs: Business,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00244,MOD-030,job_details,job details,type not named in the reviewed source,text,proposed; not approved
+FEAT-00244,MOD-030,intake_answers,intake answers,type not named in the reviewed source,text,proposed; not approved
+FEAT-00244,MOD-030,status,status,type not named in the reviewed source,select,proposed; not approved
+FEAT-00244,MOD-030,interview_outcome,interview outcome,type not named in the reviewed source,text,proposed; not approved
+FEAT-00244,MOD-030,and_hire_or_no_hire_decision,and hire or no-hire decision,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00245,MOD-032,leave_request,leave request,type not named in the reviewed source,text,proposed; not approved
+FEAT-00245,MOD-032,reason,reason,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00246,MOD-032,same_as_the_leave_commands,Same as the leave commands,type not named in the reviewed source,text,proposed; not approved
+FEAT-00247,MOD-033,shift_templates,shift templates,type not named in the reviewed source,text,proposed; not approved
+FEAT-00247,MOD-033,overlap_rule,overlap rule,type not named in the reviewed source,text,proposed; not approved
+FEAT-00247,MOD-033,publish_requirement,publish requirement,type not named in the reviewed source,text,proposed; not approved
+FEAT-00248,MOD-033,shift,shift,type not named in the reviewed source,text,proposed; not approved
+FEAT-00248,MOD-033,employee,employee,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00249,MOD-034,inputs_authorized_locations,Inputs: Authorized locations,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00249,MOD-034,time_records_or_imported_time,time records or imported time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00249,MOD-034,and_configured_calculation_inputs,and configured calculation inputs,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00250,MOD-034,inputs_authorized_locations,Inputs: Authorized locations,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00250,MOD-034,time_records_or_imported_time,time records or imported time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00250,MOD-034,and_configured_calculation_inputs,and configured calculation inputs,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00251,MOD-034,inputs_authorized_locations,Inputs: Authorized locations,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00251,MOD-034,time_records_or_imported_time,time records or imported time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00251,MOD-034,and_configured_calculation_inputs,and configured calculation inputs,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00252,MOD-001,property_name,property name,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00252,MOD-001,business,business,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00252,MOD-001,timezone,timezone,type not named in the reviewed source,text,proposed; not approved
+FEAT-00252,MOD-001,site,site,type not named in the reviewed source,text,proposed; not approved
+FEAT-00254,MOD-001,inspection_required_flag,inspection required flag,type not named in the reviewed source,boolean,proposed; not approved
+FEAT-00254,MOD-001,out_of_service_sellability,out-of-service sellability,type not named in the reviewed source,text,proposed; not approved
+FEAT-00261,MOD-001,reservation_identifier,reservation identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00263,MOD-002,room_type_code,room type code,type not named in the reviewed source,select,proposed; not approved
+FEAT-00263,MOD-002,name,name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00263,MOD-002,property,property,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00263,MOD-002,occupancy_capacity_reference,occupancy capacity reference,type not named in the reviewed source,integer,proposed; not approved
+FEAT-00264,MOD-002,room_number,room number,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00264,MOD-002,room_type,room type,type not named in the reviewed source,select,proposed; not approved
+FEAT-00264,MOD-002,property,property,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00264,MOD-002,active_flag,active flag,type not named in the reviewed source,boolean,proposed; not approved
+FEAT-00268,MOD-002,room,room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00268,MOD-002,condition_dirty,condition dirty,type not named in the reviewed source,text,proposed; not approved
+FEAT-00268,MOD-002,clean,clean,type not named in the reviewed source,text,proposed; not approved
+FEAT-00268,MOD-002,inspected_or_pickup,"inspected, or pickup",type not named in the reviewed source,text,proposed; not approved
+FEAT-00269,MOD-002,room,room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00269,MOD-002,inspection_result,inspection result,type not named in the reviewed source,text,proposed; not approved
+FEAT-00269,MOD-002,notes,notes,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00270,MOD-002,room,room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00270,MOD-002,work_order,work order,type not named in the reviewed source,text,proposed; not approved
+FEAT-00270,MOD-002,reason,reason,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00271,MOD-002,reservation,reservation,type not named in the reviewed source,text,proposed; not approved
+FEAT-00271,MOD-002,room_type,room type,type not named in the reviewed source,select,proposed; not approved
+FEAT-00272,MOD-002,reservation_identifier,reservation identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00274,MOD-002,property,property,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00274,MOD-002,room_type,room type,type not named in the reviewed source,select,proposed; not approved
+FEAT-00275,MOD-003,reservation_identifier,reservation identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00276,MOD-003,changed_fields,changed fields,type not named in the reviewed source,text,proposed; not approved
+FEAT-00276,MOD-003,reservation_version,reservation version,type not named in the reviewed source,text,proposed; not approved
+FEAT-00277,MOD-003,guarantee_type,guarantee type,type not named in the reviewed source,select,proposed; not approved
+FEAT-00277,MOD-003,currency,currency,type not named in the reviewed source,text,proposed; not approved
+FEAT-00277,MOD-003,reference,reference,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00278,MOD-003,reservation,reservation,type not named in the reviewed source,text,proposed; not approved
+FEAT-00278,MOD-003,reason,reason,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00281,MOD-003,guest_name,guest name,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00281,MOD-003,contact_needed_for_the_stay,contact needed for the stay,type not named in the reviewed source,text,proposed; not approved
+FEAT-00281,MOD-003,booking_source,booking source,type not named in the reviewed source,text,proposed; not approved
+FEAT-00282,MOD-003,room_type_identifier,room type identifier,type not named in the reviewed source,select,proposed; not approved
+FEAT-00286,MOD-004,reservation,reservation,type not named in the reviewed source,text,proposed; not approved
+FEAT-00286,MOD-004,registered_guest_name,registered guest name,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00286,MOD-004,required_registration_fields_configured_by_the_property,required registration fields configured by the property,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00287,MOD-004,verification_status,verification status,type not named in the reviewed source,select,proposed; not approved
+FEAT-00287,MOD-004,method_label,method label,type not named in the reviewed source,select,proposed; not approved
+FEAT-00287,MOD-004,time,time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00288,MOD-004,reservation_identifier,reservation identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00289,MOD-004,walk_in_reservation,walk-in reservation,type not named in the reviewed source,text,proposed; not approved
+FEAT-00289,MOD-004,assigned_room,assigned room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00289,MOD-004,registration,registration,type not named in the reviewed source,text,proposed; not approved
+FEAT-00289,MOD-004,identity_status,identity status,type not named in the reviewed source,select,proposed; not approved
+FEAT-00290,MOD-004,reservation_identifier,reservation identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00291,MOD-004,reservation_identifier,reservation identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00292,MOD-004,reservation_identifier,reservation identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00293,MOD-004,stay,stay,type not named in the reviewed source,text,proposed; not approved
+FEAT-00293,MOD-004,exception_reason,exception reason,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00293,MOD-004,blocking_item,blocking item,type not named in the reviewed source,text,proposed; not approved
+FEAT-00294,MOD-004,reservation_identifier,reservation identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00296,MOD-004,reservation_identifier,reservation identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00297,MOD-004,reservation_identifier,reservation identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00304,MOD-005,reservation_identifier,reservation identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00307,MOD-005,reservation_identifier,reservation identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00308,MOD-005,reservation_identifier,reservation identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00310,MOD-005,folio,folio,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00310,MOD-005,settlement_reference,settlement reference,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00315,MOD-006,room,room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00315,MOD-006,assignee,assignee,type not named in the reviewed source,text,proposed; not approved
+FEAT-00315,MOD-006,assignment_mode_manual_or_automatic,assignment mode manual or automatic,type not named in the reviewed source,text,proposed; not approved
+FEAT-00317,MOD-006,room,room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00317,MOD-006,release_reason,release reason,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00319,MOD-006,inspection,inspection,type not named in the reviewed source,text,proposed; not approved
+FEAT-00319,MOD-006,notes,notes,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00320,MOD-006,room,room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00320,MOD-006,description,description,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00332,MOD-027,work_order,work order,type not named in the reviewed source,text,proposed; not approved
+FEAT-00332,MOD-027,employee_or_team,employee or team,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00332,MOD-027,planned_start,planned start,type not named in the reviewed source,text,proposed; not approved
+FEAT-00332,MOD-027,planned_end,planned end,type not named in the reviewed source,text,proposed; not approved
+FEAT-00333,MOD-027,work_order,work order,type not named in the reviewed source,text,proposed; not approved
+FEAT-00333,MOD-027,labor_duration,labor duration,type not named in the reviewed source,text,proposed; not approved
+FEAT-00333,MOD-027,part,part,type not named in the reviewed source,text,proposed; not approved
+FEAT-00334,MOD-027,work_order,work order,type not named in the reviewed source,text,proposed; not approved
+FEAT-00334,MOD-027,room,room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00334,MOD-027,reason,reason,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00335,MOD-027,asset,asset,type not named in the reviewed source,text,proposed; not approved
+FEAT-00335,MOD-027,interval,interval,type not named in the reviewed source,text,proposed; not approved
+FEAT-00335,MOD-027,due_work,due work,type not named in the reviewed source,text,proposed; not approved
+FEAT-00335,MOD-027,and_completion_or_deferral_reason,and completion or deferral reason,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00336,MOD-027,asset,asset,type not named in the reviewed source,text,proposed; not approved
+FEAT-00336,MOD-027,interval,interval,type not named in the reviewed source,text,proposed; not approved
+FEAT-00336,MOD-027,due_work,due work,type not named in the reviewed source,text,proposed; not approved
+FEAT-00336,MOD-027,and_completion_or_deferral_reason,and completion or deferral reason,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00337,MOD-028,asset_identity,asset identity,type not named in the reviewed source,text,proposed; not approved
+FEAT-00337,MOD-028,location,location,type not named in the reviewed source,text,proposed; not approved
+FEAT-00337,MOD-028,and_condition,and condition,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00338,MOD-028,asset_identity,asset identity,type not named in the reviewed source,text,proposed; not approved
+FEAT-00338,MOD-028,location,location,type not named in the reviewed source,text,proposed; not approved
+FEAT-00338,MOD-028,and_condition,and condition,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00339,MOD-028,asset_identity,asset identity,type not named in the reviewed source,text,proposed; not approved
+FEAT-00339,MOD-028,location,location,type not named in the reviewed source,text,proposed; not approved
+FEAT-00339,MOD-028,and_condition,and condition,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00340,MOD-041,supplier_name,supplier name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00340,MOD-041,supplier_code,supplier code,type not named in the reviewed source,text,proposed; not approved
+FEAT-00340,MOD-041,active_flag,active flag,type not named in the reviewed source,boolean,proposed; not approved
+FEAT-00341,MOD-041,purchase_order,purchase order,type not named in the reviewed source,text,proposed; not approved
+FEAT-00341,MOD-041,lines,lines,type not named in the reviewed source,list,proposed; not approved
+FEAT-00341,MOD-041,storeroom_when_inventory_is_active,storeroom when inventory is active,type not named in the reviewed source,boolean,proposed; not approved
+FEAT-00342,MOD-041,document,document,type not named in the reviewed source,text,proposed; not approved
+FEAT-00342,MOD-041,rejection_reason,rejection reason,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00343,MOD-042,storeroom,storeroom,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00343,MOD-042,item,item,type not named in the reviewed source,text,proposed; not approved
+FEAT-00344,MOD-042,storeroom,storeroom,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00344,MOD-042,item,item,type not named in the reviewed source,text,proposed; not approved
+FEAT-00344,MOD-042,reason,reason,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00344,MOD-042,optional_work_order,optional work order,type not named in the reviewed source,text,proposed; not approved
+FEAT-00345,MOD-042,source_storeroom,source storeroom,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00345,MOD-042,destination_storeroom,destination storeroom,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00345,MOD-042,item,item,type not named in the reviewed source,text,proposed; not approved
+FEAT-00346,MOD-042,storeroom,storeroom,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00346,MOD-042,item,item,type not named in the reviewed source,text,proposed; not approved
+FEAT-00347,MOD-054,endpoint,endpoint,type not named in the reviewed source,text,proposed; not approved
+FEAT-00347,MOD-054,map,map,type not named in the reviewed source,text,proposed; not approved
+FEAT-00347,MOD-054,and_payload_reference,and payload reference,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00348,MOD-054,endpoint,endpoint,type not named in the reviewed source,text,proposed; not approved
+FEAT-00348,MOD-054,map,map,type not named in the reviewed source,text,proposed; not approved
+FEAT-00348,MOD-054,and_payload_reference,and payload reference,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00349,MOD-054,endpoint,endpoint,type not named in the reviewed source,text,proposed; not approved
+FEAT-00349,MOD-054,map,map,type not named in the reviewed source,text,proposed; not approved
+FEAT-00349,MOD-054,and_payload_reference,and payload reference,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00350,MOD-036,billed_party,billed party,type not named in the reviewed source,text,proposed; not approved
+FEAT-00350,MOD-036,lines,lines,type not named in the reviewed source,list,proposed; not approved
+FEAT-00350,MOD-036,and_receipt_allocation,and receipt allocation,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00351,MOD-036,billed_party,billed party,type not named in the reviewed source,text,proposed; not approved
+FEAT-00351,MOD-036,lines,lines,type not named in the reviewed source,list,proposed; not approved
+FEAT-00351,MOD-036,and_receipt_allocation,and receipt allocation,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00352,MOD-036,billed_party,billed party,type not named in the reviewed source,text,proposed; not approved
+FEAT-00352,MOD-036,lines,lines,type not named in the reviewed source,list,proposed; not approved
+FEAT-00352,MOD-036,and_receipt_allocation,and receipt allocation,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00353,MOD-036,period,period,type not named in the reviewed source,date,proposed; not approved
+FEAT-00353,MOD-036,and_supplier_or_cash_reference,and supplier or cash reference,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00354,MOD-036,period,period,type not named in the reviewed source,date,proposed; not approved
+FEAT-00354,MOD-036,and_supplier_or_cash_reference,and supplier or cash reference,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00355,MOD-036,period,period,type not named in the reviewed source,date,proposed; not approved
+FEAT-00355,MOD-036,and_supplier_or_cash_reference,and supplier or cash reference,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00356,MOD-036,period,period,type not named in the reviewed source,date,proposed; not approved
+FEAT-00356,MOD-036,and_supplier_or_cash_reference,and supplier or cash reference,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00357,MOD-036,period,period,type not named in the reviewed source,date,proposed; not approved
+FEAT-00357,MOD-036,and_supplier_or_cash_reference,and supplier or cash reference,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00358,MOD-036,period,period,type not named in the reviewed source,date,proposed; not approved
+FEAT-00358,MOD-036,and_supplier_or_cash_reference,and supplier or cash reference,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00359,MOD-036,period,period,type not named in the reviewed source,date,proposed; not approved
+FEAT-00359,MOD-036,and_supplier_or_cash_reference,and supplier or cash reference,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00360,MOD-037,claimant,claimant,type not named in the reviewed source,text,proposed; not approved
+FEAT-00360,MOD-037,lines,lines,type not named in the reviewed source,list,proposed; not approved
+FEAT-00360,MOD-037,and_decision,and decision,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00361,MOD-037,claimant,claimant,type not named in the reviewed source,text,proposed; not approved
+FEAT-00361,MOD-037,lines,lines,type not named in the reviewed source,list,proposed; not approved
+FEAT-00361,MOD-037,and_decision,and decision,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00362,MOD-037,claimant,claimant,type not named in the reviewed source,text,proposed; not approved
+FEAT-00362,MOD-037,lines,lines,type not named in the reviewed source,list,proposed; not approved
+FEAT-00362,MOD-037,and_decision,and decision,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00363,MOD-037,claimant,claimant,type not named in the reviewed source,text,proposed; not approved
+FEAT-00363,MOD-037,lines,lines,type not named in the reviewed source,list,proposed; not approved
+FEAT-00363,MOD-037,and_decision,and decision,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00364,MOD-038,period,period,type not named in the reviewed source,date,proposed; not approved
+FEAT-00364,MOD-038,lines,lines,type not named in the reviewed source,list,proposed; not approved
+FEAT-00364,MOD-038,and_decision,and decision,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00365,MOD-038,period,period,type not named in the reviewed source,date,proposed; not approved
+FEAT-00365,MOD-038,lines,lines,type not named in the reviewed source,list,proposed; not approved
+FEAT-00365,MOD-038,and_decision,and decision,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00366,MOD-038,period,period,type not named in the reviewed source,date,proposed; not approved
+FEAT-00366,MOD-038,lines,lines,type not named in the reviewed source,list,proposed; not approved
+FEAT-00366,MOD-038,and_decision,and decision,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00367,MOD-038,period,period,type not named in the reviewed source,date,proposed; not approved
+FEAT-00367,MOD-038,lines,lines,type not named in the reviewed source,list,proposed; not approved
+FEAT-00367,MOD-038,and_decision,and decision,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00368,MOD-039,payer_reference,payer reference,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00368,MOD-039,and_method_reference,and method reference,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00369,MOD-039,payer_reference,payer reference,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00369,MOD-039,and_method_reference,and method reference,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00370,MOD-039,payment,payment,type not named in the reviewed source,text,proposed; not approved
+FEAT-00370,MOD-039,risk_result,risk result,type not named in the reviewed source,text,proposed; not approved
+FEAT-00370,MOD-039,and_decision,and decision,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00371,MOD-039,payment,payment,type not named in the reviewed source,text,proposed; not approved
+FEAT-00371,MOD-039,risk_result,risk result,type not named in the reviewed source,text,proposed; not approved
+FEAT-00371,MOD-039,and_decision,and decision,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00372,MOD-040,definition,definition,type not named in the reviewed source,text,proposed; not approved
+FEAT-00372,MOD-040,business,business,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00372,MOD-040,period,period,type not named in the reviewed source,date,proposed; not approved
+FEAT-00372,MOD-040,and_filters,and filters,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00373,MOD-040,definition,definition,type not named in the reviewed source,text,proposed; not approved
+FEAT-00373,MOD-040,business,business,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00373,MOD-040,period,period,type not named in the reviewed source,date,proposed; not approved
+FEAT-00373,MOD-040,and_filters,and filters,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00374,MOD-040,definition,definition,type not named in the reviewed source,text,proposed; not approved
+FEAT-00374,MOD-040,business,business,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00374,MOD-040,period,period,type not named in the reviewed source,date,proposed; not approved
+FEAT-00374,MOD-040,and_filters,and filters,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00375,MOD-058,connection_reference,connection reference,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00375,MOD-058,payment_reference,payment reference,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00376,MOD-058,connection_reference,connection reference,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00376,MOD-058,payment_reference,payment reference,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00377,MOD-058,connection_reference,connection reference,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00377,MOD-058,payment_reference,payment reference,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00378,MOD-058,connection_reference,connection reference,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00378,MOD-058,payment_reference,payment reference,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00379,MOD-007,channel,channel,type not named in the reviewed source,text,proposed; not approved
+FEAT-00379,MOD-007,product,product,type not named in the reviewed source,text,proposed; not approved
+FEAT-00379,MOD-007,rate,rate,type not named in the reviewed source,decimal,proposed; not approved
+FEAT-00379,MOD-007,availability,availability,type not named in the reviewed source,text,proposed; not approved
+FEAT-00379,MOD-007,and_restriction,and restriction,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00380,MOD-007,channel,channel,type not named in the reviewed source,text,proposed; not approved
+FEAT-00380,MOD-007,product,product,type not named in the reviewed source,text,proposed; not approved
+FEAT-00380,MOD-007,rate,rate,type not named in the reviewed source,decimal,proposed; not approved
+FEAT-00380,MOD-007,availability,availability,type not named in the reviewed source,text,proposed; not approved
+FEAT-00380,MOD-007,and_restriction,and restriction,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00381,MOD-008,product,product,type not named in the reviewed source,text,proposed; not approved
+FEAT-00381,MOD-008,occupancy,occupancy,type not named in the reviewed source,text,proposed; not approved
+FEAT-00381,MOD-008,and_guest_contact,and guest contact,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00382,MOD-008,product,product,type not named in the reviewed source,text,proposed; not approved
+FEAT-00382,MOD-008,occupancy,occupancy,type not named in the reviewed source,text,proposed; not approved
+FEAT-00382,MOD-008,and_guest_contact,and guest contact,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00383,MOD-009,guest,guest,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00383,MOD-009,product,product,type not named in the reviewed source,text,proposed; not approved
+FEAT-00383,MOD-009,and_notes,and notes,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00384,MOD-009,guest,guest,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00384,MOD-009,product,product,type not named in the reviewed source,text,proposed; not approved
+FEAT-00384,MOD-009,and_notes,and notes,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00385,MOD-009,guest,guest,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00385,MOD-009,product,product,type not named in the reviewed source,text,proposed; not approved
+FEAT-00385,MOD-009,and_notes,and notes,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00386,MOD-010,product,product,type not named in the reviewed source,text,proposed; not approved
+FEAT-00386,MOD-010,and_prices,and prices,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00387,MOD-010,product,product,type not named in the reviewed source,text,proposed; not approved
+FEAT-00387,MOD-010,and_prices,and prices,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00388,MOD-011,content_text,content text,type not named in the reviewed source,text,proposed; not approved
+FEAT-00388,MOD-011,language,language,type not named in the reviewed source,text,proposed; not approved
+FEAT-00388,MOD-011,and_media_reference,and media reference,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00389,MOD-011,content_text,content text,type not named in the reviewed source,text,proposed; not approved
+FEAT-00389,MOD-011,language,language,type not named in the reviewed source,text,proposed; not approved
+FEAT-00389,MOD-011,and_media_reference,and media reference,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00390,MOD-012,source,source,type not named in the reviewed source,text,proposed; not approved
+FEAT-00390,MOD-012,product,product,type not named in the reviewed source,text,proposed; not approved
+FEAT-00390,MOD-012,and_rates,and rates,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00391,MOD-012,source,source,type not named in the reviewed source,text,proposed; not approved
+FEAT-00391,MOD-012,product,product,type not named in the reviewed source,text,proposed; not approved
+FEAT-00391,MOD-012,and_rates,and rates,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00392,MOD-013,identity_fields,identity fields,type not named in the reviewed source,text,proposed; not approved
+FEAT-00392,MOD-013,contacts,contacts,type not named in the reviewed source,text,proposed; not approved
+FEAT-00393,MOD-013,pipeline_name,pipeline name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00393,MOD-013,stages,stages,type not named in the reviewed source,text,proposed; not approved
+FEAT-00393,MOD-013,opportunity,opportunity,type not named in the reviewed source,text,proposed; not approved
+FEAT-00393,MOD-013,and_activity_note,and activity note,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00394,MOD-013,pipeline_name,pipeline name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00394,MOD-013,stages,stages,type not named in the reviewed source,text,proposed; not approved
+FEAT-00394,MOD-013,opportunity,opportunity,type not named in the reviewed source,text,proposed; not approved
+FEAT-00394,MOD-013,and_activity_note,and activity note,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00395,MOD-014,member,member,type not named in the reviewed source,text,proposed; not approved
+FEAT-00395,MOD-014,activity,activity,type not named in the reviewed source,text,proposed; not approved
+FEAT-00395,MOD-014,points,points,type not named in the reviewed source,text,proposed; not approved
+FEAT-00395,MOD-014,and_award,and award,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00396,MOD-014,member,member,type not named in the reviewed source,text,proposed; not approved
+FEAT-00396,MOD-014,activity,activity,type not named in the reviewed source,text,proposed; not approved
+FEAT-00396,MOD-014,points,points,type not named in the reviewed source,text,proposed; not approved
+FEAT-00396,MOD-014,and_award,and award,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00397,MOD-014,member,member,type not named in the reviewed source,text,proposed; not approved
+FEAT-00397,MOD-014,activity,activity,type not named in the reviewed source,text,proposed; not approved
+FEAT-00397,MOD-014,points,points,type not named in the reviewed source,text,proposed; not approved
+FEAT-00397,MOD-014,and_award,and award,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00398,MOD-015,guest_contact,guest contact,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00398,MOD-015,content,content,type not named in the reviewed source,text,proposed; not approved
+FEAT-00398,MOD-015,time,time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00398,MOD-015,and_itinerary_items,and itinerary items,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00399,MOD-015,guest_contact,guest contact,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00399,MOD-015,content,content,type not named in the reviewed source,text,proposed; not approved
+FEAT-00399,MOD-015,time,time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00399,MOD-015,and_itinerary_items,and itinerary items,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00400,MOD-016,source,source,type not named in the reviewed source,text,proposed; not approved
+FEAT-00400,MOD-016,comment,comment,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00400,MOD-016,rating,rating,type not named in the reviewed source,text,proposed; not approved
+FEAT-00400,MOD-016,and_response,and response,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00401,MOD-016,source,source,type not named in the reviewed source,text,proposed; not approved
+FEAT-00401,MOD-016,comment,comment,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00401,MOD-016,rating,rating,type not named in the reviewed source,text,proposed; not approved
+FEAT-00401,MOD-016,and_response,and response,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00402,MOD-016,source,source,type not named in the reviewed source,text,proposed; not approved
+FEAT-00402,MOD-016,comment,comment,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00402,MOD-016,rating,rating,type not named in the reviewed source,text,proposed; not approved
+FEAT-00402,MOD-016,and_response,and response,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00403,MOD-017,outlet,outlet,type not named in the reviewed source,text,proposed; not approved
+FEAT-00403,MOD-017,service_name,service name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00404,MOD-017,table,table,type not named in the reviewed source,text,proposed; not approved
+FEAT-00404,MOD-017,party_size,party size,type not named in the reviewed source,text,proposed; not approved
+FEAT-00404,MOD-017,optional_dining_reservation,optional dining reservation,type not named in the reviewed source,text,proposed; not approved
+FEAT-00405,MOD-017,check,check,type not named in the reviewed source,text,proposed; not approved
+FEAT-00405,MOD-017,line_identifiers_to_send,line identifiers to send,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00406,MOD-017,ticket_identifier,ticket identifier,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00407,MOD-017,recipe,recipe,type not named in the reviewed source,text,proposed; not approved
+FEAT-00407,MOD-017,ingredients,ingredients,type not named in the reviewed source,text,proposed; not approved
+FEAT-00407,MOD-017,room,room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00407,MOD-017,and_items,and items,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00408,MOD-017,recipe,recipe,type not named in the reviewed source,text,proposed; not approved
+FEAT-00408,MOD-017,ingredients,ingredients,type not named in the reviewed source,text,proposed; not approved
+FEAT-00408,MOD-017,room,room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00408,MOD-017,and_items,and items,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00409,MOD-017,recipe,recipe,type not named in the reviewed source,text,proposed; not approved
+FEAT-00409,MOD-017,ingredients,ingredients,type not named in the reviewed source,text,proposed; not approved
+FEAT-00409,MOD-017,room,room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00409,MOD-017,and_items,and items,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00410,MOD-017,recipe,recipe,type not named in the reviewed source,text,proposed; not approved
+FEAT-00410,MOD-017,ingredients,ingredients,type not named in the reviewed source,text,proposed; not approved
+FEAT-00410,MOD-017,room,room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00410,MOD-017,and_items,and items,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00411,MOD-017,recipe,recipe,type not named in the reviewed source,text,proposed; not approved
+FEAT-00411,MOD-017,ingredients,ingredients,type not named in the reviewed source,text,proposed; not approved
+FEAT-00411,MOD-017,room,room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00411,MOD-017,and_items,and items,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00412,MOD-018,outlet,outlet,type not named in the reviewed source,text,proposed; not approved
+FEAT-00412,MOD-018,service_period,service period,type not named in the reviewed source,text,proposed; not approved
+FEAT-00412,MOD-018,optional_table,optional table,type not named in the reviewed source,text,proposed; not approved
+FEAT-00412,MOD-018,optional_server,optional server,type not named in the reviewed source,text,proposed; not approved
+FEAT-00413,MOD-018,check,check,type not named in the reviewed source,text,proposed; not approved
+FEAT-00413,MOD-018,menu_item,menu item,type not named in the reviewed source,text,proposed; not approved
+FEAT-00413,MOD-018,modifiers_if_configured,modifiers if configured,type not named in the reviewed source,text,proposed; not approved
+FEAT-00414,MOD-018,check,check,type not named in the reviewed source,text,proposed; not approved
+FEAT-00414,MOD-018,reason,reason,type not named in the reviewed source,textarea,proposed; not approved
+FEAT-00415,MOD-019,outlet,outlet,type not named in the reviewed source,text,proposed; not approved
+FEAT-00415,MOD-019,time,time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00415,MOD-019,party_size,party size,type not named in the reviewed source,text,proposed; not approved
+FEAT-00415,MOD-019,and_contact,and contact,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00416,MOD-019,outlet,outlet,type not named in the reviewed source,text,proposed; not approved
+FEAT-00416,MOD-019,time,time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00416,MOD-019,party_size,party size,type not named in the reviewed source,text,proposed; not approved
+FEAT-00416,MOD-019,and_contact,and contact,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00417,MOD-019,dining_reservation,dining reservation,type not named in the reviewed source,text,proposed; not approved
+FEAT-00417,MOD-019,table,table,type not named in the reviewed source,text,proposed; not approved
+FEAT-00418,MOD-020,service,service,type not named in the reviewed source,text,proposed; not approved
+FEAT-00418,MOD-020,therapist,therapist,type not named in the reviewed source,text,proposed; not approved
+FEAT-00418,MOD-020,time,time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00418,MOD-020,and_guest,and guest,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00419,MOD-020,service,service,type not named in the reviewed source,text,proposed; not approved
+FEAT-00419,MOD-020,therapist,therapist,type not named in the reviewed source,text,proposed; not approved
+FEAT-00419,MOD-020,time,time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00419,MOD-020,and_guest,and guest,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00420,MOD-020,service,service,type not named in the reviewed source,text,proposed; not approved
+FEAT-00420,MOD-020,therapist,therapist,type not named in the reviewed source,text,proposed; not approved
+FEAT-00420,MOD-020,time,time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00420,MOD-020,and_guest,and guest,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00421,MOD-021,course,course,type not named in the reviewed source,text,proposed; not approved
+FEAT-00421,MOD-021,time,time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00421,MOD-021,players,players,type not named in the reviewed source,text,proposed; not approved
+FEAT-00421,MOD-021,and_booking_contact,and booking contact,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00422,MOD-021,course,course,type not named in the reviewed source,text,proposed; not approved
+FEAT-00422,MOD-021,time,time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00422,MOD-021,players,players,type not named in the reviewed source,text,proposed; not approved
+FEAT-00422,MOD-021,and_booking_contact,and booking contact,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00423,MOD-021,course,course,type not named in the reviewed source,text,proposed; not approved
+FEAT-00423,MOD-021,time,time,type not named in the reviewed source,text,proposed; not approved
+FEAT-00423,MOD-021,players,players,type not named in the reviewed source,text,proposed; not approved
+FEAT-00423,MOD-021,and_booking_contact,and booking contact,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00424,MOD-022,event_name,event name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00424,MOD-022,space,space,type not named in the reviewed source,text,proposed; not approved
+FEAT-00424,MOD-022,and_attendance,and attendance,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00425,MOD-022,event_name,event name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00425,MOD-022,space,space,type not named in the reviewed source,text,proposed; not approved
+FEAT-00425,MOD-022,and_attendance,and attendance,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00426,MOD-022,event_name,event name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00426,MOD-022,space,space,type not named in the reviewed source,text,proposed; not approved
+FEAT-00426,MOD-022,and_attendance,and attendance,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00427,MOD-022,event_name,event name,type not named in the reviewed source,text,proposed; not approved
+FEAT-00427,MOD-022,space,space,type not named in the reviewed source,text,proposed; not approved
+FEAT-00427,MOD-022,and_attendance,and attendance,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00428,MOD-022,source,source,type not named in the reviewed source,text,proposed; not approved
+FEAT-00428,MOD-022,and_estimated_size,and estimated size,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00429,MOD-035,course,course,type not named in the reviewed source,text,proposed; not approved
+FEAT-00429,MOD-035,learner,learner,type not named in the reviewed source,text,proposed; not approved
+FEAT-00430,MOD-035,course,course,type not named in the reviewed source,text,proposed; not approved
+FEAT-00430,MOD-035,learner,learner,type not named in the reviewed source,text,proposed; not approved
+FEAT-00431,MOD-035,course,course,type not named in the reviewed source,text,proposed; not approved
+FEAT-00431,MOD-035,learner,learner,type not named in the reviewed source,text,proposed; not approved
+FEAT-00432,MOD-043,member,member,type not named in the reviewed source,text,proposed; not approved
+FEAT-00432,MOD-043,type,type,type not named in the reviewed source,select,proposed; not approved
+FEAT-00432,MOD-043,and_term,and term,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00433,MOD-043,member,member,type not named in the reviewed source,text,proposed; not approved
+FEAT-00433,MOD-043,type,type,type not named in the reviewed source,select,proposed; not approved
+FEAT-00433,MOD-043,and_term,and term,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00434,MOD-043,member,member,type not named in the reviewed source,text,proposed; not approved
+FEAT-00434,MOD-043,type,type,type not named in the reviewed source,select,proposed; not approved
+FEAT-00434,MOD-043,and_term,and term,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00435,MOD-044,vehicle_reference,vehicle reference,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00435,MOD-044,location,location,type not named in the reviewed source,text,proposed; not approved
+FEAT-00435,MOD-044,and_payment_reference,and payment reference,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00436,MOD-044,vehicle_reference,vehicle reference,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00436,MOD-044,location,location,type not named in the reviewed source,text,proposed; not approved
+FEAT-00436,MOD-044,and_payment_reference,and payment reference,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00437,MOD-044,vehicle_reference,vehicle reference,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00437,MOD-044,location,location,type not named in the reviewed source,text,proposed; not approved
+FEAT-00437,MOD-044,and_payment_reference,and payment reference,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00438,MOD-045,holder,holder,type not named in the reviewed source,text,proposed; not approved
+FEAT-00438,MOD-045,access_point,access point,type not named in the reviewed source,text,proposed; not approved
+FEAT-00438,MOD-045,and_validity,and validity,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00439,MOD-045,guest_or_device,guest or device,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00439,MOD-045,room,room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00439,MOD-045,and_grant_period,and grant period,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00440,MOD-046,room,room,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00440,MOD-046,mode,mode,type not named in the reviewed source,text,proposed; not approved
+FEAT-00440,MOD-046,and_setpoint,and setpoint,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00441,MOD-046,category,category,type not named in the reviewed source,text,proposed; not approved
+FEAT-00441,MOD-046,period,period,type not named in the reviewed source,date,proposed; not approved
+FEAT-00441,MOD-046,and_value,and value,type not named in the reviewed source,structuring artifact; replace with the named business field,proposed; not approved
+FEAT-00442,MOD-047,both_guest_references_and_the_data_fields_allowed_for_exchange,both guest references and the data fields allowed for exchange,type not named in the reviewed source,reference,proposed; not approved
+FEAT-00443,MOD-047,both_guest_references_and_the_data_fields_allowed_for_exchange,both guest references and the data fields allowed for exchange,type not named in the reviewed source,reference,proposed; not approved
