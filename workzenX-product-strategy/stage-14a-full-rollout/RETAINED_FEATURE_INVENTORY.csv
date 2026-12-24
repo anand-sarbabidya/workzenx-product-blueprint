@@ -1,0 +1,444 @@
+feature_id,module_id,submodule_id,feature_name,coverage
+FEAT-00001,MOD-013,SUB-0020,Create and maintain a customer profile,documentation-only
+FEAT-00002,MOD-003,SUB-0005,Search availability and create a reservation,interactive
+FEAT-00003,MOD-003,SUB-0005,Cancel or reinstate a reservation,documentation-only
+FEAT-00004,MOD-003,SUB-0006,Create and manage group blocks,documentation-only
+FEAT-00005,MOD-002,SUB-0003,View the room diary and assign rooms,interactive
+FEAT-00006,MOD-004,SUB-0008,Check a guest in,interactive
+FEAT-00007,MOD-004,SUB-0008,Queue an arrival,documentation-only
+FEAT-00008,MOD-002,SUB-0002,Review and update room status,interactive
+FEAT-00009,MOD-006,SUB-0012,Generate and assign housekeeping tasks,documentation-only
+FEAT-00010,MOD-005,SUB-0010,Open and manage a guest folio,documentation-only
+FEAT-00011,MOD-004,SUB-0009,Close the business date,future
+FEAT-00012,MOD-057,SUB-0081,Configure screens and property controls,documentation-only
+FEAT-00013,MOD-049,SUB-0073,Configure roles and permissions,documentation-only
+FEAT-00014,MOD-054,SUB-0078,Exchange data with external systems,documentation-only
+FEAT-00015,MOD-040,SUB-0061,Run operational reports,research backlog
+FEAT-00016,MOD-014,SUB-0022,"Manage loyalty claims, tiers, and awards",research backlog
+FEAT-00017,MOD-006,SUB-0012,Assign cleaning jobs and show the housekeeping timeline,documentation-only
+FEAT-00018,MOD-006,SUB-0013,Use housekeeping checklists and inspections,documentation-only
+FEAT-00019,MOD-027,SUB-0040,Create a maintenance request from housekeeping,documentation-only
+FEAT-00020,MOD-006,SUB-0012,Synchronize housekeeping with the property system,documentation-only
+FEAT-00021,MOD-027,SUB-0041,Plan and schedule preventive maintenance,future
+FEAT-00022,MOD-059,SUB-0083,Use the product in more than one language,documentation-only
+FEAT-00023,MOD-031,SUB-0046,Clock in and clock out,interactive
+FEAT-00024,MOD-031,SUB-0046,Apply location controls to clock events,documentation-only
+FEAT-00025,MOD-033,SUB-0050,Create and publish shifts,documentation-only
+FEAT-00026,MOD-032,SUB-0048,Record time off on the schedule,interactive
+FEAT-00027,MOD-033,SUB-0051,Forecast labor for a schedule,future
+FEAT-00028,MOD-033,SUB-0050,Generate a draft or recommended schedule,documentation-only
+FEAT-00029,MOD-034,SUB-0052,Run payroll across locations,decision-blocked
+FEAT-00030,MOD-023,SUB-0032,Create and update a work item,interactive
+FEAT-00031,MOD-023,SUB-0032,Break work into subtasks and checklists,documentation-only
+FEAT-00032,MOD-024,SUB-0034,"View work in list, board, and timeline forms",future
+FEAT-00033,MOD-025,SUB-0036,Automate a workflow from a trigger,documentation-only
+FEAT-00034,MOD-023,SUB-0032,Configure custom fields and task types,documentation-only
+FEAT-00035,MOD-023,SUB-0033,Create recurring work,future
+FEAT-00036,MOD-023,SUB-0032,Share a work item,documentation-only
+FEAT-00037,MOD-003,SUB-0005,Book a member rate or multi-leg stay,documentation-only
+FEAT-00038,MOD-005,SUB-0010,Post a reservation charge,documentation-only
+FEAT-00039,MOD-005,SUB-0010,Adjust a reservation charge,documentation-only
+FEAT-00040,MOD-005,SUB-0010,Transfer reservation charges,documentation-only
+FEAT-00041,MOD-005,SUB-0011,Post a folio payment,documentation-only
+FEAT-00042,MOD-005,SUB-0011,Generate a folio or invoice,documentation-only
+FEAT-00043,MOD-004,SUB-0008,Check a guest out,interactive
+FEAT-00044,MOD-002,SUB-0002,Take a room out of order or out of service,documentation-only
+FEAT-00045,MOD-004,SUB-0009,Close a cashier shift,future
+FEAT-00046,MOD-006,SUB-0012,Predict or record cleaning duration,documentation-only
+FEAT-00047,MOD-006,SUB-0012,View housekeeping work above one property,documentation-only
+FEAT-00048,MOD-026,SUB-0038,Track hotel service jobs,documentation-only
+FEAT-00049,MOD-023,SUB-0032,Send internal team messages,documentation-only
+FEAT-00050,MOD-027,SUB-0041,Control a preventive-maintenance cycle,future
+FEAT-00051,MOD-027,SUB-0040,Prioritize maintenance by room occupancy,documentation-only
+FEAT-00052,MOD-028,SUB-0042,Register assets for maintenance,research backlog
+FEAT-00053,MOD-032,SUB-0048,Request time off,interactive
+FEAT-00054,MOD-032,SUB-0049,Approve or decline time off,interactive
+FEAT-00055,MOD-032,SUB-0048,Maintain leave balances and policies,documentation-only
+FEAT-00056,MOD-031,SUB-0047,Review a time card,interactive
+FEAT-00057,MOD-024,SUB-0035,Define task dependencies,future
+FEAT-00058,MOD-023,SUB-0032,Attach files and comments to a work item,documentation-only
+FEAT-00059,MOD-023,SUB-0032,Follow a work item,documentation-only
+FEAT-00060,MOD-023,SUB-0033,Save and apply a task template,future
+FEAT-00061,MOD-023,SUB-0032,Import work items from a spreadsheet,documentation-only
+FEAT-00062,MOD-049,SUB-0073,Restrict who can configure custom fields,documentation-only
+FEAT-00063,MOD-003,SUB-0005,Create a walk-in reservation,documentation-only
+FEAT-00064,MOD-005,SUB-0011,Keep a folio open after departure,documentation-only
+FEAT-00065,MOD-015,SUB-0023,Send a guest message or set a wake-up call,research backlog
+FEAT-00066,MOD-002,SUB-0004,"Set availability, restrictions, and sell limits",documentation-only
+FEAT-00067,MOD-006,SUB-0013,Record housekeeping discrepancies and room conditions,documentation-only
+FEAT-00068,MOD-045,SUB-0067,Encode or issue a room key,research backlog
+FEAT-00069,MOD-026,SUB-0038,"Record a guest request, complaint, or incident",documentation-only
+FEAT-00070,MOD-053,SUB-0077,Review an operational change log,documentation-only
+FEAT-00071,MOD-026,SUB-0039,Record a shift handover,documentation-only
+FEAT-00072,MOD-026,SUB-0039,"Track parcels, valet, baggage, or lost items",documentation-only
+FEAT-00073,MOD-055,SUB-0079,Create and schedule a data export,documentation-only
+FEAT-00074,MOD-005,SUB-0011,Export folio or fiscal supporting documents,documentation-only
+FEAT-00075,MOD-054,SUB-0078,Monitor asynchronous integration requests,documentation-only
+FEAT-00076,MOD-036,SUB-0055,Manage accounts receivable,research backlog
+FEAT-00077,MOD-057,SUB-0081,Recalculate synchronized operational data,documentation-only
+FEAT-00078,MOD-006,SUB-0013,Record housekeeping exceptions,documentation-only
+FEAT-00079,MOD-023,SUB-0032,Assign a shift task list,documentation-only
+FEAT-00080,MOD-034,SUB-0052,Run a regular payroll from time records,decision-blocked
+FEAT-00081,MOD-034,SUB-0053,Run an off-cycle payroll,decision-blocked
+FEAT-00082,MOD-029,SUB-0044,Send a team announcement,documentation-only
+FEAT-00083,MOD-030,SUB-0045,Post a job and collect hiring intake,research backlog
+FEAT-00084,MOD-024,SUB-0034,Create project documents and dashboards,future
+FEAT-00085,MOD-023,SUB-0032,Track time against work items,documentation-only
+FEAT-00086,MOD-059,SUB-0083,Use task management on a mobile device,documentation-only
+FEAT-00087,MOD-004,SUB-0008,Check out from a departure list or report,documentation-only
+FEAT-00088,MOD-007,SUB-0014,"Publish channel rates, availability, and restrictions",documentation-only
+FEAT-00089,MOD-005,SUB-0010,Split a bill and adjust folio lines,documentation-only
+FEAT-00090,MOD-005,SUB-0011,Refund a folio payment,documentation-only
+FEAT-00091,MOD-003,SUB-0005,Create a split-stay reservation,documentation-only
+FEAT-00092,MOD-003,SUB-0007,Create a rate plan,documentation-only
+FEAT-00093,MOD-003,SUB-0005,Issue a booking confirmation,documentation-only
+FEAT-00094,MOD-004,SUB-0008,Add an accompanying guest,documentation-only
+FEAT-00095,MOD-006,SUB-0012,Configure housekeeping status codes and cleaning schedules,documentation-only
+FEAT-00096,MOD-048,SUB-0072,Sign in through the shared access service,documentation-only
+FEAT-00097,MOD-025,SUB-0036,Run a workflow instance,interactive
+FEAT-00098,MOD-025,SUB-0037,Add an approval step to a workflow,documentation-only
+FEAT-00099,MOD-025,SUB-0036,Configure conditional workflow logic,documentation-only
+FEAT-00100,MOD-050,SUB-0074,Switch or separate organizational accounts,documentation-only
+FEAT-00101,MOD-024,SUB-0035,Configure statuses and workflow transitions,future
+FEAT-00102,MOD-024,SUB-0034,Create a project workspace,future
+FEAT-00103,MOD-050,SUB-0074,Create a legal entity and organization hierarchy,documentation-only
+FEAT-00104,MOD-029,SUB-0044,Configure an HR approval process,documentation-only
+FEAT-00105,MOD-031,SUB-0047,Approve a timesheet,interactive
+FEAT-00106,MOD-009,SUB-0016,Create a central reservation,research backlog
+FEAT-00107,MOD-008,SUB-0015,Create a direct-booking widget,research backlog
+FEAT-00108,MOD-010,SUB-0017,Set a base price and upload prices,research backlog
+FEAT-00109,MOD-013,SUB-0020,Unify guest profiles across outlets,documentation-only
+FEAT-00110,MOD-004,SUB-0008,Complete mobile or guest self check-in,documentation-only
+FEAT-00111,MOD-018,SUB-0026,Take an outlet payment and maintain menu items,interactive
+FEAT-00112,MOD-036,SUB-0055,Create and send an accounting invoice,research backlog
+FEAT-00113,MOD-042,SUB-0064,Create a storeroom or inventory site,interactive
+FEAT-00114,MOD-041,SUB-0062,Create a requisition or purchase order,interactive
+FEAT-00115,MOD-048,SUB-0072,Assign an application and create an access realm,documentation-only
+FEAT-00116,MOD-039,SUB-0059,Take a hospitality payment,documentation-only
+FEAT-00117,MOD-054,SUB-0078,Create an integration process and call hospitality APIs,documentation-only
+FEAT-00118,MOD-041,SUB-0063,Approve a procurement document,documentation-only
+FEAT-00119,MOD-050,SUB-0074,Enable organization structure inside one account,documentation-only
+FEAT-00120,MOD-027,SUB-0040,"Create, start, and complete a work order",interactive
+FEAT-00121,MOD-013,SUB-0021,Create and customize a CRM pipeline,documentation-only
+FEAT-00122,MOD-037,SUB-0057,Create and submit an expense report,documentation-only
+FEAT-00123,MOD-025,SUB-0037,Enable workflow version control,interactive
+FEAT-00124,MOD-019,SUB-0027,Book a dining reservation,documentation-only
+FEAT-00125,MOD-013,SUB-0020,Apply a group guest-profile hierarchy,documentation-only
+FEAT-00126,MOD-011,SUB-0018,Manage and distribute hotel content,research backlog
+FEAT-00127,MOD-012,SUB-0019,Review market rates and parity violations,research backlog
+FEAT-00128,MOD-015,SUB-0023,Sell ancillary offers and guide a call-center booking,research backlog
+FEAT-00129,MOD-016,SUB-0024,Collect reviews and guest feedback,research backlog
+FEAT-00130,MOD-045,SUB-0067,Manage guest and staff access,research backlog
+FEAT-00131,MOD-015,SUB-0023,Build a shared guest itinerary,research backlog
+FEAT-00132,MOD-020,SUB-0028,Schedule spa services,research backlog
+FEAT-00133,MOD-022,SUB-0030,Create an event,research backlog
+FEAT-00134,MOD-043,SUB-0065,Manage club membership operations,research backlog
+FEAT-00135,MOD-039,SUB-0060,Score card-authorization fraud risk,documentation-only
+FEAT-00136,MOD-026,SUB-0038,Raise a staff safety alert,documentation-only
+FEAT-00137,MOD-035,SUB-0054,Assign hospitality training,research backlog
+FEAT-00138,MOD-008,SUB-0015,Publish a hospitality website,research backlog
+FEAT-00139,MOD-012,SUB-0019,Bid and match metasearch prices,research backlog
+FEAT-00140,MOD-022,SUB-0031,Identify group meeting opportunities,research backlog
+FEAT-00141,MOD-021,SUB-0029,Operate a golf tee sheet and multi-course operation,research backlog
+FEAT-00142,MOD-044,SUB-0066,Control parking access and payment,research backlog
+FEAT-00143,MOD-046,SUB-0069,Control guestroom energy use,research backlog
+FEAT-00144,MOD-046,SUB-0070,Collect hotel sustainability data,research backlog
+FEAT-00145,MOD-045,SUB-0068,Present in-room media and manage guest Wi-Fi,research backlog
+FEAT-00146,MOD-038,SUB-0058,Create a budget and rolling forecast,documentation-only
+FEAT-00147,MOD-036,SUB-0056,Import accounting actuals,research backlog
+FEAT-00148,MOD-029,SUB-0043,Configure location and workforce settings,documentation-only
+FEAT-00149,MOD-017,SUB-0025,Represent restaurant management beyond the register,documentation-only
+FEAT-00150,MOD-024,SUB-0035,Support software delivery and testing statuses,future
+FEAT-00151,MOD-047,SUB-0071,Exchange casino and hotel guest data,research backlog
+FEAT-00152,MOD-050,SUB-0074,Operate multiple businesses inside one tenant,documentation-only
+FEAT-00153,MOD-051,SUB-0075,Use a shared workflow runtime inside business modules,documentation-only
+FEAT-00154,MOD-039,SUB-0059,Separate business payment management from payment integration,documentation-only
+FEAT-00155,MOD-023,SUB-0032,Define custom task types,documentation-only
+FEAT-00156,MOD-023,SUB-0032,Use a task checklist,documentation-only
+FEAT-00157,MOD-023,SUB-0032,Comment on a work item,documentation-only
+FEAT-00158,MOD-015,SUB-0023,Schedule a wake-up call,research backlog
+FEAT-00159,MOD-002,SUB-0002,Take a room out of service,documentation-only
+FEAT-00160,MOD-004,SUB-0008,Flag an arrival for advance check-in,documentation-only
+FEAT-00161,MOD-004,SUB-0008,Check in multiple arrivals together,documentation-only
+FEAT-00162,MOD-004,SUB-0008,Reverse a same-day check-in,documentation-only
+FEAT-00163,MOD-004,SUB-0008,Reinstate a checked-out reservation,documentation-only
+FEAT-00164,MOD-002,SUB-0003,Place a room on hold,documentation-only
+FEAT-00165,MOD-002,SUB-0003,Swap or shift assigned rooms,documentation-only
+FEAT-00166,MOD-002,SUB-0003,Move an in-house guest to another room,documentation-only
+FEAT-00167,MOD-002,SUB-0003,Batch-assign rooms to arrivals,documentation-only
+FEAT-00168,MOD-018,SUB-0026,Add or archive a menu item,documentation-only
+FEAT-00169,MOD-045,SUB-0068,Manage guest Wi-Fi access,research backlog
+FEAT-00170,MOD-007,SUB-0014,Set channel sell limits,documentation-only
+FEAT-00171,MOD-007,SUB-0014,Bulk-update channel inventory,documentation-only
+FEAT-00172,MOD-007,SUB-0014,Distribute a multi-property rate plan,documentation-only
+FEAT-00173,MOD-041,SUB-0062,Create and post a purchase order,documentation-only
+FEAT-00174,MOD-009,SUB-0016,Guide a call-center reservation,research backlog
+FEAT-00175,MOD-024,SUB-0034,Create a project dashboard,future
+FEAT-00176,MOD-003,SUB-0005,Book a multi-leg stay,documentation-only
+FEAT-00177,MOD-002,SUB-0004,Review property availability,documentation-only
+FEAT-00178,MOD-055,SUB-0079,Schedule a data export,documentation-only
+FEAT-00179,MOD-005,SUB-0011,Maintain fiscal supporting documents,documentation-only
+FEAT-00180,MOD-006,SUB-0012,Use the housekeeping board,documentation-only
+FEAT-00181,MOD-006,SUB-0012,Track housekeeping attendant progress,documentation-only
+FEAT-00182,MOD-026,SUB-0038,Create and manage a hotel request ticket,documentation-only
+FEAT-00183,MOD-029,SUB-0044,Automate an HR workflow,documentation-only
+FEAT-00184,MOD-050,SUB-0074,Add another business to an account,documentation-only
+FEAT-00185,MOD-023,SUB-0032,Assign a work item to one or more people,interactive
+FEAT-00186,MOD-050,SUB-0074,Share or restrict a record by company,documentation-only
+FEAT-00187,MOD-050,SUB-0074,Configure inter-company transactions,documentation-only
+FEAT-00188,MOD-026,SUB-0038,Manage hotel service orders,documentation-only
+FEAT-00189,MOD-033,SUB-0050,Generate a recommended weekly schedule,documentation-only
+FEAT-00190,MOD-002,SUB-0004,Maintain sell limits,documentation-only
+FEAT-00191,MOD-002,SUB-0004,Apply a temporary room condition,documentation-only
+FEAT-00192,MOD-001,SUB-0001,Coordinate property stay operations,future
+FEAT-00193,MOD-052,SUB-0076,Deliver operational notifications,documentation-only
+FEAT-00194,MOD-056,SUB-0080,Produce operational and consolidated reports,documentation-only
+FEAT-00195,MOD-058,SUB-0082,Connect a payment provider,documentation-only
+FEAT-00196,MOD-031,SUB-0046,Register or import the minimum employee data required for attendance,interactive
+FEAT-00197,MOD-031,SUB-0046,Configure attendance policies,documentation-only
+FEAT-00198,MOD-031,SUB-0046,Record mobile attendance,documentation-only
+FEAT-00199,MOD-031,SUB-0047,Record late arrival and early departure,documentation-only
+FEAT-00200,MOD-031,SUB-0047,Resolve missing attendance entries,interactive
+FEAT-00201,MOD-031,SUB-0047,Correct attendance with approval,documentation-only
+FEAT-00202,MOD-031,SUB-0047,Produce attendance reports,documentation-only
+FEAT-00203,MOD-031,SUB-0047,Export approved time for optional payroll integration,documentation-only
+FEAT-00204,MOD-023,SUB-0032,Set task priority and deadline,documentation-only
+FEAT-00205,MOD-023,SUB-0032,Approve or reject a task,documentation-only
+FEAT-00206,MOD-023,SUB-0032,Reassign a task,documentation-only
+FEAT-00207,MOD-023,SUB-0032,Escalate an overdue task,documentation-only
+FEAT-00208,MOD-023,SUB-0032,Complete and reopen a task,interactive
+FEAT-00209,MOD-023,SUB-0032,Assign a task across authorized businesses,documentation-only
+FEAT-00210,MOD-025,SUB-0036,"Define workflow stages, statuses, and transitions",documentation-only
+FEAT-00211,MOD-025,SUB-0036,Publish a workflow definition,interactive
+FEAT-00212,MOD-025,SUB-0036,Deactivate a workflow definition,documentation-only
+FEAT-00213,MOD-025,SUB-0036,Run different workflows in the same business,documentation-only
+FEAT-00214,MOD-025,SUB-0037,Escalate a workflow step when a deadline passes,documentation-only
+FEAT-00215,MOD-025,SUB-0037,Restrict workflow access by role,documentation-only
+FEAT-00216,MOD-050,SUB-0074,Onboard a tenant,documentation-only
+FEAT-00217,MOD-050,SUB-0074,Create a business inside an existing tenant,documentation-only
+FEAT-00218,MOD-050,SUB-0074,Invite a user into a tenant and business,documentation-only
+FEAT-00219,MOD-057,SUB-0081,Record customer module entitlement,documentation-only
+FEAT-00220,MOD-057,SUB-0081,Activate or deactivate a module for a business,documentation-only
+FEAT-00221,MOD-048,SUB-0072,Provision a user account for an invited person,documentation-only
+FEAT-00222,MOD-049,SUB-0073,Assign a business-specific role,documentation-only
+FEAT-00223,MOD-049,SUB-0073,Enforce tenant-level and business-level authorization,documentation-only
+FEAT-00224,MOD-029,SUB-0043,Create and maintain an employee record,documentation-only
+FEAT-00225,MOD-029,SUB-0043,Assign an employee to one or more businesses,documentation-only
+FEAT-00226,MOD-029,SUB-0043,Onboard and offboard an employee,documentation-only
+FEAT-00227,MOD-031,SUB-0046,Apply shift rules to attendance without requiring workforce scheduling,documentation-only
+FEAT-00228,MOD-031,SUB-0047,Record overtime against attendance,documentation-only
+FEAT-00229,MOD-050,SUB-0074,Manage tenant lifecycle states,documentation-only
+FEAT-00230,MOD-050,SUB-0074,Grant a user membership in more than one business,documentation-only
+FEAT-00231,MOD-050,SUB-0074,Manage business units and locations,documentation-only
+FEAT-00232,MOD-057,SUB-0081,Classify master data as tenant-shared or business-specific,documentation-only
+FEAT-00233,MOD-025,SUB-0036,Create and customize a workflow template,documentation-only
+FEAT-00234,MOD-023,SUB-0032,Record a task dependency,documentation-only
+FEAT-00235,MOD-048,SUB-0072,Select an authorized business context after sign-in,documentation-only
+FEAT-00236,MOD-031,SUB-0046,Record web attendance,documentation-only
+FEAT-00237,MOD-023,SUB-0032,Produce task reports,documentation-only
+FEAT-00238,MOD-024,SUB-0034,Create and update a project,future
+FEAT-00239,MOD-024,SUB-0034,Assign project members,future
+FEAT-00240,MOD-024,SUB-0035,Close and reopen a project,future
+FEAT-00241,MOD-030,SUB-0045,Record a candidate application,research backlog
+FEAT-00242,MOD-030,SUB-0045,Move an application through hiring statuses,research backlog
+FEAT-00243,MOD-030,SUB-0045,Record an interview outcome,research backlog
+FEAT-00244,MOD-030,SUB-0045,Record a hiring decision,research backlog
+FEAT-00245,MOD-032,SUB-0048,Cancel a leave request,documentation-only
+FEAT-00246,MOD-032,SUB-0048,Operate leave without payroll,interactive
+FEAT-00247,MOD-033,SUB-0050,Configure a business-specific shift policy,documentation-only
+FEAT-00248,MOD-033,SUB-0050,Assign an employee to a shift,documentation-only
+FEAT-00249,MOD-034,SUB-0052,Configure payroll calculation inputs,decision-blocked
+FEAT-00250,MOD-034,SUB-0052,Record unresolved jurisdiction payroll obligations,decision-blocked
+FEAT-00251,MOD-034,SUB-0052,Run payroll from imported time without leave management,decision-blocked
+FEAT-00252,MOD-001,SUB-0001,Configure a hotel property,future
+FEAT-00253,MOD-001,SUB-0001,Manage multiple properties in one tenant,future
+FEAT-00254,MOD-001,SUB-0001,Maintain property operational settings and policies,future
+FEAT-00255,MOD-001,SUB-0001,Maintain the property business date,future
+FEAT-00256,MOD-001,SUB-0001,Define accommodation types,future
+FEAT-00257,MOD-001,SUB-0001,Show a property operational dashboard,future
+FEAT-00258,MOD-001,SUB-0001,Coordinate activated lodging modules,future
+FEAT-00259,MOD-001,SUB-0001,Control multi-property and multi-business access,future
+FEAT-00260,MOD-001,SUB-0001,Produce property operational reports,future
+FEAT-00261,MOD-001,SUB-0001,Synchronize cross-module stay status,future
+FEAT-00262,MOD-001,SUB-0001,Record property configuration exceptions,future
+FEAT-00263,MOD-002,SUB-0002,Define room types and categories,documentation-only
+FEAT-00264,MOD-002,SUB-0002,Maintain physical room inventory,documentation-only
+FEAT-00265,MOD-002,SUB-0002,Configure room amenities,documentation-only
+FEAT-00266,MOD-002,SUB-0002,Set room occupancy capacity,documentation-only
+FEAT-00267,MOD-002,SUB-0002,Reconcile room occupancy,documentation-only
+FEAT-00268,MOD-002,SUB-0002,Record housekeeping status on a room,interactive
+FEAT-00269,MOD-002,SUB-0002,Record a room inspection result,documentation-only
+FEAT-00270,MOD-002,SUB-0002,Apply a maintenance restriction to a room,interactive
+FEAT-00271,MOD-002,SUB-0003,Allocate a room type to a reservation,documentation-only
+FEAT-00272,MOD-002,SUB-0003,Change an assigned room,documentation-only
+FEAT-00273,MOD-002,SUB-0004,Report room availability,documentation-only
+FEAT-00274,MOD-002,SUB-0004,Distinguish sellable availability from physical inventory,documentation-only
+FEAT-00275,MOD-003,SUB-0005,Create a corporate reservation,documentation-only
+FEAT-00276,MOD-003,SUB-0005,Modify a reservation,documentation-only
+FEAT-00277,MOD-003,SUB-0005,Record a reservation deposit or guarantee,documentation-only
+FEAT-00278,MOD-003,SUB-0005,Process a no-show,documentation-only
+FEAT-00279,MOD-003,SUB-0005,Place a reservation on a waiting list,documentation-only
+FEAT-00280,MOD-003,SUB-0005,Schedule arrival and departure,documentation-only
+FEAT-00281,MOD-003,SUB-0005,Record booking source and guest details,documentation-only
+FEAT-00282,MOD-003,SUB-0005,Select a room type during booking,documentation-only
+FEAT-00283,MOD-003,SUB-0006,Apply group overbooking and sell-limit policy,documentation-only
+FEAT-00284,MOD-003,SUB-0007,Attach a package to a rate plan,documentation-only
+FEAT-00285,MOD-003,SUB-0007,Produce reservation reports,documentation-only
+FEAT-00286,MOD-004,SUB-0008,Register a guest at arrival,documentation-only
+FEAT-00287,MOD-004,SUB-0008,Record identity verification status,documentation-only
+FEAT-00288,MOD-004,SUB-0008,Perform early check-in,documentation-only
+FEAT-00289,MOD-004,SUB-0008,Check in a walk-in guest,documentation-only
+FEAT-00290,MOD-004,SUB-0008,Operate an in-house stay,documentation-only
+FEAT-00291,MOD-004,SUB-0008,Perform late check-out,documentation-only
+FEAT-00292,MOD-004,SUB-0008,Perform express checkout,documentation-only
+FEAT-00293,MOD-004,SUB-0008,Handle a check-out exception,documentation-only
+FEAT-00294,MOD-004,SUB-0008,Change a room during the stay,documentation-only
+FEAT-00295,MOD-004,SUB-0009,Open a cashier shift,future
+FEAT-00296,MOD-004,SUB-0009,Hand over a front-desk shift,future
+FEAT-00297,MOD-004,SUB-0009,Reconcile reservations and occupancy,future
+FEAT-00298,MOD-004,SUB-0009,Run night audit checks,future
+FEAT-00299,MOD-004,SUB-0009,Advance the business date,future
+FEAT-00300,MOD-004,SUB-0009,Record a night-audit exception,future
+FEAT-00301,MOD-004,SUB-0009,Produce front-desk operational reports,future
+FEAT-00302,MOD-005,SUB-0010,Create multiple folio windows,documentation-only
+FEAT-00303,MOD-005,SUB-0010,Configure charge types,documentation-only
+FEAT-00304,MOD-005,SUB-0010,Post a room charge,documentation-only
+FEAT-00305,MOD-005,SUB-0010,Post an ancillary charge,documentation-only
+FEAT-00306,MOD-005,SUB-0010,Apply a folio discount,documentation-only
+FEAT-00307,MOD-005,SUB-0010,Post a deposit to a folio,documentation-only
+FEAT-00308,MOD-005,SUB-0010,Route charges to corporate billing,documentation-only
+FEAT-00309,MOD-005,SUB-0011,Request and approve a refund,documentation-only
+FEAT-00310,MOD-005,SUB-0011,Settle a folio,documentation-only
+FEAT-00311,MOD-005,SUB-0011,Configure tax and service charge display,documentation-only
+FEAT-00312,MOD-005,SUB-0011,Reconcile folio postings,documentation-only
+FEAT-00313,MOD-005,SUB-0011,Retain folio history,documentation-only
+FEAT-00314,MOD-006,SUB-0012,Maintain housekeeping personnel assignments,documentation-only
+FEAT-00315,MOD-006,SUB-0012,Assign cleaning manually or automatically,documentation-only
+FEAT-00316,MOD-006,SUB-0012,Set cleaning priority,documentation-only
+FEAT-00317,MOD-006,SUB-0012,Release a room after cleaning,interactive
+FEAT-00318,MOD-006,SUB-0012,Report housekeeping productivity,documentation-only
+FEAT-00319,MOD-006,SUB-0013,Return a failed inspection to cleaning rework,interactive
+FEAT-00320,MOD-006,SUB-0013,Escalate a housekeeping finding to maintenance,documentation-only
+FEAT-00321,MOD-006,SUB-0013,Record linen and laundry as unresolved scope,documentation-only
+FEAT-00322,MOD-006,SUB-0013,Record a housekeeping lost-and-found item,documentation-only
+FEAT-00323,MOD-026,SUB-0038,Classify a hotel service request,documentation-only
+FEAT-00324,MOD-026,SUB-0038,Assign a hotel service request,documentation-only
+FEAT-00325,MOD-026,SUB-0038,Set request priority and deadline,documentation-only
+FEAT-00326,MOD-026,SUB-0038,Escalate an overdue service request,documentation-only
+FEAT-00327,MOD-026,SUB-0038,Transfer a request between departments,documentation-only
+FEAT-00328,MOD-026,SUB-0038,Complete a hotel service request,documentation-only
+FEAT-00329,MOD-026,SUB-0038,Record guest feedback on a request,documentation-only
+FEAT-00330,MOD-026,SUB-0038,Refer a service request to maintenance,documentation-only
+FEAT-00331,MOD-026,SUB-0039,Report hotel service requests,documentation-only
+FEAT-00332,MOD-027,SUB-0040,Assign a work order to a technician,documentation-only
+FEAT-00333,MOD-027,SUB-0040,Record work-order labor and parts,documentation-only
+FEAT-00334,MOD-027,SUB-0040,Restrict a room from a maintenance work order,interactive
+FEAT-00335,MOD-027,SUB-0041,Generate due preventive work,future
+FEAT-00336,MOD-027,SUB-0041,Defer preventive maintenance,future
+FEAT-00337,MOD-028,SUB-0042,Record asset location and condition,research backlog
+FEAT-00338,MOD-028,SUB-0042,Link an asset to a work order,research backlog
+FEAT-00339,MOD-028,SUB-0042,Retire an asset,research backlog
+FEAT-00340,MOD-041,SUB-0062,Maintain a supplier record,documentation-only
+FEAT-00341,MOD-041,SUB-0062,Receive goods against a purchase order,interactive
+FEAT-00342,MOD-041,SUB-0063,Reject a procurement document,documentation-only
+FEAT-00343,MOD-042,SUB-0084,Record stock on hand,interactive
+FEAT-00344,MOD-042,SUB-0084,Issue stock from a storeroom,documentation-only
+FEAT-00345,MOD-042,SUB-0084,Transfer stock between storerooms,documentation-only
+FEAT-00346,MOD-042,SUB-0084,Count stock and record a variance,interactive
+FEAT-00347,MOD-054,SUB-0078,Configure an integration endpoint,documentation-only
+FEAT-00348,MOD-054,SUB-0078,Retry a failed integration request,documentation-only
+FEAT-00349,MOD-054,SUB-0078,Map integration fields,documentation-only
+FEAT-00350,MOD-036,SUB-0055,Maintain a billing account,research backlog
+FEAT-00351,MOD-036,SUB-0055,Allocate a receipt to a receivable,research backlog
+FEAT-00352,MOD-036,SUB-0055,Issue a credit note,research backlog
+FEAT-00353,MOD-036,SUB-0085,Maintain a chart of accounts,research backlog
+FEAT-00354,MOD-036,SUB-0085,Post a balanced journal,research backlog
+FEAT-00355,MOD-036,SUB-0085,Record a supplier payable,research backlog
+FEAT-00356,MOD-036,SUB-0085,Record a cash or bank movement,research backlog
+FEAT-00357,MOD-036,SUB-0085,Record a reconciliation difference,research backlog
+FEAT-00358,MOD-036,SUB-0085,Classify a posting by cost center,research backlog
+FEAT-00359,MOD-036,SUB-0085,Close an accounting period,research backlog
+FEAT-00360,MOD-037,SUB-0057,Add an expense line,documentation-only
+FEAT-00361,MOD-037,SUB-0057,Record an expense receipt reference,documentation-only
+FEAT-00362,MOD-037,SUB-0057,Approve or reject an expense report,documentation-only
+FEAT-00363,MOD-037,SUB-0057,Mark an approved expense ready for reimbursement,documentation-only
+FEAT-00364,MOD-038,SUB-0058,Create a budget version,documentation-only
+FEAT-00365,MOD-038,SUB-0058,Approve a budget version,documentation-only
+FEAT-00366,MOD-038,SUB-0058,Compare budget with actuals,documentation-only
+FEAT-00367,MOD-038,SUB-0058,Revise a rolling forecast,documentation-only
+FEAT-00368,MOD-039,SUB-0059,Refund a captured payment,documentation-only
+FEAT-00369,MOD-039,SUB-0059,Void an uncaptured payment,documentation-only
+FEAT-00370,MOD-039,SUB-0060,Hold a payment for fraud review,documentation-only
+FEAT-00371,MOD-039,SUB-0060,Release or reject a held payment,documentation-only
+FEAT-00372,MOD-040,SUB-0061,Define a business-scoped report,research backlog
+FEAT-00373,MOD-040,SUB-0061,Schedule report delivery,research backlog
+FEAT-00374,MOD-040,SUB-0061,Restrict report visibility,research backlog
+FEAT-00375,MOD-058,SUB-0082,Submit a payment authorization request,documentation-only
+FEAT-00376,MOD-058,SUB-0082,Record a provider result,documentation-only
+FEAT-00377,MOD-058,SUB-0082,Submit a provider refund request,documentation-only
+FEAT-00378,MOD-058,SUB-0082,Record a provider failure,documentation-only
+FEAT-00379,MOD-007,SUB-0014,Record a failed channel publication,documentation-only
+FEAT-00380,MOD-007,SUB-0014,Map a channel product,documentation-only
+FEAT-00381,MOD-008,SUB-0015,Search direct-booking availability,research backlog
+FEAT-00382,MOD-008,SUB-0015,Submit a direct booking request,research backlog
+FEAT-00383,MOD-009,SUB-0016,Modify a central reservation,research backlog
+FEAT-00384,MOD-009,SUB-0016,Cancel a central reservation,research backlog
+FEAT-00385,MOD-009,SUB-0016,Hand off a central reservation,research backlog
+FEAT-00386,MOD-010,SUB-0017,Approve a price set,research backlog
+FEAT-00387,MOD-010,SUB-0017,Release approved prices,research backlog
+FEAT-00388,MOD-011,SUB-0018,Save a content version,research backlog
+FEAT-00389,MOD-011,SUB-0018,Attach a media reference,research backlog
+FEAT-00390,MOD-012,SUB-0019,Record a market rate observation,research backlog
+FEAT-00391,MOD-012,SUB-0019,Close a parity difference review,research backlog
+FEAT-00392,MOD-013,SUB-0020,Record a suspected duplicate profile,documentation-only
+FEAT-00393,MOD-013,SUB-0021,Create a sales opportunity,documentation-only
+FEAT-00394,MOD-013,SUB-0021,Record a sales activity,documentation-only
+FEAT-00395,MOD-014,SUB-0022,Enroll a loyalty member,research backlog
+FEAT-00396,MOD-014,SUB-0022,Record loyalty points earned,research backlog
+FEAT-00397,MOD-014,SUB-0022,Redeem an accepted award,research backlog
+FEAT-00398,MOD-015,SUB-0023,Record message delivery status,research backlog
+FEAT-00399,MOD-015,SUB-0023,Cancel a wake-up call,research backlog
+FEAT-00400,MOD-016,SUB-0024,Respond to guest feedback,research backlog
+FEAT-00401,MOD-016,SUB-0024,Escalate a guest complaint,research backlog
+FEAT-00402,MOD-016,SUB-0024,Close reviewed feedback,research backlog
+FEAT-00403,MOD-017,SUB-0025,Open a restaurant service period,documentation-only
+FEAT-00404,MOD-017,SUB-0025,Seat a restaurant table,documentation-only
+FEAT-00405,MOD-017,SUB-0025,Send a kitchen ticket,interactive
+FEAT-00406,MOD-017,SUB-0025,Mark a kitchen ticket prepared,interactive
+FEAT-00407,MOD-017,SUB-0086,Maintain a recipe reference,future
+FEAT-00408,MOD-017,SUB-0086,Record an intended food cost,future
+FEAT-00409,MOD-017,SUB-0086,Record outlet waste,future
+FEAT-00410,MOD-017,SUB-0086,Record a room-service order,future
+FEAT-00411,MOD-017,SUB-0086,Record a minibar posting,future
+FEAT-00412,MOD-018,SUB-0026,Open an outlet check,interactive
+FEAT-00413,MOD-018,SUB-0026,Add an item to a check,documentation-only
+FEAT-00414,MOD-018,SUB-0026,Void an outlet check,documentation-only
+FEAT-00415,MOD-019,SUB-0027,Modify a dining reservation,documentation-only
+FEAT-00416,MOD-019,SUB-0027,Cancel a dining reservation,documentation-only
+FEAT-00417,MOD-019,SUB-0027,Seat a dining reservation,documentation-only
+FEAT-00418,MOD-020,SUB-0028,Assign a spa therapist,research backlog
+FEAT-00419,MOD-020,SUB-0028,Complete a spa appointment,research backlog
+FEAT-00420,MOD-020,SUB-0028,Cancel a spa appointment,research backlog
+FEAT-00421,MOD-021,SUB-0029,Book a tee time,research backlog
+FEAT-00422,MOD-021,SUB-0029,Check in a tee time,research backlog
+FEAT-00423,MOD-021,SUB-0029,Cancel a tee time,research backlog
+FEAT-00424,MOD-022,SUB-0030,Hold function space for an event,research backlog
+FEAT-00425,MOD-022,SUB-0030,Confirm an event,research backlog
+FEAT-00426,MOD-022,SUB-0030,Record an intended event contract reference,research backlog
+FEAT-00427,MOD-022,SUB-0030,Record an intended catering request,research backlog
+FEAT-00428,MOD-022,SUB-0031,Convert a group opportunity to an event,research backlog
+FEAT-00429,MOD-035,SUB-0054,Maintain a training course,research backlog
+FEAT-00430,MOD-035,SUB-0054,Record training completion,research backlog
+FEAT-00431,MOD-035,SUB-0054,Identify overdue training,research backlog
+FEAT-00432,MOD-043,SUB-0065,Renew a membership,research backlog
+FEAT-00433,MOD-043,SUB-0065,Suspend a membership,research backlog
+FEAT-00434,MOD-043,SUB-0065,Check membership access,research backlog
+FEAT-00435,MOD-044,SUB-0066,Record parking entry,research backlog
+FEAT-00436,MOD-044,SUB-0066,Record parking exit,research backlog
+FEAT-00437,MOD-044,SUB-0066,Record parking payment,research backlog
+FEAT-00438,MOD-045,SUB-0067,Revoke an access credential,research backlog
+FEAT-00439,MOD-045,SUB-0068,End a guest Wi-Fi grant,research backlog
+FEAT-00440,MOD-046,SUB-0069,Record an energy-control override,research backlog
+FEAT-00441,MOD-046,SUB-0070,Correct a sustainability reading,research backlog
+FEAT-00442,MOD-047,SUB-0071,Match a casino guest to a hospitality guest,research backlog
+FEAT-00443,MOD-047,SUB-0071,Record a failed casino guest match,research backlog

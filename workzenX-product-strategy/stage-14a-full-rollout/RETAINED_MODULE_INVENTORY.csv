@@ -1,0 +1,60 @@
+module_id,module_name,domain_id,placement,coverage
+MOD-001,Hotel property management,DOM-01,business_module,future
+MOD-002,Room management,DOM-01,business_module,interactive
+MOD-003,Reservation management,DOM-01,business_module,interactive
+MOD-004,Front desk and night audit,DOM-01,business_module,interactive
+MOD-005,Guest folio and billing,DOM-01,business_module,documentation-only
+MOD-006,Housekeeping management,DOM-01,business_module,interactive
+MOD-007,Channel management,DOM-02,business_module,documentation-only
+MOD-008,Direct booking,DOM-02,business_module,research backlog
+MOD-009,Central reservations,DOM-02,business_module,research backlog
+MOD-010,Revenue management,DOM-02,business_module,research backlog
+MOD-011,Hotel content management,DOM-02,business_module,research backlog
+MOD-012,Market intelligence and rate parity,DOM-02,business_module,research backlog
+MOD-013,Customer relationship management,DOM-03,business_module,documentation-only
+MOD-014,Loyalty and rewards,DOM-03,business_module,research backlog
+MOD-015,Guest communication and concierge,DOM-03,business_module,research backlog
+MOD-016,Reputation and guest feedback,DOM-03,business_module,research backlog
+MOD-017,Restaurant management,DOM-04,business_module,interactive
+MOD-018,Point of sale,DOM-04,business_module,interactive
+MOD-019,Dining reservations,DOM-04,business_module,documentation-only
+MOD-020,Spa and wellness,DOM-04,business_module,research backlog
+MOD-021,Golf and recreation,DOM-04,business_module,research backlog
+MOD-022,Sales and event management,DOM-04,business_module,research backlog
+MOD-023,Task management,DOM-05,business_module,interactive
+MOD-024,Project management,DOM-05,business_module,interactive
+MOD-025,Configurable workflow management,DOM-05,business_module,interactive
+MOD-026,Hotel service requests,DOM-05,business_module,documentation-only
+MOD-027,Maintenance management and CMMS,DOM-05,business_module,interactive
+MOD-028,Asset management,DOM-05,business_module,research backlog
+MOD-029,Human resource and employee management,DOM-06,business_module,documentation-only
+MOD-030,Recruitment,DOM-06,business_module,research backlog
+MOD-031,Attendance and time management,DOM-06,business_module,interactive
+MOD-032,Leave management,DOM-06,business_module,interactive
+MOD-033,Workforce scheduling,DOM-06,business_module,interactive
+MOD-034,Payroll management,DOM-06,business_module,decision-blocked
+MOD-035,Learning management,DOM-06,business_module,research backlog
+MOD-036,Accounting management,DOM-07,business_module,research backlog
+MOD-037,Expense management,DOM-07,business_module,documentation-only
+MOD-038,Budgeting and forecasting,DOM-07,business_module,documentation-only
+MOD-039,Payment management,DOM-07,business_module,documentation-only
+MOD-040,Business intelligence,DOM-07,business_module,research backlog
+MOD-041,Procurement management,DOM-08,business_module,interactive
+MOD-042,Inventory and warehouse management,DOM-08,business_module,interactive
+MOD-043,Membership and club management,DOM-09,business_module,research backlog
+MOD-044,Parking and valet,DOM-09,business_module,research backlog
+MOD-045,Guest technology and access,DOM-09,business_module,research backlog
+MOD-046,Sustainability and energy,DOM-09,business_module,research backlog
+MOD-047,Casino hospitality integration,DOM-09,business_module,research backlog
+MOD-048,Identity and access,DOM-10,shared_platform_service,interactive
+MOD-049,Roles and permissions,DOM-10,shared_platform_service,interactive
+MOD-050,Tenant and organization structure,DOM-10,shared_platform_service,interactive
+MOD-051,Shared workflow execution service,DOM-10,shared_platform_service,interactive
+MOD-052,Notifications,DOM-10,shared_platform_service,documentation-only
+MOD-053,Audit and change history,DOM-10,shared_platform_service,interactive
+MOD-054,Integration and API gateway,DOM-10,shared_platform_service,documentation-only
+MOD-055,Data import and export,DOM-10,shared_platform_service,documentation-only
+MOD-056,Reporting services,DOM-10,shared_platform_service,documentation-only
+MOD-057,Master data and configuration,DOM-10,shared_platform_service,interactive
+MOD-058,Payment integration service,DOM-10,shared_platform_service,documentation-only
+MOD-059,Localization and mobile access,DOM-10,shared_platform_service,documentation-only

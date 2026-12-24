@@ -1,0 +1,453 @@
+record_id,functional_behavior,actor,permission_and_scope,fields,lifecycle,api,source_class,semantic_completeness
+FEAT-00001,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00002,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00003,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00004,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00005,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00006,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00007,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00008,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00009,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00010,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00011,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00012,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+FEAT-00013,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+FEAT-00014,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00015,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00016,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00017,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00018,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00019,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00020,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00021,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00022,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00023,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00024,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00025,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00026,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00027,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00028,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00029,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00030,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00031,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00032,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00033,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00034,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00035,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00036,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00037,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00038,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00039,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00040,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00041,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00042,recorded,recorded,limitation,limitation,limitation,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00043,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00044,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00045,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00046,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00047,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00048,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00049,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00050,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00051,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00052,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00053,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00054,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00055,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00056,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00057,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00058,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00059,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00060,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00061,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00062,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+FEAT-00063,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00064,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00065,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00066,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00067,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00068,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00069,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00070,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00071,recorded,recorded,limitation,limitation,limitation,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00072,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00073,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00074,recorded,recorded,limitation,limitation,limitation,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00075,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00076,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00077,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00078,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00079,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00080,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00081,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00082,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00083,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00084,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00085,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00086,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00087,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00088,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00089,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00090,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00091,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00092,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00093,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00094,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00095,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00096,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+FEAT-00097,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00098,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00099,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00100,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+FEAT-00101,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00102,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00103,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+FEAT-00104,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00105,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00106,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00107,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00108,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00109,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00110,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00111,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00112,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00113,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00114,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00115,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+FEAT-00116,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00117,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00118,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00119,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+FEAT-00120,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00121,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00122,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00123,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00124,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00125,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00126,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00127,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00128,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00129,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00130,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00131,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00132,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00133,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00134,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00135,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00136,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00137,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00138,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00139,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00140,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00141,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00142,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00143,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00144,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00145,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00146,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00147,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00148,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00149,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00150,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00151,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00152,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+FEAT-00153,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00154,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00155,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00156,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00157,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00158,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00159,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00160,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00161,recorded,recorded,limitation,recorded,limitation,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00162,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00163,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00164,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00165,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00166,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00167,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00168,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00169,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00170,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00171,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00172,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00173,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00174,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00175,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00176,recorded,recorded,limitation,limitation,limitation,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00177,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00178,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00179,recorded,recorded,limitation,limitation,limitation,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00180,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00181,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00182,recorded,recorded,limitation,recorded,limitation,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00183,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00184,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+FEAT-00185,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00186,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+FEAT-00187,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00188,recorded,recorded,limitation,limitation,limitation,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00189,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00190,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00191,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00192,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00193,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00194,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00195,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00196,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00197,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00198,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00199,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00200,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00201,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00202,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00203,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00204,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00205,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00206,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00207,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00208,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00209,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00210,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00211,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00212,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00213,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00214,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00215,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00216,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+FEAT-00217,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+FEAT-00218,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+FEAT-00219,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+FEAT-00220,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+FEAT-00221,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+FEAT-00222,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+FEAT-00223,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+FEAT-00224,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00225,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00226,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00227,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00228,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00229,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+FEAT-00230,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+FEAT-00231,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+FEAT-00232,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+FEAT-00233,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00234,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00235,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+FEAT-00236,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00237,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00238,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00239,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00240,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00241,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00242,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00243,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00244,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00245,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00246,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00247,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00248,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00249,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00250,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00251,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00252,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00253,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00254,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00255,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00256,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00257,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00258,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00259,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00260,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00261,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00262,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00263,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00264,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00265,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00266,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00267,recorded,recorded,limitation,limitation,limitation,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00268,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00269,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00270,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00271,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00272,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00273,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00274,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00275,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00276,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00277,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00278,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00279,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00280,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00281,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00282,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00283,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00284,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00285,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00286,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00287,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00288,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00289,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00290,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00291,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00292,recorded,recorded,limitation,recorded,limitation,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00293,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00294,recorded,recorded,limitation,recorded,limitation,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00295,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00296,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00297,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00298,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00299,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00300,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00301,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00302,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00303,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00304,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00305,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00306,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00307,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00308,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00309,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00310,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00311,recorded,recorded,limitation,limitation,limitation,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00312,recorded,recorded,limitation,limitation,limitation,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00313,recorded,recorded,limitation,limitation,limitation,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00314,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00315,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00316,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00317,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00318,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00319,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00320,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00321,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00322,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00323,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00324,recorded,recorded,limitation,limitation,limitation,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00325,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00326,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00327,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00328,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00329,recorded,recorded,limitation,limitation,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00330,recorded,recorded,limitation,limitation,limitation,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00331,recorded,recorded,limitation,limitation,limitation,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00332,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00333,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00334,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00335,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00336,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00337,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00338,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00339,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00340,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00341,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00342,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00343,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00344,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00345,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00346,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00347,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00348,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00349,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00350,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00351,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00352,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00353,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00354,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00355,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00356,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00357,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00358,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00359,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00360,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00361,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00362,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00363,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00364,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00365,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00366,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00367,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00368,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00369,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00370,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00371,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00372,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00373,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00374,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00375,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00376,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00377,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00378,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00379,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00380,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00381,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00382,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00383,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00384,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00385,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00386,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00387,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00388,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00389,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00390,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00391,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00392,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00393,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00394,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00395,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00396,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00397,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00398,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00399,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00400,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00401,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00402,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00403,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00404,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00405,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00406,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00407,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00408,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00409,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00410,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00411,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00412,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00413,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00414,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00415,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00416,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00417,recorded,recorded,recorded,recorded,recorded,recorded,reviewed prior operational contract,prior contract detail preserved; not stakeholder approval
+FEAT-00418,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00419,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00420,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00421,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00422,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00423,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00424,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00425,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00426,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00427,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00428,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00429,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00430,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00431,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00432,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00433,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00434,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00435,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00436,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00437,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00438,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00439,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00440,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00441,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00442,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+FEAT-00443,recorded,recorded,limitation,recorded,recorded,limitation,submodule research and acceptance criterion,"record populated from research; missing permission, field, API, or state detail is recorded as a limitation"
+S14A-CAP-001,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+S14A-CAP-002,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+S14A-CAP-003,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+S14A-CAP-004,recorded,recorded,recorded,recorded,recorded,recorded,reviewed foundation record,reviewed foundation record; population is not stakeholder approval
+S14A-CAP-005,recorded,recorded,recorded,recorded,recorded,recorded,capability contract,capability text preserved; open decisions remain open
+S14A-CAP-006,recorded,recorded,recorded,recorded,recorded,recorded,capability contract,capability text preserved; open decisions remain open
+S14A-CAP-007,recorded,recorded,recorded,recorded,recorded,recorded,capability contract,capability text preserved; open decisions remain open
+S14A-CAP-008,recorded,recorded,recorded,recorded,recorded,recorded,capability contract,capability text preserved; open decisions remain open
+S14A-CAP-009,recorded,recorded,recorded,recorded,recorded,recorded,capability contract,capability text preserved; open decisions remain open

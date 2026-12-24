@@ -1,0 +1,87 @@
+submodule_id,module_id,submodule_name,coverage
+SUB-0001,MOD-001,Property operating controls,future
+SUB-0002,MOD-002,Room inventory and status,interactive
+SUB-0003,MOD-002,Room allocation,interactive
+SUB-0004,MOD-002,Room availability and restrictions,documentation-only
+SUB-0005,MOD-003,Individual reservations,interactive
+SUB-0006,MOD-003,Group and block reservations,documentation-only
+SUB-0007,MOD-003,Rates and packages,documentation-only
+SUB-0008,MOD-004,Check-in and check-out,interactive
+SUB-0009,MOD-004,Night audit and cashier close,future
+SUB-0010,MOD-005,Folio charges and adjustments,documentation-only
+SUB-0011,MOD-005,Folio settlement and invoicing,documentation-only
+SUB-0012,MOD-006,Cleaning assignment and status,interactive
+SUB-0013,MOD-006,Housekeeping inspection and exceptions,interactive
+SUB-0014,MOD-007,Channel inventory publication,documentation-only
+SUB-0015,MOD-008,Booking engine,research backlog
+SUB-0016,MOD-009,Central reservation intake,research backlog
+SUB-0017,MOD-010,Price controls and upload,research backlog
+SUB-0018,MOD-011,Content and media,research backlog
+SUB-0019,MOD-012,Market comparison and parity,research backlog
+SUB-0020,MOD-013,Customer and account profiles,documentation-only
+SUB-0021,MOD-013,"Pipelines, campaigns, and sales activity",documentation-only
+SUB-0022,MOD-014,"Tiers, awards, and claims",research backlog
+SUB-0023,MOD-015,Guest messages and concierge,research backlog
+SUB-0024,MOD-016,Reviews and feedback,research backlog
+SUB-0025,MOD-017,Restaurant operations,interactive
+SUB-0026,MOD-018,Outlet checks and menu,interactive
+SUB-0027,MOD-019,Dining booking,documentation-only
+SUB-0028,MOD-020,Spa schedule,research backlog
+SUB-0029,MOD-021,Tee sheet and multi-course operations,research backlog
+SUB-0030,MOD-022,Event booking,research backlog
+SUB-0031,MOD-022,Group opportunity intelligence,research backlog
+SUB-0032,MOD-023,Work items and assignment,interactive
+SUB-0033,MOD-023,Task templates and recurring work,future
+SUB-0034,MOD-024,Projects and workspaces,future
+SUB-0035,MOD-024,"Dependencies, statuses, and delivery",future
+SUB-0036,MOD-025,Workflow design and execution,interactive
+SUB-0037,MOD-025,Workflow versioning and approvals,interactive
+SUB-0038,MOD-026,Guest and internal requests,documentation-only
+SUB-0039,MOD-026,Shift handover and item tracking,documentation-only
+SUB-0040,MOD-027,Work orders,interactive
+SUB-0041,MOD-027,Preventive maintenance,future
+SUB-0042,MOD-028,Asset register,research backlog
+SUB-0043,MOD-029,Employee records and organization membership,documentation-only
+SUB-0044,MOD-029,HR approvals and self-service,documentation-only
+SUB-0045,MOD-030,Job posting and hiring intake,research backlog
+SUB-0046,MOD-031,Clock events,interactive
+SUB-0047,MOD-031,Time-card and timesheet approval,interactive
+SUB-0048,MOD-032,Leave requests and balances,interactive
+SUB-0049,MOD-032,Leave approval,interactive
+SUB-0050,MOD-033,Shift planning and publication,interactive
+SUB-0051,MOD-033,Labor forecast,future
+SUB-0052,MOD-034,Regular and multi-location payroll,decision-blocked
+SUB-0053,MOD-034,Off-cycle payroll,decision-blocked
+SUB-0054,MOD-035,Training assignment,research backlog
+SUB-0055,MOD-036,Invoices and receivables,research backlog
+SUB-0056,MOD-036,Accounting actuals,research backlog
+SUB-0057,MOD-037,Expense reports,documentation-only
+SUB-0058,MOD-038,Budgets and forecasts,documentation-only
+SUB-0059,MOD-039,Payment capture and refund,documentation-only
+SUB-0060,MOD-039,Payment fraud review,documentation-only
+SUB-0061,MOD-040,Operational performance reporting,research backlog
+SUB-0062,MOD-041,Requisitions and purchase orders,interactive
+SUB-0063,MOD-041,Procurement approval,documentation-only
+SUB-0064,MOD-042,Storerooms and sites,interactive
+SUB-0065,MOD-043,Membership operations,research backlog
+SUB-0066,MOD-044,Parking access,research backlog
+SUB-0067,MOD-045,Digital keys and access,research backlog
+SUB-0068,MOD-045,Guest Wi-Fi and in-room media,research backlog
+SUB-0069,MOD-046,Energy control,research backlog
+SUB-0070,MOD-046,Sustainability records,research backlog
+SUB-0071,MOD-047,Casino and hotel data exchange,research backlog
+SUB-0072,MOD-048,Identity and access operations,documentation-only
+SUB-0073,MOD-049,Roles and permissions operations,documentation-only
+SUB-0074,MOD-050,Tenant and organization structure operations,documentation-only
+SUB-0075,MOD-051,Shared workflow execution service operations,documentation-only
+SUB-0076,MOD-052,Notifications operations,documentation-only
+SUB-0077,MOD-053,Audit and change history operations,documentation-only
+SUB-0078,MOD-054,Integration and API gateway operations,documentation-only
+SUB-0079,MOD-055,Data import and export operations,documentation-only
+SUB-0080,MOD-056,Reporting services operations,documentation-only
+SUB-0081,MOD-057,Master data and configuration operations,documentation-only
+SUB-0082,MOD-058,Payment integration service operations,documentation-only
+SUB-0083,MOD-059,Localization and mobile access operations,documentation-only
+SUB-0084,MOD-042,Stock movements and counts,interactive
+SUB-0085,MOD-036,"Journals, payables, and cash",research backlog
+SUB-0086,MOD-017,"Recipes, food cost, and outlet exceptions",future

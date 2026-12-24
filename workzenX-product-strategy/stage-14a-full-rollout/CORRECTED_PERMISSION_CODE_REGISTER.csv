@@ -1,0 +1,26 @@
+requirement_id,original_requirement,specification_file,approval_status
+ORG-0466,Preserve permission code core.user.create.,CORRECTED_PERMISSION_CODE_REGISTER.csv,original code preserved; not an approval of every related operation
+ORG-0467,Preserve permission code core.role.manage.,CORRECTED_PERMISSION_CODE_REGISTER.csv,original code preserved; not an approval of every related operation
+ORG-0468,Preserve permission code core.tenant.configure.,CORRECTED_PERMISSION_CODE_REGISTER.csv,original code preserved; not an approval of every related operation
+ORG-0469,Preserve permission code workforce.employee.create.,CORRECTED_PERMISSION_CODE_REGISTER.csv,original code preserved; not an approval of every related operation
+ORG-0470,Preserve permission code workforce.employee.update.,CORRECTED_PERMISSION_CODE_REGISTER.csv,original code preserved; not an approval of every related operation
+ORG-0471,Preserve permission code attendance.correction.approve.,CORRECTED_PERMISSION_CODE_REGISTER.csv,original code preserved; not an approval of every related operation
+ORG-0472,Preserve permission code attendance.clock.execute.,CORRECTED_PERMISSION_CODE_REGISTER.csv,original code preserved; not an approval of every related operation
+ORG-0473,Preserve permission code tasks.task.create.,CORRECTED_PERMISSION_CODE_REGISTER.csv,original code preserved; not an approval of every related operation
+ORG-0474,Preserve permission code tasks.task.execute.,CORRECTED_PERMISSION_CODE_REGISTER.csv,original code preserved; not an approval of every related operation
+ORG-0475,Preserve permission code facility.request.create.,CORRECTED_PERMISSION_CODE_REGISTER.csv,original code preserved; not an approval of every related operation
+ORG-0476,Preserve permission code housekeeping.cleaning.execute.,CORRECTED_PERMISSION_CODE_REGISTER.csv,original code preserved; not an approval of every related operation
+ORG-0477,Preserve permission code housekeeping.lost_found.create.,CORRECTED_PERMISSION_CODE_REGISTER.csv,original code preserved; not an approval of every related operation
+ORG-0478,Preserve permission code housekeeping.assignment.assign.,CORRECTED_PERMISSION_CODE_REGISTER.csv,original code preserved; not an approval of every related operation
+ORG-0479,Preserve permission code housekeeping.inspection.verify.,CORRECTED_PERMISSION_CODE_REGISTER.csv,original code preserved; not an approval of every related operation
+ORG-0480,Preserve permission code facility.work_order.execute.,CORRECTED_PERMISSION_CODE_REGISTER.csv,original code preserved; not an approval of every related operation
+ORG-0481,Preserve permission code assets.asset.view.,CORRECTED_PERMISSION_CODE_REGISTER.csv,original code preserved; not an approval of every related operation
+ORG-0482,Preserve permission code facility.request.manage.,CORRECTED_PERMISSION_CODE_REGISTER.csv,original code preserved; not an approval of every related operation
+ORG-0483,Preserve permission code facility.work_order.assign.,CORRECTED_PERMISSION_CODE_REGISTER.csv,original code preserved; not an approval of every related operation
+ORG-0484,Preserve permission code facility.work_order.verify.,CORRECTED_PERMISSION_CODE_REGISTER.csv,original code preserved; not an approval of every related operation
+ORG-0485,Preserve permission code facility.work_order.view.,CORRECTED_PERMISSION_CODE_REGISTER.csv,original code preserved; not an approval of every related operation
+ORG-0486,Preserve permission code meetings.meeting.create.,CORRECTED_PERMISSION_CODE_REGISTER.csv,original code preserved; not an approval of every related operation
+ORG-0487,Preserve permission code *.approve.,CORRECTED_PERMISSION_CODE_REGISTER.csv,original code preserved; not an approval of every related operation
+ORG-0488,Preserve permission code connect.integration.configure.,CORRECTED_PERMISSION_CODE_REGISTER.csv,original code preserved; not an approval of every related operation
+ORG-0489,Preserve permission code connect.webhook.manage.,CORRECTED_PERMISSION_CODE_REGISTER.csv,original code preserved; not an approval of every related operation
+ORG-0490,Preserve permission code audit.view.,CORRECTED_PERMISSION_CODE_REGISTER.csv,original code preserved; not an approval of every related operation

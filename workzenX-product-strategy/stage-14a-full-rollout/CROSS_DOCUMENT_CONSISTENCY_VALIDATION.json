@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "errors": [],
+  "error_count": 0,
+  "fixture_findings": [
+    "fixture unconditional refusal detected"
+  ],
+  "canonical_records": 443,
+  "capability_records": 9
+}

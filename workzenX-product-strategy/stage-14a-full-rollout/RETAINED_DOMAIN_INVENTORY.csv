@@ -1,0 +1,11 @@
+domain_id,domain_name,definition,status,notes
+DOM-01,Property stay operations,"Run rooms, reservations, front desk, folios, and housekeeping.",approved_functional_baseline,Promoted from R3D-01. Canonical ID establishes traceability only.
+DOM-02,Distribution and revenue,Sell and price inventory across direct and indirect channels.,approved_functional_baseline,Promoted from R3D-02. Canonical ID establishes traceability only.
+DOM-03,Guest and customer relationships,Hold customer records and manage guest communication.,approved_functional_baseline,Promoted from R3D-03. Canonical ID establishes traceability only.
+DOM-04,"Outlets, events, and leisure","Operate restaurants, dining, spa, golf, and events.",approved_functional_baseline,Promoted from R3D-04. Canonical ID establishes traceability only.
+DOM-05,"Work, maintenance, and assets","Manage tasks, projects, service requests, maintenance, and assets.",approved_functional_baseline,Promoted from R3D-05. Canonical ID establishes traceability only.
+DOM-06,People and workforce,"Employ, schedule, attend, leave, pay, and train people.",approved_functional_baseline,Promoted from R3D-06. Canonical ID establishes traceability only.
+DOM-07,Finance and performance,"Account, budget, expense, pay, and report.",approved_functional_baseline,Promoted from R3D-07. Canonical ID establishes traceability only.
+DOM-08,Procurement and inventory,"Buy, receive, store, and consume stock.",approved_functional_baseline,Promoted from R3D-08. Canonical ID establishes traceability only.
+DOM-09,Specialist operations,"Cover membership, parking, guest technology, sustainability, and casino integration.",approved_functional_baseline,Promoted from R3D-09. Canonical ID establishes traceability only.
+DOM-10,Shared platform,Provide services used by more than one business module.,approved_functional_baseline,Promoted from R3D-10. Canonical ID establishes traceability only.
