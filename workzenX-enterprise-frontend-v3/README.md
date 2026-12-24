@@ -12,3 +12,5 @@ Start with:
 3. [Preservation and technical boundaries](03_PRESERVATION_AND_BOUNDARIES.md)
 
 The Stage 13 prototype in `../prototype/` is unchanged. Research, specifications, Stage 14A records, Stage 15 decision documents, and Stage 16 planning records are preserved.
+
+Download archive: `workzenX_enterprise_frontend_v3.zip` in this folder, and the same file at the project root.
