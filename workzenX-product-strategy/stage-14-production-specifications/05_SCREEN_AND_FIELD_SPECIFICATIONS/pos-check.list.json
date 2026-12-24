@@ -1,0 +1,11 @@
+{
+  "contract_status": "proposed",
+  "key": "pos_check_list",
+  "title": "Outlet checks",
+  "endpoint": "GET /pos/checks",
+  "permission": "pos.check.manage",
+  "quick_search": ["check_reference", "table_name"],
+  "columns": ["check_reference", "status", "opened_at", "amount_due"],
+  "filters": ["status", "business_date"],
+  "pagination": {"default_page_size": 50, "status": "proposed"}
+}

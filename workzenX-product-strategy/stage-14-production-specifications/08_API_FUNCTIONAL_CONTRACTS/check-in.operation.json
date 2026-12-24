@@ -1,0 +1,22 @@
+{
+  "contract_status": "proposed",
+  "operation": "Check a guest in",
+  "method": "POST",
+  "endpoint": "/stays/{id}/actions/check-in",
+  "permission": "frontdesk.checkin",
+  "request": {
+    "reservation_id": "required",
+    "room_id": "required",
+    "idempotency_key": "required"
+  },
+  "success": {
+    "stay_status": "in-house",
+    "room_status": "occupied"
+  },
+  "errors": {
+    "422": "Missing reservation or room context, or room not eligible.",
+    "403": "Permission, membership, or module activation failed.",
+    "409": "Stay is not in an expected state."
+  },
+  "audit": "Actor, stay, room, prior state, resulting state."
+}

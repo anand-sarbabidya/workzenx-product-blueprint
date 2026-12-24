@@ -1,0 +1,20 @@
+{
+  "contract_status": "proposed",
+  "operation": "Receive goods against a purchase order",
+  "method": "POST",
+  "endpoint": "/purchase-orders/{id}/receipts",
+  "permission": "procurement.manage",
+  "request": {
+    "lines": [{"item_id": "required", "quantity": "greater than zero"}],
+    "idempotency_key": "required"
+  },
+  "success": {
+    "purchase_status": "received",
+    "stock_increased": "only when inventory is active"
+  },
+  "errors": {
+    "409": "Receipt before confirmation, or repeat full receipt.",
+    "403": "Permission or business scope failed."
+  },
+  "note": "Confirmation alone does not change stock. DEP-0061 records receipt without stock increase when inventory is inactive."
+}

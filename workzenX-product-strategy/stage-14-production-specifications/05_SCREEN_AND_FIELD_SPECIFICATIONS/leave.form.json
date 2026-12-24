@@ -1,0 +1,17 @@
+{
+  "contract_status": "proposed",
+  "key": "leave_request_form",
+  "title": "Request leave",
+  "endpoint": "POST /leave/requests",
+  "permission": "leave.request",
+  "sections": [
+    {
+      "key": "request",
+      "fields": [
+        {"name": "leave_type", "label": "Leave type", "type": "select", "required": true, "description": "Configured leave type. Statutory accrual is not invented."},
+        {"name": "starts_on", "label": "Start", "type": "date", "required": true, "description": "First leave date."},
+        {"name": "ends_on", "label": "End", "type": "date", "required": true, "description": "Not before start."}
+      ]
+    }
+  ]
+}

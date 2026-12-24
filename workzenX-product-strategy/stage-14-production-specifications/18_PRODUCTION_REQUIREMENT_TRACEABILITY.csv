@@ -1,0 +1,589 @@
+record_type,record_id,name,tranche,catalog_coverage,specification_status,specification_file,specification_section,implementation_status
+module,MOD-025,Configurable workflow management,A,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-025 Configurable workflow management,Not implemented
+submodule,SUB-0036,Workflow design and execution,A,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-025 Configurable workflow management,Not implemented
+submodule,SUB-0037,Workflow versioning and approvals,A,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-025 Configurable workflow management,Not implemented
+feature,FEAT-00033,Automate a workflow from a trigger,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-025 Configurable workflow management,Not implemented
+feature,FEAT-00097,Run a workflow instance,A,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-025 Configurable workflow management,Not implemented
+feature,FEAT-00098,Add an approval step to a workflow,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-025 Configurable workflow management,Not implemented
+feature,FEAT-00099,Configure conditional workflow logic,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-025 Configurable workflow management,Not implemented
+feature,FEAT-00123,Enable workflow version control,A,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-025 Configurable workflow management,Not implemented
+feature,FEAT-00210,"Define workflow stages, statuses, and transitions",A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-025 Configurable workflow management,Not implemented
+feature,FEAT-00211,Publish a workflow definition,A,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-025 Configurable workflow management,Not implemented
+feature,FEAT-00212,Deactivate a workflow definition,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-025 Configurable workflow management,Not implemented
+feature,FEAT-00213,Run different workflows in the same business,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-025 Configurable workflow management,Not implemented
+feature,FEAT-00214,Escalate a workflow step when a deadline passes,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-025 Configurable workflow management,Not implemented
+feature,FEAT-00215,Restrict workflow access by role,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-025 Configurable workflow management,Not implemented
+feature,FEAT-00233,Create and customize a workflow template,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-025 Configurable workflow management,Not implemented
+module,MOD-048,Identity and access,A,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-048 Identity and access,Not implemented
+submodule,SUB-0072,Identity and access operations,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-048 Identity and access,Not implemented
+feature,FEAT-00096,Sign in through the shared access service,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-048 Identity and access,Not implemented
+feature,FEAT-00115,Assign an application and create an access realm,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-048 Identity and access,Not implemented
+feature,FEAT-00221,Provision a user account for an invited person,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-048 Identity and access,Not implemented
+feature,FEAT-00235,Select an authorized business context after sign-in,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-048 Identity and access,Not implemented
+module,MOD-049,Roles and permissions,A,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-049 Roles and permissions,Not implemented
+submodule,SUB-0073,Roles and permissions operations,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-049 Roles and permissions,Not implemented
+feature,FEAT-00013,Configure roles and permissions,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-049 Roles and permissions,Not implemented
+feature,FEAT-00062,Restrict who can configure custom fields,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-049 Roles and permissions,Not implemented
+feature,FEAT-00222,Assign a business-specific role,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-049 Roles and permissions,Not implemented
+feature,FEAT-00223,Enforce tenant-level and business-level authorization,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-049 Roles and permissions,Not implemented
+module,MOD-050,Tenant and organization structure,A,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-050 Tenant and organization structure,Not implemented
+submodule,SUB-0074,Tenant and organization structure operations,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-050 Tenant and organization structure,Not implemented
+feature,FEAT-00100,Switch or separate organizational accounts,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-050 Tenant and organization structure,Not implemented
+feature,FEAT-00103,Create a legal entity and organization hierarchy,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-050 Tenant and organization structure,Not implemented
+feature,FEAT-00119,Enable organization structure inside one account,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-050 Tenant and organization structure,Not implemented
+feature,FEAT-00152,Operate multiple businesses inside one tenant,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-050 Tenant and organization structure,Not implemented
+feature,FEAT-00184,Add another business to an account,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-050 Tenant and organization structure,Not implemented
+feature,FEAT-00186,Share or restrict a record by company,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-050 Tenant and organization structure,Not implemented
+feature,FEAT-00187,Configure inter-company transactions,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-050 Tenant and organization structure,Not implemented
+feature,FEAT-00216,Onboard a tenant,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-050 Tenant and organization structure,Not implemented
+feature,FEAT-00217,Create a business inside an existing tenant,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-050 Tenant and organization structure,Not implemented
+feature,FEAT-00218,Invite a user into a tenant and business,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-050 Tenant and organization structure,Not implemented
+feature,FEAT-00229,Manage tenant lifecycle states,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-050 Tenant and organization structure,Not implemented
+feature,FEAT-00230,Grant a user membership in more than one business,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-050 Tenant and organization structure,Not implemented
+feature,FEAT-00231,Manage business units and locations,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-050 Tenant and organization structure,Not implemented
+module,MOD-051,Shared workflow execution service,A,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-051 Shared workflow execution service,Not implemented
+submodule,SUB-0075,Shared workflow execution service operations,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-051 Shared workflow execution service,Not implemented
+feature,FEAT-00153,Use a shared workflow runtime inside business modules,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-051 Shared workflow execution service,Not implemented
+module,MOD-052,Notifications,A,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-052 Notifications,Not implemented
+submodule,SUB-0076,Notifications operations,A,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-052 Notifications,Not implemented
+feature,FEAT-00193,Deliver operational notifications,A,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-052 Notifications,Not implemented
+module,MOD-053,Audit and change history,A,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-053 Audit and change history,Not implemented
+submodule,SUB-0077,Audit and change history operations,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-053 Audit and change history,Not implemented
+feature,FEAT-00070,Review an operational change log,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-053 Audit and change history,Not implemented
+module,MOD-054,Integration and API gateway,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-054 Integration and API gateway,Not implemented
+submodule,SUB-0078,Integration and API gateway operations,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-054 Integration and API gateway,Not implemented
+feature,FEAT-00014,Exchange data with external systems,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-054 Integration and API gateway,Not implemented
+feature,FEAT-00075,Monitor asynchronous integration requests,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-054 Integration and API gateway,Not implemented
+feature,FEAT-00117,Create an integration process and call hospitality APIs,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-054 Integration and API gateway,Not implemented
+feature,FEAT-00347,Configure an integration endpoint,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-054 Integration and API gateway,Not implemented
+feature,FEAT-00348,Retry a failed integration request,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-054 Integration and API gateway,Not implemented
+feature,FEAT-00349,Map integration fields,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-054 Integration and API gateway,Not implemented
+module,MOD-055,Data import and export,A,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-055 Data import and export,Not implemented
+submodule,SUB-0079,Data import and export operations,A,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-055 Data import and export,Not implemented
+feature,FEAT-00073,Create and schedule a data export,A,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-055 Data import and export,Not implemented
+feature,FEAT-00178,Schedule a data export,A,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-055 Data import and export,Not implemented
+module,MOD-056,Reporting services,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-056 Reporting services,Not implemented
+submodule,SUB-0080,Reporting services operations,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-056 Reporting services,Not implemented
+feature,FEAT-00194,Produce operational and consolidated reports,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-056 Reporting services,Not implemented
+module,MOD-057,Master data and configuration,A,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-057 Master data and configuration,Not implemented
+submodule,SUB-0081,Master data and configuration operations,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-057 Master data and configuration,Not implemented
+feature,FEAT-00012,Configure screens and property controls,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-057 Master data and configuration,Not implemented
+feature,FEAT-00077,Recalculate synchronized operational data,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-057 Master data and configuration,Not implemented
+feature,FEAT-00219,Record customer module entitlement,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-057 Master data and configuration,Not implemented
+feature,FEAT-00220,Activate or deactivate a module for a business,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-057 Master data and configuration,Not implemented
+feature,FEAT-00232,Classify master data as tenant-shared or business-specific,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-057 Master data and configuration,Not implemented
+module,MOD-058,Payment integration service,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-058 Payment integration service,Not implemented
+submodule,SUB-0082,Payment integration service operations,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-058 Payment integration service,Not implemented
+feature,FEAT-00195,Connect a payment provider,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-058 Payment integration service,Not implemented
+feature,FEAT-00375,Submit a payment authorization request,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-058 Payment integration service,Not implemented
+feature,FEAT-00376,Record a provider result,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-058 Payment integration service,Not implemented
+feature,FEAT-00377,Submit a provider refund request,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-058 Payment integration service,Not implemented
+feature,FEAT-00378,Record a provider failure,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-058 Payment integration service,Not implemented
+module,MOD-059,Localization and mobile access,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-059 Localization and mobile access,Not implemented
+submodule,SUB-0083,Localization and mobile access operations,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-059 Localization and mobile access,Not implemented
+feature,FEAT-00022,Use the product in more than one language,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-059 Localization and mobile access,Not implemented
+feature,FEAT-00086,Use task management on a mobile device,A,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_A.md,MOD-059 Localization and mobile access,Not implemented
+module,MOD-023,Task management,B,interactive,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+submodule,SUB-0032,Work items and assignment,B,interactive,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+submodule,SUB-0033,Task templates and recurring work,B,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+feature,FEAT-00030,Create and update a work item,B,interactive,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+feature,FEAT-00031,Break work into subtasks and checklists,B,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+feature,FEAT-00034,Configure custom fields and task types,B,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+feature,FEAT-00035,Create recurring work,B,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+feature,FEAT-00036,Share a work item,B,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+feature,FEAT-00049,Send internal team messages,B,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+feature,FEAT-00058,Attach files and comments to a work item,B,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+feature,FEAT-00059,Follow a work item,B,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+feature,FEAT-00060,Save and apply a task template,B,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+feature,FEAT-00061,Import work items from a spreadsheet,B,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+feature,FEAT-00079,Assign a shift task list,B,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+feature,FEAT-00085,Track time against work items,B,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+feature,FEAT-00155,Define custom task types,B,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+feature,FEAT-00156,Use a task checklist,B,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+feature,FEAT-00157,Comment on a work item,B,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+feature,FEAT-00185,Assign a work item to one or more people,B,interactive,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+feature,FEAT-00204,Set task priority and deadline,B,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+feature,FEAT-00205,Approve or reject a task,B,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+feature,FEAT-00206,Reassign a task,B,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+feature,FEAT-00207,Escalate an overdue task,B,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+feature,FEAT-00208,Complete and reopen a task,B,interactive,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+feature,FEAT-00209,Assign a task across authorized businesses,B,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+feature,FEAT-00234,Record a task dependency,B,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+feature,FEAT-00237,Produce task reports,B,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-023 Task management,Not implemented
+module,MOD-024,Project management,B,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-024 Project management,Not implemented
+submodule,SUB-0034,Projects and workspaces,B,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-024 Project management,Not implemented
+submodule,SUB-0035,"Dependencies, statuses, and delivery",B,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-024 Project management,Not implemented
+feature,FEAT-00032,"View work in list, board, and timeline forms",B,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-024 Project management,Not implemented
+feature,FEAT-00057,Define task dependencies,B,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-024 Project management,Not implemented
+feature,FEAT-00084,Create project documents and dashboards,B,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-024 Project management,Not implemented
+feature,FEAT-00101,Configure statuses and workflow transitions,B,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-024 Project management,Not implemented
+feature,FEAT-00102,Create a project workspace,B,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-024 Project management,Not implemented
+feature,FEAT-00150,Support software delivery and testing statuses,B,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-024 Project management,Not implemented
+feature,FEAT-00175,Create a project dashboard,B,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-024 Project management,Not implemented
+feature,FEAT-00238,Create and update a project,B,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-024 Project management,Not implemented
+feature,FEAT-00239,Assign project members,B,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-024 Project management,Not implemented
+feature,FEAT-00240,Close and reopen a project,B,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-024 Project management,Not implemented
+module,MOD-029,Human resource and employee management,B,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-029 Human resource and employee management,Not implemented
+submodule,SUB-0043,Employee records and organization membership,B,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-029 Human resource and employee management,Not implemented
+submodule,SUB-0044,HR approvals and self-service,B,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-029 Human resource and employee management,Not implemented
+feature,FEAT-00082,Send a team announcement,B,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-029 Human resource and employee management,Not implemented
+feature,FEAT-00104,Configure an HR approval process,B,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-029 Human resource and employee management,Not implemented
+feature,FEAT-00148,Configure location and workforce settings,B,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-029 Human resource and employee management,Not implemented
+feature,FEAT-00183,Automate an HR workflow,B,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-029 Human resource and employee management,Not implemented
+feature,FEAT-00224,Create and maintain an employee record,B,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-029 Human resource and employee management,Not implemented
+feature,FEAT-00225,Assign an employee to one or more businesses,B,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-029 Human resource and employee management,Not implemented
+feature,FEAT-00226,Onboard and offboard an employee,B,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-029 Human resource and employee management,Not implemented
+module,MOD-030,Recruitment,B,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-030 Recruitment,Not implemented
+submodule,SUB-0045,Job posting and hiring intake,B,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-030 Recruitment,Not implemented
+feature,FEAT-00083,Post a job and collect hiring intake,B,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-030 Recruitment,Not implemented
+feature,FEAT-00241,Record a candidate application,B,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-030 Recruitment,Not implemented
+feature,FEAT-00242,Move an application through hiring statuses,B,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-030 Recruitment,Not implemented
+feature,FEAT-00243,Record an interview outcome,B,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-030 Recruitment,Not implemented
+feature,FEAT-00244,Record a hiring decision,B,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-030 Recruitment,Not implemented
+module,MOD-031,Attendance and time management,B,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-031 Attendance and time management,Not implemented
+submodule,SUB-0046,Clock events,B,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-031 Attendance and time management,Not implemented
+submodule,SUB-0047,Time-card and timesheet approval,B,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-031 Attendance and time management,Not implemented
+feature,FEAT-00023,Clock in and clock out,B,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-031 Attendance and time management,Not implemented
+feature,FEAT-00024,Apply location controls to clock events,B,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-031 Attendance and time management,Not implemented
+feature,FEAT-00056,Review a time card,B,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-031 Attendance and time management,Not implemented
+feature,FEAT-00105,Approve a timesheet,B,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-031 Attendance and time management,Not implemented
+feature,FEAT-00196,Register or import the minimum employee data required for attendance,B,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-031 Attendance and time management,Not implemented
+feature,FEAT-00197,Configure attendance policies,B,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-031 Attendance and time management,Not implemented
+feature,FEAT-00198,Record mobile attendance,B,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-031 Attendance and time management,Not implemented
+feature,FEAT-00199,Record late arrival and early departure,B,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-031 Attendance and time management,Not implemented
+feature,FEAT-00200,Resolve missing attendance entries,B,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-031 Attendance and time management,Not implemented
+feature,FEAT-00201,Correct attendance with approval,B,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-031 Attendance and time management,Not implemented
+feature,FEAT-00202,Produce attendance reports,B,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-031 Attendance and time management,Not implemented
+feature,FEAT-00203,Export approved time for optional payroll integration,B,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-031 Attendance and time management,Not implemented
+feature,FEAT-00227,Apply shift rules to attendance without requiring workforce scheduling,B,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-031 Attendance and time management,Not implemented
+feature,FEAT-00228,Record overtime against attendance,B,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-031 Attendance and time management,Not implemented
+feature,FEAT-00236,Record web attendance,B,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-031 Attendance and time management,Not implemented
+module,MOD-032,Leave management,B,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-032 Leave management,Not implemented
+submodule,SUB-0048,Leave requests and balances,B,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-032 Leave management,Not implemented
+submodule,SUB-0049,Leave approval,B,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-032 Leave management,Not implemented
+feature,FEAT-00026,Record time off on the schedule,B,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-032 Leave management,Not implemented
+feature,FEAT-00053,Request time off,B,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-032 Leave management,Not implemented
+feature,FEAT-00054,Approve or decline time off,B,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-032 Leave management,Not implemented
+feature,FEAT-00055,Maintain leave balances and policies,B,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-032 Leave management,Not implemented
+feature,FEAT-00245,Cancel a leave request,B,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-032 Leave management,Not implemented
+feature,FEAT-00246,Operate leave without payroll,B,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-032 Leave management,Not implemented
+module,MOD-033,Workforce scheduling,B,interactive,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-033 Workforce scheduling,Not implemented
+submodule,SUB-0050,Shift planning and publication,B,interactive,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-033 Workforce scheduling,Not implemented
+submodule,SUB-0051,Labor forecast,B,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-033 Workforce scheduling,Not implemented
+feature,FEAT-00025,Create and publish shifts,B,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-033 Workforce scheduling,Not implemented
+feature,FEAT-00027,Forecast labor for a schedule,B,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-033 Workforce scheduling,Not implemented
+feature,FEAT-00028,Generate a draft or recommended schedule,B,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-033 Workforce scheduling,Not implemented
+feature,FEAT-00189,Generate a recommended weekly schedule,B,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-033 Workforce scheduling,Not implemented
+feature,FEAT-00247,Configure a business-specific shift policy,B,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-033 Workforce scheduling,Not implemented
+feature,FEAT-00248,Assign an employee to a shift,B,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-033 Workforce scheduling,Not implemented
+module,MOD-034,Payroll management,B,decision-blocked,Decision-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-034 Payroll management,Not implemented
+submodule,SUB-0052,Regular and multi-location payroll,B,decision-blocked,Decision-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-034 Payroll management,Not implemented
+submodule,SUB-0053,Off-cycle payroll,B,decision-blocked,Decision-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-034 Payroll management,Not implemented
+feature,FEAT-00029,Run payroll across locations,B,decision-blocked,Decision-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-034 Payroll management,Not implemented
+feature,FEAT-00080,Run a regular payroll from time records,B,decision-blocked,Decision-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-034 Payroll management,Not implemented
+feature,FEAT-00081,Run an off-cycle payroll,B,decision-blocked,Decision-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-034 Payroll management,Not implemented
+feature,FEAT-00249,Configure payroll calculation inputs,B,decision-blocked,Decision-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-034 Payroll management,Not implemented
+feature,FEAT-00250,Record unresolved jurisdiction payroll obligations,B,decision-blocked,Decision-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-034 Payroll management,Not implemented
+feature,FEAT-00251,Run payroll from imported time without leave management,B,decision-blocked,Decision-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-034 Payroll management,Not implemented
+module,MOD-035,Learning management,B,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-035 Learning management,Not implemented
+submodule,SUB-0054,Training assignment,B,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-035 Learning management,Not implemented
+feature,FEAT-00137,Assign hospitality training,B,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-035 Learning management,Not implemented
+feature,FEAT-00429,Maintain a training course,B,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-035 Learning management,Not implemented
+feature,FEAT-00430,Record training completion,B,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-035 Learning management,Not implemented
+feature,FEAT-00431,Identify overdue training,B,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_B.md,MOD-035 Learning management,Not implemented
+module,MOD-001,Hotel property management,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-001 Hotel property management,Not implemented
+submodule,SUB-0001,Property operating controls,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-001 Hotel property management,Not implemented
+feature,FEAT-00192,Coordinate property stay operations,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-001 Hotel property management,Not implemented
+feature,FEAT-00252,Configure a hotel property,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-001 Hotel property management,Not implemented
+feature,FEAT-00253,Manage multiple properties in one tenant,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-001 Hotel property management,Not implemented
+feature,FEAT-00254,Maintain property operational settings and policies,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-001 Hotel property management,Not implemented
+feature,FEAT-00255,Maintain the property business date,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-001 Hotel property management,Not implemented
+feature,FEAT-00256,Define accommodation types,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-001 Hotel property management,Not implemented
+feature,FEAT-00257,Show a property operational dashboard,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-001 Hotel property management,Not implemented
+feature,FEAT-00258,Coordinate activated lodging modules,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-001 Hotel property management,Not implemented
+feature,FEAT-00259,Control multi-property and multi-business access,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-001 Hotel property management,Not implemented
+feature,FEAT-00260,Produce property operational reports,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-001 Hotel property management,Not implemented
+feature,FEAT-00261,Synchronize cross-module stay status,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-001 Hotel property management,Not implemented
+feature,FEAT-00262,Record property configuration exceptions,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-001 Hotel property management,Not implemented
+module,MOD-002,Room management,C,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+submodule,SUB-0002,Room inventory and status,C,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+submodule,SUB-0003,Room allocation,C,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+submodule,SUB-0004,Room availability and restrictions,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+feature,FEAT-00005,View the room diary and assign rooms,C,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+feature,FEAT-00008,Review and update room status,C,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+feature,FEAT-00044,Take a room out of order or out of service,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+feature,FEAT-00066,"Set availability, restrictions, and sell limits",C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+feature,FEAT-00159,Take a room out of service,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+feature,FEAT-00164,Place a room on hold,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+feature,FEAT-00165,Swap or shift assigned rooms,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+feature,FEAT-00166,Move an in-house guest to another room,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+feature,FEAT-00167,Batch-assign rooms to arrivals,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+feature,FEAT-00177,Review property availability,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+feature,FEAT-00190,Maintain sell limits,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+feature,FEAT-00191,Apply a temporary room condition,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+feature,FEAT-00263,Define room types and categories,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+feature,FEAT-00264,Maintain physical room inventory,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+feature,FEAT-00265,Configure room amenities,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+feature,FEAT-00266,Set room occupancy capacity,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+feature,FEAT-00267,Reconcile room occupancy,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+feature,FEAT-00268,Record housekeeping status on a room,C,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+feature,FEAT-00269,Record a room inspection result,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+feature,FEAT-00270,Apply a maintenance restriction to a room,C,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+feature,FEAT-00271,Allocate a room type to a reservation,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+feature,FEAT-00272,Change an assigned room,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+feature,FEAT-00273,Report room availability,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+feature,FEAT-00274,Distinguish sellable availability from physical inventory,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-002 Room management,Not implemented
+module,MOD-003,Reservation management,C,interactive,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-003 Reservation management,Not implemented
+submodule,SUB-0005,Individual reservations,C,interactive,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-003 Reservation management,Not implemented
+submodule,SUB-0006,Group and block reservations,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-003 Reservation management,Not implemented
+submodule,SUB-0007,Rates and packages,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-003 Reservation management,Not implemented
+feature,FEAT-00002,Search availability and create a reservation,C,interactive,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-003 Reservation management,Not implemented
+feature,FEAT-00003,Cancel or reinstate a reservation,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-003 Reservation management,Not implemented
+feature,FEAT-00004,Create and manage group blocks,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-003 Reservation management,Not implemented
+feature,FEAT-00037,Book a member rate or multi-leg stay,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-003 Reservation management,Not implemented
+feature,FEAT-00063,Create a walk-in reservation,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-003 Reservation management,Not implemented
+feature,FEAT-00091,Create a split-stay reservation,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-003 Reservation management,Not implemented
+feature,FEAT-00092,Create a rate plan,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-003 Reservation management,Not implemented
+feature,FEAT-00093,Issue a booking confirmation,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-003 Reservation management,Not implemented
+feature,FEAT-00176,Book a multi-leg stay,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-003 Reservation management,Not implemented
+feature,FEAT-00275,Create a corporate reservation,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-003 Reservation management,Not implemented
+feature,FEAT-00276,Modify a reservation,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-003 Reservation management,Not implemented
+feature,FEAT-00277,Record a reservation deposit or guarantee,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-003 Reservation management,Not implemented
+feature,FEAT-00278,Process a no-show,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-003 Reservation management,Not implemented
+feature,FEAT-00279,Place a reservation on a waiting list,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-003 Reservation management,Not implemented
+feature,FEAT-00280,Schedule arrival and departure,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-003 Reservation management,Not implemented
+feature,FEAT-00281,Record booking source and guest details,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-003 Reservation management,Not implemented
+feature,FEAT-00282,Select a room type during booking,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-003 Reservation management,Not implemented
+feature,FEAT-00283,Apply group overbooking and sell-limit policy,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-003 Reservation management,Not implemented
+feature,FEAT-00284,Attach a package to a rate plan,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-003 Reservation management,Not implemented
+feature,FEAT-00285,Produce reservation reports,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-003 Reservation management,Not implemented
+module,MOD-004,Front desk and night audit,C,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+submodule,SUB-0008,Check-in and check-out,C,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+submodule,SUB-0009,Night audit and cashier close,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00006,Check a guest in,C,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00007,Queue an arrival,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00011,Close the business date,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00043,Check a guest out,C,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00045,Close a cashier shift,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00087,Check out from a departure list or report,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00094,Add an accompanying guest,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00110,Complete mobile or guest self check-in,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00160,Flag an arrival for advance check-in,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00161,Check in multiple arrivals together,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00162,Reverse a same-day check-in,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00163,Reinstate a checked-out reservation,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00286,Register a guest at arrival,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00287,Record identity verification status,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00288,Perform early check-in,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00289,Check in a walk-in guest,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00290,Operate an in-house stay,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00291,Perform late check-out,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00292,Perform express checkout,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00293,Handle a check-out exception,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00294,Change a room during the stay,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00295,Open a cashier shift,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00296,Hand over a front-desk shift,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00297,Reconcile reservations and occupancy,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00298,Run night audit checks,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00299,Advance the business date,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00300,Record a night-audit exception,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+feature,FEAT-00301,Produce front-desk operational reports,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-004 Front desk and night audit,Not implemented
+module,MOD-005,Guest folio and billing,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+submodule,SUB-0010,Folio charges and adjustments,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+submodule,SUB-0011,Folio settlement and invoicing,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+feature,FEAT-00010,Open and manage a guest folio,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+feature,FEAT-00038,Post a reservation charge,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+feature,FEAT-00039,Adjust a reservation charge,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+feature,FEAT-00040,Transfer reservation charges,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+feature,FEAT-00041,Post a folio payment,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+feature,FEAT-00042,Generate a folio or invoice,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+feature,FEAT-00064,Keep a folio open after departure,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+feature,FEAT-00074,Export folio or fiscal supporting documents,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+feature,FEAT-00089,Split a bill and adjust folio lines,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+feature,FEAT-00090,Refund a folio payment,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+feature,FEAT-00179,Maintain fiscal supporting documents,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+feature,FEAT-00302,Create multiple folio windows,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+feature,FEAT-00303,Configure charge types,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+feature,FEAT-00304,Post a room charge,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+feature,FEAT-00305,Post an ancillary charge,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+feature,FEAT-00306,Apply a folio discount,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+feature,FEAT-00307,Post a deposit to a folio,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+feature,FEAT-00308,Route charges to corporate billing,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+feature,FEAT-00309,Request and approve a refund,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+feature,FEAT-00310,Settle a folio,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+feature,FEAT-00311,Configure tax and service charge display,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+feature,FEAT-00312,Reconcile folio postings,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+feature,FEAT-00313,Retain folio history,C,documentation-only,Jurisdiction-dependent,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-005 Guest folio and billing,Not implemented
+module,MOD-006,Housekeeping management,C,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-006 Housekeeping management,Not implemented
+submodule,SUB-0012,Cleaning assignment and status,C,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-006 Housekeeping management,Not implemented
+submodule,SUB-0013,Housekeeping inspection and exceptions,C,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-006 Housekeeping management,Not implemented
+feature,FEAT-00009,Generate and assign housekeeping tasks,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-006 Housekeeping management,Not implemented
+feature,FEAT-00017,Assign cleaning jobs and show the housekeeping timeline,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-006 Housekeeping management,Not implemented
+feature,FEAT-00018,Use housekeeping checklists and inspections,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-006 Housekeeping management,Not implemented
+feature,FEAT-00020,Synchronize housekeeping with the property system,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-006 Housekeeping management,Not implemented
+feature,FEAT-00046,Predict or record cleaning duration,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-006 Housekeeping management,Not implemented
+feature,FEAT-00047,View housekeeping work above one property,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-006 Housekeeping management,Not implemented
+feature,FEAT-00067,Record housekeeping discrepancies and room conditions,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-006 Housekeeping management,Not implemented
+feature,FEAT-00078,Record housekeeping exceptions,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-006 Housekeeping management,Not implemented
+feature,FEAT-00095,Configure housekeeping status codes and cleaning schedules,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-006 Housekeeping management,Not implemented
+feature,FEAT-00180,Use the housekeeping board,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-006 Housekeeping management,Not implemented
+feature,FEAT-00181,Track housekeeping attendant progress,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-006 Housekeeping management,Not implemented
+feature,FEAT-00314,Maintain housekeeping personnel assignments,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-006 Housekeeping management,Not implemented
+feature,FEAT-00315,Assign cleaning manually or automatically,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-006 Housekeeping management,Not implemented
+feature,FEAT-00316,Set cleaning priority,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-006 Housekeeping management,Not implemented
+feature,FEAT-00317,Release a room after cleaning,C,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-006 Housekeeping management,Not implemented
+feature,FEAT-00318,Report housekeeping productivity,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-006 Housekeeping management,Not implemented
+feature,FEAT-00319,Return a failed inspection to cleaning rework,C,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-006 Housekeeping management,Not implemented
+feature,FEAT-00320,Escalate a housekeeping finding to maintenance,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-006 Housekeeping management,Not implemented
+feature,FEAT-00321,Record linen and laundry as unresolved scope,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-006 Housekeeping management,Not implemented
+feature,FEAT-00322,Record a housekeeping lost-and-found item,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-006 Housekeeping management,Not implemented
+module,MOD-017,Restaurant management,C,interactive,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-017 Restaurant management,Not implemented
+submodule,SUB-0025,Restaurant operations,C,interactive,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-017 Restaurant management,Not implemented
+submodule,SUB-0086,"Recipes, food cost, and outlet exceptions",C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-017 Restaurant management,Not implemented
+feature,FEAT-00149,Represent restaurant management beyond the register,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-017 Restaurant management,Not implemented
+feature,FEAT-00403,Open a restaurant service period,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-017 Restaurant management,Not implemented
+feature,FEAT-00404,Seat a restaurant table,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-017 Restaurant management,Not implemented
+feature,FEAT-00405,Send a kitchen ticket,C,interactive,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-017 Restaurant management,Not implemented
+feature,FEAT-00406,Mark a kitchen ticket prepared,C,interactive,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-017 Restaurant management,Not implemented
+feature,FEAT-00407,Maintain a recipe reference,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-017 Restaurant management,Not implemented
+feature,FEAT-00408,Record an intended food cost,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-017 Restaurant management,Not implemented
+feature,FEAT-00409,Record outlet waste,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-017 Restaurant management,Not implemented
+feature,FEAT-00410,Record a room-service order,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-017 Restaurant management,Not implemented
+feature,FEAT-00411,Record a minibar posting,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-017 Restaurant management,Not implemented
+module,MOD-018,Point of sale,C,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-018 Point of sale,Not implemented
+submodule,SUB-0026,Outlet checks and menu,C,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-018 Point of sale,Not implemented
+feature,FEAT-00111,Take an outlet payment and maintain menu items,C,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-018 Point of sale,Not implemented
+feature,FEAT-00168,Add or archive a menu item,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-018 Point of sale,Not implemented
+feature,FEAT-00412,Open an outlet check,C,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-018 Point of sale,Not implemented
+feature,FEAT-00413,Add an item to a check,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-018 Point of sale,Not implemented
+feature,FEAT-00414,Void an outlet check,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-018 Point of sale,Not implemented
+module,MOD-019,Dining reservations,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-019 Dining reservations,Not implemented
+submodule,SUB-0027,Dining booking,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-019 Dining reservations,Not implemented
+feature,FEAT-00124,Book a dining reservation,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-019 Dining reservations,Not implemented
+feature,FEAT-00415,Modify a dining reservation,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-019 Dining reservations,Not implemented
+feature,FEAT-00416,Cancel a dining reservation,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-019 Dining reservations,Not implemented
+feature,FEAT-00417,Seat a dining reservation,C,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-019 Dining reservations,Not implemented
+module,MOD-026,Hotel service requests,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-026 Hotel service requests,Not implemented
+submodule,SUB-0038,Guest and internal requests,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-026 Hotel service requests,Not implemented
+submodule,SUB-0039,Shift handover and item tracking,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-026 Hotel service requests,Not implemented
+feature,FEAT-00048,Track hotel service jobs,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-026 Hotel service requests,Not implemented
+feature,FEAT-00069,"Record a guest request, complaint, or incident",C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-026 Hotel service requests,Not implemented
+feature,FEAT-00071,Record a shift handover,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-026 Hotel service requests,Not implemented
+feature,FEAT-00072,"Track parcels, valet, baggage, or lost items",C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-026 Hotel service requests,Not implemented
+feature,FEAT-00136,Raise a staff safety alert,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-026 Hotel service requests,Not implemented
+feature,FEAT-00182,Create and manage a hotel request ticket,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-026 Hotel service requests,Not implemented
+feature,FEAT-00188,Manage hotel service orders,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-026 Hotel service requests,Not implemented
+feature,FEAT-00323,Classify a hotel service request,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-026 Hotel service requests,Not implemented
+feature,FEAT-00324,Assign a hotel service request,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-026 Hotel service requests,Not implemented
+feature,FEAT-00325,Set request priority and deadline,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-026 Hotel service requests,Not implemented
+feature,FEAT-00326,Escalate an overdue service request,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-026 Hotel service requests,Not implemented
+feature,FEAT-00327,Transfer a request between departments,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-026 Hotel service requests,Not implemented
+feature,FEAT-00328,Complete a hotel service request,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-026 Hotel service requests,Not implemented
+feature,FEAT-00329,Record guest feedback on a request,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-026 Hotel service requests,Not implemented
+feature,FEAT-00330,Refer a service request to maintenance,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-026 Hotel service requests,Not implemented
+feature,FEAT-00331,Report hotel service requests,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-026 Hotel service requests,Not implemented
+module,MOD-027,Maintenance management and CMMS,C,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-027 Maintenance management and CMMS,Not implemented
+submodule,SUB-0040,Work orders,C,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-027 Maintenance management and CMMS,Not implemented
+submodule,SUB-0041,Preventive maintenance,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-027 Maintenance management and CMMS,Not implemented
+feature,FEAT-00019,Create a maintenance request from housekeeping,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-027 Maintenance management and CMMS,Not implemented
+feature,FEAT-00021,Plan and schedule preventive maintenance,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-027 Maintenance management and CMMS,Not implemented
+feature,FEAT-00050,Control a preventive-maintenance cycle,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-027 Maintenance management and CMMS,Not implemented
+feature,FEAT-00051,Prioritize maintenance by room occupancy,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-027 Maintenance management and CMMS,Not implemented
+feature,FEAT-00120,"Create, start, and complete a work order",C,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-027 Maintenance management and CMMS,Not implemented
+feature,FEAT-00332,Assign a work order to a technician,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-027 Maintenance management and CMMS,Not implemented
+feature,FEAT-00333,Record work-order labor and parts,C,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-027 Maintenance management and CMMS,Not implemented
+feature,FEAT-00334,Restrict a room from a maintenance work order,C,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-027 Maintenance management and CMMS,Not implemented
+feature,FEAT-00335,Generate due preventive work,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-027 Maintenance management and CMMS,Not implemented
+feature,FEAT-00336,Defer preventive maintenance,C,future,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-027 Maintenance management and CMMS,Not implemented
+module,MOD-028,Asset management,C,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-028 Asset management,Not implemented
+submodule,SUB-0042,Asset register,C,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-028 Asset management,Not implemented
+feature,FEAT-00052,Register assets for maintenance,C,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-028 Asset management,Not implemented
+feature,FEAT-00337,Record asset location and condition,C,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-028 Asset management,Not implemented
+feature,FEAT-00338,Link an asset to a work order,C,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-028 Asset management,Not implemented
+feature,FEAT-00339,Retire an asset,C,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_C.md,MOD-028 Asset management,Not implemented
+module,MOD-013,Customer relationship management,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-013 Customer relationship management,Not implemented
+submodule,SUB-0020,Customer and account profiles,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-013 Customer relationship management,Not implemented
+submodule,SUB-0021,"Pipelines, campaigns, and sales activity",D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-013 Customer relationship management,Not implemented
+feature,FEAT-00001,Create and maintain a customer profile,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-013 Customer relationship management,Not implemented
+feature,FEAT-00109,Unify guest profiles across outlets,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-013 Customer relationship management,Not implemented
+feature,FEAT-00121,Create and customize a CRM pipeline,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-013 Customer relationship management,Not implemented
+feature,FEAT-00125,Apply a group guest-profile hierarchy,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-013 Customer relationship management,Not implemented
+feature,FEAT-00392,Record a suspected duplicate profile,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-013 Customer relationship management,Not implemented
+feature,FEAT-00393,Create a sales opportunity,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-013 Customer relationship management,Not implemented
+feature,FEAT-00394,Record a sales activity,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-013 Customer relationship management,Not implemented
+module,MOD-014,Loyalty and rewards,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-014 Loyalty and rewards,Not implemented
+submodule,SUB-0022,"Tiers, awards, and claims",D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-014 Loyalty and rewards,Not implemented
+feature,FEAT-00016,"Manage loyalty claims, tiers, and awards",D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-014 Loyalty and rewards,Not implemented
+feature,FEAT-00395,Enroll a loyalty member,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-014 Loyalty and rewards,Not implemented
+feature,FEAT-00396,Record loyalty points earned,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-014 Loyalty and rewards,Not implemented
+feature,FEAT-00397,Redeem an accepted award,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-014 Loyalty and rewards,Not implemented
+module,MOD-036,Accounting management,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-036 Accounting management,Not implemented
+submodule,SUB-0055,Invoices and receivables,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-036 Accounting management,Not implemented
+submodule,SUB-0056,Accounting actuals,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-036 Accounting management,Not implemented
+submodule,SUB-0085,"Journals, payables, and cash",D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-036 Accounting management,Not implemented
+feature,FEAT-00076,Manage accounts receivable,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-036 Accounting management,Not implemented
+feature,FEAT-00112,Create and send an accounting invoice,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-036 Accounting management,Not implemented
+feature,FEAT-00147,Import accounting actuals,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-036 Accounting management,Not implemented
+feature,FEAT-00350,Maintain a billing account,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-036 Accounting management,Not implemented
+feature,FEAT-00351,Allocate a receipt to a receivable,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-036 Accounting management,Not implemented
+feature,FEAT-00352,Issue a credit note,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-036 Accounting management,Not implemented
+feature,FEAT-00353,Maintain a chart of accounts,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-036 Accounting management,Not implemented
+feature,FEAT-00354,Post a balanced journal,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-036 Accounting management,Not implemented
+feature,FEAT-00355,Record a supplier payable,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-036 Accounting management,Not implemented
+feature,FEAT-00356,Record a cash or bank movement,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-036 Accounting management,Not implemented
+feature,FEAT-00357,Record a reconciliation difference,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-036 Accounting management,Not implemented
+feature,FEAT-00358,Classify a posting by cost center,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-036 Accounting management,Not implemented
+feature,FEAT-00359,Close an accounting period,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-036 Accounting management,Not implemented
+module,MOD-037,Expense management,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-037 Expense management,Not implemented
+submodule,SUB-0057,Expense reports,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-037 Expense management,Not implemented
+feature,FEAT-00122,Create and submit an expense report,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-037 Expense management,Not implemented
+feature,FEAT-00360,Add an expense line,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-037 Expense management,Not implemented
+feature,FEAT-00361,Record an expense receipt reference,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-037 Expense management,Not implemented
+feature,FEAT-00362,Approve or reject an expense report,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-037 Expense management,Not implemented
+feature,FEAT-00363,Mark an approved expense ready for reimbursement,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-037 Expense management,Not implemented
+module,MOD-038,Budgeting and forecasting,D,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-038 Budgeting and forecasting,Not implemented
+submodule,SUB-0058,Budgets and forecasts,D,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-038 Budgeting and forecasting,Not implemented
+feature,FEAT-00146,Create a budget and rolling forecast,D,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-038 Budgeting and forecasting,Not implemented
+feature,FEAT-00364,Create a budget version,D,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-038 Budgeting and forecasting,Not implemented
+feature,FEAT-00365,Approve a budget version,D,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-038 Budgeting and forecasting,Not implemented
+feature,FEAT-00366,Compare budget with actuals,D,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-038 Budgeting and forecasting,Not implemented
+feature,FEAT-00367,Revise a rolling forecast,D,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-038 Budgeting and forecasting,Not implemented
+module,MOD-039,Payment management,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-039 Payment management,Not implemented
+submodule,SUB-0059,Payment capture and refund,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-039 Payment management,Not implemented
+submodule,SUB-0060,Payment fraud review,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-039 Payment management,Not implemented
+feature,FEAT-00116,Take a hospitality payment,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-039 Payment management,Not implemented
+feature,FEAT-00135,Score card-authorization fraud risk,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-039 Payment management,Not implemented
+feature,FEAT-00154,Separate business payment management from payment integration,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-039 Payment management,Not implemented
+feature,FEAT-00368,Refund a captured payment,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-039 Payment management,Not implemented
+feature,FEAT-00369,Void an uncaptured payment,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-039 Payment management,Not implemented
+feature,FEAT-00370,Hold a payment for fraud review,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-039 Payment management,Not implemented
+feature,FEAT-00371,Release or reject a held payment,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-039 Payment management,Not implemented
+module,MOD-040,Business intelligence,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-040 Business intelligence,Not implemented
+submodule,SUB-0061,Operational performance reporting,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-040 Business intelligence,Not implemented
+feature,FEAT-00015,Run operational reports,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-040 Business intelligence,Not implemented
+feature,FEAT-00372,Define a business-scoped report,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-040 Business intelligence,Not implemented
+feature,FEAT-00373,Schedule report delivery,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-040 Business intelligence,Not implemented
+feature,FEAT-00374,Restrict report visibility,D,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-040 Business intelligence,Not implemented
+module,MOD-041,Procurement management,D,interactive,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-041 Procurement management,Not implemented
+submodule,SUB-0062,Requisitions and purchase orders,D,interactive,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-041 Procurement management,Not implemented
+submodule,SUB-0063,Procurement approval,D,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-041 Procurement management,Not implemented
+feature,FEAT-00114,Create a requisition or purchase order,D,interactive,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-041 Procurement management,Not implemented
+feature,FEAT-00118,Approve a procurement document,D,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-041 Procurement management,Not implemented
+feature,FEAT-00173,Create and post a purchase order,D,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-041 Procurement management,Not implemented
+feature,FEAT-00340,Maintain a supplier record,D,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-041 Procurement management,Not implemented
+feature,FEAT-00341,Receive goods against a purchase order,D,interactive,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-041 Procurement management,Not implemented
+feature,FEAT-00342,Reject a procurement document,D,documentation-only,Functionally specified for review,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-041 Procurement management,Not implemented
+module,MOD-042,Inventory and warehouse management,D,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-042 Inventory and warehouse management,Not implemented
+submodule,SUB-0064,Storerooms and sites,D,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-042 Inventory and warehouse management,Not implemented
+submodule,SUB-0084,Stock movements and counts,D,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-042 Inventory and warehouse management,Not implemented
+feature,FEAT-00113,Create a storeroom or inventory site,D,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-042 Inventory and warehouse management,Not implemented
+feature,FEAT-00343,Record stock on hand,D,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-042 Inventory and warehouse management,Not implemented
+feature,FEAT-00344,Issue stock from a storeroom,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-042 Inventory and warehouse management,Not implemented
+feature,FEAT-00345,Transfer stock between storerooms,D,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-042 Inventory and warehouse management,Not implemented
+feature,FEAT-00346,Count stock and record a variance,D,interactive,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_D.md,MOD-042 Inventory and warehouse management,Not implemented
+module,MOD-007,Channel management,E,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-007 Channel management,Not implemented
+submodule,SUB-0014,Channel inventory publication,E,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-007 Channel management,Not implemented
+feature,FEAT-00088,"Publish channel rates, availability, and restrictions",E,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-007 Channel management,Not implemented
+feature,FEAT-00170,Set channel sell limits,E,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-007 Channel management,Not implemented
+feature,FEAT-00171,Bulk-update channel inventory,E,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-007 Channel management,Not implemented
+feature,FEAT-00172,Distribute a multi-property rate plan,E,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-007 Channel management,Not implemented
+feature,FEAT-00379,Record a failed channel publication,E,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-007 Channel management,Not implemented
+feature,FEAT-00380,Map a channel product,E,documentation-only,Specified with open limitation,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-007 Channel management,Not implemented
+module,MOD-008,Direct booking,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-008 Direct booking,Not implemented
+submodule,SUB-0015,Booking engine,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-008 Direct booking,Not implemented
+feature,FEAT-00107,Create a direct-booking widget,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-008 Direct booking,Not implemented
+feature,FEAT-00138,Publish a hospitality website,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-008 Direct booking,Not implemented
+feature,FEAT-00381,Search direct-booking availability,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-008 Direct booking,Not implemented
+feature,FEAT-00382,Submit a direct booking request,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-008 Direct booking,Not implemented
+module,MOD-009,Central reservations,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-009 Central reservations,Not implemented
+submodule,SUB-0016,Central reservation intake,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-009 Central reservations,Not implemented
+feature,FEAT-00106,Create a central reservation,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-009 Central reservations,Not implemented
+feature,FEAT-00174,Guide a call-center reservation,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-009 Central reservations,Not implemented
+feature,FEAT-00383,Modify a central reservation,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-009 Central reservations,Not implemented
+feature,FEAT-00384,Cancel a central reservation,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-009 Central reservations,Not implemented
+feature,FEAT-00385,Hand off a central reservation,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-009 Central reservations,Not implemented
+module,MOD-010,Revenue management,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-010 Revenue management,Not implemented
+submodule,SUB-0017,Price controls and upload,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-010 Revenue management,Not implemented
+feature,FEAT-00108,Set a base price and upload prices,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-010 Revenue management,Not implemented
+feature,FEAT-00386,Approve a price set,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-010 Revenue management,Not implemented
+feature,FEAT-00387,Release approved prices,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-010 Revenue management,Not implemented
+module,MOD-011,Hotel content management,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-011 Hotel content management,Not implemented
+submodule,SUB-0018,Content and media,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-011 Hotel content management,Not implemented
+feature,FEAT-00126,Manage and distribute hotel content,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-011 Hotel content management,Not implemented
+feature,FEAT-00388,Save a content version,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-011 Hotel content management,Not implemented
+feature,FEAT-00389,Attach a media reference,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-011 Hotel content management,Not implemented
+module,MOD-012,Market intelligence and rate parity,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-012 Market intelligence and rate parity,Not implemented
+submodule,SUB-0019,Market comparison and parity,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-012 Market intelligence and rate parity,Not implemented
+feature,FEAT-00127,Review market rates and parity violations,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-012 Market intelligence and rate parity,Not implemented
+feature,FEAT-00139,Bid and match metasearch prices,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-012 Market intelligence and rate parity,Not implemented
+feature,FEAT-00390,Record a market rate observation,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-012 Market intelligence and rate parity,Not implemented
+feature,FEAT-00391,Close a parity difference review,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-012 Market intelligence and rate parity,Not implemented
+module,MOD-015,Guest communication and concierge,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-015 Guest communication and concierge,Not implemented
+submodule,SUB-0023,Guest messages and concierge,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-015 Guest communication and concierge,Not implemented
+feature,FEAT-00065,Send a guest message or set a wake-up call,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-015 Guest communication and concierge,Not implemented
+feature,FEAT-00128,Sell ancillary offers and guide a call-center booking,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-015 Guest communication and concierge,Not implemented
+feature,FEAT-00131,Build a shared guest itinerary,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-015 Guest communication and concierge,Not implemented
+feature,FEAT-00158,Schedule a wake-up call,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-015 Guest communication and concierge,Not implemented
+feature,FEAT-00398,Record message delivery status,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-015 Guest communication and concierge,Not implemented
+feature,FEAT-00399,Cancel a wake-up call,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-015 Guest communication and concierge,Not implemented
+module,MOD-016,Reputation and guest feedback,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-016 Reputation and guest feedback,Not implemented
+submodule,SUB-0024,Reviews and feedback,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-016 Reputation and guest feedback,Not implemented
+feature,FEAT-00129,Collect reviews and guest feedback,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-016 Reputation and guest feedback,Not implemented
+feature,FEAT-00400,Respond to guest feedback,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-016 Reputation and guest feedback,Not implemented
+feature,FEAT-00401,Escalate a guest complaint,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-016 Reputation and guest feedback,Not implemented
+feature,FEAT-00402,Close reviewed feedback,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-016 Reputation and guest feedback,Not implemented
+module,MOD-020,Spa and wellness,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-020 Spa and wellness,Not implemented
+submodule,SUB-0028,Spa schedule,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-020 Spa and wellness,Not implemented
+feature,FEAT-00132,Schedule spa services,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-020 Spa and wellness,Not implemented
+feature,FEAT-00418,Assign a spa therapist,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-020 Spa and wellness,Not implemented
+feature,FEAT-00419,Complete a spa appointment,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-020 Spa and wellness,Not implemented
+feature,FEAT-00420,Cancel a spa appointment,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-020 Spa and wellness,Not implemented
+module,MOD-021,Golf and recreation,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-021 Golf and recreation,Not implemented
+submodule,SUB-0029,Tee sheet and multi-course operations,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-021 Golf and recreation,Not implemented
+feature,FEAT-00141,Operate a golf tee sheet and multi-course operation,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-021 Golf and recreation,Not implemented
+feature,FEAT-00421,Book a tee time,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-021 Golf and recreation,Not implemented
+feature,FEAT-00422,Check in a tee time,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-021 Golf and recreation,Not implemented
+feature,FEAT-00423,Cancel a tee time,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-021 Golf and recreation,Not implemented
+module,MOD-022,Sales and event management,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-022 Sales and event management,Not implemented
+submodule,SUB-0030,Event booking,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-022 Sales and event management,Not implemented
+submodule,SUB-0031,Group opportunity intelligence,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-022 Sales and event management,Not implemented
+feature,FEAT-00133,Create an event,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-022 Sales and event management,Not implemented
+feature,FEAT-00140,Identify group meeting opportunities,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-022 Sales and event management,Not implemented
+feature,FEAT-00424,Hold function space for an event,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-022 Sales and event management,Not implemented
+feature,FEAT-00425,Confirm an event,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-022 Sales and event management,Not implemented
+feature,FEAT-00426,Record an intended event contract reference,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-022 Sales and event management,Not implemented
+feature,FEAT-00427,Record an intended catering request,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-022 Sales and event management,Not implemented
+feature,FEAT-00428,Convert a group opportunity to an event,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-022 Sales and event management,Not implemented
+module,MOD-043,Membership and club management,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-043 Membership and club management,Not implemented
+submodule,SUB-0065,Membership operations,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-043 Membership and club management,Not implemented
+feature,FEAT-00134,Manage club membership operations,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-043 Membership and club management,Not implemented
+feature,FEAT-00432,Renew a membership,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-043 Membership and club management,Not implemented
+feature,FEAT-00433,Suspend a membership,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-043 Membership and club management,Not implemented
+feature,FEAT-00434,Check membership access,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-043 Membership and club management,Not implemented
+module,MOD-044,Parking and valet,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-044 Parking and valet,Not implemented
+submodule,SUB-0066,Parking access,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-044 Parking and valet,Not implemented
+feature,FEAT-00142,Control parking access and payment,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-044 Parking and valet,Not implemented
+feature,FEAT-00435,Record parking entry,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-044 Parking and valet,Not implemented
+feature,FEAT-00436,Record parking exit,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-044 Parking and valet,Not implemented
+feature,FEAT-00437,Record parking payment,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-044 Parking and valet,Not implemented
+module,MOD-045,Guest technology and access,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-045 Guest technology and access,Not implemented
+submodule,SUB-0067,Digital keys and access,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-045 Guest technology and access,Not implemented
+submodule,SUB-0068,Guest Wi-Fi and in-room media,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-045 Guest technology and access,Not implemented
+feature,FEAT-00068,Encode or issue a room key,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-045 Guest technology and access,Not implemented
+feature,FEAT-00130,Manage guest and staff access,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-045 Guest technology and access,Not implemented
+feature,FEAT-00145,Present in-room media and manage guest Wi-Fi,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-045 Guest technology and access,Not implemented
+feature,FEAT-00169,Manage guest Wi-Fi access,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-045 Guest technology and access,Not implemented
+feature,FEAT-00438,Revoke an access credential,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-045 Guest technology and access,Not implemented
+feature,FEAT-00439,End a guest Wi-Fi grant,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-045 Guest technology and access,Not implemented
+module,MOD-046,Sustainability and energy,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-046 Sustainability and energy,Not implemented
+submodule,SUB-0069,Energy control,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-046 Sustainability and energy,Not implemented
+submodule,SUB-0070,Sustainability records,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-046 Sustainability and energy,Not implemented
+feature,FEAT-00143,Control guestroom energy use,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-046 Sustainability and energy,Not implemented
+feature,FEAT-00144,Collect hotel sustainability data,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-046 Sustainability and energy,Not implemented
+feature,FEAT-00440,Record an energy-control override,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-046 Sustainability and energy,Not implemented
+feature,FEAT-00441,Correct a sustainability reading,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-046 Sustainability and energy,Not implemented
+module,MOD-047,Casino hospitality integration,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-047 Casino hospitality integration,Not implemented
+submodule,SUB-0071,Casino and hotel data exchange,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-047 Casino hospitality integration,Not implemented
+feature,FEAT-00151,Exchange casino and hotel guest data,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-047 Casino hospitality integration,Not implemented
+feature,FEAT-00442,Match a casino guest to a hospitality guest,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-047 Casino hospitality integration,Not implemented
+feature,FEAT-00443,Record a failed casino guest match,E,research backlog,Deferred,03_PRODUCTION_FUNCTIONAL_SPECIFICATIONS/TRANCHE_E.md,MOD-047 Casino hospitality integration,Not implemented

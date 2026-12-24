@@ -1,0 +1,18 @@
+{
+  "contract_status": "proposed",
+  "operation": "Release a room",
+  "method": "POST",
+  "endpoint": "/rooms/{id}/actions/release",
+  "permission": "rooms.status.update",
+  "request": {
+    "idempotency_key": "required"
+  },
+  "success": {
+    "room_status": "ready",
+    "condition": "Configured ready condition is met and no maintenance restriction remains."
+  },
+  "errors": {
+    "409": "Inspection still required, inspection failed, or maintenance restriction active."
+  },
+  "open_decision": "HRS-DEC-003. Inspection PASS does not by itself release the room."
+}

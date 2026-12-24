@@ -1,0 +1,18 @@
+{
+  "contract_status": "proposed",
+  "key": "reservation_form",
+  "title": "Create reservation",
+  "endpoint": "POST /reservations",
+  "permission": "reservations.manage",
+  "sections": [
+    {
+      "key": "stay",
+      "fields": [
+        {"name": "guest_name", "label": "Guest", "type": "text", "required": true, "description": "Guest identity required."},
+        {"name": "arrival_date", "label": "Arrival", "type": "date", "required": true, "description": "Arrival date."},
+        {"name": "departure_date", "label": "Departure", "type": "date", "required": true, "description": "Must be after arrival."},
+        {"name": "room_type_id", "label": "Room type", "type": "remote_select", "required": true, "description": "Active room type in the business."}
+      ]
+    }
+  ]
+}
