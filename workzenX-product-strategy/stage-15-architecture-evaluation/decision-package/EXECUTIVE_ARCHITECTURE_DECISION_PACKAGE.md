@@ -13,14 +13,14 @@ Each decision states the recommended option, the alternatives, the industrial re
 
 ## 1. Modular monolith with background workers
 
-- Decision: ADR-15-001.
-- Recommended option: Keep platform services and business modules in one modular monolith. Run background workers for work that must continue after the request commits.
-- Alternatives: Deploy each module as a separate service. Split selected modules into separate services and keep the rest together.
-- Supporting industrial research: Cross-module journeys must keep one committed business change and its audit record. The completed technical direction recommended logical service boundaries without requiring a separate deployment for each boundary.
-- Business implications: A hotel, restaurant, or workforce journey can complete as one product action. A later scale need can still split a stable module.
-- Technical implications: The application and the workers share module ownership rules. Workers publish committed events and run exports, notifications, and retries.
-- Risks: A module that ignores its ownership boundary will be harder to split later. Workers that write business state without the same checks can bypass authorization.
-- Approval required: Yes. This choice is unapproved.
+- Decision: ADR-15-001, with the scalability and evolution path in `ENTERPRISE_SCALABILITY_ARCHITECTURE.md` and `MODULAR_MONOLITH_TO_HYBRID_EVOLUTION_PLAN.md`.
+- Recommended option: Keep platform services and business modules in one horizontally scalable modular monolith. Run background workers for work that must continue after the request commits. Treat this as the initial deployment. Allow later hybrid evolution and selective service extraction without redesigning module ownership.
+- Alternatives: Deploy each module as a separate service from the start. Split selected modules into separate services and keep the rest together.
+- Supporting industrial research: Cross-module journeys must keep one committed business change and its audit record. The completed technical direction recommended logical service boundaries without requiring a separate deployment for each boundary. Shared storage, database per tenant, and sharding remain later placement alternatives.
+- Business implications: A hotel, restaurant, or workforce journey can complete as one product action. Growth in tenants, businesses, attendance, POS, reservations, integrations, and reporting can be met first by adding application instances and workers.
+- Technical implications: Application instances are stateless. Sessions are shared. Workers scale separately. Module interfaces, events, and transaction boundaries stay explicit so a selected capability can be extracted later.
+- Risks: A module that ignores its ownership boundary will be harder to split later. Workers that write business state without the same checks can bypass authorization. Treating the first deployment as a permanent limit would block later scale.
+- Approval required: Yes. This choice is unapproved. Numeric capacity targets remain unset until workloads are confirmed.
 
 ## 2. Tenant and business isolation model
 
@@ -142,6 +142,10 @@ Each decision states the recommended option, the alternatives, the industrial re
 - Technical implications: The chosen stack must support one transactional application, background workers, and tenant predicates. Physical schema is not approved.
 - Risks: Selecting a stack before the architecture decisions would lock implementation to an unapproved design.
 - Approval required: Yes. AR-DEC-004 remains open. See `RECOMMENDED_TECHNOLOGY_STACK_DECISION.md`.
+
+## Scalability and evolution
+
+The scalability documents in this package are part of the stakeholder decision. They recommend an initial scalable modular monolith and a controlled path through horizontal scaling, independent background workloads, selective extraction, later partitioning, and regional deployment when justified. They do not claim measured capacity. Workload inputs and numeric objectives remain open in `CAPACITY_AND_WORKLOAD_MODEL.md`.
 
 ## Decisions this package does not close
 

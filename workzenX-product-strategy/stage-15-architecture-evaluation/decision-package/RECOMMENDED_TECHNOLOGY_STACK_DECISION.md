@@ -45,6 +45,7 @@ The component library is not selected. Ant Design remains a historical conventio
 - Cache and client state must not become the authority for permission or business records.
 - Reporting must keep the caller's authorized scope. A warehouse must not bypass isolation while MBD-008 is open.
 - Physical schema, hosting vendor, and container platform remain later design choices.
+- The chosen stack must allow stateless application instances, shared sessions, separately scaled workers, and later extraction of a selected capability. The stack decision does not approve a capacity result.
 
 ## Risks
 

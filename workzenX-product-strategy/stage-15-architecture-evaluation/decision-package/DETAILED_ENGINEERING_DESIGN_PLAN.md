@@ -134,15 +134,34 @@ Verify:
 - Journey tests cover a release only after the owning modules are in scope.
 - UI tests do not replace server checks.
 - Proposed acceptance criteria in the specification remain draft criteria until tests are executed.
-- Performance tests wait for confirmed workloads. They do not start from invented volumes.
+- Performance tests follow `PERFORMANCE_AND_LOAD_TEST_STRATEGY.md`. They wait for confirmed workloads before judging a numeric objective. They do not start from invented volumes.
+- Correctness under load fails the test if isolation, authorization, idempotency, or audit consistency fails.
 
 ## 10. Deployment and environment strategy
 
 - Deploy the application and the workers separately.
+- Design application instances as stateless and able to run behind a load balancer.
+- Store session state in a shared server store. Re-derive tenant and business context on each request.
 - Keep development, test, and production environments apart.
 - Do not select a hosting vendor until AR-DEC-004 and the deployment decision are approved.
 - Backup and restore are required. Frequency, retention, and recovery-time figures remain proposed until tested and approved.
 - A restore must preserve tenant boundaries.
+- Treat read replicas, partitioning, tenant sharding, dedicated tenant databases, and regional deployment as later options. The conditions are in `MODULAR_MONOLITH_TO_HYBRID_EVOLUTION_PLAN.md` and `TENANT_SCALING_AND_ISOLATION_STRATEGY.md`.
+
+## 10A. Scalability design work
+
+The detailed design must carry the scalability package into physical design:
+
+- Stateless request handling and horizontal scale.
+- Shared sessions, and later distributed cache that is not authoritative.
+- Worker scaling and later workload-specific queues.
+- Indexing for tenant and business predicates.
+- Object storage with ownership metadata.
+- Rate limits, job quotas, and noisy-neighbor checks.
+- Module interfaces, dependency contracts, domain events, and transaction boundaries that allow selective extraction.
+- Load-test cases from `PERFORMANCE_AND_LOAD_TEST_STRATEGY.md`.
+
+Do not design every module as a separately deployed service. Do not claim a capacity result before a test records one.
 
 ## 11. Development backlog and release sequencing
 
@@ -175,7 +194,7 @@ The following requirements can be measured without a confirmed workload:
 | Reporting scope | A report uses the caller's authorized scope. |
 | Secret handling | A stored secret is not returned by a later read. |
 
-Numeric performance targets are written only after stakeholders confirm expected workloads and operating conditions. Until then, isolation, authorization, audit, idempotency, and recovery remain the measurable requirements.
+Numeric performance targets are written only after stakeholders confirm expected workloads and operating conditions. Until then, isolation, authorization, audit, idempotency, and recovery remain the measurable requirements. The updated register is `UPDATED_NON_FUNCTIONAL_REQUIREMENT_REGISTER.md`. The workload inputs still required are listed in `CAPACITY_AND_WORKLOAD_MODEL.md`.
 
 ## Unresolved requirements carried forward
 

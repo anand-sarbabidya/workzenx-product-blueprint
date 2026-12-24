@@ -16,6 +16,8 @@ Production implementation does not start until the gate items below are approved
 | API schemas | Complete request, response, validation, authorization, and error contracts. Proposed operation identifiers are not schemas. | Not completed |
 | Structuring-artifact fields | Approve or correct the 188 proposed resolutions | Proposed; authoritative records unchanged |
 | Workloads and numeric performance targets | Confirm expected workloads and operating conditions, then define measurable capacity targets | Workloads not confirmed; numeric targets not defined |
+| Scalability and evolution path | Approve or replace the scalable modular monolith, tenant scaling path, and hybrid evolution plan | Unapproved |
+| Non-functional requirement register | Review `UPDATED_NON_FUNCTIONAL_REQUIREMENT_REGISTER.md` | Proposed; nothing measured |
 | Jurisdiction, identity documents, and retention | Leave formulas, document rules, and retention periods undecided until the responsible decision is made | Open |
 
 ## Release priorities

@@ -3,6 +3,8 @@
 Date: 2026-12-24
 Status: Proposed architecture requirements. Previously published performance numbers remain untested.
 
+The current stakeholder register is `decision-package/UPDATED_NON_FUNCTIONAL_REQUIREMENT_REGISTER.md`. That register adds scalability, tenant growth, and evolution requirements. It does not approve a capacity target or record a measured result.
+
 | Area | Requirement | Status |
 | --- | --- | --- |
 | Isolation | A caller cannot read or change another tenant's record by changing an identifier. | Required by the functional baseline |

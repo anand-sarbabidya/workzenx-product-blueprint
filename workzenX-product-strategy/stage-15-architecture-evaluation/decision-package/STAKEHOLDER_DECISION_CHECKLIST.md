@@ -9,7 +9,10 @@ Record approve, reject, or return with a named alternative. Independent review a
 
 | ID | Decision | Recommended option | Alternatives | Approval |
 | --- | --- | --- | --- | --- |
-| 1 | Application shape | Modular monolith with background workers | Microservices; hybrid service split | Required |
+| 1 | Application shape | Horizontally scalable modular monolith with background workers, and a later path to hybrid architecture and selective extraction | Microservices for every module from the start; hybrid service split | Required |
+| 13 | Scalability and evolution | Stateless instances, shared sessions, separate workers, and later extraction only when justified | Permanent single-instance deployment; mandatory microservices for every module | Required |
+| 14 | Tenant data growth | Shared database first; replicas, partitioning, sharding, or a dedicated database only when justified | Database per tenant from the start; sharding before workloads are confirmed | Required |
+| 15 | Capacity objectives | Confirm workload inputs before numeric targets; do not treat untested targets as achieved | Adopt numeric service levels before workloads are confirmed | Required |
 | 2 | Tenant and business isolation | Tenant boundary, server-derived context, business keys, business-owned masters | Database per tenant; tenant-wide shared masters | Required |
 | 3 | Organizational hierarchy | Tenant, business, and location; legal entity separate | Business equals legal entity; deeper hierarchy now | Required |
 | 4 | Memberships and roles | Alternative A: separate membership and role in each business | Alternative B: refuse a second membership; one tenant-wide role | Required |
@@ -58,6 +61,15 @@ These items are not closed by architecture approval. Recommendations already rec
 | TD-007 | Supported offline actions |
 | Specification limitations | 280 unnamed permissions, 280 unnamed functional API operations, 73 unnamed field lists, 17 missing lifecycle names, and the remaining unspecified field types |
 | API identifiers | Proposed operation identifiers are not completed API schemas |
+
+## Scalability documents for this decision
+
+- `ENTERPRISE_SCALABILITY_ARCHITECTURE.md`
+- `CAPACITY_AND_WORKLOAD_MODEL.md`
+- `PERFORMANCE_AND_LOAD_TEST_STRATEGY.md`
+- `TENANT_SCALING_AND_ISOLATION_STRATEGY.md`
+- `MODULAR_MONOLITH_TO_HYBRID_EVOLUTION_PLAN.md`
+- `UPDATED_NON_FUNCTIONAL_REQUIREMENT_REGISTER.md`
 
 ## Outcome requested
 

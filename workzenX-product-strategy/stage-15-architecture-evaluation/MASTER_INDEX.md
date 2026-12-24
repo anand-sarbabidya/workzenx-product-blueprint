@@ -30,6 +30,12 @@ Stakeholder decision package, not an approval:
 - [Detailed engineering design plan](decision-package/DETAILED_ENGINEERING_DESIGN_PLAN.md)
 - [Production development readiness gate](decision-package/PRODUCTION_DEVELOPMENT_READINESS_GATE.md)
 - [Structuring artifact resolution](decision-package/STRUCTURING_ARTIFACT_RESOLUTION.csv)
+- [Enterprise scalability architecture](decision-package/ENTERPRISE_SCALABILITY_ARCHITECTURE.md)
+- [Capacity and workload model](decision-package/CAPACITY_AND_WORKLOAD_MODEL.md)
+- [Performance and load test strategy](decision-package/PERFORMANCE_AND_LOAD_TEST_STRATEGY.md)
+- [Tenant scaling and isolation strategy](decision-package/TENANT_SCALING_AND_ISOLATION_STRATEGY.md)
+- [Modular monolith to hybrid evolution plan](decision-package/MODULAR_MONOLITH_TO_HYBRID_EVOLUTION_PLAN.md)
+- [Updated non-functional requirement register](decision-package/UPDATED_NON_FUNCTIONAL_REQUIREMENT_REGISTER.md)
 
 Audit export, not an approval:
 
