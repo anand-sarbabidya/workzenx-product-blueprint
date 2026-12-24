@@ -1,0 +1,7 @@
+record_id,field_name,source_input_text,required_rule
+FEAT-00002,owning_business,owning business,required
+FEAT-00002,record_identifier,record identifier,required
+FEAT-00002,display_name,display name,required
+FEAT-00096,sign-in identifier,sign-in identifier,required
+FEAT-00237,submodule_inputs,submodule inputs,required
+FEAT-00341,purchase order,purchase order,required

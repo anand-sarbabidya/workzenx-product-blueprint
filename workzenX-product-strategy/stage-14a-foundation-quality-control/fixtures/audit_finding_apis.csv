@@ -1,0 +1,5 @@
+record_id,api_request,inputs,permission,api_response,failure,recovery
+FEAT-00002,POST reservation,property,reservations.manage,Reservation stored,refused,retry
+FEAT-00096,POST /sessions,sign-in identifier,No business permission is required to attempt sign-in.,,403,sign in again
+FEAT-00237,GET reports,status,tasks.task.execute,Report returned,403,narrow filter
+FEAT-00341,POST receipts,purchase order,procurement.receipt.execute,Receipt recorded,422,retry

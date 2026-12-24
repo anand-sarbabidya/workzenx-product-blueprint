@@ -1,0 +1,38 @@
+[
+  {
+    "record_id": "FEAT-00002",
+    "module_id": "MOD-003",
+    "actor": "Reservation agent",
+    "permission": "reservations.manage",
+    "inputs": "property, guest name, arrival, departure, room type, adult count, booking source",
+    "lifecycle_states": "Reservation created",
+    "api_response": "Reservation stored"
+  },
+  {
+    "record_id": "FEAT-00096",
+    "module_id": "MOD-048",
+    "actor": "Any provisioned user.",
+    "permission": "No business permission is required to attempt sign-in.",
+    "inputs": "sign-in identifier, secret",
+    "lifecycle_states": "No account lifecycle change on success.",
+    "api_response": "Session reference"
+  },
+  {
+    "record_id": "FEAT-00237",
+    "module_id": "MOD-023",
+    "actor": "Task manager",
+    "permission": "tasks.report.view",
+    "inputs": "status, assignee",
+    "lifecycle_states": "None.",
+    "api_response": "Report returned"
+  },
+  {
+    "record_id": "FEAT-00341",
+    "module_id": "MOD-041",
+    "actor": "Receiver.",
+    "permission": "procurement.receipt.execute",
+    "inputs": "purchase order, lines, received quantity",
+    "lifecycle_states": "Posted to partially received or received.",
+    "api_response": "Receipt recorded"
+  }
+]

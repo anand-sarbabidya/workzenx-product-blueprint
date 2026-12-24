@@ -1,0 +1,2 @@
+gap_id,affected_item,missing_component,dependency,blocks
+GAP-S-004,222 feature contracts,No lifecycle state name is recorded, in the reviewed sources.,Workflow behavior,Blocks completeness

@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "production_errors": [],
+  "fixture_errors": [
+    "FEAT-00237 field catalog uses placeholder submodule_inputs",
+    "FEAT-00002 input property is missing from the field catalog",
+    "FEAT-00002 input guest name is missing from the field catalog",
+    "FEAT-00002 input arrival is missing from the field catalog",
+    "FEAT-00002 input departure is missing from the field catalog",
+    "FEAT-00002 input room type is missing from the field catalog",
+    "FEAT-00002 input adult count is missing from the field catalog",
+    "FEAT-00002 input booking source is missing from the field catalog",
+    "FEAT-00002 API request inputs disagree with the record",
+    "FEAT-00096 input secret is missing from the field catalog",
+    "FEAT-00096 API request inputs disagree with the record",
+    "FEAT-00096 API response requirement is missing",
+    "FEAT-00237 input status is missing from the field catalog",
+    "FEAT-00237 input assignee is missing from the field catalog",
+    "FEAT-00237 permission disagrees with the authorization matrix",
+    "FEAT-00237 API request inputs disagree with the record",
+    "FEAT-00341 input lines is missing from the field catalog",
+    "FEAT-00341 input received quantity is missing from the field catalog",
+    "FEAT-00341 lifecycle states disagree with the workflow contract",
+    "FEAT-00341 API request inputs disagree with the record",
+    "ORG-0467 cites obsolete permission matrix",
+    "malformed CSV fixture detected"
+  ]
+}

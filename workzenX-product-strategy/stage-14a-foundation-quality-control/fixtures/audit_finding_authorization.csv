@@ -1,0 +1,5 @@
+record_id,actor,permission,data_scope,approval_status
+FEAT-00002,Reservation agent,reservations.manage,SITE,unapproved
+FEAT-00096,Any provisioned user.,No business permission is required to attempt sign-in.,none,unapproved
+FEAT-00237,Task manager,tasks.task.execute,BUSINESS,unapproved
+FEAT-00341,Receiver.,procurement.receipt.execute,BUSINESS,unapproved

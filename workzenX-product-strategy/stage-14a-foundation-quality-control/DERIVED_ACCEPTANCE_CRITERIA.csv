@@ -1,0 +1,29 @@
+record_id,acceptance,approval_status
+FEAT-00012,Changing a screen control does not activate a module.,unapproved
+FEAT-00013,"A user whose role lacks `attendance.clock.execute` cannot clock, including when the client shows the control.",unapproved
+FEAT-00062,A task assignee can complete a required custom field and cannot add a new field definition.,unapproved
+FEAT-00096,An invited user who has not accepted cannot open attendance. A suspended user cannot sign in. Historical records remain.,unapproved
+FEAT-00100,Switching away from a business hides that business's task list.,unapproved
+FEAT-00103,Creating a legal entity does not create a hotel property or a workspace.,unapproved
+FEAT-00115,Creating a realm does not invite a user. A second realm for the same tenant is refused.,unapproved
+FEAT-00119,Enabling structure does not create a subsidiary or approve a parent-child legal hierarchy.,unapproved
+FEAT-00152,A hotel reservation is not listed in the restaurant business.,unapproved
+FEAT-00184,Adding a software-company business does not deactivate the hotel business.,unapproved
+FEAT-00186,A restaurant user cannot open a hotel reservation by identifier.,unapproved
+FEAT-00216,A company administrator cannot provision another tenant. Onboarding does not activate attendance.,unapproved
+FEAT-00217,Creating a restaurant business does not activate point of sale.,unapproved
+FEAT-00218,An invited account is refused on a clock request. A repeated invitation does not create a second user.,unapproved
+FEAT-00219,Recording attendance entitlement does not activate attendance and does not let an employee clock.,unapproved
+FEAT-00220,Activating attendance without payroll succeeds. Activating a submodule whose module is inactive is refused.,unapproved
+FEAT-00221,A created account cannot clock time. Creating the account does not create a second employee.,unapproved
+FEAT-00222,A role granted in the hotel business does not let the user clock in the restaurant business.,unapproved
+FEAT-00223,A site-scoped report excludes other sites. A forced client call without permission returns 403.,unapproved
+FEAT-00229,Retiring a tenant does not delete attendance history. A suspended tenant cannot invite a new user.,unapproved
+FEAT-00230,The first membership remains. A second membership is not treated as finally refused or finally allowed.,unapproved
+FEAT-00231,A facility request cannot use a location from another site.,unapproved
+FEAT-00232,Classifying employee records as tenant-shared is refused.,unapproved
+FEAT-00235,Changing a business identifier in a later request does not reveal another business's record.,unapproved
+S14A-CAP-001,A tenant cannot activate an unpublished module.,unapproved
+S14A-CAP-002,A draft template cannot be applied. Empty configuration is allowed. MBD-007 and PX-DEC-006 remain open.,unapproved
+S14A-CAP-003,Activation is refused when a mandatory dependency is inactive. One customer is not required to buy the full suite.,unapproved
+S14A-CAP-004,A submodule cannot be activated unless its parent module is active. Deactivation stops new transactions. Existing authorized records remain readable.,unapproved

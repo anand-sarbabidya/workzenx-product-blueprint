@@ -1,0 +1,15 @@
+requirement_id,original_requirement,record_id,trace
+ORG-0006,"Start from the actor, not from the database table. Each actor sees only the activities required for the job.",FEAT-00013,REVIEWED_FOUNDATION_FEATURE_RECORDS.json
+ORG-0007,Each activity states the required action and data scope.,FEAT-00013,REVIEWED_FOUNDATION_FEATURE_RECORDS.json
+ORG-0089,Row and card actions are permission and state aware. Impossible actions are hidden. The backend still revalidates.,FEAT-00013,REVIEWED_FOUNDATION_FEATURE_RECORDS.json
+ORG-0093,Check the activity permission and the target data scope before processing.,FEAT-00013,REVIEWED_FOUNDATION_FEATURE_RECORDS.json
+ORG-0491,Preserve data scope SYSTEM and its actor meaning.,FEAT-00013,REVIEWED_FOUNDATION_FEATURE_RECORDS.json
+ORG-0492,Preserve data scope COMPANY and its actor meaning.,FEAT-00013,REVIEWED_FOUNDATION_FEATURE_RECORDS.json
+ORG-0493,Preserve data scope SITE and its actor meaning.,FEAT-00013,REVIEWED_FOUNDATION_FEATURE_RECORDS.json
+ORG-0494,Preserve data scope OWN and its actor meaning.,FEAT-00013,REVIEWED_FOUNDATION_FEATURE_RECORDS.json
+ORG-0495,Preserve data scope TEAM/DEPARTMENT and its actor meaning.,FEAT-00013,REVIEWED_FOUNDATION_FEATURE_RECORDS.json
+ORG-0496,Preserve data scope OWN/ASSIGNED and its actor meaning.,FEAT-00013,REVIEWED_FOUNDATION_FEATURE_RECORDS.json
+ORG-0497,Preserve data scope CONFIGURED and its actor meaning.,FEAT-00013,REVIEWED_FOUNDATION_FEATURE_RECORDS.json
+ORG-0498,Preserve data scope COMPANY/SITE and its actor meaning.,FEAT-00013,REVIEWED_FOUNDATION_FEATURE_RECORDS.json
+ORG-0499,Preserve data scope COMPANY/SYSTEM and its actor meaning.,FEAT-00013,REVIEWED_FOUNDATION_FEATURE_RECORDS.json
+ORG-0500,Preserve data scope OWN/TEAM and its actor meaning.,FEAT-00013,REVIEWED_FOUNDATION_FEATURE_RECORDS.json

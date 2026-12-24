@@ -1,0 +1,5 @@
+record_id,operation_class,lifecycle_states,actor,permission,acceptance
+FEAT-00002,command,Reservation created,Reservation agent,reservations.manage,Reservation stored
+FEAT-00096,command,No account lifecycle change on success.,Any provisioned user.,No business permission is required to attempt sign-in.,Session created
+FEAT-00237,query,None.,Task manager,tasks.report.view,Report returned
+FEAT-00341,command,The record is in the state required by the feature preconditions.,Receiver.,procurement.receipt.execute,Receipt recorded

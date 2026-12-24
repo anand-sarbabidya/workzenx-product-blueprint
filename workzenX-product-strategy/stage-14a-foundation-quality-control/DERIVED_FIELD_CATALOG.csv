@@ -1,0 +1,82 @@
+record_id,field_name,source_input_text,required_rule
+FEAT-00012,control key,"control key, value, business.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00012,value,"control key, value, business.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00012,business,"control key, value, business.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00013,role name,"role name, permission codes, business applicability.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00013,permission codes,"role name, permission codes, business applicability.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00013,business applicability,"role name, permission codes, business applicability.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00062,field key,"field key, label, type, required rule, owning record type.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00062,label,"field key, label, type, required rule, owning record type.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00062,type,"field key, label, type, required rule, owning record type.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00062,required rule,"field key, label, type, required rule, owning record type.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00062,owning record type,"field key, label, type, required rule, owning record type.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00096,sign-in identifier,"sign-in identifier, secret. The secret is never returned.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00096,secret,"sign-in identifier, secret. The secret is never returned.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00100,target tenant or business the server has already authorized,target tenant or business the server has already authorized.,Required when the reviewed input list names the field as required by the operation.
+FEAT-00103,legal name,legal name. Tax identity and address only when a later localization policy requires them.,Required when the reviewed input list names the field as required by the operation.
+FEAT-00115,tenant identifier,"tenant identifier, realm name, allowed sign-in identifier type.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00115,realm name,"tenant identifier, realm name, allowed sign-in identifier type.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00115,allowed sign-in identifier type,"tenant identifier, realm name, allowed sign-in identifier type.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00119,confirmation that structure maintenance is enabled,confirmation that structure maintenance is enabled.,Required when the reviewed input list names the field as required by the operation.
+FEAT-00152,Current business context,Current business context.,Required when the reviewed input list names the field as required by the operation.
+FEAT-00184,new business name,"new business name, business type.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00184,business type,"new business name, business type.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00186,record identifier,record identifier.,Required when the reviewed input list names the field as required by the operation.
+FEAT-00216,customer name,"customer name, primary contact, recorded commercial entitlement reference, first administrator email.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00216,primary contact,"customer name, primary contact, recorded commercial entitlement reference, first administrator email.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00216,recorded commercial entitlement reference,"customer name, primary contact, recorded commercial entitlement reference, first administrator email.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00216,first administrator email,"customer name, primary contact, recorded commercial entitlement reference, first administrator email.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00217,business name,"business name, business type, optional site.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00217,business type,"business name, business type, optional site.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00217,optional site,"business name, business type, optional site.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00218,email,"email, display name, business, role, scope, optional employee link.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00218,display name,"email, display name, business, role, scope, optional employee link.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00218,business,"email, display name, business, role, scope, optional employee link.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00218,role,"email, display name, business, role, scope, optional employee link.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00218,scope,"email, display name, business, role, scope, optional employee link.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00218,optional employee link,"email, display name, business, role, scope, optional employee link.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00219,tenant,"tenant, catalog module identifier, entitled or withdrawn, effective time.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00219,catalog module identifier,"tenant, catalog module identifier, entitled or withdrawn, effective time.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00219,entitled or withdrawn,"tenant, catalog module identifier, entitled or withdrawn, effective time.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00219,effective time,"tenant, catalog module identifier, entitled or withdrawn, effective time.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00220,business,"business, module identifier, action ACTIVATE or DEACTIVATE.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00220,module identifier,"business, module identifier, action ACTIVATE or DEACTIVATE.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00220,action ACTIVATE or DEACTIVATE,"business, module identifier, action ACTIVATE or DEACTIVATE.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00221,normalized email,"normalized email, display name, optional employee link.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00221,display name,"normalized email, display name, optional employee link.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00221,optional employee link,"normalized email, display name, optional employee link.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00222,user,"user, role, scope, scope identifiers when the scope is not business-wide, grant version.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00222,role,"user, role, scope, scope identifiers when the scope is not business-wide, grant version.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00222,scope,"user, role, scope, scope identifiers when the scope is not business-wide, grant version.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00222,scope identifiers when the scope is not business-wide,"user, role, scope, scope identifiers when the scope is not business-wide, grant version.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00222,grant version,"user, role, scope, scope identifiers when the scope is not business-wide, grant version.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00223,Authenticated caller,"Authenticated caller, server-derived tenant and business, target record, required permission.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00223,server-derived tenant and business,"Authenticated caller, server-derived tenant and business, target record, required permission.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00223,target record,"Authenticated caller, server-derived tenant and business, target record, required permission.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00223,required permission,"Authenticated caller, server-derived tenant and business, target record, required permission.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00229,tenant,"tenant, action ACTIVATE, SUSPEND, RESTORE, or RETIRE, reason for suspend or retire.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00229,action ACTIVATE,"tenant, action ACTIVATE, SUSPEND, RESTORE, or RETIRE, reason for suspend or retire.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00229,SUSPEND,"tenant, action ACTIVATE, SUSPEND, RESTORE, or RETIRE, reason for suspend or retire.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00229,RESTORE,"tenant, action ACTIVATE, SUSPEND, RESTORE, or RETIRE, reason for suspend or retire.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00229,or RETIRE,"tenant, action ACTIVATE, SUSPEND, RESTORE, or RETIRE, reason for suspend or retire.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00229,reason for suspend or retire,"tenant, action ACTIVATE, SUSPEND, RESTORE, or RETIRE, reason for suspend or retire.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00230,user,"user, second business, role for that business.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00230,second business,"user, second business, role for that business.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00230,role for that business,"user, second business, role for that business.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00231,site code,"site code, site name, location name, parent location, active flag.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00231,site name,"site code, site name, location name, parent location, active flag.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00231,location name,"site code, site name, location name, parent location, active flag.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00231,parent location,"site code, site name, location name, parent location, active flag.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00231,active flag,"site code, site name, location name, parent location, active flag.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00232,master-data type,"master-data type, requested classification.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00232,requested classification,"master-data type, requested classification.",Required when the reviewed input list names the field as required by the operation.
+FEAT-00235,business identifier that the server already knows the user may enter,business identifier that the server already knows the user may enter.,Required when the reviewed input list names the field as required by the operation.
+S14A-CAP-001,catalog module identifier,"catalog module identifier, publication state",Required when the reviewed input list names the field as required by the operation.
+S14A-CAP-001,publication state,"catalog module identifier, publication state",Required when the reviewed input list names the field as required by the operation.
+S14A-CAP-002,template identifier,"template identifier, business",Required when the reviewed input list names the field as required by the operation.
+S14A-CAP-002,business,"template identifier, business",Required when the reviewed input list names the field as required by the operation.
+S14A-CAP-003,business,"business, selected module identifiers",Required when the reviewed input list names the field as required by the operation.
+S14A-CAP-003,selected module identifiers,"business, selected module identifiers",Required when the reviewed input list names the field as required by the operation.
+S14A-CAP-004,business,"business, submodule identifier, action",Required when the reviewed input list names the field as required by the operation.
+S14A-CAP-004,submodule identifier,"business, submodule identifier, action",Required when the reviewed input list names the field as required by the operation.
+S14A-CAP-004,action,"business, submodule identifier, action",Required when the reviewed input list names the field as required by the operation.

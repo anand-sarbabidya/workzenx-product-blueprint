@@ -1,0 +1,29 @@
+record_id,actor,permission,data_scope,approval_status
+FEAT-00012,Business administrator.,`core.tenant.configure` for business controls. Hotel property controls also require the property module to be active when the control belongs to MOD-001.,`core.tenant.configure` for business controls. Hotel property controls also require the property module to be active when the control belongs to MOD-001.,unapproved
+FEAT-00013,Company Admin.,`core.role.manage`. COMPANY pending AR-DEC-003.,`core.role.manage`. COMPANY pending AR-DEC-003.,unapproved
+FEAT-00062,Business administrator for definition. Operator for data entry.,"Custom-field definition requires a configuration permission. Controlled recommendation: `config.custom_field.manage`, scope business. This code is not an original stakeholder code.","Custom-field definition requires a configuration permission. Controlled recommendation: `config.custom_field.manage`, scope business. This code is not an original stakeholder code.",unapproved
+FEAT-00096,Any provisioned user.,"No business permission is required to attempt sign-in. After sign-in, business data still requires S14A-SHR-ACCESS.","No business permission is required to attempt sign-in. After sign-in, business data still requires S14A-SHR-ACCESS.",unapproved
+FEAT-00100,Signed-in user.,Existing membership in the target context.,Existing membership in the target context.,unapproved
+FEAT-00103,Tenant administrator.,`core.tenant.configure`.,`core.tenant.configure`.,unapproved
+FEAT-00115,Platform Superadmin.,"Platform authority, SYSTEM. A company administrator cannot create another tenant's realm.","Platform authority, SYSTEM. A company administrator cannot create another tenant's realm.",unapproved
+FEAT-00119,Tenant administrator.,`core.tenant.configure`.,`core.tenant.configure`.,unapproved
+FEAT-00152,Tenant administrator for structure. Business user for operations.,Membership and grants inside the current business. S14A-SHR-ACCESS.,Membership and grants inside the current business. S14A-SHR-ACCESS.,unapproved
+FEAT-00184,Tenant administrator.,`core.tenant.configure`.,`core.tenant.configure`.,unapproved
+FEAT-00186,Tenant administrator for any future share grant. Operational user for ordinary access.,Current business membership. Share grant is not approved.,Current business membership. Share grant is not approved.,unapproved
+FEAT-00216,Platform Superadmin.,"Platform authority, SYSTEM.","Platform authority, SYSTEM.",unapproved
+FEAT-00217,Tenant administrator.,`core.tenant.configure`. COMPANY pending AR-DEC-003.,`core.tenant.configure`. COMPANY pending AR-DEC-003.,unapproved
+FEAT-00218,Company Admin.,`core.user.create` and `core.role.manage`.,`core.user.create` and `core.role.manage`.,unapproved
+FEAT-00219,Platform Superadmin.,"Platform authority, SYSTEM.","Platform authority, SYSTEM.",unapproved
+FEAT-00220,Company Admin.,`core.tenant.configure`. Activation scope remains MBD-009. Stage 14A uses business-level activation as a provisional rule.,`core.tenant.configure`. Activation scope remains MBD-009. Stage 14A uses business-level activation as a provisional rule.,unapproved
+FEAT-00221,"Company Admin, or the tenant administrator during first-administrator bootstrap.","`core.user.create`. Scope COMPANY pending AR-DEC-003, and only inside the current tenant.","`core.user.create`. Scope COMPANY pending AR-DEC-003, and only inside the current tenant.",unapproved
+FEAT-00222,Company Admin.,`core.role.manage`.,`core.role.manage`.,unapproved
+FEAT-00223,Server authorization on behalf of the calling user or API client.,The permission and scope required by the called feature.,The permission and scope required by the called feature.,unapproved
+FEAT-00229,Platform Superadmin.,"Platform authority, SYSTEM.","Platform authority, SYSTEM.",unapproved
+FEAT-00230,Tenant administrator.,`core.user.create` and `core.tenant.configure`.,`core.user.create` and `core.tenant.configure`.,unapproved
+FEAT-00231,Company Admin.,`core.tenant.configure`. COMPANY pending AR-DEC-003.,`core.tenant.configure`. COMPANY pending AR-DEC-003.,unapproved
+FEAT-00232,Tenant administrator.,`core.tenant.configure`.,`core.tenant.configure`.,unapproved
+FEAT-00235,Signed-in user with at least one business membership.,Membership in the selected business. No extra permission code is approved for context selection.,Membership in the selected business. No extra permission code is approved for context selection.,unapproved
+S14A-CAP-001,Platform administrator,"Platform authority, SYSTEM","Platform authority, SYSTEM",unapproved
+S14A-CAP-002,Company administrator,core.tenant.configure,core.tenant.configure,unapproved
+S14A-CAP-003,Company administrator,core.tenant.configure,core.tenant.configure,unapproved
+S14A-CAP-004,Company administrator,core.tenant.configure,core.tenant.configure,unapproved
