@@ -10,4 +10,6 @@ The management visual workflow viewer is in [workzenX-research/management_visual
 
 The Bangla product-direction slide deck is in [product-direction/](product-direction/). On Vercel it is served at `/product-direction/`. Use চালান to start the narration and বিরতি to pause it.
 
+The previous interactive demonstration is served at `/prototype/`. Enterprise Frontend V3 is served at `/enterprise-v3/`. The Vercel build publishes those routes, the management portal, and the product-direction deck. Research records, specifications, and audit archives stay in the repository and are not part of the public site.
+
 Phase 4 and Phase 5 documentation drafts cover the approved baseline. The corrected external-audit package is `workzenX_Phase0_to_Phase5_Corrected_Audit_Package.zip`. The drafts are not implementation approval. Large-scale Phase 2 remains incomplete.

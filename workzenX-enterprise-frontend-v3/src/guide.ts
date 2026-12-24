@@ -1,4 +1,4 @@
-import type { Role, SimState } from "./sim/types";
+import type { Business, Role, SimState } from "./sim/types";
 
 export type GuideStep = {
   label: string;
@@ -18,7 +18,7 @@ export function guideStep(state: SimState): GuideStep {
   if (!state.companyProfile) return { label: "Save the company profile", detail: "Company setup is separate from tenant provisioning.", view: "organization", role: "tenantAdmin", action: "save-company" };
   if (!state.businesses.length) return { label: "Create a business", detail: "Choose a business type and a name. The product is not limited to the sample businesses.", view: "units", role: "tenantAdmin" };
   const business = state.businesses.find((item) => item.id === state.currentBusinessId) ?? state.businesses[0];
-  const required = requiredMembers(business.type);
+  const required = requiredMembers(business);
   if (business.workspace === "draft") return { label: "Select a workspace template", detail: "Preview a published template, or start from a blank configuration.", view: "builder", role: "tenantAdmin" };
   if (!business.selected.length && business.workspace !== "active") return { label: "Select management systems and modules", detail: "Choose the modules and eligible submodules for this business.", view: "builder", role: "tenantAdmin" };
   if (business.workspace !== "active") {
@@ -32,16 +32,42 @@ export function guideStep(state: SimState): GuideStep {
   const unassigned = required.find((item) => !(state.people.find((person) => person.id === item.id)?.roles[business.id] ?? []).includes(item.role));
   if (unassigned) return { label: `Assign ${unassigned.role} to ${unassigned.name}`, detail: "Role assignment requires active membership and an active workspace.", view: "roles", role: "tenantAdmin", action: "assign-role", payload: { id: unassigned.id, role: unassigned.role } };
   const record = state.operations[business.id];
-  if (business.type === "hotel" && record?.hotel.reservation === "none") return { label: "Start the first hotel operation", detail: "Reserve a stay. Checkout later creates housekeeping work.", view: "reservations", role: "frontDesk" };
-  if (business.type === "restaurant" && !(record?.checks.length)) return { label: "Start the first restaurant operation", detail: "Open a check. Payment updates the check and inventory.", view: "orders", role: "server" };
-  if (business.type === "software" && !(record?.tasks.length)) return { label: "Start the first project operation", detail: "Create a task and assign it to an eligible member.", view: "tasks", role: "manager" };
-  if (business.modules.includes("MOD-031") && !record?.attendance.clockIn) return { label: "Start the first attendance operation", detail: "Clock in on this business only.", view: "attendance", role: "employee" };
+  const modules = business.modules;
+  if (modules.includes("MOD-003") && record?.hotel.reservation === "none") return { label: "Start the first hotel operation", detail: "Reserve a stay. Checkout later creates housekeeping work.", view: "reservations", role: "frontDesk" };
+  if (modules.includes("MOD-018") && !(record?.checks.length)) return { label: "Start the first restaurant operation", detail: "Open a check. Payment updates the check and inventory.", view: "orders", role: "server" };
+  if (modules.includes("MOD-023") && !(record?.tasks.length)) return { label: "Start the first project operation", detail: "Create a task and assign it to an eligible member.", view: "tasks", role: "manager" };
+  if (modules.includes("MOD-031") && !record?.attendance.clockIn) return { label: "Start the first attendance operation", detail: "Clock in on this business only.", view: "attendance", role: "employee" };
   return { label: "Review reporting and audit", detail: "The first business operation is recorded. Open activity history for this business.", view: "reports", role: state.role };
 }
 
-function requiredMembers(type: string) {
-  if (type === "hotel") return [{ id: "laila", name: "Laila Hasan", role: "frontDesk" as const }, { id: "mina", name: "Mina Sultana", role: "housekeeper" as const }, { id: "rahim", name: "Rahim Uddin", role: "inspector" as const }];
-  if (type === "restaurant") return [{ id: "nadia", name: "Nadia Karim", role: "server" as const }, { id: "imran", name: "Imran Hossain", role: "kitchen" as const }, { id: "farhan", name: "Farhan Islam", role: "manager" as const }];
-  if (type === "software") return [{ id: "farhan", name: "Farhan Islam", role: "manager" as const }, { id: "sohana", name: "Sohana Akter", role: "employee" as const }];
-  return [{ id: "sohana", name: "Sohana Akter", role: "employee" as const }, { id: "farhan", name: "Farhan Islam", role: "approver" as const }];
+function moduleScope(business: Business) {
+  if (business.workspace === "active") return business.modules;
+  return business.selected.length ? business.selected : business.modules;
+}
+
+function requiredMembers(business: Business) {
+  const modules = moduleScope(business);
+  const members: { id: string; name: string; role: Role }[] = [];
+  const add = (member: { id: string; name: string; role: Role }) => {
+    if (!members.some((item) => item.id === member.id && item.role === member.role)) members.push(member);
+  };
+  if (modules.some((id) => id === "MOD-002" || id === "MOD-003" || id === "MOD-004")) add({ id: "laila", name: "Laila Hasan", role: "frontDesk" });
+  if (modules.includes("MOD-006")) {
+    add({ id: "mina", name: "Mina Sultana", role: "housekeeper" });
+    if (business.inspectionRequired || business.selectedSubmodules.includes("SUB-0013") || business.submodules.includes("SUB-0013")) {
+      add({ id: "rahim", name: "Rahim Uddin", role: "inspector" });
+    }
+  }
+  if (modules.includes("MOD-018")) add({ id: "nadia", name: "Nadia Karim", role: "server" });
+  if (modules.includes("MOD-017")) add({ id: "imran", name: "Imran Hossain", role: "kitchen" });
+  if (modules.some((id) => id === "MOD-017" || id === "MOD-018" || id === "MOD-041" || id === "MOD-042")) add({ id: "farhan", name: "Farhan Islam", role: "manager" });
+  if (modules.includes("MOD-023") || modules.includes("MOD-024")) {
+    add({ id: "farhan", name: "Farhan Islam", role: "manager" });
+    add({ id: "sohana", name: "Sohana Akter", role: "employee" });
+  }
+  if (modules.includes("MOD-031") || modules.includes("MOD-032") || modules.includes("MOD-033")) {
+    add({ id: "sohana", name: "Sohana Akter", role: "employee" });
+    add({ id: "farhan", name: "Farhan Islam", role: "approver" });
+  }
+  return members;
 }

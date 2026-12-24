@@ -1,5 +1,6 @@
 import { canReadBusiness, visibleAudit } from "./sim/engine";
 import { businessDataset } from "./sim/connected";
+import { ACTOR_FOR_ROLE } from "./sim/catalog";
 import type { Business, Role, SimState } from "./sim/types";
 
 export type SearchHit = {
@@ -54,7 +55,9 @@ export function searchRecords(state: SimState, query: string): SearchHit[] {
       for (const item of people) push(item.id, item.name, item.department, "directory");
     }
   }
-  if (state.role === "superadmin" || state.role === "tenantAdmin" || state.role === "businessAdmin") {
+  const reader = state.people.find((person) => person.id === ACTOR_FOR_ROLE[state.role]);
+  const adminSearch = Boolean(reader && reader.account === "active" && state.customer?.status !== "disabled");
+  if (adminSearch && (state.role === "superadmin" || state.role === "tenantAdmin" || state.role === "businessAdmin")) {
     for (const person of state.people) {
       if (`${person.name} ${person.title}`.toLowerCase().includes(needle)) {
         hits.push({ id: person.id, title: person.name, detail: person.title, businessId: state.currentBusinessId ?? "", view: "people" });

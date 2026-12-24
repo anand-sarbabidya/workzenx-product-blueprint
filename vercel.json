@@ -1,9 +1,31 @@
 {
+  "buildCommand": "bash scripts/vercel-build.sh",
+  "outputDirectory": "vercel-dist",
   "redirects": [
     {
       "source": "/",
       "destination": "/workzenX-research/management_visual_workflows/",
       "permanent": false
+    },
+    {
+      "source": "/enterprise-v3",
+      "destination": "/enterprise-v3/",
+      "permanent": false
+    },
+    {
+      "source": "/prototype",
+      "destination": "/prototype/",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/_next/:path*",
+      "destination": "/prototype/_next/:path*"
+    },
+    {
+      "source": "/favicon.ico",
+      "destination": "/prototype/favicon.ico"
     }
   ]
 }

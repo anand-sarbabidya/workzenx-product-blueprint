@@ -2,7 +2,8 @@ import assert from "node:assert/strict";
 import { apply, buildScenario, canReadBusiness, initialState } from "../src/sim/engine";
 import { businessDataset } from "../src/sim/connected";
 import { searchCatalog } from "../src/sim/catalog";
-import { approvalInbox, searchRecords } from "../src/access";
+import { approvalInbox, notifications, searchRecords } from "../src/access";
+import { visibleAudit } from "../src/sim/engine";
 import { guideStep } from "../src/guide";
 import type { SimState } from "../src/sim/types";
 
@@ -142,6 +143,49 @@ check("AUDIT-new-customer-journeys", () => {
     if (journey.type === "attendance") state = run(state, "clock-in");
     assert.equal(state.notice?.kind, "ok", `${journey.type} first operation: ${state.notice?.text}`);
   }
+});
+
+check("AUDIT-admin-search-notifications-audit-respect-status", () => {
+  let suspended = buildScenario("hotel");
+  suspended = run(suspended, "role", { role: "superadmin" });
+  suspended = run(suspended, "suspend", { id: "amina" });
+  suspended = run(suspended, "role", { role: "tenantAdmin" });
+  assert.equal(searchRecords(suspended, "Laila").length, 0);
+  assert.equal(notifications(suspended).length, 0);
+  assert.equal(visibleAudit(suspended).length, 0);
+
+  let disabled = buildScenario("hotel");
+  disabled = run(disabled, "role", { role: "superadmin" });
+  disabled = run(disabled, "disable-customer");
+  assert.equal(searchRecords(disabled, "Laila").length, 0);
+  assert.equal(notifications(disabled).length, 0);
+  assert.equal(visibleAudit(disabled).length, 0);
+  disabled = run(disabled, "role", { role: "tenantAdmin" });
+  assert.equal(searchRecords(disabled, "Amina").length, 0);
+  assert.equal(notifications(disabled).length, 0);
+  assert.equal(visibleAudit(disabled).length, 0);
+});
+
+check("AUDIT-hotel-attendance-only-skips-hotel-roles", () => {
+  let state = initialState();
+  for (const [action, payload] of [
+    ["publish-catalog", {}],
+    ["publish-template", { id: "tpl-attendance" }],
+    ["register-customer", { name: "Cedar Works", contact: "Amina Rahman" }],
+    ["invite-admin", {}],
+    ["accept", { id: "amina" }],
+    ["role", { role: "tenantAdmin" }],
+    ["save-company", {}],
+    ["create-business", { type: "hotel", name: "Cedar Lodge", location: "Dhaka" }],
+    ["empty-start", {}],
+    ["toggle-module", { id: "MOD-031" }],
+    ["master-data", { field: "employee" }],
+  ] as const) state = run(state, action, payload);
+  assert.deepEqual(state.businesses[0].selected, ["MOD-031"]);
+  const step = guideStep(state);
+  assert.match(step.label, /Sohana|Farhan|employee|approver/i);
+  assert.doesNotMatch(`${step.label} ${step.detail}`, /Front desk|Housekeep|Inspector|Laila|Mina|Rahim/i);
+  assert.equal(step.view, "people");
 });
 
 const failed = results.filter((item) => !item.ok);

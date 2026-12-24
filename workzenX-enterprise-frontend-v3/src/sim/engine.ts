@@ -236,6 +236,9 @@ export function canReadBusiness(state: SimState, businessId: string | null) {
 }
 
 export function visibleAudit(state: SimState) {
+  const person = actor(state);
+  if (!person || person.account !== "active") return [];
+  if (state.customer?.status === "disabled") return [];
   return state.audit.filter((entry) => {
     if (state.role === "superadmin") return true;
     if (state.role === "tenantAdmin" || state.role === "businessAdmin") return entry.businessId === null || state.businesses.some((item) => item.id === entry.businessId);
