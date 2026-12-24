@@ -1,0 +1,13 @@
+gap_id,affected_item,missing_component,dependency,blocks
+GAP-S-001,256 features,Field names, types, required rules, and conditional visibility are not in the reviewed sources.,Screen-field specification,Blocks screen-field completeness only.
+GAP-S-002,280 features,Reviewed API operation identifier, request, response, and operation errors are absent.,API functional contract,Blocks API-design completeness only.
+GAP-S-003,280 features,Operation permission is not named in the original requirements or a reviewed prior contract.,Authorization,Blocks authorization completeness for those operations.
+GAP-S-004,222 feature contracts,No lifecycle state name is recorded in the reviewed sources.,Workflow behavior,Blocks named-state workflow completeness. Acceptance outcomes remain recorded.
+GAP-S-005,ORG navigation and dashboard labels not named in detailed actor specifications,Screen or metric definition for that label.,Actor specification,Blocks full closure of those labels.
+GAP-S-006,PX-LIM-006,SLA calculation formula.,Facility SLA requirements,Blocks SLA calculation only.
+GAP-S-007,HRS-DEC-003,Room release after inspection.,Housekeeping inspection,Decision-dependent.
+GAP-S-008,HRS-DEC-004,Night-audit hard stops.,Business-date close,Decision-dependent.
+GAP-S-009,WFM-DEC-008,Payroll and jurisdiction formulas.,Payroll calculation,Jurisdiction-dependent.
+GAP-S-010,MBD-004,Cross-business membership and role rule.,Multi-business assignment,Decision-dependent. Alternatives remain unapproved.
+GAP-S-011,AR-DEC-005,Canonical owner of meetings.,Meeting requirements,Decision-dependent.
+GAP-S-012,AR-DEC-004,Technology stack.,Historical technical conventions,Architecture-dependent.

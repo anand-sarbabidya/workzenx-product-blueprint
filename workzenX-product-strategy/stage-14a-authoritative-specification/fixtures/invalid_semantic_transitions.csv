@@ -1,0 +1,3 @@
+transition_id,feature_id,path,current_state,resulting_state,actor,permission_code,trigger,acceptance
+BAD-1,FEAT-00110,success,State allowed by the acceptance criterion,Resulting state named by the feature contract,Caller holding mod004.record.close,mod004.record.close,Complete mobile or guest self check-in,Guest completes self check-in
+BAD-2,FEAT-00419,reopening,Completed,In progress,Spa therapist,mod020.record.close,Complete a spa appointment,Appointment becomes completed
