@@ -1,0 +1,24 @@
+{
+  "features": 443,
+  "contracts": 163,
+  "capabilities": 8,
+  "feature_classifications": {
+    "Backlog. Feature behavior recorded. Developer contract not written.": 243,
+    "Developer contract for review": 99,
+    "Specified with open limitation": 52,
+    "Deferred. Future catalog coverage. Distinct behavior recorded.": 37,
+    "Decision-dependent": 10,
+    "Jurisdiction-dependent": 2
+  },
+  "requirements": 500,
+  "requirement_status": {
+    "Document structure": 2,
+    "Architecture-dependent": 3,
+    "Reading model": 1,
+    "Not re-closed in Stage 14A": 487,
+    "Document observation": 2,
+    "Operational requirement": 5
+  },
+  "transitions": 172,
+  "deferrals": 348
+}

@@ -1,0 +1,19 @@
+{
+  "errors": [],
+  "notes": [
+    "Stage 14 directory was read and not rewritten by this validator."
+  ],
+  "feature_rows": 443,
+  "distinct_feature_behaviors": 443,
+  "requirement_rows": 500,
+  "transition_rows": 172,
+  "deferral_rows": 348,
+  "classifications": {
+    "Backlog. Feature behavior recorded. Developer contract not written.": 243,
+    "Developer contract for review": 99,
+    "Specified with open limitation": 52,
+    "Deferred. Future catalog coverage. Distinct behavior recorded.": 37,
+    "Decision-dependent": 10,
+    "Jurisdiction-dependent": 2
+  }
+}

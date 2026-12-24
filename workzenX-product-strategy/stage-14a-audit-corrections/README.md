@@ -9,14 +9,14 @@ This workspace corrects Stage 14 specification quality findings. Stage 14 remain
 
 | File | Purpose |
 | --- | --- |
-| `01_STAGE14A_AUDIT_CORRECTION_REPORT.md` | Confirmed findings, corrections, remaining limitations |
-| `02_CORRECTED_FEATURE_CONTRACT_REGISTER.csv` | One row per canonical feature, with feature-specific behavior |
-| `03_CORRECTED_REQUIREMENT_TRACEABILITY.csv` | Corrected requirement class, mapping, and review status |
+| `STAGE14A_AUDIT_CORRECTION_REPORT.md` | Confirmed findings, corrections, remaining limitations |
+| `CORRECTED_FEATURE_CONTRACT_REGISTER.csv` | One row per canonical feature, with feature-specific behavior |
+| `CORRECTED_REQUIREMENT_TRACEABILITY.csv` | Corrected requirement class, mapping, and review status |
 | `PRIORITY_OPERATIONAL_CONTRACTS/` | Developer-level contracts for the shared foundation and seven journeys |
-| `05_DETAILED_WORKFLOW_TRANSITION_REGISTER.csv` | State-changing commands, and operations that are not state transitions |
-| `06_REVISED_DEFERRAL_JUSTIFICATION_REGISTER.csv` | Remaining open items with precise missing components |
-| `07_PRODUCTION_SPECIFICATION_BACKLOG.md` | Prioritized work still required for modules and features outside this correction |
-| `08_STAGE15_READINESS_AND_DECISION_REGISTER.md` | What architecture evaluation may start, and what remains blocked |
-| `09_UPDATED_VALIDATION_REPORT.md` | Structural validation and manual review findings |
+| `DETAILED_WORKFLOW_TRANSITION_REGISTER.csv` | State-changing commands, and operations that are not state transitions |
+| `REVISED_DEFERRAL_JUSTIFICATION_REGISTER.csv` | Remaining open items with precise missing components |
+| `PRODUCTION_SPECIFICATION_BACKLOG.md` | Prioritized work still required for modules and features outside this correction |
+| `STAGE15_READINESS_AND_DECISION_REGISTER.md` | What architecture evaluation may start, and what remains blocked |
+| `UPDATED_VALIDATION_REPORT.md` | Structural validation and manual review findings |
 
 The competitor research cycle was not reopened. No videos, screenshots, or illustrations were produced.
