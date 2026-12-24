@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "archive": "workzenX_Stage15_Final_Stakeholder_Decision_Package.zip",
+  "sha256": "3d9a1c19b0e6ca4e1847f662e759599d373f5aa1f9981cd5ebc05d4edb63ef49",
+  "bytes": 76555,
+  "files": 31,
+  "unzip_test": "No errors detected in compressed data",
+  "checksum_check": "30 of 30 checksum lines matched",
+  "source_decision_documents_matched": 12,
+  "authoritative_feature_records_sha256": "aa67ab982493c129487a625e1d314c4f42428509362b4b88465a51990cb04527",
+  "status": "Archive validated. No decision is approved. Implementation is not authorized."
+}

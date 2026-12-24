@@ -36,6 +36,7 @@ Stakeholder decision package, not an approval:
 - [Tenant scaling and isolation strategy](decision-package/TENANT_SCALING_AND_ISOLATION_STRATEGY.md)
 - [Modular monolith to hybrid evolution plan](decision-package/MODULAR_MONOLITH_TO_HYBRID_EVOLUTION_PLAN.md)
 - [Updated non-functional requirement register](decision-package/UPDATED_NON_FUNCTIONAL_REQUIREMENT_REGISTER.md)
+- Final stakeholder decision archive, not an approval: `workzenX_Stage15_Final_Stakeholder_Decision_Package.zip` at the repository root. SHA-256 `3d9a1c19b0e6ca4e1847f662e759599d373f5aa1f9981cd5ebc05d4edb63ef49`.
 
 Audit export, not an approval:
 
