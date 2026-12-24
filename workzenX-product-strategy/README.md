@@ -35,6 +35,7 @@ Strategic enterprise benchmark records are in [strategic-enterprise-benchmark/12
 | [stage-14-production-specifications/](stage-14-production-specifications/19_WORKZENX_MASTER_FUNCTIONAL_SPECIFICATION_V3.md) | Stage 14 production functional specifications for review. |
 | [stage-15-architecture-evaluation/](stage-15-architecture-evaluation/MASTER_INDEX.md) | Stage 15 architecture evaluation and stakeholder decision package. Unapproved. |
 | [stage-16-engineering-design/](stage-16-engineering-design/MASTER_INDEX.md) | Stage 16 execution plan and approval requirements. Detailed design has not started. |
+| [../workzenX-enterprise-frontend-v3/](../workzenX-enterprise-frontend-v3/README.md) | V3 frontend visualization plan. The redesigned prototype is not built. |
 
 ## Canonical research references
 
