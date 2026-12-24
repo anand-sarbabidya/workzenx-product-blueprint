@@ -138,7 +138,7 @@ export function DataTable({
           </tbody>
         </table>
       </div>
-      <p className="border-t border-[#f0ece3] px-4 py-2 text-[11px] text-[#6d675c]">{visible.length} records · {FICTIONAL_NOTICE}</p>
+      <p className="border-t border-[#f0ece3] px-4 py-2 text-[11px] text-[#6d675c]">{visible.length} records · Swipe sideways on a small screen to see every column · {FICTIONAL_NOTICE}</p>
     </div>
   );
 }

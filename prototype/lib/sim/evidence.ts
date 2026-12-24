@@ -132,7 +132,7 @@ export const EVIDENCE: EvidenceRecord[] = [
     submodules: ["SUB-0025", "SUB-0026"],
     features: ["FEAT-00405", "FEAT-00406", "FEAT-00412", "FEAT-00111"],
     workflows: ["RX-SCN-011"],
-    proposal: "Payment and close require an existing check on the current restaurant. A failed payment keeps the check open. Close of day is not simulated. HRS-DEC-005 remains open.",
+    proposal: "Payment and close require an existing check. A failed payment keeps the check open. Close of day lists excluded checks. An override is a demonstration assumption only. HRS-DEC-005 remains open.",
     decisions: ["HRS-DEC-005"],
   },
   {

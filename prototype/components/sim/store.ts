@@ -1,10 +1,10 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
-import { apply, buildScenario, initialState } from "@/lib/sim/engine";
+import { apply, buildScenario, emptyOps, initialState } from "@/lib/sim/engine";
 import type { SimState } from "@/lib/sim/types";
 
-const STORAGE = "workzenx-prototype-v4";
+const STORAGE = "workzenx-prototype-v5";
 const SERVER_STATE = initialState();
 let clientState: SimState | null = null;
 const listeners = new Set<() => void>();
@@ -19,11 +19,29 @@ export function exploreDefault(): SimState {
   return next;
 }
 
+function normalize(state: SimState): SimState {
+  for (const business of state.businesses) {
+    const current = state.operations[business.id];
+    const blank = emptyOps();
+    state.operations[business.id] = {
+      ...blank,
+      ...current,
+      stock: { ...blank.stock, ...current?.stock, settledOrderIds: current?.stock?.settledOrderIds ?? [], consumedCheckIds: current?.stock?.consumedCheckIds ?? [] },
+      dayClose: { ...blank.dayClose, ...current?.dayClose },
+      payroll: { ...blank.payroll, ...current?.payroll },
+      projects: current?.projects ?? [],
+      tasks: (current?.tasks ?? []).map((task) => ({ ...task, projectId: task.projectId ?? "" })),
+      maintenance: { ...blank.maintenance, ...current?.maintenance },
+    };
+  }
+  return state;
+}
+
 function readState() {
   if (!clientState) {
     try {
       const raw = localStorage.getItem(STORAGE);
-      clientState = raw ? (JSON.parse(raw) as SimState) : exploreDefault();
+      clientState = normalize(raw ? (JSON.parse(raw) as SimState) : exploreDefault());
     } catch {
       clientState = exploreDefault();
     }

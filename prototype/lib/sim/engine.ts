@@ -1,4 +1,5 @@
-import { ACTOR_FOR_ROLE, MANDATORY_SUBMODULES, MODULES, TEMPLATES, submodulesFor } from "./catalog";
+import { ACTOR_FOR_ROLE, MANDATORY_SUBMODULES, MODULES, ROLE_LABEL, TEMPLATES, submodulesFor } from "./catalog";
+import { liveRestaurant } from "./connected";
 import type {
   AuditEntry,
   Business,
@@ -43,11 +44,14 @@ export function emptyOps(): BusinessOps {
     attendance: { clockIn: null, clockOut: null, exception: null, timesheet: "none" },
     leave: { status: "none", shiftDecision: "none", replacement: "" },
     tasks: [],
+    projects: [],
     hotel: { reservation: "none", guest: "", room: "", roomState: "ready", arrivalBlocked: null },
     checks: [],
-    stock: { onHand: 12, counted: false, order: "none" },
-    maintenance: { status: "none", roomReleased: false },
+    stock: { onHand: 12, counted: false, order: "none", consumedCheckIds: [], settledOrderIds: [] },
+    maintenance: { status: "none", roomReleased: false, title: "", assignee: "" },
     workflow: { definitionVersion: 1, instanceVersion: null, instanceStatus: "none" },
+    dayClose: { status: "open", sales: 0, excluded: [], overrideReason: "", actor: "" },
+    payroll: { status: "none", employee: "", hours: "", note: "" },
   };
 }
 
@@ -92,7 +96,7 @@ function clone(state: SimState): SimState {
 function note(state: SimState, kind: "ok" | "block", text: string, businessId: string | null = state.currentBusinessId) {
   state.notice = { kind, text };
   const entry: AuditEntry = {
-    id: `aud-${state.audit.length + 1}-${text.length}`,
+    id: `aud-${state.audit.length + 1}-${state.audit.length}-${text.length}`,
     businessId,
     kind,
     text: `${kind === "block" ? "Blocked" : "Recorded"}: ${text}`,
@@ -310,7 +314,7 @@ export function apply(prev: SimState, action: string, payload: Record<string, st
   }
   if (action === "role") {
     state.role = payload.role as Role;
-    state.notice = { kind: "ok", text: `Simulation control: now acting as ${payload.role}. This is not authentication.` };
+    state.notice = { kind: "ok", text: `Simulation control: now acting as ${ROLE_LABEL[payload.role] ?? payload.role}. This is not authentication.` };
     return state;
   }
   if (action === "business") {
@@ -319,12 +323,16 @@ export function apply(prev: SimState, action: string, payload: Record<string, st
       note(state, "block", "That business is not in this tenant.");
       return state;
     }
-    if (!canReadBusiness({ ...state, currentBusinessId: next.id }, next.id) && state.role !== "superadmin") {
-      note(state, "block", "Workspace membership failed. This person cannot open that business.", next.id);
+    if (!canReadBusiness({ ...state, currentBusinessId: next.id }, next.id)) {
+      note(state, "block", "Workspace membership failed. This person cannot open that business. Switch to a role that belongs to it.", next.id);
       return state;
     }
     state.currentBusinessId = next.id;
     note(state, "ok", `Switched to ${next.name} (${next.id}). Records follow this business only.`, next.id);
+    return state;
+  }
+  if (action === "clear-notice") {
+    state.notice = null;
     return state;
   }
   if (action === "evidence") {
@@ -842,6 +850,7 @@ export function apply(prev: SimState, action: string, payload: Record<string, st
       title: payload.title || "Prepare the release note",
       status: "open",
       assignee: "",
+      projectId: payload.projectId || record!.projects[0]?.id || "",
     });
     note(state, "ok", "Task created. DEP-0009 does not require workflow management.");
     return state;
@@ -962,15 +971,17 @@ export function apply(prev: SimState, action: string, payload: Record<string, st
   }
   if (action === "release-room") {
     if (!requireOperation(state, "MOD-006", ["housekeeper", "inspector", "frontDesk"])) return state;
-    const ready = business?.inspectionRequired
-      ? record!.hotel.roomState === "inspected"
-      : record!.hotel.roomState === "clean" || record!.hotel.roomState === "inspected";
-    if (!ready) {
-      note(state, "block", "Room is not at the configured ready state. It cannot be released.");
+    const maintenanceOpen = record!.maintenance.status !== "none" && record!.maintenance.status !== "verified" && record!.maintenance.status !== "closed";
+    if (maintenanceOpen) {
+      note(state, "block", "Maintenance restriction is still open. Room release requires verification.");
       return state;
     }
-    if (record!.maintenance.status === "restricted" || record!.maintenance.status === "complete" || record!.maintenance.status === "open") {
-      note(state, "block", "Maintenance restriction is still open. Room release requires verification.");
+    const maintenanceReady = (record!.maintenance.status === "verified" || record!.maintenance.status === "closed") && !record!.maintenance.roomReleased;
+    const ready = business?.inspectionRequired
+      ? record!.hotel.roomState === "inspected" || (maintenanceReady && record!.hotel.roomState === "ready")
+      : record!.hotel.roomState === "clean" || record!.hotel.roomState === "inspected" || (maintenanceReady && record!.hotel.roomState === "ready");
+    if (!ready) {
+      note(state, "block", "Room is not at the configured ready state. It cannot be released.");
       return state;
     }
     record!.hotel.roomState = "ready";
@@ -980,11 +991,15 @@ export function apply(prev: SimState, action: string, payload: Record<string, st
   }
   if (action === "open-check") {
     if (!requireOperation(state, "MOD-018", ["server"], "SUB-0026")) return state;
+    if (record!.dayClose.status !== "open") {
+      note(state, "block", "This business day is closed. A new check cannot be opened.");
+      return state;
+    }
     if (record!.checks.some((item) => item.status !== "closed")) {
       note(state, "block", "An open check already exists on this outlet.");
       return state;
     }
-    record!.checks.push({ id: `chk-${record!.checks.length + 1}`, status: "open", item: "Grilled hilsa" });
+    record!.checks.push({ id: `chk-${business?.id ?? "live"}-${record!.checks.length + 1}`, status: "open", item: "Grilled hilsa" });
     note(state, "ok", "Check opened. Hotel modules are not required.");
     return state;
   }
@@ -1033,7 +1048,13 @@ export function apply(prev: SimState, action: string, payload: Record<string, st
       return state;
     }
     check.status = "paid";
-    note(state, "ok", "Local payment recorded on the check.");
+    if (business?.modules.includes("MOD-042") && !record!.stock.consumedCheckIds.includes(check.id)) {
+      record!.stock.onHand = Math.max(0, record!.stock.onHand - 1);
+      record!.stock.consumedCheckIds.push(check.id);
+      note(state, "ok", `Local payment recorded. Inventory consumed one unit. On hand is ${record!.stock.onHand}.`);
+    } else {
+      note(state, "ok", "Local payment recorded on the check.");
+    }
     return state;
   }
   if (action === "close-check") {
@@ -1078,19 +1099,23 @@ export function apply(prev: SimState, action: string, payload: Record<string, st
       return state;
     }
     record!.stock.order = "received";
-    record!.stock.onHand += 6;
-    note(state, "ok", `Receipt increased on-hand quantity to ${record!.stock.onHand}.`);
+    if (business?.modules.includes("MOD-042")) {
+      record!.stock.onHand += 6;
+      note(state, "ok", `Receipt increased on-hand quantity to ${record!.stock.onHand}.`);
+    } else {
+      note(state, "ok", "Receipt recorded. Inventory is inactive, so stock did not increase. DEP-0061.");
+    }
     return state;
   }
   if (action === "open-maintenance") {
     if (!requireOperation(state, "MOD-027", ["manager", "approver", "frontDesk"], "SUB-0040")) return state;
-    record!.maintenance = { status: "restricted", roomReleased: false };
+    record!.maintenance = { status: "restricted", roomReleased: false, title: record!.maintenance.title || "Room restriction after work order", assignee: record!.maintenance.assignee || "Engineering" };
     note(state, "ok", "Work order opened. The affected room stays restricted.");
     return state;
   }
   if (action === "complete-maintenance") {
     if (!requireOperation(state, "MOD-027", ["manager", "approver", "frontDesk"])) return state;
-    if (record!.maintenance.status !== "restricted" && record!.maintenance.status !== "open") {
+    if (record!.maintenance.status !== "restricted" && record!.maintenance.status !== "open" && record!.maintenance.status !== "assigned") {
       note(state, "block", "Completion requires an open work order.");
       return state;
     }
@@ -1144,7 +1169,207 @@ export function apply(prev: SimState, action: string, payload: Record<string, st
     note(state, "ok", `Instance completed on version ${record!.workflow.instanceVersion}. Current definition is version ${record!.workflow.definitionVersion}.`);
     return state;
   }
+  if (action === "request-purchase") {
+    if (!requireOperation(state, "MOD-041", ["buyer"], "SUB-0062")) return state;
+    if (record!.stock.order === "requested" || record!.stock.order === "confirmed" || record!.stock.order === "received") {
+      note(state, "block", "A live purchase is already in progress.");
+      return state;
+    }
+    record!.stock.order = "requested";
+    note(state, "ok", "Purchase request recorded. Stock is unchanged.");
+    return state;
+  }
+  if (action === "settle-open-check") {
+    if (!requireOperation(state, "MOD-018", ["manager", "server"])) return state;
+    if (record!.dayClose.status !== "open") {
+      note(state, "block", "A closed day cannot take another settlement.");
+      return state;
+    }
+    const service = liveRestaurant(business!, record!);
+    const order = service.orders.find((item) => item.id === payload.id);
+    if (!order) {
+      note(state, "block", "Settlement needs an existing check on this business.");
+      return state;
+    }
+    if (order.id.startsWith("chk-")) {
+      note(state, "block", "A live check uses the service payment path. Kitchen preparation still applies while the kitchen module is active.");
+      return state;
+    }
+    if (order.status === "paid" || order.status === "closed") {
+      note(state, "block", "This check is already settled.");
+      return state;
+    }
+    record!.stock.settledOrderIds.push(order.id);
+    note(state, "ok", `Simulated local settlement recorded for ${order.id}. No tax rule was calculated.`);
+    return state;
+  }
+  if (action === "close-day") {
+    if (!requireOperation(state, "MOD-018", ["manager", "businessAdmin", "tenantAdmin"])) return state;
+    if (payload.offline === "yes") {
+      note(state, "block", "Close of day is refused while the demonstration device is offline. The day stays open. HR-SRC-019.");
+      return state;
+    }
+    if (record!.dayClose.status !== "open") {
+      note(state, "block", "This business day is already closed.");
+      return state;
+    }
+    const service = liveRestaurant(business!, record!);
+    const openChecks = service.orders.filter((item) => item.status !== "paid" && item.status !== "closed");
+    const settled = service.orders.filter((item) => item.status === "paid" || item.status === "closed");
+    const sales = settled.reduce((sum, item) => sum + (service.menu.find((menu) => menu.name === item.item)?.price ?? 420), 0);
+    if (openChecks.length && payload.override !== "yes") {
+      note(state, "block", "Close of day is refused while checks remain open. RM-JRN-007.");
+      return state;
+    }
+    if (openChecks.length && !payload.reason) {
+      note(state, "block", "A demonstration override needs a reason. HRS-DEC-005 remains open and is not approved.");
+      return state;
+    }
+    record!.dayClose = {
+      status: openChecks.length ? "closed-override" : "closed",
+      sales,
+      excluded: openChecks.map((item) => item.id),
+      overrideReason: openChecks.length ? payload.reason : "",
+      actor: actor(state)?.name ?? state.role,
+    };
+    note(state, "ok", openChecks.length
+      ? `Day closed with a demonstration override. Excluded checks stay visible: ${record!.dayClose.excluded.join(", ")}. HRS-DEC-005 remains open.`
+      : `Day closed. Simulated sales ${record!.dayClose.sales} from the settled checks on this business.`);
+    return state;
+  }
+  if (action === "create-project") {
+    if (!requireOperation(state, "MOD-024", ["manager", "approver", "businessAdmin"])) return state;
+    record!.projects.push({
+      id: `prj-live-${record!.projects.length + 1}`,
+      name: payload.name || "Harbor billing follow-up",
+      status: "active",
+    });
+    note(state, "ok", "Project created. Tasks can be defined against it.");
+    return state;
+  }
+  if (action === "review-task") {
+    if (!requireOperation(state, "MOD-023", ["manager", "approver"])) return state;
+    const task = record!.tasks.find((item) => item.status === "complete");
+    if (!task) {
+      note(state, "block", "Review requires a completed task.");
+      return state;
+    }
+    task.status = "review";
+    note(state, "ok", "Task submitted for review.");
+    return state;
+  }
+  if (action === "verify-task") {
+    if (!requireOperation(state, "MOD-023", ["manager", "approver"])) return state;
+    const task = record!.tasks.find((item) => item.status === "review");
+    if (!task) {
+      note(state, "block", "Verification requires a task in review.");
+      return state;
+    }
+    if (payload.result === "fail") {
+      task.status = "assigned";
+      note(state, "block", "Verification failed. The task returned to the assignee.");
+      return state;
+    }
+    task.status = "verified";
+    note(state, "ok", "Task verified.");
+    return state;
+  }
+  if (action === "complete-project") {
+    if (!requireOperation(state, "MOD-024", ["manager", "approver", "businessAdmin"])) return state;
+    const project = record!.projects.find((item) => item.status === "active");
+    if (!project) {
+      note(state, "block", "No active project is available to complete.");
+      return state;
+    }
+    const projectTasks = record!.tasks.filter((item) => item.projectId === project.id);
+    if (!projectTasks.length || projectTasks.some((item) => item.status !== "verified")) {
+      note(state, "block", "Project completion requires at least one verified task.");
+      return state;
+    }
+    project.status = "complete";
+    note(state, "ok", "Project completed after task verification.");
+    return state;
+  }
+  if (action === "request-service") {
+    if (!requireOperation(state, "MOD-027", ["manager", "approver", "frontDesk", "employee"], "SUB-0040")) return state;
+    if (record!.maintenance.status !== "none" && record!.maintenance.status !== "closed") {
+      note(state, "block", "A service request is already in progress.");
+      return state;
+    }
+    record!.maintenance = { status: "requested", roomReleased: false, title: payload.title || "Restore room 204 after the guest stay", assignee: "" };
+    note(state, "ok", "Service request recorded and waiting for triage.");
+    return state;
+  }
+  if (action === "triage-service") {
+    if (!requireOperation(state, "MOD-027", ["manager", "approver", "frontDesk"])) return state;
+    if (record!.maintenance.status !== "requested") {
+      note(state, "block", "Triage requires a submitted service request.");
+      return state;
+    }
+    record!.maintenance.status = "triaged";
+    note(state, "ok", "Service request triaged.");
+    return state;
+  }
+  if (action === "assign-work") {
+    if (!requireOperation(state, "MOD-027", ["manager", "approver", "frontDesk"])) return state;
+    if (record!.maintenance.status !== "triaged" && record!.maintenance.status !== "requested") {
+      note(state, "block", "Assignment requires a triaged request.");
+      return state;
+    }
+    record!.maintenance.status = "assigned";
+    record!.maintenance.assignee = payload.assignee || "Engineering";
+    note(state, "ok", `Work order assigned to ${record!.maintenance.assignee}.`);
+    return state;
+  }
+  if (action === "close-work") {
+    if (!requireOperation(state, "MOD-027", ["manager", "approver", "frontDesk"])) return state;
+    if (record!.maintenance.status !== "verified") {
+      note(state, "block", "Closure requires verified work.");
+      return state;
+    }
+    record!.maintenance.status = "closed";
+    note(state, "ok", "Work order closed. Room release remains a separate housekeeping action.");
+    return state;
+  }
+  if (action === "payroll-handoff") {
+    if (!requireOperation(state, "MOD-031", ["approver", "manager"])) return state;
+    if (record!.attendance.timesheet !== "approved") {
+      note(state, "block", "Payroll handoff requires an approved timesheet.");
+      return state;
+    }
+    if (record!.payroll.status === "ready") {
+      note(state, "block", "A payroll handoff is already prepared for this approved timesheet.");
+      return state;
+    }
+    record!.payroll = {
+      status: "ready",
+      employee: "Sohana Akter",
+      hours: record!.attendance.clockIn && record!.attendance.clockOut ? `${record!.attendance.clockIn}–${record!.attendance.clockOut}` : "approved time",
+      note: "Simulated handoff. No statutory payroll or tax rule is calculated.",
+    };
+    note(state, "ok", "Payroll handoff prepared from approved time. Statutory rules are not invented.");
+    return state;
+  }
+  if (action === "grant-membership") {
+    if (!requireAdmin(state)) return state;
+    const business = currentBusiness(state);
+    const person = state.people.find((item) => item.id === (payload.id || "outsider"));
+    if (!business || !person) {
+      note(state, "block", "Membership grant requires a business and a person.");
+      return state;
+    }
+    if (!person.businessIds.includes(business.id)) person.businessIds.push(business.id);
+    person.workspaceMembership[business.id] = "active";
+    note(state, "ok", `${person.name} received explicit membership in ${business.name}. MBD-004 remains open. This grant is a demonstration assumption.`);
+    return state;
+  }
   if (action === "cross-business") {
+    const person = state.people.find((item) => item.id === "outsider");
+    const business = currentBusiness(state);
+    if (person && business && person.businessIds.includes(business.id) && person.workspaceMembership[business.id] === "active") {
+      note(state, "ok", "Rafi Khan can open this business because membership was granted explicitly.");
+      return state;
+    }
     note(state, "block", "Workspace membership failed. Rafi Khan belongs to another business and cannot open these records. Cross-business membership is not assumed. MBD-004 remains open.");
     return state;
   }
@@ -1355,6 +1580,7 @@ export function buildScenario(name: string): SimState {
       { id: "imran", role: "kitchen" },
       { id: "sabbir", role: "stock" },
       { id: "tania", role: "buyer" },
+      { id: "farhan", role: "manager" },
     ]);
     state.screen = "workspace";
     state.role = "server";
@@ -1393,6 +1619,9 @@ export function buildScenario(name: string): SimState {
       { id: "mina", role: "housekeeper" },
       { id: "rahim", role: "inspector" },
     ]);
+    state = apply(state, "invite-employee", { id: "farhan" });
+    state = apply(state, "accept", { id: "farhan" });
+    state = apply(state, "assign-role", { id: "farhan", role: "manager" });
     const hotel = state.businesses.find((item) => item.type === "hotel");
     if (hotel) hotel.inspectionRequired = true;
     state.role = "tenantAdmin";
@@ -1402,6 +1631,7 @@ export function buildScenario(name: string): SimState {
       { id: "imran", role: "kitchen" },
       { id: "sabbir", role: "stock" },
       { id: "tania", role: "buyer" },
+      { id: "farhan", role: "manager" },
     ] as const) {
       state = apply(state, "invite-employee", { id: member.id });
       state = apply(state, "accept", { id: member.id });
@@ -1417,6 +1647,7 @@ export function buildScenario(name: string): SimState {
       { id: "imran", role: "kitchen" },
       { id: "sabbir", role: "stock" },
       { id: "tania", role: "buyer" },
+      { id: "farhan", role: "manager" },
     ] as const) state = apply(state, "assign-role", { id: member.id, role: member.role });
     state = apply(state, "create-business", { type: "software", name: "Northline Software", location: "Dhaka studio" });
     state = apply(state, "invite-employee", { id: "farhan" });
@@ -1429,6 +1660,17 @@ export function buildScenario(name: string): SimState {
     state = apply(state, "activate-workspace");
     state = apply(state, "assign-role", { id: "farhan", role: "manager" });
     state = apply(state, "assign-role", { id: "sohana", role: "employee" });
+    state = apply(state, "create-business", { type: "attendance", name: "Northline Attendance Desk", location: "Dhaka desk" });
+    state = apply(state, "invite-employee", { id: "sohana" });
+    state = apply(state, "accept", { id: "sohana" });
+    state = apply(state, "invite-employee", { id: "farhan" });
+    state = apply(state, "accept", { id: "farhan" });
+    state = apply(state, "preview-template", { id: "tpl-attendance" });
+    state = apply(state, "master-data", { field: "employee" });
+    state = apply(state, "check-readiness");
+    state = apply(state, "activate-workspace");
+    state = apply(state, "assign-role", { id: "sohana", role: "employee" });
+    state = apply(state, "assign-role", { id: "farhan", role: "approver" });
     state.currentBusinessId = hotel?.id ?? state.businesses[0]?.id ?? null;
     state.screen = "workspace";
     state.role = "tenantAdmin";

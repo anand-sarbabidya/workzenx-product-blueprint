@@ -443,8 +443,8 @@ check("dataset-scale", () => {
   assert.equal(software.projects.length, 8);
   assert.equal(software.tasks.length, 30);
   const holdings = buildScenario("holdings");
-  assert.equal(holdings.businesses.length, 3);
-  assert.deepEqual(holdings.businesses.map((item) => item.name).sort(), ["Northline Hotel", "Northline Kitchen", "Northline Software"]);
+  assert.equal(holdings.businesses.length, 4);
+  assert.deepEqual(holdings.businesses.map((item) => item.name).sort(), ["Northline Attendance Desk", "Northline Hotel", "Northline Kitchen", "Northline Software"]);
 });
 
 check("connected-hotel-stay", () => {
@@ -465,6 +465,112 @@ check("connected-hotel-stay", () => {
   assert.equal(data.housekeeping[0].room, "204");
   assert.equal(data.housekeeping[0].status, "queued");
   assert.equal(data.rooms.find((room) => room.number === "204")?.state, "dirty");
+});
+
+check("restaurant-day-close", () => {
+  let state = buildScenario("restaurant");
+  state = run(state, "role", { role: "server" });
+  state = run(state, "open-check");
+  state = run(state, "role", { role: "manager" });
+  state = run(state, "close-day");
+  blocked(state);
+  state = run(state, "close-day", { offline: "yes" });
+  blocked(state);
+  state = run(state, "close-day", { override: "yes", reason: "Demonstration override" });
+  assert.equal(state.operations[state.currentBusinessId!].dayClose.status, "closed-override");
+  assert.ok(state.operations[state.currentBusinessId!].dayClose.excluded.length > 1);
+  let clean = buildScenario("restaurant");
+  const business = clean.businesses.find((item) => item.id === clean.currentBusinessId)!;
+  const open = restaurantSeed(business.id).orders.filter((item) => item.status !== "paid" && item.status !== "closed");
+  clean = run(clean, "role", { role: "manager" });
+  clean = run(clean, "close-day");
+  blocked(clean);
+  for (const order of open) clean = run(clean, "settle-open-check", { id: order.id });
+  clean = run(clean, "close-day");
+  assert.equal(clean.operations[clean.currentBusinessId!].dayClose.status, "closed");
+  assert.ok(clean.operations[clean.currentBusinessId!].dayClose.sales > 0);
+});
+
+check("project-lifecycle", () => {
+  let state = buildScenario("software");
+  state = run(state, "role", { role: "manager" });
+  state = run(state, "create-project", { name: "Harbor billing follow-up" });
+  const projectId = state.operations[state.currentBusinessId!].projects[0].id;
+  state = run(state, "create-task", { title: "Confirm owner", projectId });
+  state = run(state, "assign-task", { assignee: "sohana" });
+  state = run(state, "role", { role: "employee" });
+  state = run(state, "complete-task");
+  state = run(state, "role", { role: "manager" });
+  state = run(state, "verify-task");
+  blocked(state);
+  state = run(state, "review-task");
+  state = run(state, "verify-task");
+  state = run(state, "complete-project");
+  assert.equal(state.operations[state.currentBusinessId!].projects[0].status, "complete");
+});
+
+check("payroll-handoff-hours-only", () => {
+  let state = buildScenario("attendance");
+  state = run(state, "role", { role: "employee" });
+  state = run(state, "clock-in");
+  state = run(state, "clock-out");
+  state = run(state, "role", { role: "approver" });
+  state = run(state, "approve-time");
+  state = run(state, "payroll-handoff");
+  assert.equal(state.operations[state.currentBusinessId!].payroll.status, "ready");
+  assert.match(state.operations[state.currentBusinessId!].payroll.note, /No statutory/);
+  state = run(state, "payroll-handoff");
+  blocked(state);
+});
+
+check("cross-business-grant", () => {
+  let state = buildScenario("hotel");
+  state = run(state, "cross-business");
+  blocked(state);
+  state = run(state, "role", { role: "tenantAdmin" });
+  state = run(state, "grant-membership", { id: "outsider" });
+  state = run(state, "cross-business");
+  assert.equal(state.notice?.kind, "ok");
+});
+
+check("holdings-standalone-attendance", () => {
+  const state = buildScenario("holdings");
+  assert.equal(state.businesses.some((item) => item.type === "hotel"), true);
+  assert.equal(state.businesses.some((item) => item.type === "restaurant"), true);
+  assert.equal(state.businesses.some((item) => item.type === "software"), true);
+  const attendance = state.businesses.find((item) => item.type === "attendance");
+  assert.ok(attendance);
+  assert.deepEqual(attendance?.modules, ["MOD-031"]);
+  let next = run(state, "role", { role: "tenantAdmin" });
+  next = run(next, "create-business", { type: "restaurant", name: "Riverside Counter", location: "Dhanmondi" });
+  assert.equal(next.businesses.at(-1)?.name, "Riverside Counter");
+});
+
+check("business-switch-does-not-elevate-role", () => {
+  let state = buildScenario("holdings");
+  state = run(state, "role", { role: "frontDesk" });
+  const hotel = state.currentBusinessId;
+  const kitchen = state.businesses.find((item) => item.type === "restaurant")!.id;
+  state = run(state, "business", { id: kitchen });
+  blocked(state);
+  assert.equal(state.currentBusinessId, hotel);
+  assert.equal(state.role, "frontDesk");
+});
+
+check("maintenance-keeps-room-restricted-until-release", () => {
+  let state = buildScenario("hotel");
+  state = run(state, "role", { role: "frontDesk" });
+  state = run(state, "open-maintenance");
+  state = run(state, "complete-maintenance");
+  state = run(state, "verify-maintenance");
+  let data = businessDataset(state, state.businesses[0]);
+  assert.equal(data.kind, "hotel");
+  if (data.kind !== "hotel") return;
+  assert.equal(data.rooms.find((room) => room.number === "204")?.state, "restricted");
+  state = run(state, "release-room");
+  data = businessDataset(state, state.businesses[0]);
+  if (data.kind !== "hotel") return;
+  assert.equal(data.rooms.find((room) => room.number === "204")?.state, "ready");
 });
 
 check("audit-scoped", () => {

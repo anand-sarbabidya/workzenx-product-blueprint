@@ -44,7 +44,7 @@ export type MaintenanceRequest = {
   room: string;
   title: string;
   priority: "low" | "medium" | "high";
-  status: "open" | "restricted" | "complete" | "verified";
+  status: "open" | "requested" | "triaged" | "assigned" | "restricted" | "complete" | "verified" | "closed";
 };
 
 export type TableRecord = { id: string; businessId: string; name: string; seats: number; status: "free" | "seated" | "billing" };
@@ -88,12 +88,12 @@ export type ShiftRecord = {
   window: string;
 };
 
-export type ProjectRecord = { id: string; businessId: string; name: string; status: "context only" };
+export type ProjectRecord = { id: string; businessId: string; name: string; status: "active" | "complete" | "open" };
 export type TaskBoardRecord = {
   id: string;
   businessId: string;
   title: string;
-  status: "open" | "assigned" | "complete";
+  status: "open" | "assigned" | "complete" | "review" | "verified";
   assignee: string;
   priority: "low" | "medium" | "high";
   projectId: string;
@@ -219,7 +219,7 @@ export function softwareSeed(businessId: string) {
     id: `PRJ-${businessId}-${String(index + 1).padStart(2, "0")}`,
     businessId,
     name: ["Harbor billing", "Desk roster", "Guest folio draft", "Kitchen display", "Leave calendar", "Audit export", "Room board", "Shift cover"][index],
-    status: "context only",
+    status: index === 7 ? "complete" : "active",
   }));
   const tasks: TaskBoardRecord[] = Array.from({ length: 30 }, (_, index) => ({
     id: `TSK-${businessId}-${String(index + 1).padStart(3, "0")}`,

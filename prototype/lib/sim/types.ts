@@ -91,8 +91,15 @@ export type LeaveRecord = {
 export type TaskRecord = {
   id: string;
   title: string;
-  status: "open" | "assigned" | "complete";
+  status: "open" | "assigned" | "complete" | "review" | "verified";
   assignee: string;
+  projectId: string;
+};
+
+export type ProjectLive = {
+  id: string;
+  name: string;
+  status: "open" | "active" | "complete";
 };
 
 export type HotelRecord = {
@@ -112,12 +119,31 @@ export type CheckRecord = {
 export type StockRecord = {
   onHand: number;
   counted: boolean;
-  order: "none" | "confirmed" | "received";
+  order: "none" | "requested" | "confirmed" | "received";
+  consumedCheckIds: string[];
+  settledOrderIds: string[];
 };
 
 export type MaintenanceRecord = {
-  status: "none" | "open" | "restricted" | "complete" | "verified";
+  status: "none" | "requested" | "triaged" | "open" | "assigned" | "restricted" | "complete" | "verified" | "closed";
   roomReleased: boolean;
+  title: string;
+  assignee: string;
+};
+
+export type DayCloseRecord = {
+  status: "open" | "closed" | "closed-override";
+  sales: number;
+  excluded: string[];
+  overrideReason: string;
+  actor: string;
+};
+
+export type PayrollHandoff = {
+  status: "none" | "ready";
+  employee: string;
+  hours: string;
+  note: string;
 };
 
 export type WorkflowRecord = {
@@ -130,11 +156,14 @@ export type BusinessOps = {
   attendance: AttendanceRecord;
   leave: LeaveRecord;
   tasks: TaskRecord[];
+  projects: ProjectLive[];
   hotel: HotelRecord;
   checks: CheckRecord[];
   stock: StockRecord;
   maintenance: MaintenanceRecord;
   workflow: WorkflowRecord;
+  dayClose: DayCloseRecord;
+  payroll: PayrollHandoff;
 };
 
 export type AuditEntry = {

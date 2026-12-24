@@ -23,7 +23,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { ACTOR_FOR_ROLE, BUNDLES, CANONICAL, MANDATORY_SUBMODULES, MODULE_DEPENDENCIES, MODULES, ROLE_LABEL, TEMPLATES, moduleName, searchCatalog, submodulesFor } from "@/lib/sim/catalog";
-import { businessDataset, liveSoftware, liveWorkforce } from "@/lib/sim/connected";
+import { businessDataset, liveSoftware, liveWorkforce, restaurantCloseView } from "@/lib/sim/connected";
 import { FICTIONAL_NOTICE } from "@/lib/sim/dataset";
 import { canReadBusiness, currentOps, guidedHandoff, nextStep, visibleAudit } from "@/lib/sim/engine";
 import { evidenceFor } from "@/lib/sim/evidence";
@@ -36,8 +36,8 @@ type View =
   | "organization" | "entities" | "units" | "branches" | "people" | "membership" | "roles" | "activated" | "policies"
   | "templates" | "catalog" | "builder"
   | "overview" | "rooms" | "reservations" | "arrivals" | "departures" | "housekeeping" | "inspection" | "maintenance"
-  | "tables" | "orders" | "kitchen" | "settlement" | "inventory" | "purchasing"
-  | "tasks" | "assigned" | "workload" | "workflow"
+  | "tables" | "orders" | "kitchen" | "settlement" | "close" | "inventory" | "purchasing"
+  | "projects" | "tasks" | "assigned" | "workload" | "workflow"
   | "directory" | "attendance" | "time" | "shifts" | "leave" | "approvals" | "exceptions"
   | "reports";
 
@@ -62,7 +62,7 @@ const TITLES: Record<View, string> = {
   roles: "Roles", activated: "Activated systems", policies: "Policies", templates: "Templates", catalog: "Catalog", builder: "Solution builder",
   overview: "Overview", rooms: "Room board", reservations: "Reservations", arrivals: "Arrivals", departures: "Departures",
   housekeeping: "Housekeeping", inspection: "Inspection", maintenance: "Maintenance", tables: "Tables", orders: "Orders",
-  kitchen: "Kitchen", settlement: "Settlement", inventory: "Inventory", purchasing: "Purchasing", tasks: "Tasks", assigned: "Assigned work",
+  kitchen: "Kitchen", settlement: "Settlement", close: "Close of day", inventory: "Inventory", purchasing: "Purchasing", projects: "Projects", tasks: "Tasks", assigned: "Assigned work",
   workload: "Workload", workflow: "Workflows", directory: "Employees", attendance: "Attendance", time: "Time records", shifts: "Shift planner",
   leave: "Leave", approvals: "Approvals", exceptions: "Exceptions", reports: "Reports and audit",
 };
@@ -95,7 +95,6 @@ export function WorkzenApp() {
   };
   const openBusiness = (id: string) => {
     const next = state.businesses.find((item) => item.id === id);
-    if (id && !canReadBusiness({ ...state, currentBusinessId: id }, id)) run("role", { role: "tenantAdmin" });
     run("business", { id });
     go(next?.type === "software" ? "tasks" : next?.type === "restaurant" || next?.type === "hotel" ? "overview" : "attendance");
   };
@@ -124,7 +123,7 @@ export function WorkzenApp() {
               <div key={group.label}>
                 {collapsed ? null : <p className="px-2 pb-1 text-[10px] tracking-[0.14em] text-[#8a8376] uppercase">{group.label}</p>}
                 {group.items.map((item) => (
-                  <button key={item.view} title={item.label} onClick={() => go(item.view)} className={`mb-0.5 flex w-full items-center gap-2 rounded-lg px-2 py-2 text-left text-sm ${view === item.view ? "bg-[#e7f2f0] font-medium text-[#0f5c56]" : "text-[#3d463c] hover:bg-[#f3f1eb]"}`}>
+                  <button key={item.view} title={item.label} onClick={() => { if (state.notice) run("clear-notice"); go(item.view); }} className={`mb-0.5 flex w-full items-center gap-2 rounded-lg px-2 py-2 text-left text-sm ${view === item.view ? "bg-[#e7f2f0] font-medium text-[#0f5c56]" : "text-[#3d463c] hover:bg-[#f3f1eb]"}`}>
                     <NavIcon view={item.view} />
                     {collapsed ? null : item.label}
                   </button>
@@ -145,7 +144,7 @@ export function WorkzenApp() {
             <div className="flex flex-wrap items-center gap-2 px-3 py-2.5 lg:flex-nowrap lg:px-5">
               <button className="rounded-md border border-[#e6e1d6] p-2 lg:hidden" aria-label="Open navigation" onClick={() => setMenuOpen((open) => !open)}><Menu className="size-4" /></button>
               <button className="hidden rounded-md border border-[#e6e1d6] p-2 lg:inline-flex" aria-label="Collapse sidebar" onClick={() => setCollapsed((value) => !value)}>{collapsed ? <PanelLeft className="size-4" /> : <ChevronLeft className="size-4" />}</button>
-              <p className="text-sm text-[#6d675c]">{state.customer?.name ?? "workzenX"} <span className="px-1">/</span> <span className="font-medium text-[#1c2430]">{TITLES[view]}</span></p>
+              <p className="truncate text-sm text-[#6d675c]">{state.customer?.name ?? "workzenX"} <span className="px-1">/</span> <span className="font-medium text-[#1c2430]">{TITLES[view]}</span></p>
               <label className="relative ml-auto hidden min-w-40 max-w-xs flex-1 md:block">
                 <Search className="pointer-events-none absolute top-2 left-2 size-4 text-[#8a8376]" />
                 <Input aria-label="Search records" className="h-8 bg-white pl-8" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search this workspace" />
@@ -214,7 +213,7 @@ export function WorkzenApp() {
             {(state.role === "tenantAdmin" || state.role === "businessAdmin" || state.role === "superadmin") && view === "builder" ? <Builder state={state} run={run} step={builderStep} setStep={setBuilderStep} /> : null}
             {view === "reports" ? <Reports state={state} run={run} query={query} /> : null}
             {business && canReadBusiness(state, business.id) && isWorkspaceView(view) ? <Workspace state={state} business={business} view={view} run={run} query={query} statusFilter={statusFilter} setStatusFilter={setStatusFilter} onOpen={setDetail} /> : null}
-            {business && !canReadBusiness(state, business.id) && isWorkspaceView(view) ? <EmptyState title="Records are not visible" body="This actor is not an active member of the current workspace." /> : null}
+            {business && !canReadBusiness(state, business.id) && isWorkspaceView(view) ? <EmptyState title="Records are not visible" body="This role does not belong to the current business. Switch role or ask a tenant administrator for membership." /> : null}
           </main>
         </div>
       </div>
@@ -235,7 +234,7 @@ export function WorkzenApp() {
 function attentionCount(state: SimState, business: Business | null) {
   if (!business) return 0;
   const data = businessDataset(state, business);
-  if (data.kind === "hotel") return data.rooms.filter((room) => room.state === "dirty" || room.state === "restricted").length + data.maintenance.filter((item) => item.status !== "verified").length;
+  if (data.kind === "hotel") return data.rooms.filter((room) => room.state === "dirty" || room.state === "restricted").length + data.maintenance.filter((item) => item.status !== "verified" && item.status !== "closed").length;
   if (data.kind === "restaurant") return data.orders.filter((item) => item.status === "open" || item.status === "payment-failed").length + data.inventory.filter((item) => item.onHand <= item.reorder).length;
   if (data.kind === "software") return data.tasks.filter((item) => item.status === "open").length;
   return data.attendance.filter((item) => item.status === "exception").length + data.leave.filter((item) => item.status === "pending").length;
@@ -254,11 +253,12 @@ function navigationFor(state: SimState, business: Business | null) {
       if (business.modules.includes("MOD-027")) ops.push({ view: "maintenance", label: "Maintenance" });
     } else if (business.type === "restaurant") {
       ops.push({ view: "overview", label: "Overview" }, { view: "tables", label: "Tables" });
-      if (business.modules.includes("MOD-018")) ops.push({ view: "orders", label: "Orders" }, { view: "settlement", label: "Settlement" });
+      if (business.modules.includes("MOD-018")) ops.push({ view: "orders", label: "Orders" }, { view: "settlement", label: "Settlement" }, { view: "close", label: "Close of day" });
       if (business.modules.includes("MOD-017")) ops.push({ view: "kitchen", label: "Kitchen" });
       if (business.modules.includes("MOD-042")) ops.push({ view: "inventory", label: "Inventory" });
       if (business.modules.includes("MOD-041")) ops.push({ view: "purchasing", label: "Purchasing" });
     } else if (business.type === "software") {
+      if (business.modules.includes("MOD-024")) ops.push({ view: "projects", label: "Projects" });
       if (business.modules.includes("MOD-023")) ops.push({ view: "tasks", label: "Tasks" }, { view: "assigned", label: "Assigned work" }, { view: "workload", label: "Workload" });
       ops.push({ view: "attendance", label: "Attendance" }, { view: "leave", label: "Leave" });
       if (business.modules.includes("MOD-025")) ops.push({ view: "workflow", label: "Workflows" });
@@ -291,7 +291,7 @@ function navigationFor(state: SimState, business: Business | null) {
 }
 
 function isWorkspaceView(view: View) {
-  return ["overview", "rooms", "reservations", "arrivals", "departures", "housekeeping", "inspection", "maintenance", "tables", "orders", "kitchen", "settlement", "inventory", "purchasing", "tasks", "assigned", "workload", "workflow", "directory", "attendance", "time", "shifts", "leave", "approvals", "exceptions"].includes(view);
+  return ["overview", "rooms", "reservations", "arrivals", "departures", "housekeeping", "inspection", "maintenance", "tables", "orders", "kitchen", "settlement", "close", "inventory", "purchasing", "projects", "tasks", "assigned", "workload", "workflow", "directory", "attendance", "time", "shifts", "leave", "approvals", "exceptions"].includes(view);
 }
 
 function GuideBar({ state, run, onNavigate, onStep }: { state: SimState; run: Run; onNavigate: (view: View) => void; onStep: (step: number) => void }) {
@@ -328,7 +328,7 @@ function GuideBar({ state, run, onNavigate, onStep }: { state: SimState; run: Ru
 
 function ExploreHome({ load, run, onNavigate }: { load: (name: string) => void; run: Run; onNavigate: (view: View) => void }) {
   const cards = [
-    ["holdings", "Northline Holdings", "Hotel, kitchen, and software"],
+    ["holdings", "Northline Holdings", "Hotel, kitchen, software, and standalone attendance"],
     ["attendance", "Standalone attendance", "Clocking and approval"],
     ["hotel", "Northline Hotel", "Rooms and stays"],
     ["restaurant", "Northline Kitchen", "Orders and stock"],
@@ -405,7 +405,35 @@ function Entities({ state, run }: { state: SimState; run: Run }) {
   return <section className="space-y-4"><PageHeader title="Legal entities" actions={<Button variant="outline" onClick={() => run("create-branch-as-entity")}>Create branch as legal entity</Button>} /><DataTable columns={[{ key: "name", label: "Record" }, { key: "kind", label: "Kind" }, { key: "status", label: "Status" }]} rows={[{ id: "le", name: state.legalEntity || "Not recorded", kind: "Legal entity", status: state.legalEntity ? "open" : "draft" }]} empty="No legal entity" /></section>;
 }
 function Units({ state, run }: { state: SimState; run: Run }) {
-  return <section className="space-y-4"><PageHeader title="Business units" actions={<><Button variant="outline" onClick={() => run("create-business", { type: "hotel", name: "Northline Hotel", location: "Gulshan property" })}>Create hotel business</Button><Button variant="outline" onClick={() => run("create-business", { type: "restaurant", name: "Northline Kitchen", location: "Banani outlet" })}>Create restaurant business</Button><Button variant="outline" onClick={() => run("create-business", { type: "software", name: "Northline Software", location: "Dhaka studio" })}>Create software business</Button><Button variant="outline" onClick={() => run("create-business", { type: "attendance", name: "Northline Attendance Desk", location: "Dhaka desk" })}>Create attendance business</Button><Button variant="outline" onClick={() => run("create-business", { type: "attendance", name: "Northline Night Desk", location: "Uttara desk" })}>Create second attendance business</Button><Button variant="outline" onClick={() => run("create-business", { type: "", name: "Missing type" })}>Create business without type</Button></>} /><DataTable columns={[{ key: "name", label: "Business" }, { key: "id", label: "ID" }, { key: "type", label: "Type" }, { key: "location", label: "Location" }, { key: "workspace", label: "Workspace" }]} rows={state.businesses.map((item) => ({ id: item.id, name: item.name, type: item.type || "—", location: item.location, workspace: item.workspace }))} empty="No business unit" /></section>;
+  const [name, setName] = useState("");
+  const [type, setType] = useState("hotel");
+  const [location, setLocation] = useState("");
+  return (
+    <section className="space-y-4">
+      <PageHeader title="Business units" subtitle="Sample names are examples. A new business can use any name, type, and location." />
+      <form className="grid gap-2 rounded-2xl border border-[#e6e1d6] bg-white p-4 md:grid-cols-4" onSubmit={(event) => { event.preventDefault(); run("create-business", { name, type, location }); }}>
+        <Input aria-label="Business name" value={name} onChange={(event) => setName(event.target.value)} placeholder="Business name" />
+        <select aria-label="Business type" className="h-9 rounded-md border border-[#e6e1d6] bg-white px-2 text-sm" value={type} onChange={(event) => setType(event.target.value)}>
+          <option value="hotel">Hotel</option>
+          <option value="restaurant">Restaurant</option>
+          <option value="software">Software</option>
+          <option value="attendance">Attendance</option>
+          <option value="workforce">Leave</option>
+          <option value="">Missing type</option>
+        </select>
+        <Input aria-label="Location" value={location} onChange={(event) => setLocation(event.target.value)} placeholder="Location" />
+        <Button type="submit">Create business</Button>
+      </form>
+      <div className="flex flex-wrap gap-2">
+        <Button variant="outline" onClick={() => run("create-business", { type: "hotel", name: "Northline Hotel", location: "Gulshan property" })}>Use hotel example</Button>
+        <Button variant="outline" onClick={() => run("create-business", { type: "restaurant", name: "Northline Kitchen", location: "Banani outlet" })}>Use restaurant example</Button>
+        <Button variant="outline" onClick={() => run("create-business", { type: "software", name: "Northline Software", location: "Dhaka studio" })}>Use software example</Button>
+        <Button variant="outline" onClick={() => run("create-business", { type: "attendance", name: "Northline Attendance Desk", location: "Dhaka desk" })}>Use attendance example</Button>
+        <Button variant="outline" onClick={() => run("create-business", { type: "", name: "Missing type" })}>Create business without type</Button>
+      </div>
+      <DataTable columns={[{ key: "name", label: "Business" }, { key: "id", label: "ID" }, { key: "type", label: "Type" }, { key: "location", label: "Location" }, { key: "workspace", label: "Workspace" }]} rows={state.businesses.map((item) => ({ id: item.id, name: item.name, type: item.type || "—", location: item.location, workspace: item.workspace }))} empty="No business unit" />
+    </section>
+  );
 }
 function Branches({ state }: { state: SimState }) {
   return <section className="space-y-4"><PageHeader title="Locations" subtitle="A location is not a legal entity." /><DataTable columns={[{ key: "name", label: "Location" }, { key: "business", label: "Business" }, { key: "kind", label: "Kind" }]} rows={state.businesses.map((item) => ({ id: item.id, name: item.location, business: item.name, kind: "Operating location" }))} empty="No locations" /></section>;
@@ -419,6 +447,7 @@ function People({ state, run, query }: { state: SimState; run: Run; query: strin
       <PageHeader title="People" subtitle={business ? business.name : "Select a business"} />
       <DataTable filter={query} columns={[{ key: "name", label: "Person" }, { key: "account", label: "Account" }, { key: "membership", label: "Membership" }, { key: "roles", label: "Roles" }]} rows={state.people.filter((item) => item.id !== "nabila").map((item) => ({ id: item.id, name: item.name, subtitle: item.title, account: item.account, membership: business ? item.workspaceMembership[business.id] ?? "none" : "—", roles: business ? (item.roles[business.id] ?? []).join(", ") || "none" : "—" }))} empty="No people" onOpen={(row) => setSelected(row.id)} />
       {person ? <div className="flex flex-wrap gap-2 rounded-2xl border border-[#e6e1d6] bg-white p-3"><Button size="sm" variant="outline" onClick={() => run("invite-employee", { id: person.id })}>Invite to business</Button><Button size="sm" variant="outline" onClick={() => run("accept", { id: person.id })}>Accept invitation</Button><Button size="sm" variant="outline" onClick={() => run("assign-role", { id: person.id, role: roleFor(person.id) })}>Assign operating role</Button><Button size="sm" variant="outline" onClick={() => run("suspend", { id: person.id })}>Suspend</Button><Button size="sm" variant="outline" onClick={() => run("restore-account", { id: person.id })}>Restore account</Button></div> : null}
+      <div className="flex flex-wrap gap-2"><Button size="sm" variant="outline" onClick={() => run("cross-business")}>Test Rafi Khan access</Button><Button size="sm" variant="outline" onClick={() => run("grant-membership", { id: "outsider" })}>Grant Rafi Khan membership</Button></div>
     </section>
   );
 }
@@ -477,6 +506,7 @@ function Builder({ state, run, step, setStep }: { state: SimState; run: Run; ste
 }
 
 function Workspace({ state, business, view, run, query, statusFilter, setStatusFilter, onOpen }: { state: SimState; business: Business; view: View; run: Run; query: string; statusFilter: string; setStatusFilter: (value: string) => void; onOpen: (detail: Detail) => void }) {
+  if (business.workspace !== "active") return <EmptyState title="Workspace is not active" body="Operational records appear after this business is configured and activated. Draft setup does not copy another business." />;
   const data = businessDataset(state, business);
   const workforce = liveWorkforce(business, state.operations[business.id]);
   const software = liveSoftware(business, state.operations[business.id]);
@@ -613,6 +643,11 @@ function HotelStayActions({ state, run }: { state: SimState; run: Run }) {
   );
 }
 
+function opsMaintenanceReady(state: SimState) {
+  const maintenance = currentOps(state)?.maintenance;
+  return Boolean(maintenance && (maintenance.status === "verified" || maintenance.status === "closed") && !maintenance.roomReleased);
+}
+
 function HotelRoomActions({ state, run }: { state: SimState; run: Run }) {
   const hotel = currentOps(state)?.hotel;
   if (!hotel) return null;
@@ -621,7 +656,7 @@ function HotelRoomActions({ state, run }: { state: SimState; run: Run }) {
       {state.role === "housekeeper" && hotel.roomState === "dirty" ? <Button onClick={() => run("clean-room")}>Mark room cleaned</Button> : null}
       {state.role === "inspector" ? <Button onClick={() => run("inspect-room", { result: "pass" })}>Pass inspection</Button> : null}
       {state.role === "inspector" ? <Button variant="outline" onClick={() => run("inspect-room", { result: "fail" })}>Fail inspection</Button> : null}
-      {(state.role === "housekeeper" || state.role === "frontDesk" || state.role === "inspector") && (hotel.roomState === "clean" || hotel.roomState === "inspected") ? <Button onClick={() => run("release-room")}>Release room</Button> : null}
+      {(state.role === "housekeeper" || state.role === "frontDesk" || state.role === "inspector") && (hotel.roomState === "clean" || hotel.roomState === "inspected" || ((opsMaintenanceReady(state)) && hotel.roomState === "ready")) ? <Button onClick={() => run("release-room")}>Release room</Button> : null}
     </>
   );
 }
@@ -631,10 +666,15 @@ function HotelMaintActions({ state, run }: { state: SimState; run: Run }) {
   if (!ops) return null;
   return (
     <>
+      {(state.role === "frontDesk" || state.role === "manager") && ops.maintenance.status === "none" ? <Button variant="outline" onClick={() => run("request-service")}>Submit service request</Button> : null}
+      {(state.role === "frontDesk" || state.role === "manager") && ops.maintenance.status === "requested" ? <Button variant="outline" onClick={() => run("triage-service")}>Triage request</Button> : null}
+      {(state.role === "frontDesk" || state.role === "manager") && (ops.maintenance.status === "triaged" || ops.maintenance.status === "requested") ? <Button variant="outline" onClick={() => run("assign-work")}>Assign work order</Button> : null}
       {state.role === "frontDesk" ? <Button variant="outline" onClick={() => run("open-maintenance")}>Open room restriction</Button> : null}
-      {state.role === "frontDesk" && ops.maintenance.status === "restricted" ? <Button variant="outline" onClick={() => run("complete-maintenance")}>Mark work complete</Button> : null}
-      {state.role === "frontDesk" && ops.maintenance.status === "complete" ? <Button variant="outline" onClick={() => run("verify-maintenance")}>Verify restoration</Button> : null}
-      {state.role === "frontDesk" && ops.maintenance.status === "complete" ? <Button variant="outline" onClick={() => run("verify-maintenance", { result: "fail" })}>Fail verification</Button> : null}
+      {(state.role === "frontDesk" || state.role === "manager") && (ops.maintenance.status === "restricted" || ops.maintenance.status === "assigned") ? <Button variant="outline" onClick={() => run("complete-maintenance")}>Mark work complete</Button> : null}
+      {(state.role === "frontDesk" || state.role === "manager") && ops.maintenance.status === "complete" ? <Button variant="outline" onClick={() => run("verify-maintenance")}>Verify restoration</Button> : null}
+      {(state.role === "frontDesk" || state.role === "manager") && ops.maintenance.status === "complete" ? <Button variant="outline" onClick={() => run("verify-maintenance", { result: "fail" })}>Fail verification</Button> : null}
+      {(state.role === "frontDesk" || state.role === "manager") && ops.maintenance.status === "verified" ? <Button variant="outline" onClick={() => run("close-work")}>Close work order</Button> : null}
+      {(state.role === "frontDesk" || state.role === "housekeeper" || state.role === "inspector") && opsMaintenanceReady(state) ? <Button onClick={() => run("release-room")}>Release room 204</Button> : null}
     </>
   );
 }
@@ -660,11 +700,20 @@ function RestaurantPages({ view, data, state, run, query, statusFilter, setStatu
   const ops = currentOps(state);
   const check = ops?.checks.at(-1);
   if (view === "overview") {
-    return <section className="space-y-4"><PageHeader title="Service overview" subtitle={`${data.tables.length} tables · ${data.orders.length} orders`} /><RestaurantToolbar state={state} run={run} check={check} /><div className="grid gap-3 md:grid-cols-4"><Metric label="Seated tables" value={String(data.tables.filter((item) => item.status === "seated").length)} hint={`${data.tables.filter((item) => item.status === "free").length} free`} /><Metric label="Open orders" value={String(data.orders.filter((item) => item.status !== "closed" && item.status !== "paid").length)} /><Metric label="Low stock" value={String(data.inventory.filter((item) => item.onHand <= item.reorder).length)} hint="At or below reorder" /><Metric label="Open purchases" value={String(data.purchases.filter((item) => item.status !== "received").length)} /></div><div className="grid gap-3 lg:grid-cols-[0.8fr_1.2fr]"><Bars rows={["sent", "prepared", "paid", "closed"].map((status) => ({ label: status, value: data.orders.filter((item) => item.status === status).length, max: data.orders.length }))} /><DataTable columns={[{ key: "id", label: "Order" }, { key: "table", label: "Table" }, { key: "dish", label: "Item" }, { key: "status", label: "Status" }]} rows={data.orders.slice(0, 6).map((item) => ({ id: item.id, table: item.table, dish: item.item, status: item.status }))} empty="No orders" onOpen={(row) => onOpen({ title: row.id, lines: [row.table, row.dish, row.status], evidence: "restaurant", live: row.id.startsWith("chk-") })} /></div></section>;
+    const business = state.businesses.find((item) => item.id === state.currentBusinessId);
+    const service = business ? restaurantCloseView(business, ops ?? undefined) : { sales: 0 };
+    return <section className="space-y-4"><PageHeader title="Service overview" subtitle={`${data.tables.length} tables · ${data.orders.length} orders`} /><RestaurantToolbar state={state} run={run} check={check} /><div className="grid gap-3 md:grid-cols-4"><Metric label="Seated tables" value={String(data.tables.filter((item) => item.status === "seated").length)} hint={`${data.tables.filter((item) => item.status === "free").length} free`} /><Metric label="Open orders" value={String(data.orders.filter((item) => item.status !== "closed" && item.status !== "paid").length)} /><Metric label="Simulated sales" value={String(service.sales)} hint="Paid and closed checks" /><Metric label="Low stock" value={String(data.inventory.filter((item) => item.onHand <= item.reorder).length)} hint="At or below reorder" /></div><div className="grid gap-3 lg:grid-cols-[0.8fr_1.2fr]"><Bars rows={["sent", "prepared", "paid", "closed"].map((status) => ({ label: status, value: data.orders.filter((item) => item.status === status).length, max: data.orders.length }))} /><DataTable columns={[{ key: "id", label: "Order" }, { key: "table", label: "Table" }, { key: "dish", label: "Item" }, { key: "status", label: "Status" }]} rows={data.orders.slice(0, 6).map((item) => ({ id: item.id, table: item.table, dish: item.item, status: item.status }))} empty="No orders" onOpen={(row) => onOpen({ title: row.id, lines: [row.table, row.dish, row.status], evidence: "restaurant", live: row.id.startsWith("chk-") })} /></div></section>;
   }
   if (view === "tables") return <section className="space-y-4"><PageHeader title="Tables" subtitle={`${data.tables.length} tables`} /><div className="grid grid-cols-2 gap-3 md:grid-cols-4 xl:grid-cols-6">{data.tables.map((table) => <button key={table.id} className="rounded-2xl border border-[#e6e1d6] bg-white p-4 text-left" onClick={() => onOpen({ title: table.name, lines: [`${table.seats} seats`, table.status] })}><p className="font-semibold">{table.name}</p><div className="mt-2"><StatusPill value={table.status} /></div></button>)}</div></section>;
+  if (view === "close") {
+    const close = ops?.dayClose;
+    const business = state.businesses.find((item) => item.id === state.currentBusinessId);
+    const service = business ? restaurantCloseView(business, ops ?? undefined) : { open: [], settled: [], sales: 0 };
+    return <section className="space-y-4"><PageHeader title="Close of day" subtitle="RM-JRN-007. Open checks stay visible. HRS-DEC-005 remains open." /><div className="grid gap-3 md:grid-cols-4"><Metric label="Close status" value={close?.status ?? "open"} /><Metric label="Open checks" value={String(service.open.length)} /><Metric label="Simulated sales" value={String(close?.status === "open" ? service.sales : close?.sales ?? 0)} hint="Settled checks on this business" /><Metric label="Excluded" value={String(close?.excluded.length ?? 0)} /></div><RestaurantToolbar state={state} run={run} check={check} /><DataTable columns={[{ key: "id", label: "Check" }, { key: "dish", label: "Item" }, { key: "status", label: "Status" }]} rows={service.open.map((item) => ({ id: item.id, dish: item.item, status: item.status }))} empty="No open checks" /><div className="space-y-2">{service.open.filter((item) => !item.id.startsWith("chk-")).map((item) => (state.role === "manager" || state.role === "server") ? <div key={item.id} className="flex items-center justify-between rounded-xl border border-[#e6e1d6] bg-white px-3 py-2 text-sm"><span>{item.id} · {item.item}</span><Button size="sm" variant="outline" onClick={() => run("settle-open-check", { id: item.id })}>Settle this check</Button></div> : null)}</div>{close?.overrideReason ? <p className="text-sm text-[#6d675c]">Demonstration override by {close.actor}: {close.overrideReason}. This does not approve HRS-DEC-005.</p> : null}</section>;
+  }
   if (view === "orders" || view === "settlement") {
-    const rows = data.orders.filter((item) => statusFilter === "all" || item.status === statusFilter);
+    const scoped = view === "settlement" ? data.orders.filter((item) => item.status === "open" || item.status === "prepared" || item.status === "payment-failed" || item.status === "paid" || item.status === "closed") : data.orders;
+    const rows = scoped.filter((item) => statusFilter === "all" || item.status === statusFilter);
     return <section className="space-y-4"><PageHeader title={view === "settlement" ? "Settlement" : "Orders"} subtitle={`${rows.length} checks`} /><RestaurantToolbar state={state} run={run} check={check} /><FilterBar>{["all", "open", "sent", "prepared", "paid", "closed", "payment-failed"].map((item) => <button key={item} className={`rounded-full px-3 py-1 text-sm ${statusFilter === item ? "bg-[#0f5c56] text-white" : "bg-white ring-1 ring-[#e6e1d6]"}`} onClick={() => setStatusFilter(item)}>{item}</button>)}</FilterBar><DataTable filter={query} columns={[{ key: "id", label: "Order" }, { key: "table", label: "Table" }, { key: "dish", label: "Item" }, { key: "server", label: "Server" }, { key: "status", label: "Status" }]} rows={rows.map((item) => ({ id: item.id, table: item.table, dish: item.item, server: item.server, status: item.status }))} empty="No orders" onOpen={(row) => onOpen({ title: row.id, lines: [row.table, row.dish, row.status], evidence: "restaurant", live: row.id.startsWith("chk-") })} /></section>;
   }
   if (view === "kitchen") return <section className="space-y-4"><PageHeader title="Kitchen display" /><RestaurantToolbar state={state} run={run} check={check} /><Board columns={["sent", "prepared"]} items={data.orders.filter((item) => item.status === "sent" || item.status === "prepared").map((item) => ({ id: item.id, title: item.item, meta: `${item.table} · ${item.id}`, column: item.status }))} /></section>;
@@ -681,18 +730,23 @@ function RestaurantToolbar({ state, run, check }: { state: SimState; run: Run; c
       {state.role === "server" && check?.status === "open" ? <Button size="sm" onClick={() => run("send-check")}>Send to kitchen</Button> : null}
       {state.role === "kitchen" && check?.status === "sent" ? <Button size="sm" onClick={() => run("prepare-item")}>Mark prepared</Button> : null}
       {state.role === "server" && check && check.status !== "closed" && check.status !== "paid" ? <Button size="sm" onClick={() => run("pay-check")}>Take payment</Button> : null}
-      {state.role === "server" && check && check.status !== "closed" ? <Button size="sm" variant="outline" onClick={() => run("fail-payment")}>Record failed payment</Button> : null}
+      {state.role === "server" && check && check.status !== "closed" && check.status !== "paid" ? <Button size="sm" variant="outline" onClick={() => run("fail-payment")}>Record failed payment</Button> : null}
       {state.role === "server" && check?.status === "paid" ? <Button size="sm" onClick={() => run("close-check")}>Close check</Button> : null}
       {state.role === "stock" ? <Button size="sm" variant="outline" onClick={() => run("count-stock")}>Count stock</Button> : null}
+      {state.role === "buyer" ? <Button size="sm" variant="outline" onClick={() => run("request-purchase")}>Request purchase</Button> : null}
       {state.role === "buyer" ? <Button size="sm" variant="outline" onClick={() => run("confirm-order")}>Confirm purchase</Button> : null}
       {state.role === "buyer" || state.role === "stock" ? <Button size="sm" variant="outline" onClick={() => run("receive-order")}>Receive goods</Button> : null}
+      {state.role === "manager" ? <Button size="sm" onClick={() => run("close-day")}>Close day</Button> : null}
+      {state.role === "manager" ? <Button size="sm" variant="outline" onClick={() => run("close-day", { override: "yes", reason: "Manager recorded unfinished checks for the demonstration" })}>Close with demonstration override</Button> : null}
+      {state.role === "manager" ? <Button size="sm" variant="outline" onClick={() => run("close-day", { offline: "yes" })}>Attempt offline close</Button> : null}
       <Button size="sm" variant="outline" onClick={() => run("evidence", { key: "restaurant" })}>Evidence</Button>
     </div>
   );
 }
 
 function SoftwarePages({ view, data, state, run, query, onOpen }: { view: View; data: ReturnType<typeof liveSoftware>; state: SimState; run: Run; query: string; onOpen: (detail: Detail) => void }) {
-  if (view === "tasks" || view === "overview") return <section className="space-y-4"><PageHeader title="Task board" subtitle={`${data.tasks.length} tasks · projects are contextual`} actions={<SoftwareToolbar state={state} run={run} />} /><div className="flex flex-wrap gap-2">{data.projects.map((project) => <span key={project.id} className="rounded-full bg-white px-2 py-1 text-xs ring-1 ring-[#e6e1d6]">{project.name}</span>)}</div><Board columns={["open", "assigned", "complete"]} items={data.tasks.filter((item) => `${item.title} ${item.assignee}`.toLowerCase().includes(query.toLowerCase())).map((item) => ({ id: item.id, title: item.title, meta: `${item.assignee || "Unassigned"} · ${item.priority}`, column: item.status }))} onOpen={(id) => { const task = data.tasks.find((item) => item.id === id); if (task) onOpen({ title: task.title, lines: [task.id, task.status, task.assignee || "Unassigned", task.projectId], evidence: "task", live: task.live }); }} /></section>;
+  if (view === "projects") return <section className="space-y-4"><PageHeader title="Projects" subtitle={`${data.projects.length} projects`} actions={<SoftwareToolbar state={state} run={run} />} /><DataTable filter={query} columns={[{ key: "name", label: "Project" }, { key: "status", label: "Status" }, { key: "tasks", label: "Open tasks" }]} rows={data.projects.map((project) => ({ id: project.id, name: project.name, status: project.status, tasks: String(data.tasks.filter((task) => task.projectId === project.id && task.status !== "complete" && task.status !== "verified").length) }))} empty="No projects" /></section>;
+  if (view === "tasks" || view === "overview") return <section className="space-y-4"><PageHeader title="Task board" subtitle={`${data.tasks.length} tasks`} actions={<SoftwareToolbar state={state} run={run} />} /><div className="flex flex-wrap gap-2">{data.projects.map((project) => <span key={project.id} className="rounded-full bg-white px-2 py-1 text-xs ring-1 ring-[#e6e1d6]">{project.name} · {project.status}</span>)}</div><Board columns={["open", "assigned", "complete", "review", "verified"]} items={data.tasks.filter((item) => `${item.title} ${item.assignee}`.toLowerCase().includes(query.toLowerCase())).map((item) => ({ id: item.id, title: item.title, meta: `${item.assignee || "Unassigned"} · ${item.priority}`, column: item.status }))} onOpen={(id) => { const task = data.tasks.find((item) => item.id === id); if (task) onOpen({ title: task.title, lines: [task.id, task.status, task.assignee || "Unassigned", task.projectId], evidence: "task", live: task.live }); }} /></section>;
   if (view === "assigned") return <section className="space-y-4"><PageHeader title="Assigned work" /><DataTable filter={query} columns={[{ key: "title", label: "Task" }, { key: "assignee", label: "Assignee" }, { key: "priority", label: "Priority" }, { key: "status", label: "Status" }]} rows={data.tasks.filter((item) => item.status === "assigned").map((item) => ({ id: item.id, title: item.title, assignee: item.assignee, priority: item.priority, status: item.status }))} empty="No assigned work" /></section>;
   if (view === "workload") return <section className="space-y-4"><PageHeader title="Workload" subtitle={`${data.employees.length} employees`} /><DataTable filter={query} columns={[{ key: "name", label: "Employee" }, { key: "department", label: "Department" }, { key: "load", label: "Open tasks" }]} rows={data.employees.map((employee) => ({ id: employee.id, name: employee.name, subtitle: employee.title, department: employee.department, load: String(data.tasks.filter((task) => task.assignee === employee.name && task.status !== "complete").length) }))} empty="No employees" /></section>;
   if (view === "workflow") return <section className="space-y-4"><PageHeader title="Workflow instances" subtitle={`Definition version ${data.definitionVersion}`} actions={<SoftwareToolbar state={state} run={run} />} /><DataTable columns={[{ key: "name", label: "Instance" }, { key: "version", label: "Version" }, { key: "status", label: "Status" }]} rows={data.workflows.map((item) => ({ id: item.id, name: item.name, subtitle: item.id, version: String(item.version), status: item.status }))} empty="No instances" /></section>;
@@ -700,7 +754,9 @@ function SoftwarePages({ view, data, state, run, query, onOpen }: { view: View; 
 }
 
 function SoftwareToolbar({ state, run }: { state: SimState; run: Run }) {
-  return <div className="flex flex-wrap gap-2">{state.role === "manager" || state.role === "approver" ? <Button size="sm" onClick={() => run("create-task")}>Create task</Button> : null}{state.role === "manager" || state.role === "approver" ? <Button size="sm" variant="outline" onClick={() => run("assign-task", { assignee: "sohana" })}>Assign to Sohana Akter</Button> : null}{state.role === "employee" ? <Button size="sm" onClick={() => run("complete-task")}>Complete assigned task</Button> : null}{state.role === "manager" || state.role === "approver" ? <Button size="sm" variant="outline" onClick={() => run("publish-workflow")}>Publish workflow</Button> : null}{state.role === "manager" || state.role === "approver" ? <Button size="sm" variant="outline" onClick={() => run("start-workflow")}>Start workflow</Button> : null}{state.role === "manager" || state.role === "approver" ? <Button size="sm" variant="outline" onClick={() => run("edit-workflow")}>Change definition</Button> : null}{state.role === "employee" || state.role === "manager" ? <Button size="sm" variant="outline" onClick={() => run("advance-workflow")}>Complete instance</Button> : null}<Button size="sm" variant="outline" onClick={() => run("evidence", { key: "task" })}>Evidence</Button></div>;
+  const [projectName, setProjectName] = useState("Harbor billing follow-up");
+  const [taskTitle, setTaskTitle] = useState("Confirm the billing owner");
+  return <div className="flex flex-wrap items-center gap-2">{state.role === "manager" || state.role === "approver" ? <Input aria-label="Project name" className="h-8 w-48" value={projectName} onChange={(event) => setProjectName(event.target.value)} /> : null}{state.role === "manager" || state.role === "approver" ? <Button size="sm" variant="outline" onClick={() => run("create-project", { name: projectName })}>Create project</Button> : null}{state.role === "manager" || state.role === "approver" ? <Input aria-label="Task title" className="h-8 w-48" value={taskTitle} onChange={(event) => setTaskTitle(event.target.value)} /> : null}{state.role === "manager" || state.role === "approver" ? <Button size="sm" onClick={() => run("create-task", { title: taskTitle })}>Create task</Button> : null}{state.role === "manager" || state.role === "approver" ? <Button size="sm" variant="outline" onClick={() => run("assign-task", { assignee: "sohana" })}>Assign to Sohana Akter</Button> : null}{state.role === "employee" ? <Button size="sm" onClick={() => run("complete-task")}>Complete assigned task</Button> : null}{state.role === "manager" || state.role === "approver" ? <Button size="sm" variant="outline" onClick={() => run("review-task")}>Send to review</Button> : null}{state.role === "manager" || state.role === "approver" ? <Button size="sm" variant="outline" onClick={() => run("verify-task")}>Verify task</Button> : null}{state.role === "manager" || state.role === "approver" ? <Button size="sm" variant="outline" onClick={() => run("complete-project")}>Complete project</Button> : null}{state.role === "manager" || state.role === "approver" ? <Button size="sm" variant="outline" onClick={() => run("publish-workflow")}>Publish workflow</Button> : null}{state.role === "manager" || state.role === "approver" ? <Button size="sm" variant="outline" onClick={() => run("start-workflow")}>Start workflow</Button> : null}{state.role === "manager" || state.role === "approver" ? <Button size="sm" variant="outline" onClick={() => run("edit-workflow")}>Change definition</Button> : null}{state.role === "employee" || state.role === "manager" ? <Button size="sm" variant="outline" onClick={() => run("advance-workflow")}>Complete instance</Button> : null}<Button size="sm" variant="outline" onClick={() => run("evidence", { key: "task" })}>Evidence</Button></div>;
 }
 
 function WorkforcePages({ view, data, state, business, run, query, statusFilter, setStatusFilter, onOpen }: { view: View; data: ReturnType<typeof liveWorkforce>; state: SimState; business: Business; run: Run; query: string; statusFilter: string; setStatusFilter: (value: string) => void; onOpen: (detail: Detail) => void }) {
@@ -728,6 +784,8 @@ function WorkforcePages({ view, data, state, business, run, query, statusFilter,
         {state.role === "employee" && business.modules.includes("MOD-031") ? <Button variant="outline" onClick={() => run("clock-out")}>Clock out</Button> : null}
         {state.role === "employee" && ops?.attendance.exception ? <Button variant="outline" onClick={() => run("correct-exception")}>Correct exception</Button> : null}
         {state.role === "approver" && ops?.attendance.timesheet === "needs-review" ? <Button onClick={() => run("approve-time")}>Approve timesheet</Button> : null}
+        {state.role === "approver" && ops?.attendance.timesheet === "approved" ? <Button variant="outline" onClick={() => run("payroll-handoff")}>Prepare payroll handoff</Button> : null}
+        {ops?.payroll.status === "ready" ? <p className="w-full text-sm text-[#6d675c]">{ops.payroll.employee} · {ops.payroll.hours}. {ops.payroll.note}</p> : null}
       </div>
       <FilterBar>{["all", "approved", "needs-review", "exception"].map((item) => <button key={item} className={`rounded-full px-3 py-1 text-sm ${statusFilter === item ? "bg-[#0f5c56] text-white" : "bg-white ring-1 ring-[#e6e1d6]"}`} onClick={() => setStatusFilter(item)}>{item}</button>)}</FilterBar>
       <DataTable filter={query} columns={[{ key: "employee", label: "Employee" }, { key: "date", label: "Date" }, { key: "clockIn", label: "In" }, { key: "clockOut", label: "Out" }, { key: "status", label: "Status" }]} rows={rows.map((item) => ({ id: item.id, employee: nameOf(item.employeeId), subtitle: item.id, date: item.date, clockIn: item.clockIn, clockOut: item.clockOut, status: item.status }))} empty="No time records" onOpen={(row) => onOpen({ title: row.employee, lines: [row.id, row.date, `${row.clockIn}–${row.clockOut}`, row.status], evidence: "attendance", live: row.id.endsWith("-LIVE") })} />
@@ -735,14 +793,36 @@ function WorkforcePages({ view, data, state, business, run, query, statusFilter,
   );
 }
 
+function reportRecords(data: ReturnType<typeof businessDataset>) {
+  if (data.kind === "hotel") return data.reservations.length;
+  if (data.kind === "restaurant") return data.orders.length;
+  if (data.kind === "software") return data.tasks.length;
+  return data.attendance.length;
+}
+
+function reportMetricLabel(data: ReturnType<typeof businessDataset>) {
+  if (data.kind === "restaurant") return "Simulated sales";
+  if (data.kind === "hotel") return "Ready rooms";
+  if (data.kind === "software") return "Open tasks";
+  return "Exceptions";
+}
+
+function reportMetricValue(data: ReturnType<typeof businessDataset>, state: SimState, business: Business | undefined) {
+  if (data.kind === "restaurant" && business) return restaurantCloseView(business, state.operations[business.id]).sales;
+  if (data.kind === "hotel") return data.rooms.filter((room) => room.state === "ready").length;
+  if (data.kind === "software") return data.tasks.filter((task) => task.status !== "complete" && task.status !== "verified").length;
+  if (data.kind === "workforce") return data.attendance.filter((item) => item.status === "exception").length;
+  return 0;
+}
+
 function Reports({ state, run, query }: { state: SimState; run: Run; query: string }) {
   const business = state.businesses.find((item) => item.id === state.currentBusinessId);
   const data = business ? businessDataset(state, business) : null;
-  const audit = visibleAudit(state);
+  const audit = visibleAudit(state).filter((entry) => !business || entry.businessId === business.id);
   return (
     <section className="space-y-4">
       <PageHeader title="Reports and audit" subtitle={business ? business.name : "Select a business"} actions={<Button variant="outline" onClick={() => run("evidence", { key: business?.type === "hotel" ? "hotel" : business?.type === "restaurant" ? "restaurant" : business?.type === "software" ? "task" : "attendance" })}>Evidence</Button>} />
-      {data ? <div className="grid gap-3 md:grid-cols-3"><Metric label="Records" value={String(data.kind === "hotel" ? data.reservations.length : data.kind === "restaurant" ? data.orders.length : data.kind === "software" ? data.tasks.length : data.attendance.length)} /><Metric label="Audit events" value={String(audit.length)} /><Metric label="Workspace" value={business?.workspace ?? "none"} /></div> : null}
+      {data ? <div className="grid gap-3 md:grid-cols-4"><Metric label="Records" value={String(reportRecords(data))} /><Metric label={reportMetricLabel(data)} value={String(reportMetricValue(data, state, business))} /><Metric label="Audit events" value={String(audit.length)} /><Metric label="Workspace" value={business?.workspace ?? "none"} /></div> : null}
       <DataTable filter={query} columns={[{ key: "id", label: "Event" }, { key: "scope", label: "Scope" }, { key: "text", label: "Record" }]} rows={audit.map((entry) => ({ id: entry.id, scope: entry.businessId ?? "Platform", text: entry.text }))} empty="No audit events" />
     </section>
   );
@@ -768,6 +848,8 @@ const NAV_ICONS: Partial<Record<View, LucideIcon>> = {
   settlement: Utensils,
   inventory: ClipboardList,
   purchasing: ClipboardList,
+  close: CalendarDays,
+  projects: ClipboardList,
   tasks: ClipboardList,
   assigned: ClipboardList,
   workload: Users,

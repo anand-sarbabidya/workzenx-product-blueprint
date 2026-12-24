@@ -69,8 +69,8 @@ export const BUNDLES: { id: string; name: string; modules: string[]; note: strin
   { id: "bundle-attendance", name: "Standalone attendance", modules: ["MOD-031"], note: "First-operation default is provisional. PX-DEC-008." },
   { id: "bundle-leave", name: "Leave with optional scheduling", modules: ["MOD-032", "MOD-033"], note: "Scheduling is optional. WFM-DEC-004 stays open." },
   { id: "bundle-hotel", name: "Hotel stay and room readiness", modules: ["MOD-002", "MOD-003", "MOD-004", "MOD-006", "MOD-027"], note: "Night audit and folio close are not simulated." },
-  { id: "bundle-restaurant", name: "Restaurant service", modules: ["MOD-017", "MOD-018", "MOD-041", "MOD-042"], note: "Close of day is not simulated. HRS-DEC-005." },
-  { id: "bundle-software", name: "Software work", modules: ["MOD-023", "MOD-025"], note: "Project delivery beyond tasks stays a limited cycle." },
+  { id: "bundle-restaurant", name: "Restaurant service", modules: ["MOD-017", "MOD-018", "MOD-041", "MOD-042"], note: "Close of day follows RM-JRN-007. Override is a demonstration assumption. HRS-DEC-005 remains open." },
+  { id: "bundle-software", name: "Software work", modules: ["MOD-023", "MOD-024", "MOD-025"], note: "Project, task, review, and verification are demonstrated." },
 ];
 
 export const MANDATORY_SUBMODULES: Record<string, string[]> = {

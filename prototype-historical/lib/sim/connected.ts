@@ -1,0 +1,148 @@
+import { hotelSeed, restaurantSeed, softwareSeed, workforceSeed } from "./dataset";
+import type { Business, BusinessOps, SimState } from "./types";
+
+export function liveHotel(business: Business, ops: BusinessOps | undefined) {
+  const seed = hotelSeed(business.id);
+  const live = ops?.hotel;
+  if (live?.room) {
+    const room = seed.rooms.find((item) => item.number === live.room);
+    if (room) {
+      room.state = live.roomState === "not-ready" ? "not-ready" : live.roomState;
+      if (ops?.maintenance.status === "restricted" || ops?.maintenance.status === "complete") room.state = "restricted";
+    }
+  }
+  const reservations = [...seed.reservations];
+  if (live && live.reservation !== "none") {
+    const status = live.reservation === "confirmed" ? "arriving" : live.reservation === "checked-in" ? "in-house" : "checked-out";
+    reservations.unshift({
+      id: `RSV-${business.id}-LIVE`,
+      businessId: business.id,
+      guest: live.guest || "Farida Noor",
+      room: live.room || "Unassigned",
+      arrival: "2026-12-23",
+      departure: "2026-12-25",
+      status,
+      live: true,
+    });
+  }
+  const housekeeping = [...seed.housekeeping];
+  if (live?.room && live.reservation === "checked-out") {
+    const status = live.roomState === "dirty" || live.roomState === "not-ready"
+      ? "queued"
+      : live.roomState === "clean"
+        ? "inspection"
+        : live.roomState === "inspected"
+          ? "inspection"
+          : "released";
+    housekeeping.unshift({
+      id: `HK-${business.id}-LIVE`,
+      businessId: business.id,
+      room: live.room,
+      status,
+      assignee: "Mina Sultana",
+    });
+  }
+  const maintenance = [...seed.maintenance];
+  if (ops && ops.maintenance.status !== "none") {
+    maintenance.unshift({
+      id: `MNT-${business.id}-LIVE`,
+      businessId: business.id,
+      room: live?.room || "204",
+      title: "Room restriction after work order",
+      priority: "high",
+      status: ops.maintenance.status,
+    });
+  }
+  return { rooms: seed.rooms, reservations, housekeeping, maintenance };
+}
+
+export function liveRestaurant(business: Business, ops: BusinessOps | undefined) {
+  const seed = restaurantSeed(business.id);
+  const orders = [...seed.orders];
+  for (const check of ops?.checks ?? []) {
+    orders.unshift({
+      id: check.id,
+      businessId: business.id,
+      table: "T4",
+      item: check.item,
+      status: check.status,
+      server: "Nadia Karim",
+    });
+  }
+  const inventory = seed.inventory.map((item, index) => index === 0 && ops ? { ...item, onHand: ops.stock.onHand } : item);
+  const purchases = [...seed.purchases];
+  if (ops && ops.stock.order !== "none") {
+    purchases.unshift({
+      id: `PO-${business.id}-LIVE`,
+      businessId: business.id,
+      supplier: "Live purchase",
+      item: "Hilsa",
+      status: ops.stock.order,
+      qty: 6,
+    });
+  }
+  return { ...seed, orders, inventory, purchases };
+}
+
+export function liveSoftware(business: Business, ops: BusinessOps | undefined) {
+  const seed = softwareSeed(business.id);
+  const tasks = [...seed.tasks];
+  for (const task of ops?.tasks ?? []) {
+    tasks.unshift({
+      id: task.id,
+      businessId: business.id,
+      title: task.title,
+      status: task.status,
+      assignee: task.assignee,
+      priority: "high",
+      projectId: seed.projects[0].id,
+      live: true,
+    });
+  }
+  const workflows = [...seed.workflows];
+  if (ops && ops.workflow.instanceStatus !== "none") {
+    workflows.unshift({
+      id: `WF-${business.id}-LIVE`,
+      businessId: business.id,
+      name: "Live workflow instance",
+      version: ops.workflow.instanceVersion ?? ops.workflow.definitionVersion,
+      status: ops.workflow.instanceStatus,
+    });
+  }
+  return { ...seed, tasks, workflows, definitionVersion: ops?.workflow.definitionVersion ?? 1 };
+}
+
+export function liveWorkforce(business: Business, ops: BusinessOps | undefined) {
+  const seed = workforceSeed(business.id);
+  const attendance = [...seed.attendance];
+  if (ops?.attendance.clockIn) {
+    attendance.unshift({
+      id: `ATT-${business.id}-LIVE`,
+      businessId: business.id,
+      employeeId: seed.employees[0].id,
+      date: "2026-12-23",
+      clockIn: ops.attendance.clockIn,
+      clockOut: ops.attendance.clockOut ?? "—",
+      status: ops.attendance.exception ? "exception" : ops.attendance.timesheet === "approved" ? "approved" : "needs-review",
+    });
+  }
+  const leave = [...seed.leave];
+  if (ops && ops.leave.status !== "none") {
+    leave.unshift({
+      id: `LV-${business.id}-LIVE`,
+      businessId: business.id,
+      employee: "Sohana Akter",
+      dates: "2026-12-28",
+      status: ops.leave.status,
+    });
+  }
+  return { ...seed, attendance, leave };
+}
+
+export function businessDataset(state: SimState, business: Business) {
+  const ops = state.operations[business.id];
+  if (business.type === "hotel") return { kind: "hotel" as const, ...liveHotel(business, ops) };
+  if (business.type === "restaurant") return { kind: "restaurant" as const, ...liveRestaurant(business, ops) };
+  if (business.type === "software") return { kind: "software" as const, ...liveSoftware(business, ops) };
+  return { kind: "workforce" as const, ...liveWorkforce(business, ops) };
+}

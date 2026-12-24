@@ -4,12 +4,16 @@ import type { Business, BusinessOps, SimState } from "./types";
 export function liveHotel(business: Business, ops: BusinessOps | undefined) {
   const seed = hotelSeed(business.id);
   const live = ops?.hotel;
+  const restricted = Boolean(ops && ops.maintenance.status !== "none" && !ops.maintenance.roomReleased);
   if (live?.room) {
     const room = seed.rooms.find((item) => item.number === live.room);
     if (room) {
       room.state = live.roomState === "not-ready" ? "not-ready" : live.roomState;
-      if (ops?.maintenance.status === "restricted" || ops?.maintenance.status === "complete") room.state = "restricted";
+      if (restricted) room.state = "restricted";
     }
+  } else if (restricted) {
+    const room = seed.rooms.find((item) => item.number === "204");
+    if (room) room.state = "restricted";
   }
   const reservations = [...seed.reservations];
   if (live && live.reservation !== "none") {
@@ -48,9 +52,9 @@ export function liveHotel(business: Business, ops: BusinessOps | undefined) {
       id: `MNT-${business.id}-LIVE`,
       businessId: business.id,
       room: live?.room || "204",
-      title: "Room restriction after work order",
+      title: ops.maintenance.title || "Service request",
       priority: "high",
-      status: ops.maintenance.status,
+      status: ops.maintenance.status === "open" ? "restricted" : ops.maintenance.status,
     });
   }
   return { rooms: seed.rooms, reservations, housekeeping, maintenance };
@@ -58,7 +62,8 @@ export function liveHotel(business: Business, ops: BusinessOps | undefined) {
 
 export function liveRestaurant(business: Business, ops: BusinessOps | undefined) {
   const seed = restaurantSeed(business.id);
-  const orders = [...seed.orders];
+  const settled = new Set(ops?.stock.settledOrderIds ?? []);
+  const orders = seed.orders.map((order) => settled.has(order.id) ? { ...order, status: "paid" } : { ...order });
   for (const check of ops?.checks ?? []) {
     orders.unshift({
       id: check.id,
@@ -77,7 +82,7 @@ export function liveRestaurant(business: Business, ops: BusinessOps | undefined)
       businessId: business.id,
       supplier: "Live purchase",
       item: "Hilsa",
-      status: ops.stock.order,
+      status: ops.stock.order === "requested" ? "draft" : ops.stock.order,
       qty: 6,
     });
   }
@@ -95,7 +100,7 @@ export function liveSoftware(business: Business, ops: BusinessOps | undefined) {
       status: task.status,
       assignee: task.assignee,
       priority: "high",
-      projectId: seed.projects[0].id,
+      projectId: task.projectId || seed.projects[0].id,
       live: true,
     });
   }
@@ -109,7 +114,16 @@ export function liveSoftware(business: Business, ops: BusinessOps | undefined) {
       status: ops.workflow.instanceStatus,
     });
   }
-  return { ...seed, tasks, workflows, definitionVersion: ops?.workflow.definitionVersion ?? 1 };
+  const projects = [...seed.projects];
+  for (const project of ops?.projects ?? []) {
+    projects.unshift({
+      id: project.id,
+      businessId: business.id,
+      name: project.name,
+      status: project.status,
+    });
+  }
+  return { ...seed, projects, tasks, workflows, definitionVersion: ops?.workflow.definitionVersion ?? 1 };
 }
 
 export function liveWorkforce(business: Business, ops: BusinessOps | undefined) {
@@ -137,6 +151,18 @@ export function liveWorkforce(business: Business, ops: BusinessOps | undefined) 
     });
   }
   return { ...seed, attendance, leave };
+}
+
+export function restaurantCloseView(business: Business, ops: BusinessOps | undefined) {
+  const data = liveRestaurant(business, ops);
+  const priceOf = (item: string) => data.menu.find((menu) => menu.name === item)?.price ?? 420;
+  const open = data.orders.filter((order) => order.status !== "paid" && order.status !== "closed");
+  const settled = data.orders.filter((order) => order.status === "paid" || order.status === "closed");
+  return {
+    open,
+    settled,
+    sales: settled.reduce((sum, order) => sum + priceOf(order.item), 0),
+  };
 }
 
 export function businessDataset(state: SimState, business: Business) {

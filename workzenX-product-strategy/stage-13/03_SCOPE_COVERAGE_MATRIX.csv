@@ -1,0 +1,20 @@
+journey,status,modules,notes
+SaaS catalog configuration,interactive,MOD-057,Catalog publication is a platform action
+Tenant and company setup,interactive,MOD-050,Company profile and business creation
+User invitation and activation,interactive,MOD-048,Invited accounts cannot operate
+Workspace template setup,interactive,MOD-057,Draft templates are refused
+Configurable module selection and activation,interactive,MOD-057,Dependencies and readiness are enforced
+Employee and role assignment,interactive,MOD-049,Role without membership is refused
+Standalone attendance and correction,interactive,MOD-031,Correction preserves the original event until approval
+Hospitality guest lifecycle,interactive,MOD-002 MOD-003 MOD-004 MOD-006,Inspection and release stay separate when inspection is required
+Restaurant order kitchen payment and close,interactive,MOD-017 MOD-018,Daily close follows RM-JRN-007. HRS-DEC-005 remains open
+Project and task lifecycle,interactive,MOD-023 MOD-024,Review and verification precede project completion
+Inventory and purchase receipt,interactive,MOD-041 MOD-042,Confirmation does not change stock
+Facility work order and verification,interactive,MOD-027,Closure does not release the room
+Configurable workflow and approval,interactive,MOD-025 MOD-051,Running instance keeps its started version
+Reporting and audit,interactive,MOD-053 MOD-056,Metrics come from simulated records
+Multi-business switching and isolation,interactive,MOD-050,Membership grant is a demonstration assumption. MBD-004 remains open
+Folio settlement,documentation-only,MOD-005,Not simulated
+Payroll calculation,documentation-only,MOD-034,Handoff only. No statutory rules
+Channel distribution,documentation-only,MOD-007,Not connected
+Canonical catalog,preserved,MOD-001 through MOD-059,59 modules 86 submodules 443 features remain visible
