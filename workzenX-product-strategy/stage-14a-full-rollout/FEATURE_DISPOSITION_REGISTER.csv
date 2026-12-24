@@ -1,0 +1,444 @@
+feature_id,module_id,submodule_id,source_class,permission_disposition,api_disposition,field_disposition,lifecycle_disposition,architecture_blocking,implementation_blocking,approval_status
+FEAT-00001,MOD-013,SUB-0020,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00002,MOD-003,SUB-0005,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00003,MOD-003,SUB-0005,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00004,MOD-003,SUB-0006,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00005,MOD-002,SUB-0003,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00006,MOD-004,SUB-0008,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00007,MOD-004,SUB-0008,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00008,MOD-002,SUB-0002,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00009,MOD-006,SUB-0012,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00010,MOD-005,SUB-0010,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00011,MOD-004,SUB-0009,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00012,MOD-057,SUB-0081,reviewed foundation record,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00013,MOD-049,SUB-0073,reviewed foundation record,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00014,MOD-054,SUB-0078,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,yes,yes,unapproved
+FEAT-00015,MOD-040,SUB-0061,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00016,MOD-014,SUB-0022,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00017,MOD-006,SUB-0012,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00018,MOD-006,SUB-0013,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00019,MOD-027,SUB-0040,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00020,MOD-006,SUB-0012,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00021,MOD-027,SUB-0041,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00022,MOD-059,SUB-0083,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,yes,yes,unapproved
+FEAT-00023,MOD-031,SUB-0046,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00024,MOD-031,SUB-0046,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00025,MOD-033,SUB-0050,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00026,MOD-032,SUB-0048,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00027,MOD-033,SUB-0051,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00028,MOD-033,SUB-0050,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00029,MOD-034,SUB-0052,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00030,MOD-023,SUB-0032,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00031,MOD-023,SUB-0032,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00032,MOD-024,SUB-0034,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00033,MOD-025,SUB-0036,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00034,MOD-023,SUB-0032,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00035,MOD-023,SUB-0033,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00036,MOD-023,SUB-0032,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00037,MOD-003,SUB-0005,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00038,MOD-005,SUB-0010,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00039,MOD-005,SUB-0010,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00040,MOD-005,SUB-0010,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00041,MOD-005,SUB-0011,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00042,MOD-005,SUB-0011,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,limitation: lifecycle state name not recorded,no,yes,unapproved
+FEAT-00043,MOD-004,SUB-0008,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00044,MOD-002,SUB-0002,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00045,MOD-004,SUB-0009,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00046,MOD-006,SUB-0012,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00047,MOD-006,SUB-0012,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00048,MOD-026,SUB-0038,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00049,MOD-023,SUB-0032,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00050,MOD-027,SUB-0041,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00051,MOD-027,SUB-0040,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00052,MOD-028,SUB-0042,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00053,MOD-032,SUB-0048,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00054,MOD-032,SUB-0049,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00055,MOD-032,SUB-0048,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00056,MOD-031,SUB-0047,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00057,MOD-024,SUB-0035,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00058,MOD-023,SUB-0032,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00059,MOD-023,SUB-0032,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00060,MOD-023,SUB-0033,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00061,MOD-023,SUB-0032,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00062,MOD-049,SUB-0073,reviewed foundation record,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00063,MOD-003,SUB-0005,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00064,MOD-005,SUB-0011,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00065,MOD-015,SUB-0023,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00066,MOD-002,SUB-0004,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00067,MOD-006,SUB-0013,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00068,MOD-045,SUB-0067,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00069,MOD-026,SUB-0038,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00070,MOD-053,SUB-0077,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00071,MOD-026,SUB-0039,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,limitation: lifecycle state name not recorded,no,yes,unapproved
+FEAT-00072,MOD-026,SUB-0039,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00073,MOD-055,SUB-0079,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,yes,yes,unapproved
+FEAT-00074,MOD-005,SUB-0011,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,limitation: lifecycle state name not recorded,no,yes,unapproved
+FEAT-00075,MOD-054,SUB-0078,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,yes,yes,unapproved
+FEAT-00076,MOD-036,SUB-0055,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00077,MOD-057,SUB-0081,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00078,MOD-006,SUB-0013,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00079,MOD-023,SUB-0032,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00080,MOD-034,SUB-0052,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00081,MOD-034,SUB-0053,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00082,MOD-029,SUB-0044,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00083,MOD-030,SUB-0045,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00084,MOD-024,SUB-0034,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00085,MOD-023,SUB-0032,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00086,MOD-059,SUB-0083,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,yes,yes,unapproved
+FEAT-00087,MOD-004,SUB-0008,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00088,MOD-007,SUB-0014,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00089,MOD-005,SUB-0010,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00090,MOD-005,SUB-0011,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00091,MOD-003,SUB-0005,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00092,MOD-003,SUB-0007,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00093,MOD-003,SUB-0005,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00094,MOD-004,SUB-0008,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00095,MOD-006,SUB-0012,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00096,MOD-048,SUB-0072,reviewed foundation record,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00097,MOD-025,SUB-0036,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00098,MOD-025,SUB-0037,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00099,MOD-025,SUB-0036,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00100,MOD-050,SUB-0074,reviewed foundation record,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00101,MOD-024,SUB-0035,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00102,MOD-024,SUB-0034,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00103,MOD-050,SUB-0074,reviewed foundation record,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00104,MOD-029,SUB-0044,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00105,MOD-031,SUB-0047,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00106,MOD-009,SUB-0016,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00107,MOD-008,SUB-0015,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00108,MOD-010,SUB-0017,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00109,MOD-013,SUB-0020,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00110,MOD-004,SUB-0008,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00111,MOD-018,SUB-0026,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00112,MOD-036,SUB-0055,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00113,MOD-042,SUB-0064,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00114,MOD-041,SUB-0062,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00115,MOD-048,SUB-0072,reviewed foundation record,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00116,MOD-039,SUB-0059,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00117,MOD-054,SUB-0078,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,yes,yes,unapproved
+FEAT-00118,MOD-041,SUB-0063,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00119,MOD-050,SUB-0074,reviewed foundation record,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00120,MOD-027,SUB-0040,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00121,MOD-013,SUB-0021,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00122,MOD-037,SUB-0057,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00123,MOD-025,SUB-0037,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00124,MOD-019,SUB-0027,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00125,MOD-013,SUB-0020,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00126,MOD-011,SUB-0018,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00127,MOD-012,SUB-0019,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00128,MOD-015,SUB-0023,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00129,MOD-016,SUB-0024,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00130,MOD-045,SUB-0067,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00131,MOD-015,SUB-0023,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00132,MOD-020,SUB-0028,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00133,MOD-022,SUB-0030,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00134,MOD-043,SUB-0065,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00135,MOD-039,SUB-0060,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00136,MOD-026,SUB-0038,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00137,MOD-035,SUB-0054,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00138,MOD-008,SUB-0015,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00139,MOD-012,SUB-0019,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00140,MOD-022,SUB-0031,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00141,MOD-021,SUB-0029,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00142,MOD-044,SUB-0066,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00143,MOD-046,SUB-0069,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00144,MOD-046,SUB-0070,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00145,MOD-045,SUB-0068,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00146,MOD-038,SUB-0058,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00147,MOD-036,SUB-0056,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00148,MOD-029,SUB-0043,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00149,MOD-017,SUB-0025,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00150,MOD-024,SUB-0035,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00151,MOD-047,SUB-0071,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00152,MOD-050,SUB-0074,reviewed foundation record,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00153,MOD-051,SUB-0075,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00154,MOD-039,SUB-0059,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00155,MOD-023,SUB-0032,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00156,MOD-023,SUB-0032,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00157,MOD-023,SUB-0032,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00158,MOD-015,SUB-0023,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00159,MOD-002,SUB-0002,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00160,MOD-004,SUB-0008,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00161,MOD-004,SUB-0008,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,limitation: lifecycle state name not recorded,no,yes,unapproved
+FEAT-00162,MOD-004,SUB-0008,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00163,MOD-004,SUB-0008,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00164,MOD-002,SUB-0003,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00165,MOD-002,SUB-0003,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00166,MOD-002,SUB-0003,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00167,MOD-002,SUB-0003,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00168,MOD-018,SUB-0026,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00169,MOD-045,SUB-0068,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00170,MOD-007,SUB-0014,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00171,MOD-007,SUB-0014,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00172,MOD-007,SUB-0014,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00173,MOD-041,SUB-0062,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00174,MOD-009,SUB-0016,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00175,MOD-024,SUB-0034,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00176,MOD-003,SUB-0005,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,limitation: lifecycle state name not recorded,no,yes,unapproved
+FEAT-00177,MOD-002,SUB-0004,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00178,MOD-055,SUB-0079,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,yes,yes,unapproved
+FEAT-00179,MOD-005,SUB-0011,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,limitation: lifecycle state name not recorded,no,yes,unapproved
+FEAT-00180,MOD-006,SUB-0012,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00181,MOD-006,SUB-0012,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00182,MOD-026,SUB-0038,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,limitation: lifecycle state name not recorded,no,yes,unapproved
+FEAT-00183,MOD-029,SUB-0044,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00184,MOD-050,SUB-0074,reviewed foundation record,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00185,MOD-023,SUB-0032,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00186,MOD-050,SUB-0074,reviewed foundation record,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00187,MOD-050,SUB-0074,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00188,MOD-026,SUB-0038,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,limitation: lifecycle state name not recorded,no,yes,unapproved
+FEAT-00189,MOD-033,SUB-0050,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00190,MOD-002,SUB-0004,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00191,MOD-002,SUB-0004,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00192,MOD-001,SUB-0001,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00193,MOD-052,SUB-0076,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00194,MOD-056,SUB-0080,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,yes,yes,unapproved
+FEAT-00195,MOD-058,SUB-0082,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,yes,yes,unapproved
+FEAT-00196,MOD-031,SUB-0046,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00197,MOD-031,SUB-0046,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00198,MOD-031,SUB-0046,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00199,MOD-031,SUB-0047,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00200,MOD-031,SUB-0047,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00201,MOD-031,SUB-0047,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00202,MOD-031,SUB-0047,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00203,MOD-031,SUB-0047,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00204,MOD-023,SUB-0032,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00205,MOD-023,SUB-0032,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00206,MOD-023,SUB-0032,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00207,MOD-023,SUB-0032,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00208,MOD-023,SUB-0032,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00209,MOD-023,SUB-0032,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00210,MOD-025,SUB-0036,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00211,MOD-025,SUB-0036,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00212,MOD-025,SUB-0036,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00213,MOD-025,SUB-0036,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00214,MOD-025,SUB-0037,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00215,MOD-025,SUB-0037,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00216,MOD-050,SUB-0074,reviewed foundation record,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00217,MOD-050,SUB-0074,reviewed foundation record,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00218,MOD-050,SUB-0074,reviewed foundation record,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00219,MOD-057,SUB-0081,reviewed foundation record,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00220,MOD-057,SUB-0081,reviewed foundation record,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00221,MOD-048,SUB-0072,reviewed foundation record,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00222,MOD-049,SUB-0073,reviewed foundation record,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00223,MOD-049,SUB-0073,reviewed foundation record,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00224,MOD-029,SUB-0043,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00225,MOD-029,SUB-0043,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00226,MOD-029,SUB-0043,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00227,MOD-031,SUB-0046,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00228,MOD-031,SUB-0047,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00229,MOD-050,SUB-0074,reviewed foundation record,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00230,MOD-050,SUB-0074,reviewed foundation record,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00231,MOD-050,SUB-0074,reviewed foundation record,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00232,MOD-057,SUB-0081,reviewed foundation record,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00233,MOD-025,SUB-0036,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00234,MOD-023,SUB-0032,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00235,MOD-048,SUB-0072,reviewed foundation record,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00236,MOD-031,SUB-0046,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00237,MOD-023,SUB-0032,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00238,MOD-024,SUB-0034,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00239,MOD-024,SUB-0034,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00240,MOD-024,SUB-0035,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00241,MOD-030,SUB-0045,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00242,MOD-030,SUB-0045,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00243,MOD-030,SUB-0045,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00244,MOD-030,SUB-0045,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00245,MOD-032,SUB-0048,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00246,MOD-032,SUB-0048,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00247,MOD-033,SUB-0050,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00248,MOD-033,SUB-0050,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00249,MOD-034,SUB-0052,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00250,MOD-034,SUB-0052,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00251,MOD-034,SUB-0052,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00252,MOD-001,SUB-0001,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00253,MOD-001,SUB-0001,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00254,MOD-001,SUB-0001,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00255,MOD-001,SUB-0001,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00256,MOD-001,SUB-0001,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00257,MOD-001,SUB-0001,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00258,MOD-001,SUB-0001,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00259,MOD-001,SUB-0001,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00260,MOD-001,SUB-0001,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00261,MOD-001,SUB-0001,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00262,MOD-001,SUB-0001,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00263,MOD-002,SUB-0002,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00264,MOD-002,SUB-0002,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00265,MOD-002,SUB-0002,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00266,MOD-002,SUB-0002,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00267,MOD-002,SUB-0002,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,limitation: lifecycle state name not recorded,no,yes,unapproved
+FEAT-00268,MOD-002,SUB-0002,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00269,MOD-002,SUB-0002,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00270,MOD-002,SUB-0002,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00271,MOD-002,SUB-0003,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00272,MOD-002,SUB-0003,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00273,MOD-002,SUB-0004,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00274,MOD-002,SUB-0004,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00275,MOD-003,SUB-0005,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00276,MOD-003,SUB-0005,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00277,MOD-003,SUB-0005,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00278,MOD-003,SUB-0005,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00279,MOD-003,SUB-0005,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00280,MOD-003,SUB-0005,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00281,MOD-003,SUB-0005,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00282,MOD-003,SUB-0005,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00283,MOD-003,SUB-0006,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00284,MOD-003,SUB-0007,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00285,MOD-003,SUB-0007,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00286,MOD-004,SUB-0008,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00287,MOD-004,SUB-0008,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00288,MOD-004,SUB-0008,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00289,MOD-004,SUB-0008,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00290,MOD-004,SUB-0008,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00291,MOD-004,SUB-0008,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00292,MOD-004,SUB-0008,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,limitation: lifecycle state name not recorded,no,yes,unapproved
+FEAT-00293,MOD-004,SUB-0008,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00294,MOD-004,SUB-0008,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,limitation: lifecycle state name not recorded,no,yes,unapproved
+FEAT-00295,MOD-004,SUB-0009,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00296,MOD-004,SUB-0009,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00297,MOD-004,SUB-0009,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00298,MOD-004,SUB-0009,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00299,MOD-004,SUB-0009,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00300,MOD-004,SUB-0009,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00301,MOD-004,SUB-0009,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00302,MOD-005,SUB-0010,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00303,MOD-005,SUB-0010,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00304,MOD-005,SUB-0010,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00305,MOD-005,SUB-0010,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00306,MOD-005,SUB-0010,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00307,MOD-005,SUB-0010,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00308,MOD-005,SUB-0010,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00309,MOD-005,SUB-0011,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00310,MOD-005,SUB-0011,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00311,MOD-005,SUB-0011,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,limitation: lifecycle state name not recorded,no,yes,unapproved
+FEAT-00312,MOD-005,SUB-0011,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,limitation: lifecycle state name not recorded,no,yes,unapproved
+FEAT-00313,MOD-005,SUB-0011,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,limitation: lifecycle state name not recorded,no,yes,unapproved
+FEAT-00314,MOD-006,SUB-0012,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00315,MOD-006,SUB-0012,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00316,MOD-006,SUB-0012,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00317,MOD-006,SUB-0012,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00318,MOD-006,SUB-0012,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00319,MOD-006,SUB-0013,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00320,MOD-006,SUB-0013,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00321,MOD-006,SUB-0013,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00322,MOD-006,SUB-0013,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00323,MOD-026,SUB-0038,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00324,MOD-026,SUB-0038,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,limitation: lifecycle state name not recorded,no,yes,unapproved
+FEAT-00325,MOD-026,SUB-0038,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00326,MOD-026,SUB-0038,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00327,MOD-026,SUB-0038,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00328,MOD-026,SUB-0038,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00329,MOD-026,SUB-0038,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,recorded,no,yes,unapproved
+FEAT-00330,MOD-026,SUB-0038,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,limitation: lifecycle state name not recorded,no,yes,unapproved
+FEAT-00331,MOD-026,SUB-0039,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,limitation: field list not named,limitation: lifecycle state name not recorded,no,yes,unapproved
+FEAT-00332,MOD-027,SUB-0040,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00333,MOD-027,SUB-0040,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00334,MOD-027,SUB-0040,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00335,MOD-027,SUB-0041,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00336,MOD-027,SUB-0041,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00337,MOD-028,SUB-0042,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00338,MOD-028,SUB-0042,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00339,MOD-028,SUB-0042,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00340,MOD-041,SUB-0062,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00341,MOD-041,SUB-0062,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00342,MOD-041,SUB-0063,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00343,MOD-042,SUB-0084,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00344,MOD-042,SUB-0084,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00345,MOD-042,SUB-0084,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00346,MOD-042,SUB-0084,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00347,MOD-054,SUB-0078,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,yes,yes,unapproved
+FEAT-00348,MOD-054,SUB-0078,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,yes,yes,unapproved
+FEAT-00349,MOD-054,SUB-0078,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,yes,yes,unapproved
+FEAT-00350,MOD-036,SUB-0055,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00351,MOD-036,SUB-0055,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00352,MOD-036,SUB-0055,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00353,MOD-036,SUB-0085,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00354,MOD-036,SUB-0085,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00355,MOD-036,SUB-0085,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00356,MOD-036,SUB-0085,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00357,MOD-036,SUB-0085,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00358,MOD-036,SUB-0085,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00359,MOD-036,SUB-0085,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00360,MOD-037,SUB-0057,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00361,MOD-037,SUB-0057,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00362,MOD-037,SUB-0057,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00363,MOD-037,SUB-0057,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00364,MOD-038,SUB-0058,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00365,MOD-038,SUB-0058,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00366,MOD-038,SUB-0058,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00367,MOD-038,SUB-0058,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00368,MOD-039,SUB-0059,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00369,MOD-039,SUB-0059,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00370,MOD-039,SUB-0060,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00371,MOD-039,SUB-0060,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00372,MOD-040,SUB-0061,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00373,MOD-040,SUB-0061,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00374,MOD-040,SUB-0061,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00375,MOD-058,SUB-0082,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,yes,yes,unapproved
+FEAT-00376,MOD-058,SUB-0082,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,yes,yes,unapproved
+FEAT-00377,MOD-058,SUB-0082,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,yes,yes,unapproved
+FEAT-00378,MOD-058,SUB-0082,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,yes,yes,unapproved
+FEAT-00379,MOD-007,SUB-0014,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00380,MOD-007,SUB-0014,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00381,MOD-008,SUB-0015,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00382,MOD-008,SUB-0015,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00383,MOD-009,SUB-0016,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00384,MOD-009,SUB-0016,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00385,MOD-009,SUB-0016,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00386,MOD-010,SUB-0017,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00387,MOD-010,SUB-0017,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00388,MOD-011,SUB-0018,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00389,MOD-011,SUB-0018,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00390,MOD-012,SUB-0019,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00391,MOD-012,SUB-0019,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00392,MOD-013,SUB-0020,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00393,MOD-013,SUB-0021,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00394,MOD-013,SUB-0021,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00395,MOD-014,SUB-0022,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00396,MOD-014,SUB-0022,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00397,MOD-014,SUB-0022,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00398,MOD-015,SUB-0023,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00399,MOD-015,SUB-0023,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00400,MOD-016,SUB-0024,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00401,MOD-016,SUB-0024,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00402,MOD-016,SUB-0024,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00403,MOD-017,SUB-0025,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00404,MOD-017,SUB-0025,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00405,MOD-017,SUB-0025,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00406,MOD-017,SUB-0025,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00407,MOD-017,SUB-0086,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00408,MOD-017,SUB-0086,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00409,MOD-017,SUB-0086,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00410,MOD-017,SUB-0086,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00411,MOD-017,SUB-0086,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00412,MOD-018,SUB-0026,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00413,MOD-018,SUB-0026,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00414,MOD-018,SUB-0026,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00415,MOD-019,SUB-0027,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00416,MOD-019,SUB-0027,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00417,MOD-019,SUB-0027,reviewed prior operational contract,recorded,recorded,recorded,recorded,no,no,unapproved
+FEAT-00418,MOD-020,SUB-0028,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00419,MOD-020,SUB-0028,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00420,MOD-020,SUB-0028,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00421,MOD-021,SUB-0029,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00422,MOD-021,SUB-0029,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00423,MOD-021,SUB-0029,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00424,MOD-022,SUB-0030,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00425,MOD-022,SUB-0030,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00426,MOD-022,SUB-0030,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00427,MOD-022,SUB-0030,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00428,MOD-022,SUB-0031,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00429,MOD-035,SUB-0054,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00430,MOD-035,SUB-0054,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00431,MOD-035,SUB-0054,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00432,MOD-043,SUB-0065,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00433,MOD-043,SUB-0065,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00434,MOD-043,SUB-0065,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00435,MOD-044,SUB-0066,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00436,MOD-044,SUB-0066,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00437,MOD-044,SUB-0066,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00438,MOD-045,SUB-0067,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00439,MOD-045,SUB-0068,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00440,MOD-046,SUB-0069,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00441,MOD-046,SUB-0070,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00442,MOD-047,SUB-0071,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved
+FEAT-00443,MOD-047,SUB-0071,submodule research and acceptance criterion,limitation: permission not named,limitation: functional API operation not named,recorded,recorded,no,yes,unapproved

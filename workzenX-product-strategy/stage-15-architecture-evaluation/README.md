@@ -1,0 +1,9 @@
+# Stage 15 architecture evaluation
+
+This workspace holds the Stage 15 enterprise architecture evaluation for workzenX.
+
+Stage 14A is conditionally accepted for this evaluation. The evaluation is not functional completion, architecture approval, or authorization to implement.
+
+Start with [MASTER_INDEX.md](MASTER_INDEX.md). Review the recommended architecture and the open decisions, then record approval or required changes in the stakeholder approval document.
+
+The specification limitations carried forward from Stage 14A remain open. Do not treat this workspace as a production build.

@@ -1,7 +1,7 @@
 # Stage 14A full rollout master index
 
 Date: 2026-12-24
-Stage 15 is not authorized.
+Stage 14A remains the functional baseline. Stage 15 architecture evaluation is recorded separately and is not approved.
 
 | Deliverable | Path |
 | --- | --- |
@@ -16,6 +16,9 @@ Stage 15 is not authorized.
 | Acceptance criteria | `ACCEPTANCE_CRITERIA.csv` |
 | Cross-module dependency contracts | `CROSS_MODULE_DEPENDENCY_CONTRACTS.csv` |
 | Original requirement crosswalk | `ORIGINAL_REQUIREMENT_CROSSWALK.csv` |
+| Requirement citation correction | `REQUIREMENT_CITATION_CORRECTION.md` |
+| Feature disposition register | `FEATURE_DISPOSITION_REGISTER.csv` |
+| Citation validation | `REQUIREMENT_CITATION_VALIDATION.json` |
 | Remaining decision and limitation register | `REMAINING_DECISION_AND_LIMITATION_REGISTER.md` |
 | Cross-document consistency validation | `CROSS_DOCUMENT_CONSISTENCY_VALIDATION.md` |
 | Stage 14A completion assessment | `STAGE_14A_COMPLETION_ASSESSMENT.md` |

@@ -1,0 +1,29 @@
+# Stage 15 architecture evaluation index
+
+Date: 2026-12-24
+Status: Evaluation complete for stakeholder review. Not approved.
+
+1. [Architecture principles and constraints](01_ARCHITECTURE_PRINCIPLES_AND_CONSTRAINTS.md)
+2. [Architecture options comparison](02_ARCHITECTURE_OPTIONS_COMPARISON.md)
+3. [Recommended logical architecture](03_RECOMMENDED_LOGICAL_ARCHITECTURE.md)
+4. [Platform and module boundary design](04_PLATFORM_AND_MODULE_BOUNDARY_DESIGN.md)
+5. [Multi-tenant and multi-business design](05_MULTI_TENANT_AND_MULTI_BUSINESS_DESIGN.md)
+6. [Logical data model and ER diagrams](06_LOGICAL_DATA_MODEL_AND_ER.md)
+7. [Identity and authorization architecture](07_IDENTITY_AND_AUTHORIZATION_ARCHITECTURE.md)
+8. [Configurable solution architecture](08_CONFIGURABLE_SOLUTION_ARCHITECTURE.md)
+9. [Workflow runtime architecture](09_WORKFLOW_RUNTIME_ARCHITECTURE.md)
+10. [API and integration architecture](10_API_AND_INTEGRATION_ARCHITECTURE.md)
+11. [Security, isolation, and audit architecture](11_SECURITY_ISOLATION_AND_AUDIT_ARCHITECTURE.md)
+12. [Non-functional requirements](12_NON_FUNCTIONAL_REQUIREMENTS.md)
+13. [Cross-industry architecture validation](13_CROSS_INDUSTRY_ARCHITECTURE_VALIDATION.md)
+14. [Technology stack recommendation](14_TECHNOLOGY_STACK_RECOMMENDATION.md)
+15. [Architecture decision records](15_ARCHITECTURE_DECISION_RECORDS.md)
+16. [Remaining specification closure register](16_REMAINING_SPECIFICATION_CLOSURE_REGISTER.md)
+17. [Production development roadmap](17_PRODUCTION_DEVELOPMENT_ROADMAP.md)
+18. [Stakeholder architecture approval document](18_STAKEHOLDER_ARCHITECTURE_APPROVAL.md)
+
+Preflight correction for Stage 14A traceability:
+
+- [Requirement citation correction](../stage-14a-full-rollout/REQUIREMENT_CITATION_CORRECTION.md)
+- [Feature disposition register](../stage-14a-full-rollout/FEATURE_DISPOSITION_REGISTER.csv)
+- [Citation validation](../stage-14a-full-rollout/REQUIREMENT_CITATION_VALIDATION.json)

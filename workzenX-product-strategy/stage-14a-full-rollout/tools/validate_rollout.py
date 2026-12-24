@@ -156,9 +156,15 @@ def main() -> int:
     if any("PERMISSION_AND_DATA_SCOPE_MATRIX.csv" in row.get("specification_file", "") for row in requirements):
         errors.append("obsolete permission matrix reference remains")
     live_files = {row.get("specification_file", "") for row in requirements}
+    repo_root = OUT.parents[1]
     for name in live_files:
-        if name.endswith((".md", ".json", ".csv")) and not (OUT / name).exists() and name != "CORRECTED_PERMISSION_CODE_REGISTER.csv":
-            errors.append(f"crosswalk cites missing live file {name}")
+        if not name.endswith((".md", ".json", ".csv")):
+            continue
+        if name in {"CORRECTED_PERMISSION_CODE_REGISTER.csv", "workzenX-product-strategy/stage-14a-full-rollout/CORRECTED_PERMISSION_CODE_REGISTER.csv"}:
+            continue
+        if (OUT / name).exists() or (repo_root / name).exists():
+            continue
+        errors.append(f"crosswalk cites missing live file {name}")
     for label in ("property", "guest name", "arrival", "departure", "room type", "adult count", "booking source"):
         if label not in field_labels.get("FEAT-00002", set()):
             errors.append(f"FEAT-00002 missing {label}")
