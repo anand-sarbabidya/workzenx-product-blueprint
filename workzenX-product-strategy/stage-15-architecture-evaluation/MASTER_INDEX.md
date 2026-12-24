@@ -22,6 +22,11 @@ Status: Evaluation complete for stakeholder review. Not approved.
 17. [Production development roadmap](17_PRODUCTION_DEVELOPMENT_ROADMAP.md)
 18. [Stakeholder architecture approval document](18_STAKEHOLDER_ARCHITECTURE_APPROVAL.md)
 
+Audit export, not an approval:
+
+- [Audit export sources](audit-export/)
+- Field-type reconciliation: historical 1081 includes 1056 canonical fields and 25 capability-contract fields.
+
 Research-driven refinement, not approved:
 
 - [Research-driven solution recommendations](refinement/RESEARCH_DRIVEN_SOLUTION_RECOMMENDATIONS.md)

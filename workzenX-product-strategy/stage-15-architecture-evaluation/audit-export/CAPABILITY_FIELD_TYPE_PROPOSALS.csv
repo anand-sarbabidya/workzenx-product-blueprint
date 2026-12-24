@@ -1,0 +1,26 @@
+record_id,feature_name,field_id,display_label,recorded_type,proposed_logical_type,historical_count_membership,canonical_1056_membership,approval_status
+S14A-CAP-001,Publish the platform catalog,catalog_module_identifier,catalog module identifier,type not named in the reviewed source,reference,included in historical 1081,excluded from current canonical 1056,proposed; not approved
+S14A-CAP-001,Publish the platform catalog,publication_state,publication state,type not named in the reviewed source,select,included in historical 1081,excluded from current canonical 1056,proposed; not approved
+S14A-CAP-002,Apply a workspace template,template_identifier,template identifier,type not named in the reviewed source,reference,included in historical 1081,excluded from current canonical 1056,proposed; not approved
+S14A-CAP-002,Apply a workspace template,business,business,type not named in the reviewed source,reference,included in historical 1081,excluded from current canonical 1056,proposed; not approved
+S14A-CAP-003,Select a management solution,business,business,type not named in the reviewed source,reference,included in historical 1081,excluded from current canonical 1056,proposed; not approved
+S14A-CAP-003,Select a management solution,selected_module_identifiers,selected module identifiers,type not named in the reviewed source,list,included in historical 1081,excluded from current canonical 1056,proposed; not approved
+S14A-CAP-004,Activate or deactivate a submodule,business,business,type not named in the reviewed source,reference,included in historical 1081,excluded from current canonical 1056,proposed; not approved
+S14A-CAP-004,Activate or deactivate a submodule,submodule_identifier,submodule identifier,type not named in the reviewed source,reference,included in historical 1081,excluded from current canonical 1056,proposed; not approved
+S14A-CAP-004,Activate or deactivate a submodule,action,action,type not named in the reviewed source,select,included in historical 1081,excluded from current canonical 1056,proposed; not approved
+S14A-CAP-005,Restaurant day close,restaurant_business_day,restaurant business day,type not named in the reviewed source,reference,included in historical 1081,excluded from current canonical 1056,proposed; not approved
+S14A-CAP-005,Restaurant day close,open_check_status,open check status,type not named in the reviewed source,select,included in historical 1081,excluded from current canonical 1056,proposed; not approved
+S14A-CAP-006,Create a facility service request,category,category,type not named in the reviewed source,select,included in historical 1081,excluded from current canonical 1056,proposed; not approved
+S14A-CAP-006,Create a facility service request,title,title,type not named in the reviewed source,text,included in historical 1081,excluded from current canonical 1056,proposed; not approved
+S14A-CAP-006,Create a facility service request,description,description,type not named in the reviewed source,textarea,included in historical 1081,excluded from current canonical 1056,proposed; not approved
+S14A-CAP-006,Create a facility service request,site,site,type not named in the reviewed source,reference,included in historical 1081,excluded from current canonical 1056,proposed; not approved
+S14A-CAP-006,Create a facility service request,location,location,type not named in the reviewed source,reference,included in historical 1081,excluded from current canonical 1056,proposed; not approved
+S14A-CAP-007,Triage a facility request,request,request,type not named in the reviewed source,reference,included in historical 1081,excluded from current canonical 1056,proposed; not approved
+S14A-CAP-007,Triage a facility request,decision,decision,type not named in the reviewed source,select,included in historical 1081,excluded from current canonical 1056,proposed; not approved
+S14A-CAP-007,Triage a facility request,rejection_reason_when_rejecting,rejection reason when rejecting,type not named in the reviewed source,textarea,included in historical 1081,excluded from current canonical 1056,proposed; not approved
+S14A-CAP-008,Verify a work order,work_order,work order,type not named in the reviewed source,reference,included in historical 1081,excluded from current canonical 1056,proposed; not approved
+S14A-CAP-008,Verify a work order,pass_or_rework,PASS or REWORK,type not named in the reviewed source,select,included in historical 1081,excluded from current canonical 1056,proposed; not approved
+S14A-CAP-008,Verify a work order,notes_when_rework,notes when REWORK,type not named in the reviewed source,textarea,included in historical 1081,excluded from current canonical 1056,proposed; not approved
+S14A-CAP-009,Meetings,location,location,type not named in the reviewed source,reference,included in historical 1081,excluded from current canonical 1056,proposed; not approved
+S14A-CAP-009,Meetings,minutes,minutes,type not named in the reviewed source,textarea,included in historical 1081,excluded from current canonical 1056,proposed; not approved
+S14A-CAP-009,Meetings,action_items,action items,type not named in the reviewed source,list,included in historical 1081,excluded from current canonical 1056,proposed; not approved

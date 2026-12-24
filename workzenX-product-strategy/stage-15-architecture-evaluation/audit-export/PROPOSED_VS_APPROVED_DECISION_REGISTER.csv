@@ -1,0 +1,30 @@
+decision_id,decision_class,proposed_or_recommended_direction,alternatives_preserved,approval_status
+ADR-15-001,architecture,Modular monolith with background workers,Microservices; hybrid service split,recommended; not approved
+ADR-15-002,architecture,Shared database with tenant and business keys,Database per tenant; schema per tenant,recommended; not approved
+ADR-15-003,architecture,Application membership and authorization records,External provider as source of business roles,recommended; not approved
+ADR-15-004,architecture,"In-process modules with catalog, entitlement, and activation",Feature flags only; separately deployed modules,recommended; not approved
+ADR-15-005,architecture,Shared versioned workflow runtime,Embedded state machine; always latest definition,recommended; not approved
+ADR-15-006,architecture,Transactional outbox and signed webhooks,Publish inside the request; unsigned delivery,recommended; not approved
+ADR-15-007,architecture,Same-transaction audit record,Log file only,recommended; not approved
+ADR-15-008,architecture,Business-scoped operational reports first,Consolidated warehouse from the first release,recommended; not approved
+ADR-15-009,architecture,Queue only supported offline actions,Online only; last write wins,recommended; not approved
+ADR-15-010,architecture,Resource API with explicit commands,One operation per screen,recommended; not approved
+ADR-15-011,architecture,Stack remains open; historical convention is a candidate,Approve Laravel/React/Flutter now; approve prototype stack,not selected
+ADR-15-012,architecture,Preserve MBD alternatives without approving them,Approve Alternative A now; approve Alternative B now,recommended; not approved
+MBD-001,stakeholder,Tenant is the customer isolation and membership boundary,Tenant as contracting party; tenant as legal customer only,recommended; not approved
+MBD-002,stakeholder,Business is the operating unit; legal entity is separate,Business equals legal entity; business equals property,recommended; not approved
+MBD-003,stakeholder,"Tenant, business, and location; no required deeper hierarchy",Mandatory parent-company hierarchy,recommended; not approved
+MBD-004,stakeholder,Alternative A: separate membership and roles per business,Alternative B: refuse a second membership,recommended; not approved
+MBD-005,stakeholder,Operational masters stay business-owned unless a sharing rule is approved,Tenant-wide shared masters by default,recommended; not approved
+MBD-006,stakeholder,Several workflows per business; instance stays in one business,One workflow per tenant; cross-business instance,recommended; not approved
+MBD-007,stakeholder,"Platform and business templates, with explicit upgrade",Platform templates only; business templates only,recommended; not approved
+MBD-008,stakeholder,Business reports by default; consolidated report only with a named grant,Consolidated reporting without a separate grant,recommended; not approved
+MBD-009,stakeholder,Tenant entitlement ceiling; business-level activation,Tenant-wide activation; package-only activation,recommended; not approved
+MBD-010,stakeholder,Optional industry templates; empty workspace remains valid,Required industry defaults,recommended; not approved
+AR-DEC-003,architecture,Do not enforce COMPANY as business scope until MBD-002 is decided,Treat COMPANY as the current business,recommended; not approved
+AR-DEC-004,architecture,No stack selected,Historical Laravel/React/Flutter; prototype Next.js stack,not selected
+AR-DEC-005,stakeholder,Meetings stay outside facility ownership; no new module number in this refinement,Assign meetings to facility or hotel requests,recommended; not approved
+AR-DEC-006,architecture,Propose audit.export separate from audit.view,Reuse audit.view for export,recommended; not approved
+GAP-0003,policy,Store provider reference; do not store raw card data,Store card data in workzenX,recommended; not approved
+GAP-0020,policy,Retain history; do not invent a retention period,Delete history on deactivation,recommended; not approved
+WFM-DEC-008,jurisdiction,Do not invent statutory formulas,Adopt a single statutory formula now,open; no formula proposed as law
